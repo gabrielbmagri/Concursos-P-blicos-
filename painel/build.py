@@ -49,3 +49,5 @@ head = ('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">'
 (root / "index.html").write_text(head + frag + "</body></html>", encoding="utf-8")
 (root.parent / "functions" / "meditacoes.json").write_text((root.parent / "dados" / "meditacoes.json").read_text(encoding="utf-8"), encoding="utf-8")
 print("ok", len(frag) // 1024, "KB")
+import runpy
+runpy.run_path(str(root / "carimbar.py"))

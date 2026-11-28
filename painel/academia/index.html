@@ -266,6 +266,9 @@ html,body{overflow-x:clip}
 @media (max-width:380px){.ex{grid-template-columns:7px minmax(0,1fr) 28px;gap:0 10px}.ex .nm{font-size:15px}}
 /* iPhone: campo com letra menor que 16 px faz o Safari dar zoom ao digitar */
 input,select,textarea{font-size:16px!important}
+.updbar{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 10px);transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;background:var(--fg);color:var(--bg);font-size:13px;font-weight:700;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.updbar[hidden]{display:none}
+.updbar button{all:unset;cursor:pointer;background:var(--bg);color:var(--fg);padding:8px 12px;font-family:var(--f-head);font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
 </style>
 </head>
 <body>
@@ -299,6 +302,28 @@ input,select,textarea{font-size:16px!important}
     <div class="lgb"><button type="button" id="lgGo">Entrar</button><button type="button" id="lgReset">Esqueci a senha</button></div>
   </div>
 </div>
+<div class="updbar" id="updbar" hidden role="status"><span>Nova versão disponível</span><button type="button" id="updGo">Atualizar</button></div>
+<script>
+/* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
+(function(){
+'use strict';
+var VERSAO='55ce7d07147e';
+var novo=false,bar=document.getElementById('updbar');
+function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
+function confere(){
+  if(novo||!/^https?:$/.test(location.protocol)||VERSAO.length<6)return;
+  fetch(location.pathname,{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){
+    var m=/var VERSAO='([0-9a-f]+)'/.exec(t);
+    if(m&&m[1]!==VERSAO){novo=true;bar.hidden=false}
+  }).catch(function(){});
+}
+document.getElementById('updGo').addEventListener('click',recarrega);
+setTimeout(confere,3000);setInterval(confere,600000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)confere()});
+window.addEventListener('pageshow',function(e){if(e.persisted)confere()});
+if(location.search.indexOf('v=')>=0)try{history.replaceState(null,'',location.pathname)}catch(e){}
+})();
+</script>
 <script>
 (function(){
 'use strict';
