@@ -8,7 +8,7 @@ const PLANO = [
   { id: "m3", h: "12:00", n: "Almoço no trabalho", f: "145 g macarrão cozido, 120 g peito de frango cozido (ou a troca escolhida)" },
   { id: "m4", h: "14:30", n: "Almoço em casa", f: "145 g macarrão cozido, 120 g peito de frango cozido, alface, tomate, 5 ml azeite" },
   { id: "m5", h: "17:45", n: "Pré-treino", f: "2 ovos fritos (ou 60 g frango desfiado, se trocou), 2 fatias de pão, 30 g ricota light, banana 100 g, 10 g mel" },
-  { id: "m6", h: "21:00", n: "Janta", f: "180 g macarrão cozido, 150 g peito de frango cozido, 1 ovo, 5 ml azeite" }
+  { id: "m6", h: "21:00", n: "Janta", f: "185 g macarrão cozido, 150 g peito de frango cozido, 1 ovo, 5 ml azeite" }
 ];
 /* Sábado: acorda por volta das 8h, academia por volta das 10h, um almoço só. */
 const PLANO_SABADO = [
@@ -16,7 +16,7 @@ const PLANO_SABADO = [
   { id: "s2", h: "11:30", n: "Pós-treino", f: "Vitamina: 300 ml leite desnatado, banana 100 g, 20 g leite em pó, 10 g mel" },
   { id: "s3", h: "13:00", n: "Almoço", f: "235 g macarrão cozido, 180 g peito de frango cozido, salada, 10 ml azeite" },
   { id: "s4", h: "16:30", n: "Lanche da tarde", f: "2 ovos fritos (ou 60 g frango desfiado, se trocou), 2 fatias de pão, 30 g ricota light, banana 100 g, 10 g mel" },
-  { id: "s5", h: "20:00", n: "Janta", f: "180 g macarrão cozido, 150 g peito de frango cozido, 1 ovo, 5 ml azeite" }
+  { id: "s5", h: "20:00", n: "Janta", f: "185 g macarrão cozido, 150 g peito de frango cozido, 1 ovo, 5 ml azeite" }
 ];
 const ANTECEDENCIA = 15; // minutos antes da refeição
 const JANELA_DIETA = 60; // minutos em que o aviso ainda pode sair depois de ficar devido
