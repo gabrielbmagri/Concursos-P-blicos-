@@ -42,11 +42,15 @@ const { gerarDieta } = require("./dieta");
 // Dieta: terça 11:50 em Brasília = 14:50 UTC; o aviso do almoço (12:00) sai às 11:45
 let dd = gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-10T14:50:00Z"), log: {} });
 assert.deepStrictEqual(dd.map((x) => x.tipo), ["dieta-m3"]);
-assert.ok(dd[0].titulo.includes("Almoço no trabalho") && dd[0].corpo.includes("120 g frango"));
+assert.ok(dd[0].titulo.includes("Almoço no trabalho") && dd[0].corpo.includes("120 g peito de frango"));
 assert.strictEqual(gerarDieta({ dieta: { days: { "2026-11-10": { m3: 1 } } }, cfg: {}, agora: ag("2026-11-10T14:50:00Z"), log: {} }).length, 0, "refeição já marcada");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-10T14:50:00Z"), log: { "dieta|2026-11-10|m3": 1 } }).length, 0, "dedupe");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: { regras: { dieta: false } }, agora: ag("2026-11-10T14:50:00Z"), log: {} }).length, 0, "regra desligada");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: { pausaAte: "2026-12-01" }, agora: ag("2026-11-10T14:50:00Z"), log: {} }).length, 1, "pausa dos estudos não pausa a dieta");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-15T14:50:00Z"), log: {} }).length, 0, "domingo livre");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-10T16:00:00Z"), log: {} }).length, 0, "13:00 fora da janela");
+/* sábado tem plano próprio: 12:50 em Brasília avisa o almoço das 13:00 (s3); às 11:20 avisa o pós-treino (s2) */
+assert.deepStrictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-28T15:50:00Z"), log: {} }).map((x) => x.tipo), ["dieta-s3"], "sábado: almoço das 13:00");
+assert.deepStrictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-28T14:20:00Z"), log: {} }).map((x) => x.tipo), ["dieta-s2"], "sábado: pós-treino");
+assert.strictEqual(gerarDieta({ dieta: { days: { "2026-11-28": { s3: 1 } } }, cfg: {}, agora: ag("2026-11-28T15:50:00Z"), log: {} }).length, 0, "sábado: almoço já marcado");
 console.log("ok: regras dos lembretes");

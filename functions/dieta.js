@@ -1,14 +1,22 @@
 "use strict";
 /* Avisos das refeições. Lê o que a página /dieta/ grava em usuarios/<id>/dieta/log
-   ({ since, days: { "AAAA-MM-DD": { m1: timestamp, ... } } }) e avisa antes de cada refeição ainda não marcada.
+   ({ since, days: { "AAAA-MM-DD": { m1: timestamp, ... } }, tr: trocas, ex: extras }) e avisa antes de cada refeição ainda não marcada.
    O plano abaixo espelha o de painel/dieta/index.html: se mudar lá, mude aqui. */
 const PLANO = [
   { id: "m1", h: "05:30", n: "Saída de casa", f: "100 g banana amassada, 15 g leite em pó, 10 g mel, 15 g granola" },
   { id: "m2", h: "07:30", n: "Café no trabalho", f: "Crepioca (2 ovos, 40 g goma, 30 g queijo), banana 100 g, café preto" },
-  { id: "m3", h: "12:00", n: "Almoço no trabalho", f: "150 g arroz ou macarrão cozido, 120 g frango cozido" },
-  { id: "m4", h: "14:30", n: "Almoço em casa", f: "150 g arroz ou macarrão cozido, 120 g frango, alface, tomate, 5 ml azeite" },
+  { id: "m3", h: "12:00", n: "Almoço no trabalho", f: "55 g macarrão (pesado seco), 120 g peito de frango cozido (ou a troca escolhida)" },
+  { id: "m4", h: "14:30", n: "Almoço em casa", f: "55 g macarrão (pesado seco), 120 g peito de frango cozido, alface, tomate, 5 ml azeite" },
   { id: "m5", h: "17:45", n: "Pré-treino", f: "2 fatias de pão, 60 g frango, 30 g ricota light, banana 100 g, 10 g mel" },
-  { id: "m6", h: "21:00", n: "Janta", f: "200 g arroz, 150 g carne moída cozida, 1 ovo, 5 ml azeite" }
+  { id: "m6", h: "21:00", n: "Janta", f: "70 g macarrão (pesado seco), 150 g peito de frango cozido, 1 ovo, 5 ml azeite" }
+];
+/* Sábado: acorda por volta das 8h, academia por volta das 10h, um almoço só. */
+const PLANO_SABADO = [
+  { id: "s1", h: "08:00", n: "Café da manhã", f: "Crepioca (2 ovos, 40 g goma, 30 g queijo), banana 100 g, 15 g mel, café preto" },
+  { id: "s2", h: "11:30", n: "Pós-treino", f: "Vitamina: 300 ml leite desnatado, banana 100 g, 20 g leite em pó, 10 g mel" },
+  { id: "s3", h: "13:00", n: "Almoço", f: "90 g macarrão (pesado seco), 180 g peito de frango cozido, salada, 10 ml azeite" },
+  { id: "s4", h: "16:30", n: "Lanche da tarde", f: "2 fatias de pão, 60 g frango, 30 g ricota light, banana 100 g, 10 g mel" },
+  { id: "s5", h: "20:00", n: "Janta", f: "70 g macarrão (pesado seco), 150 g peito de frango cozido, 1 ovo, 5 ml azeite" }
 ];
 const ANTECEDENCIA = 15; // minutos antes da refeição
 const JANELA_DIETA = 60; // minutos em que o aviso ainda pode sair depois de ficar devido
@@ -21,7 +29,8 @@ function gerarDieta({ dieta, cfg, agora, log }) {
   if ((cfg.regras || {}).dieta === false) return out;
   if (agora.dow === 0) return out;
   const feitas = (dieta && dieta.days && dieta.days[agora.data]) || {};
-  for (const m of PLANO) {
+  const plano = agora.dow === 6 ? PLANO_SABADO : PLANO;
+  for (const m of plano) {
     const quando = minDe(m.h) - ANTECEDENCIA;
     if (agora.min < quando || agora.min >= quando + JANELA_DIETA) continue;
     if (feitas[m.id]) continue;
@@ -33,4 +42,4 @@ function gerarDieta({ dieta, cfg, agora, log }) {
   return out;
 }
 
-module.exports = { gerarDieta, PLANO };
+module.exports = { gerarDieta, PLANO, PLANO_SABADO };
