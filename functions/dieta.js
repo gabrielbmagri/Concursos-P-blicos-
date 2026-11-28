@@ -26,6 +26,8 @@ const minDe = (hhmm) => { const [h, m] = hhmm.split(":").map(Number); return h *
 function gerarDieta({ dieta, cfg, agora, log }) {
   const out = [];
   cfg = cfg || {};
+  if (cfg.desligado === true) return out; // botão geral desligado
+  if (cfg.pausaAte && agora.data < cfg.pausaAte) return out; // a pausa vale para todos os avisos, inclusive os da dieta
   if ((cfg.regras || {}).dieta === false) return out;
   if (agora.dow === 0) return out;
   const feitas = (dieta && dieta.days && dieta.days[agora.data]) || {};

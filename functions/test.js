@@ -46,7 +46,10 @@ assert.ok(dd[0].titulo.includes("Almoço no trabalho") && dd[0].corpo.includes("
 assert.strictEqual(gerarDieta({ dieta: { days: { "2026-11-10": { m3: 1 } } }, cfg: {}, agora: ag("2026-11-10T14:50:00Z"), log: {} }).length, 0, "refeição já marcada");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-10T14:50:00Z"), log: { "dieta|2026-11-10|m3": 1 } }).length, 0, "dedupe");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: { regras: { dieta: false } }, agora: ag("2026-11-10T14:50:00Z"), log: {} }).length, 0, "regra desligada");
-assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: { pausaAte: "2026-12-01" }, agora: ag("2026-11-10T14:50:00Z"), log: {} }).length, 1, "pausa dos estudos não pausa a dieta");
+assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: { pausaAte: "2026-12-01" }, agora: ag("2026-11-10T14:50:00Z"), log: {} }).length, 0, "a pausa também cala a dieta");
+assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: { pausaAte: "2026-11-10" }, agora: ag("2026-11-10T14:50:00Z"), log: {} }).length, 1, "a dieta volta no dia marcado");
+assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: { desligado: true }, agora: ag("2026-11-10T14:50:00Z"), log: {} }).length, 0, "botão geral desligado cala a dieta");
+assert.strictEqual(gerar({ estado: base, cfg: { desligado: true }, agora: ag("2026-11-10T10:10:00Z"), log: {} }).length, 0, "botão geral desligado cala os estudos");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-15T14:50:00Z"), log: {} }).length, 0, "domingo livre");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-10T16:00:00Z"), log: {} }).length, 0, "13:00 fora da janela");
 /* sábado tem plano próprio: 12:50 em Brasília avisa o almoço das 13:00 (s3); às 11:20 avisa o pós-treino (s2) */

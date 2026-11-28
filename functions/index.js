@@ -52,6 +52,8 @@ async function processar(uid, agora) {
   await base.doc("servidor").set({ ultima: agora.ms }, { merge: true });
   if (!c.exists) return 0;
   const cfg = c.data(), log = l.exists ? l.data() : {};
+  /* desligado no botão geral ou em pausa: nenhum aviso de nenhum tipo (estudo, dieta), nem push nem e-mail */
+  if (cfg.desligado === true || (cfg.pausaAte && agora.data < cfg.pausaAte)) return 0;
   const doEstudo = e.exists ? gerar({ estado: e.data(), cfg, agora, log }) : [];
   const daDieta = gerarDieta({ dieta: d.exists ? d.data() : null, cfg, agora, log });
   const itens = [...daDieta, ...doEstudo].slice(0, MAX_POR_EXECUCAO + daDieta.length);
