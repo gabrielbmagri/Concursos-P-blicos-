@@ -610,7 +610,7 @@ function animateK(to){
   raf=requestAnimationFrame(step);
 }
 function mealHTML(m){
-  var key=curKey,mac=mealMac(m,key),note=pesoNota(m,key);
+  var key=curKey,mac=mealMac(m,key);
   var f=mealFoods(m,key).map(function(x){return'<li><b>'+x[0]+'</b> '+x[1]+'</li>'}).join('');
   var swp='';
   if(m.slots){
@@ -626,7 +626,6 @@ function mealHTML(m){
     '<span><span class="n">'+m.n+'<span class="tag">Próxima</span></span>'+
     '<ul class="f">'+f+'</ul>'+
     '<span class="m" style="display:block">'+mac.k+' kcal · P '+mac.p+' · G '+mac.g+' · C '+mac.c+'</span>'+
-    (note?'<span class="nt" style="display:block">'+note+'</span>':'')+
     '</span><span class="c">'+CHECK_SVG+'</span></button>'+swp+'</li>';
 }
 var FREE='<h1 class="hero">Domingo<br>livre</h1>'+
