@@ -6,7 +6,7 @@ Repositório dos painéis de estudo. Fale sempre em português, de forma direta 
 
 - **Painel da Câmara dos Deputados** (principal): `painel/template.html` + `dados/cronograma.json` → `python3 painel/build.py` gera `painel/index.html`. Abas de metas, revisões, questões, Ankis, desempenho, jornada, lembretes e biblioteca. Detalhes em `painel/LEIA-ME.md`.
 - **Painel da CPA (Anbima)**: `painel/cpa/` (página única, verde, simulados de 50 questões). Os 15 simulados prontos são montados a partir de `dados/cpa/fontes/` com `python3 dados/cpa/montar.py`. Formato e regras em `painel/cpa/FORMATO-SIMULADO.md`.
-- **Lembretes** (push e e-mail): `functions/`, ver `functions/LEMBRETES.md`. A pausa fica em `pausaAte` (Firestore `notif/config`).
+- **Lembretes** (push e e-mail): `functions/`, ver `functions/LEMBRETES.md`. A pausa fica em `pausaAte` e o botão geral em `desligado: true` (Firestore `notif/config`); os dois calam todos os avisos, inclusive os da dieta.
 
 ## Publicar
 
