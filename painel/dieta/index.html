@@ -261,6 +261,15 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
   .swp{padding-left:60px}
   .mr{grid-template-columns:38px 1fr 76px}
 }
+.dnav{display:flex;align-items:center;gap:8px;margin:0 0 8px}
+.dnb{all:unset;cursor:pointer;width:36px;height:32px;display:grid;place-items:center;border:1px solid var(--line);font-size:20px;font-weight:700;line-height:1}
+.dnb:disabled{opacity:.3;cursor:default}
+.dnl{flex:1;white-space:nowrap;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.dnh{all:unset;cursor:pointer;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line);padding:6px 8px}
+.futn{margin:0 0 10px;font-size:12px;line-height:1.45;color:var(--mute)}
+#view.fut .meal{cursor:default}
+#view.fut .meal .c{opacity:.25}
+.xtra[hidden]{display:none}
 .updbar{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 10px);transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;background:var(--fg);color:var(--bg);font-size:13px;font-weight:700;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .updbar[hidden]{display:none}
 .updbar button{all:unset;cursor:pointer;background:var(--bg);color:var(--fg);padding:8px 12px;font-family:var(--f-head);font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
@@ -303,7 +312,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='37296454c6c7';
+var VERSAO='5b8ddde11fc5';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -593,7 +602,7 @@ function streakCount(){
 }
 
 /* ---------- ações ---------- */
-var curKey=keyOf(new Date()),view='hoje',openDays={},lastUndo=null,toastTimer=0;
+var hojeKey=keyOf(new Date()),curKey=hojeKey,view='hoje',openDays={},lastUndo=null,toastTimer=0;
 function setMeal(key,id,on){
   var d=state.days[key]||(state.days[key]={});
   if(on)d[id]=Date.now();else delete d[id];
@@ -662,15 +671,34 @@ var FREE='<h1 class="hero">Domingo<br>livre</h1>'+
  '<li>Dia de simulado: coma a crepioca ou a pasta de banana antes de sair.</li>'+
  '<li>Segunda o plano volta às 5:30.</li></ul>';
 function exOpts(){return EXTRAS.map(function(id){return'<option value="'+id+'">'+FOODS[id].n+'</option>'}).join('')}
+/* navegação entre dias: ver a dieta de amanhã (montar marmita) ou de ontem */
+var DNAV_MAX=7;
+function addDias(k,n){var d=dateOf(k);d.setDate(d.getDate()+n);return keyOf(d)}
+function difDias(a,b){return Math.round((dateOf(a)-dateOf(b))/86400000)}
+function dnavHTML(){
+  var n=difDias(curKey,hojeKey),d=dateOf(curKey);
+  var rot=n===0?'Hoje':n===1?'Amanhã':n===-1?'Ontem':DOW[d.getDay()];
+  return'<div class="dnav"><button type="button" class="dnb" data-d="-1" aria-label="Dia anterior"'+(n<=-DNAV_MAX?' disabled':'')+'>‹</button>'+
+    '<span class="dnl">'+rot+' · '+pad(d.getDate())+'/'+pad(d.getMonth()+1)+'</span>'+
+    (n!==0?'<button type="button" class="dnh" data-d="0">Hoje</button>':'')+
+    '<button type="button" class="dnb" data-d="1" aria-label="Próximo dia"'+(n>=DNAV_MAX?' disabled':'')+'>›</button></div>';
+}
+function ligaDnav(){
+  Array.prototype.forEach.call(document.querySelectorAll('.dnav button'),function(b){
+    b.addEventListener('click',function(){var x=+b.getAttribute('data-d');curKey=x===0?hojeKey:addDias(curKey,x);hideToast();window.scrollTo(0,0);buildToday();updateToday()});
+  });
+}
 function buildToday(){
-  var v=$('#view'),d=dateOf(curKey);
-  if(d.getDay()===0){v.innerHTML=FREE;return}
+  var v=$('#view'),d=dateOf(curKey),fut=curKey>hojeKey;
+  v.classList.toggle('fut',fut);
+  if(d.getDay()===0){v.innerHTML=dnavHTML()+FREE;ligaDnav();return}
   var plan=planFor(curKey),T=targetFor(curKey);
   var mrows=MACROS.map(function(x){
     return'<div class="mr" id="mr-'+x[0]+'"><span class="ml">'+x[1]+'</span><span class="bar"><b></b></span><span class="mn"><em>0</em> / '+T[x[0]]+' g</span></div>';
   }).join('');
   var steps=plan.map(function(m){return'<i style="flex:'+mealMac(m,curKey,true).k+'"></i>'}).join('');
-  v.innerHTML='<h1 class="hero">'+DOWF[d.getDay()]+'</h1>'+
+  v.innerHTML=dnavHTML()+'<h1 class="hero">'+DOWF[d.getDay()]+'</h1>'+
+   (fut?'<p class="futn">Prévia do dia: dá para escolher as trocas e montar a marmita. Para marcar, espere o dia chegar.</p>':'')+
    '<section class="stats" aria-label="Macros do dia">'+
    '<div class="krow"><div class="kv"><span id="kNow">0</span><span class="ku">/ '+fmtN(T.k)+' kcal</span></div><div class="kp" id="kPct">0%</div></div>'+
    '<div class="steps" id="steps">'+steps+'</div>'+
@@ -678,15 +706,15 @@ function buildToday(){
    '<label class="vf" id="vfBox" hidden><input type="checkbox" id="verFeitos"><span id="vfTxt">Ver feitas</span></label></section>'+
    '<div class="win" id="win" hidden><strong>Meta batida</strong><span id="winTxt"></span></div>'+
    '<ol class="meals">'+plan.map(mealHTML).join('')+'</ol>'+
-   '<section class="xtra"><div class="h2">Alimentos extras de hoje</div><ul class="xl" id="exList"></ul>'+
+   '<section class="xtra"'+(fut?' hidden':'')+'><div class="h2">Alimentos extras do dia</div><ul class="xl" id="exList"></ul>'+
    '<div class="xf"><select id="exF" aria-label="Alimento">'+exOpts()+'</select><input id="exG" type="text" inputmode="decimal" placeholder="g" aria-label="Quantidade"><span class="xu" id="exU">g</span><button type="button" id="exAdd">Somar</button></div>'+
    '<p class="xp" id="exPrev">Escolha o alimento e a quantidade para ver quanto ele soma no dia.</p></section>'+
    '<p class="fine">Valores estimados pela tabela TACO e por rótulos comuns. Confira o rótulo do que você comprar. Use os botões de carbo e proteína para trocar o alimento de uma refeição: a quantidade sugerida mantém o mesmo carboidrato ou a mesma proteína.</p>';
-  kShown=0;
+  kShown=0;ligaDnav();
   var vf=$('#verFeitos');vf.checked=verFeitos;
   vf.addEventListener('change',function(){verFeitos=vf.checked;try{localStorage.setItem('dieta-verfeitas',verFeitos?'1':'')}catch(e){}updateToday()});
   Array.prototype.forEach.call(v.querySelectorAll('.meal'),function(b){
-    b.addEventListener('click',function(){toggle(curKey,b.getAttribute('data-id'))});
+    b.addEventListener('click',function(){if(curKey>hojeKey)return;toggle(curKey,b.getAttribute('data-id'))});
   });
   Array.prototype.forEach.call(v.querySelectorAll('.chip'),function(b){
     b.addEventListener('click',function(){setTroca(curKey,b.getAttribute('data-m'),b.getAttribute('data-s'),b.getAttribute('data-f'))});
@@ -733,7 +761,7 @@ function updateToday(popId){
   });
   var nf=plan.filter(function(m){return done[m.id]}).length;
   $('#vfBox').hidden=nf===0;$('#vfTxt').textContent='Ver feitas ('+nf+')';
-  if(next&&!win)next.classList.add('next');
+  if(next&&!win&&curKey===hojeKey)next.classList.add('next');
   var ex=(state.ex||{})[curKey]||[];
   $('#exList').innerHTML=ex.length?ex.map(function(e){var x=exMac(e);return'<li><span><b>'+e.g+' '+(FOODS[e.f].u||'g')+'</b> '+FOODS[e.f].n+'<small>'+Math.round(x.k)+' kcal · P '+Math.round(x.p)+' · G '+Math.round(x.g)+' · C '+Math.round(x.c)+'</small></span><button type="button" class="xrm" data-id="'+e.id+'" aria-label="Tirar">×</button></li>'}).join(''):'';
   Array.prototype.forEach.call(document.querySelectorAll('.xrm'),function(b){b.addEventListener('click',function(){rmExtra(curKey,+b.getAttribute('data-id'))})});
@@ -830,12 +858,12 @@ function setView(v){
   if(v==='hoje'){buildToday();updateToday()}else buildHist();
   renderHeader();
 }
-$('#tabHoje').addEventListener('click',function(){setView('hoje')});
+$('#tabHoje').addEventListener('click',function(){curKey=hojeKey;setView('hoje')});
 $('#tabHist').addEventListener('click',function(){setView('hist')});
 
 function tick(){
   var k=keyOf(new Date());
-  if(k!==curKey){curKey=k;hideToast();setView(view)}
+  if(k!==hojeKey){hojeKey=k;curKey=k;hideToast();setView(view)}
 }
 setInterval(tick,20000);
 document.addEventListener('visibilitychange',function(){if(!document.hidden)tick()});
