@@ -312,7 +312,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='5b8ddde11fc5';
+var VERSAO='03431d2c84f5';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -379,33 +379,38 @@ function lancheSlot(){return slot('prot','p','ovofrito',150,['frango'],null,{ate
 var JANTA_BASE={k:40,p:0,g:4.5,c:0,f:[['5 ml','azeite (1 colher de chá)']]};
 /* até 27/11/2026 a janta tinha 1 ovo; o histórico desses dias continua contando com ele */
 var JANTA_ANTES={ate:'2026-11-28',base:{k:113,p:6.7,g:9.3,c:0.3,f:[['1','ovo'],['5 ml','azeite (1 colher de chá)']]}};
+/* plano enxuto desde 30/11/2026: macarrão 140 g e frango 120 g nos almoços e na janta, café sem a banana das 10h.
+   Os dias anteriores continuam contados com o plano antigo (A30 = antes de 30/11, com o peso cozido da época). */
+var A30=function(food,g){return{ate:'2026-11-30',food:food,g:g}};
 var SEMANA=[
  {id:'m1',t:'05:30',n:'Saída de casa',k:268,p:7,g:6,c:50,
   f:[['100 g','banana amassada'],['15 g','leite em pó'],['10 g','mel'],['15 g','granola']],
   note:'Monte na noite anterior, num potinho.'},
- {id:'m2',t:'07:30',n:'Café no trabalho',k:427,p:21,g:17,c:52,
-  f:CREPIOCA.concat([['100 g','banana (guarde para as 10h)'],['À vontade','café preto']]),
+ {id:'m2',t:'07:30',n:'Café no trabalho',k:329,p:20,g:17,c:26,
+  f:CREPIOCA.concat([['À vontade','café preto']]),
+  antes:{ate:'2026-11-30',k:427,p:21,g:17,c:52,f:CREPIOCA.concat([['100 g','banana (guarde para as 10h)'],['À vontade','café preto']])},
   note:'Versão doce: troque o queijo por canela e 10 g de mel. A conta fica quase igual.'},
- {id:'m3',t:'12:00',n:'Almoço no trabalho',slots:[slot('carb','c','macarrao',55,CARB),slot('prot','p','frango',120,PROT)],base:null,note:''},
- {id:'m4',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','macarrao',55,CARB),slot('prot','p','frango',120,PROT)],
+ {id:'m3',t:'12:00',n:'Almoço no trabalho',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',145)),slot('prot','p','frango',120,PROT)],base:null,note:''},
+ {id:'m4',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',145)),slot('prot','p','frango',120,PROT)],
   base:{k:50,p:0.5,g:4.5,c:2,f:[['À vontade','alface e tomate'],['5 ml','azeite (1 colher de chá)']]},note:''},
  {id:'m5',t:'17:45',n:'Pré-treino',slots:[lancheSlot()],base:LANCHE_BASE,
   note:'Mais ricota: cada 10 g são cerca de 17 kcal. Confira o rótulo do pote.'},
- {id:'m6',t:'21:00',n:'Janta',slots:[slot('carb','c','macarrao',70,CARB),slot('prot','p','frango',150,PROT)],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
+ {id:'m6',t:'21:00',n:'Janta',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',180)),slot('prot','p','frango',120,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
 ];
 /* sábado: acorda por volta das 8h e treina por volta das 10h; um almoço só, maior */
 var SABADO=[
- {id:'s1',t:'08:00',n:'Café da manhã',k:473,p:21,g:17,c:65,
-  f:CREPIOCA.concat([['100 g','banana'],['15 g','mel'],['À vontade','café preto']]),
+ {id:'s1',t:'08:00',n:'Café da manhã',k:427,p:21,g:17,c:52,
+  f:CREPIOCA.concat([['100 g','banana'],['À vontade','café preto']]),
+  antes:{ate:'2026-11-30',k:473,p:21,g:17,c:65,f:CREPIOCA.concat([['100 g','banana'],['15 g','mel'],['À vontade','café preto']])},
   note:'É o pré-treino do sábado: coma até umas 2 horas antes da academia.'},
  {id:'s2',t:'11:30',n:'Pós-treino',k:333,p:17,g:6,c:57,
   f:[['300 ml','leite desnatado'],['100 g','banana'],['20 g','leite em pó'],['10 g','mel']],
   note:'Bata no liquidificador e tome logo depois do treino. Se usar whey, some em Alimentos extras.'},
- {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',90,CARB),slot('prot','p','frango',180,PROT)],
+ {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',69,CARB,null,A30('macarrao',235)),slot('prot','p','frango',180,PROT)],
   base:{k:90,p:0.5,g:9,c:2,f:[['À vontade','salada (alface e tomate)'],['10 ml','azeite (2 colheres de chá)']]},
   note:'Almoço único do sábado, maior para cobrir o segundo almoço da semana.'},
  {id:'s4',t:'16:30',n:'Lanche da tarde',slots:[lancheSlot()],base:LANCHE_BASE,note:''},
- {id:'s5',t:'20:00',n:'Janta',slots:[slot('carb','c','macarrao',70,CARB),slot('prot','p','frango',150,PROT)],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
+ {id:'s5',t:'20:00',n:'Janta',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',180)),slot('prot','p','frango',150,PROT)],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
 ];
 var ALLM=SEMANA.concat(SABADO),ALLIDS=ALLM.map(function(m){return m.id});
 var MACROS=[['p','Prot'],['g','Gord'],['c','Carb']];
@@ -426,14 +431,16 @@ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').mat
 var KEYRE=/^\d{4}-\d{2}-\d{2}$/;
 function planFor(key){return dateOf(key).getDay()===6?SABADO:SEMANA}
 function escolha(key,m,s){var t=((state.tr||{})[key]||{})[m.id]||{},o=opts(s);return o.filter(function(x){return x.food===t[s.id]})[0]||padraoDe(s,key)}
+/* refeição fixa que mudou: dias antigos usam a versão da época */
+function verDe(m,key){return m.antes&&key<m.antes.ate?m.antes:m}
 function mealMac(m,key,padrao){
-  if(!m.slots)return{k:m.k,p:m.p,g:m.g,c:m.c};
+  if(!m.slots){var v=verDe(m,key);return{k:v.k,p:v.p,g:v.g,c:v.c}}
   var b=baseDe(m,key),r=b?{k:b.k,p:b.p,g:b.g,c:b.c}:{k:0,p:0,g:0,c:0};
   m.slots.forEach(function(s){var o=padrao?padraoDe(s,key):escolha(key,m,s),F=FOODS[o.food],q=o.g/100;r.k+=F.k*q;r.p+=F.p*q;r.g+=F.g*q;r.c+=F.c*q});
   return{k:Math.round(r.k),p:Math.round(r.p),g:Math.round(r.g),c:Math.round(r.c)};
 }
 function mealFoods(m,key){
-  if(!m.slots)return m.f;
+  if(!m.slots)return verDe(m,key).f;
   return m.slots.map(function(s){return qtd(escolha(key,m,s))}).concat(baseDe(m,key)?baseDe(m,key).f:[]);
 }
 /* dicas de pesagem conforme o que foi escolhido na refeição */
