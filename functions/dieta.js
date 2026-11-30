@@ -12,11 +12,11 @@ const PLANO = [
 ];
 /* Sábado: acorda por volta das 8h, academia por volta das 10h, um almoço só. */
 const PLANO_SABADO = [
-  { id: "s1", h: "08:00", n: "Café da manhã", f: "Crepioca (2 ovos, 40 g goma, 30 g queijo), banana 100 g, café preto" },
+  { id: "s1", h: "08:00", n: "Café da manhã", f: "Crepioca (2 ovos, 40 g goma, 30 g queijo), banana 100 g, 15 g mel, café preto" },
   { id: "s2", h: "11:30", n: "Pós-treino", f: "Vitamina: 300 ml leite desnatado, banana 100 g, 20 g leite em pó, 10 g mel" },
-  { id: "s3", h: "13:00", n: "Almoço", f: "180 g macarrão cozido, 180 g peito de frango grelhado, salada, 10 ml azeite" },
+  { id: "s3", h: "13:00", n: "Almoço", f: "195 g macarrão cozido, 150 g peito de frango grelhado, salada, 10 ml azeite" },
   { id: "s4", h: "16:30", n: "Lanche da tarde", f: "3 ovos fritos (ou 75 g frango grelhado, se trocou), 2 fatias de pão, 30 g ricota light, banana 100 g, 10 g mel" },
-  { id: "s5", h: "20:00", n: "Janta", f: "140 g macarrão cozido, 150 g peito de frango grelhado, 5 ml azeite" }
+  { id: "s5", h: "20:00", n: "Janta", f: "150 g macarrão cozido, 125 g peito de frango grelhado, 5 ml azeite" }
 ];
 const ANTECEDENCIA = 15; // minutos antes da refeição
 const JANELA_DIETA = 60; // minutos em que o aviso ainda pode sair depois de ficar devido
