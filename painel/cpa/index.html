@@ -397,6 +397,18 @@ const fb={on:false,user:null,ready:false,doc:null,col:null,status:"local",err:""
 
 /* Mescla dois estados (este aparelho e a nuvem) sem perder nada: o que é só acréscimo (refazer, respostas, salvos) é somado;
    o que foi apagado de propósito fica registrado em E.del (hora da exclusão) para não ressuscitar; o resto vale o mais novo. */
+/* respostas de uma mesma tentativa: cada questão vale o lado com a ação mais recente (rt = hora da resposta ou do desfazer).
+   Assim um "desfazer" não é desfeito pela cópia antiga da nuvem. Sem hora dos dois lados (dados antigos): soma como antes. */
+function maxMapa(p,q){const o=Object.assign({},p);for(const k in (q||{}))o[k]=Math.max(o[k]||0,q[k]);return o}
+function mesclarResp(x,y){
+  const xr=x.r||{},yr=y.r||{},xt=x.rt||{},yt=y.rt||{},out={};
+  for(const q of new Set([...Object.keys(xr),...Object.keys(yr),...Object.keys(xt),...Object.keys(yt)])){
+    const tx=xt[q]||0,ty=yt[q]||0;
+    const v=!tx&&!ty?(xr[q]||yr[q]):(tx>=ty?xr[q]:yr[q]);
+    if(v)out[q]=v;
+  }
+  return out;
+}
 function mesclarE(a,b){
   a=a||{};b=b||{};
   const novo=(a.atualizado||0)>=(b.atualizado||0)?a:b,velho=novo===a?b:a;
@@ -416,7 +428,7 @@ function mesclarE(a,b){
     const x=(a.sims||{})[id],y=(b.sims||{})[id];let c;
     if(!x||!y)c=x||y;
     else if((x.ini||0)!==(y.ini||0))c=(x.ini||0)>(y.ini||0)?x:y;
-    else{const f=x.fin||y.fin;c=Object.assign({},y,x,{r:Object.assign({},y.r,x.r),vis:Object.assign({},y.vis,x.vis),t:Math.max(x.t||0,y.t||0),atual:Math.max(x.atual||1,y.atual||1)});if(f){c.fin=true;c.fim=Math.max(x.fim||0,y.fim||0)}if(x.ciente||y.ciente)c.ciente=true}
+    else{const f=x.fin||y.fin;c=Object.assign({},y,x,{r:mesclarResp(x,y),rt:maxMapa(x.rt,y.rt),vis:Object.assign({},y.vis,x.vis),t:Math.max(x.t||0,y.t||0),atual:Math.max(x.atual||1,y.atual||1)});if(f){c.fin=true;c.fim=Math.max(x.fim||0,y.fim||0)}if(x.ciente||y.ciente)c.ciente=true}
     if(c&&vivo("sims:"+id,c.ini))out.sims[id]=c;
   }
   /* treino por bloco e gabaritos salvos: soma; em empate vale a resposta mais recente */
@@ -974,7 +986,7 @@ function revisaoHtml(){
 }
 function responder(l){
   const s=UI.ses,it=s.itens[s.i];
-  if(s.tipo==="sim"){const st=sesSt();if(s.modo==="estudo"&&st.r[s.i+1])return;st.r[s.i+1]=l;st.atual=s.i+1;salvar()}
+  if(s.tipo==="sim"){const st=sesSt();if(s.modo==="estudo"&&st.r[s.i+1])return;st.r[s.i+1]=l;(st.rt=st.rt||{})[s.i+1]=Date.now();st.atual=s.i+1;salvar()}
   else if(s.tipo==="bloco"){if(E.tr[it.id])return;E.tr[it.id]={r:l,ok:l===it.x.certa,pd:it.x.pd,d:Date.now()};marcarPos()}
   else{if(s.resp[it.id])return;s.resp[it.id]=l;(E.ref[it.id]=E.ref[it.id]||[]).push({d:Date.now(),ok:l===it.x.certa});salvar()}
   render();
@@ -989,8 +1001,8 @@ function avancar(pular){
 /* desfazer: apaga a resposta que acabou de ser dada (toque errado), enquanto ainda está na questão */
 function desfazerResposta(){
   const s=UI.ses;if(!s)return;const it=s.itens[s.i];
-  if(s.tipo==="sim"&&s.modo==="estudo"){const st=sesSt();if(st)delete st.r[s.i+1]}
-  else if(s.tipo==="bloco"){if(E.tr[it.id]&&!E.tr[it.id].v)delete E.tr[it.id]}
+  if(s.tipo==="sim"&&s.modo==="estudo"){const st=sesSt();if(st){delete st.r[s.i+1];(st.rt=st.rt||{})[s.i+1]=Date.now()}}
+  else if(s.tipo==="bloco"){if(E.tr[it.id]&&!E.tr[it.id].v){delete E.tr[it.id];E.del["tr:"+it.id]=Date.now()}}
   else return;
   salvar();render();
 }
@@ -1259,6 +1271,26 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden)salvarJa()}
   try{const r=await fetch("simulados/index.json",{cache:"no-cache"});IDX=await r.json()}catch(e){UI.err="Não consegui carregar a lista de simulados. Verifique a conexão e recarregue."}
   try{const r=await fetch("treino/index.json",{cache:"no-cache"});if(r.ok)TIDX=await r.json()}catch(e){}
   render();retomar();
+})();
+</script>
+<div id="updbar" hidden role="status" style="position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 10px);transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;border-radius:99px;background:#14301f;color:#fff;font:700 14px/1.2 system-ui,-apple-system,sans-serif;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.35)"><span>Nova versão disponível</span><button type="button" id="updGo" style="all:unset;cursor:pointer;background:#fff;color:#14301f;padding:8px 14px;border-radius:99px;font-weight:800">Atualizar</button></div>
+<style>#updbar[hidden]{display:none!important}</style>
+<script>
+/* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
+(function(){
+var VERSAO='8e171c04ab7f';
+var novo=false,bar=document.getElementById('updbar');
+function confere(){
+  if(novo||!/^https?:$/.test(location.protocol)||VERSAO.length<6)return;
+  fetch(location.pathname,{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){
+    var m=/var VERSAO='([0-9a-f]+)'/.exec(t);if(m&&m[1]!==VERSAO){novo=true;bar.hidden=false}
+  }).catch(function(){});
+}
+document.getElementById('updGo').addEventListener('click',function(){this.textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())});
+setTimeout(confere,3000);setInterval(confere,600000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)confere()});
+window.addEventListener('pageshow',function(e){if(e.persisted)confere()});
+if(location.search.indexOf('v=')>=0)try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 })();
 </script>
 </body>
