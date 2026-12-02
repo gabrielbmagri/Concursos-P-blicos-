@@ -780,7 +780,10 @@ function irPrimeira(){
 }
 /* ocultar feitas: navegação pula as questões já respondidas ou reveladas */
 const ocultaOn=()=>!!E.trOcultar;
-const feitaQ=it=>!!E.tr[it.id];
+/* feita = respondida no treino OU já respondida no simulado de onde ela veio (tentativa atual).
+   O caminho contrário não existe: o que você faz no treino nunca marca nada nos simulados. */
+const feitaSim=it=>{const st=it&&it.sid&&E.sims[it.sid];return !!(st&&st.r&&st.r[it.n])};
+const feitaQ=it=>!!E.tr[it.id]||feitaSim(it);
 function proxPendente(dir){
   const s=UI.ses,n=s.itens.length;
   for(let k=1;k<n;k++){const j=dir>0?(s.i+k)%n:(s.i-k+n)%n;
@@ -796,7 +799,7 @@ function setOcultar(on){
 }
 function aleatoria(){
   const s=UI.ses;if(!s||s.tipo!=="bloco")return;
-  let pool=s.itens.map((it,i)=>i).filter(i=>i!==s.i&&!E.tr[s.itens[i].id]);
+  let pool=s.itens.map((it,i)=>i).filter(i=>i!==s.i&&(ocultaOn()?!feitaQ(s.itens[i]):!E.tr[s.itens[i].id]));
   if(!pool.length&&!ocultaOn())pool=s.itens.map((it,i)=>i).filter(i=>i!==s.i);
   if(!pool.length){if(!feitaQ(s.itens[s.i]))return;finalizar();return} /* nada mais pendente: mostra o resumo */
   s.i=pool[Math.floor(Math.random()*pool.length)];marcarPos();render();topoQ();
@@ -911,7 +914,7 @@ function cbtShell(main,foot,opt){
   ${s.tipo==="sim"?`<div class="tm ${warn?"warn":""}"><small>${prova?"Tempo restante":"Tempo"}</small><b id="timer">${tempo}</b></div>`:""}</div>
   <div class="cbt-tb">${[["calc","Calculadora"],["notas","Bloco de notas"],["rasc","Rascunho"],["form","Fórmulas"]].map(([k,l])=>`<button class="${T[k]?"on":""}" data-a="tool" data-k="${k}" title="${l}">${ICO[k]}<span class="lb2">${l}</span></button>`).join("")}${UI.podeDesfazer?`<button class="undo-b" data-a="desfazer" title="Desfazer a última resposta" aria-label="Desfazer a última resposta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>`:""}
   <span class="sp"></span><button data-a="fonte" data-d="-1" aria-label="Diminuir letra">A−</button><button data-a="fonte" data-d="1" aria-label="Aumentar letra">A+</button><button data-a="sair-ses" title="Salva e volta ao painel">Pausar</button></div>
-  ${s.tipo==="bloco"&&!s.fim?`<div class="cbt-ord"><label for="ord-sel">Ordenar</label><select id="ord-sel">${ORDS.map(([k,l])=>`<option value="${k}" ${((E.trs[s.key]||{}).ord||"assunto")===k?"selected":""}>${l}</option>`).join("")}</select><label class="tg"><input type="checkbox" id="ocultar-feitas" ${ocultaOn()?"checked":""}>Ocultar feitas</label><span class="sp"></span><button data-a="primeira" title="Ir para a 1ª questão desta ordem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 5v14M18 6l-8 6 8 6z"/></svg>1ª</button><button data-a="aleatoria" title="Ir para uma questão aleatória ainda não feita"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg><span class="al">Aleatória</span></button></div>`:""}
+  ${s.tipo==="bloco"&&!s.fim?`<div class="cbt-ord"><label for="ord-sel">Ordenar</label><select id="ord-sel">${ORDS.map(([k,l])=>`<option value="${k}" ${((E.trs[s.key]||{}).ord||"assunto")===k?"selected":""}>${l}</option>`).join("")}</select><label class="tg"><input type="checkbox" id="ocultar-feitas" ${ocultaOn()?"checked":""}>Ocultar feitas (treino e simulados)</label><span class="sp"></span><button data-a="primeira" title="Ir para a 1ª questão desta ordem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 5v14M18 6l-8 6 8 6z"/></svg>1ª</button><button data-a="aleatoria" title="Ir para uma questão aleatória ainda não feita"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg><span class="al">Aleatória</span></button></div>`:""}
   ${main}
   ${foot?`<div class="cbt-f">${foot}</div>`:""}</div>`;
 }
@@ -950,7 +953,7 @@ function sessaoHtml(){
   if(prova)foot=`<span class="nt">${nResp} de ${s.itens.length} respondidas · ao avançar, esta questão fica bloqueada</span><button class="cbt-b" data-a="prox">${ult?"Ir para a revisão final":"Próxima"} ›</button>`;
   else{
     const podeFim=ult||(s.tipo==="sim"&&nResp===s.itens.length);
-    foot=`${(s.tipo==="bloco"?proxPendente(-1)>=0:s.i>0)?`<button class="cbt-b sec" data-a="ant">‹ Anterior</button>`:""}<span class="nt">${nResp} de ${s.itens.length} ${s.tipo==="bloco"?`feitas${ocultaOn()?` · ${s.itens.length-nResp} pendentes`:""}`:"respondidas"}</span>
+    foot=`${(s.tipo==="bloco"?proxPendente(-1)>=0:s.i>0)?`<button class="cbt-b sec" data-a="ant">‹ Anterior</button>`:""}<span class="nt">${nResp} de ${s.itens.length} ${s.tipo==="bloco"?`feitas${ocultaOn()?` · ${s.itens.filter(q=>!feitaQ(q)).length} pendentes`:""}`:"respondidas"}</span>
     ${s.tipo==="bloco"&&!feito?`<button class="cbt-b sec" data-a="ver-resp">Ver resposta</button>`:""}
     ${!ult?`<button class="cbt-b ${podeFim||!feito?"sec":""}" data-a="prox">${feito?"Próxima":"Pular"} ›</button>`:""}${podeFim?`<button class="cbt-b" data-a="fim">${s.tipo==="bloco"?"Concluir":"Finalizar"}</button>`:""}`;
   }
@@ -1278,7 +1281,7 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden)salvarJa()}
 <script>
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
-var VERSAO='8e171c04ab7f';
+var VERSAO='3cce57ea5019';
 var novo=false,bar=document.getElementById('updbar');
 function confere(){
   if(novo||!/^https?:$/.test(location.protocol)||VERSAO.length<6)return;
