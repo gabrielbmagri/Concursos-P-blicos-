@@ -19,17 +19,28 @@ const PLANO_SABADO = [
   { id: "s5", h: "20:00", n: "Janta", f: "150 g macarrão cozido, 125 g peito de frango grelhado, 5 ml azeite" }
 ];
 const ANTECEDENCIA = 15; // minutos antes da refeição
+const PESAGEM_H = "09:00"; // domingo
 const JANELA_DIETA = 60; // minutos em que o aviso ainda pode sair depois de ficar devido
 const minDe = (hhmm) => { const [h, m] = hhmm.split(":").map(Number); return h * 60 + m; };
 
-/* Domingo é livre. Aviso sai uma vez por refeição e só se ela ainda não foi marcada. */
+/* Domingo não tem aviso de refeição, só o da pesagem. Aviso sai uma vez por refeição e só se ela ainda não foi marcada. */
 function gerarDieta({ dieta, cfg, agora, log }) {
   const out = [];
   cfg = cfg || {};
   if (cfg.desligado === true) return out; // botão geral desligado
   if (cfg.pausaAte && agora.data < cfg.pausaAte) return out; // a pausa vale para todos os avisos, inclusive os da dieta
   if ((cfg.regras || {}).dieta === false) return out;
-  if (agora.dow === 0) return out;
+  if (agora.dow === 0) {
+    /* domingo: sem aviso de refeição; só lembra a pesagem da semana às 9h se ainda não foi registrada */
+    const med = dieta && dieta.med && dieta.med[agora.data];
+    const quando = minDe(PESAGEM_H);
+    if (med && !med.del) return out;
+    if (agora.min < quando || agora.min >= quando + JANELA_DIETA) return out;
+    const key = `pesagem|${agora.data}`;
+    if (log && (log[key] || log[key.replace(/[.\/]/g, "_")])) return out;
+    out.push({ tipo: "dieta-pesagem", key, titulo: "Pesagem da semana", corpo: "Em jejum: peso e cintura na altura do umbigo. Anote no painel da Dieta.", email: null, link: "https://painel-de-metas.web.app/dieta/" });
+    return out;
+  }
   const feitas = (dieta && dieta.days && dieta.days[agora.data]) || {};
   const plano = agora.dow === 6 ? PLANO_SABADO : PLANO;
   for (const m of plano) {
