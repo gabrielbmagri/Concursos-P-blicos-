@@ -312,7 +312,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='792c6bbf5cde';
+var VERSAO='7b1c432ae930';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -417,7 +417,7 @@ var MACROS=[['p','Prot'],['g','Gord'],['c','Carb']];
 var DOW=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'];
 var DOWF=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
 var MON=['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'];
-var TREINO={1:'Hyrox',2:'CrossFit',3:'Hyrox',4:'CrossFit',5:'Hyrox',6:'Academia'};
+var TREINO={1:'Hyrox',2:'Hyrox',3:'Hyrox',4:'Hyrox',5:'Hyrox',6:'Musculação'}; /* rotina desde 12/2026: Hyrox de segunda a sexta, musculação no sábado */
 var PROVA=new Date(2027,0,9), CHECK=new Date(2027,0,1);
 var CHECK_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="square"><path d="M4 12.5l5 5L20 6.5"/></svg>';
 
