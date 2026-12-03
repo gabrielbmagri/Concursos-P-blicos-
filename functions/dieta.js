@@ -18,6 +18,16 @@ const PLANO_SABADO = [
   { id: "s4", h: "16:30", n: "Lanche da tarde", f: "3 ovos fritos (ou 75 g frango grelhado, se trocou), 2 fatias de pão, 30 g ricota light, banana 100 g, 10 g mel" },
   { id: "s5", h: "20:00", n: "Janta", f: "150 g macarrão cozido, 125 g peito de frango grelhado, 5 ml azeite" }
 ];
+/* dias atípicos: espelham ATIPICOS de painel/dieta/index.html */
+const ATIPICOS = {
+  "2026-12-03": [
+    PLANO[0],
+    { id: "a2", h: "07:30", n: "Café no trabalho", f: "120 g batata cozida, 70 g linguiça assada, 2 ovos cozidos, café preto" },
+    PLANO[2],
+    { id: "a4", h: "17:00", n: "Lanche no trabalho", f: "Crepioca doce: 3 ovos, 40 g goma, 15 g leite em pó, 100 g banana, 15 g granola, canela" },
+    { id: "a5", h: "20:30", n: "Janta", f: "140 g macarrão cozido, 150 g peito de frango grelhado, 5 ml azeite" },
+  ],
+};
 const ANTECEDENCIA = 15; // minutos antes da refeição
 const PESAGEM_H = "09:00"; // domingo: peso e cintura
 const PESAGEM_SAB_H = "07:40"; // sábado: só o peso, em jejum, antes do café das 08:00
@@ -50,7 +60,7 @@ function gerarDieta({ dieta, cfg, agora, log }) {
       out.push({ tipo: "dieta-pesagem", key, titulo: "Pesagem de sábado", corpo: "Em jejum, antes do café: só o peso. Anote no painel da Dieta.", email: null, link: "https://painel-de-metas.web.app/dieta/" });
   }
   const feitas = (dieta && dieta.days && dieta.days[agora.data]) || {};
-  const plano = agora.dow === 6 ? PLANO_SABADO : PLANO;
+  const plano = ATIPICOS[agora.data] || (agora.dow === 6 ? PLANO_SABADO : PLANO);
   for (const m of plano) {
     const quando = minDe(m.h) - ANTECEDENCIA;
     if (agora.min < quando || agora.min >= quando + JANELA_DIETA) continue;

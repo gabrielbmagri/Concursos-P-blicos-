@@ -368,7 +368,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='5179b6070d5f';
+var VERSAO='f55930e30253';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -492,7 +492,20 @@ var DOMINGO=[
   f:[['140 g','macarrão cozido (ou 130 g de arroz)'],['120 g','peito de frango grelhado'],['À vontade','salada'],['5 ml','azeite']]}
 ];
 var DOM_DESDE='2026-12-06';
-var ALLM=SEMANA.concat(SABADO,DOMINGO),ALLIDS=ALLM.map(function(m){return m.id});
+/* dias atípicos: plano próprio só naquela data (o resto da semana segue normal) */
+var ATIPICOS={
+ '2026-12-03':{nota:'Dia atípico: sai do trabalho às 19h e não tem Hyrox. Sem o segundo almoço e sem o pré-treino; lanche às 17h no trabalho e janta ao chegar.',plan:[
+  SEMANA[0],
+  {id:'a2',t:'07:30',n:'Café no trabalho',k:416,p:31,g:25,c:15,
+   f:[['120 g','batata inglesa cozida'],['70 g','linguiça de churrasco assada'],['2','ovos cozidos'],['À vontade','café preto']]},
+  SEMANA[2],
+  {id:'a4',t:'17:00',n:'Lanche no trabalho',k:538,p:26,g:20,c:68,
+   f:[['3','ovos batidos na crepioca (150 g)'],['40 g','goma de tapioca hidratada'],['15 g','leite em pó (na massa)'],['100 g','banana em rodelas'],['15 g','granola por cima'],['À vontade','canela']]},
+  {id:'a5',t:'20:30',n:'Janta',slots:[slot('carb','c','macarrao',54,CARB),slot('prot','p','frango',150,PROT)],base:JANTA_BASE}
+ ]}
+};
+var ATIPM=[];Object.keys(ATIPICOS).forEach(function(k){ATIPICOS[k].plan.forEach(function(m){if(/^a/.test(m.id))ATIPM.push(m)})});
+var ALLM=SEMANA.concat(SABADO,DOMINGO,ATIPM),ALLIDS=ALLM.map(function(m){return m.id});
 var MACROS=[['p','Prot'],['g','Gord'],['c','Carb']];
 var DOW=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'];
 var DOWF=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
@@ -509,7 +522,7 @@ var dateOf=function(k){var p=k.split('-').map(Number);return new Date(p[0],p[1]-
 var fmtN=function(n){return Math.round(n).toLocaleString('pt-BR')};
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 var KEYRE=/^\d{4}-\d{2}-\d{2}$/;
-function planFor(key){var w=dateOf(key).getDay();return w===6?SABADO:w===0?DOMINGO:SEMANA}
+function planFor(key){if(ATIPICOS[key])return ATIPICOS[key].plan;var w=dateOf(key).getDay();return w===6?SABADO:w===0?DOMINGO:SEMANA}
 function domLivre(key){return dateOf(key).getDay()===0&&key<DOM_DESDE} /* domingos antes do plano continuam livres no histórico */
 function escolha(key,m,s){var t=((state.tr||{})[key]||{})[m.id]||{},o=opts(s);return o.filter(function(x){return x.food===t[s.id]})[0]||padraoDe(s,key)}
 /* refeição fixa que mudou: dias antigos usam a versão da época */
@@ -794,6 +807,7 @@ function buildToday(){
   }).join('');
   var steps=plan.map(function(m){return'<i style="flex:'+mealMac(m,curKey,true).k+'"></i>'}).join('');
   v.innerHTML=dnavHTML()+'<h1 class="hero">'+DOWF[d.getDay()]+'</h1>'+
+   (ATIPICOS[curKey]?'<p class="futn">'+ATIPICOS[curKey].nota+'</p>':'')+
    (fut?'<p class="futn">Prévia do dia: dá para escolher as trocas e montar a marmita. Para marcar, espere o dia chegar.</p>':'')+
    ((dom||d.getDay()===6)&&!fut?pesCardHTML(curKey):'')+
    '<section class="stats" aria-label="Macros do dia">'+
