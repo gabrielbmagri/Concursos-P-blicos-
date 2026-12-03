@@ -19,7 +19,8 @@ const PLANO_SABADO = [
   { id: "s5", h: "20:00", n: "Janta", f: "150 g macarrão cozido, 125 g peito de frango grelhado, 5 ml azeite" }
 ];
 const ANTECEDENCIA = 15; // minutos antes da refeição
-const PESAGEM_H = "09:00"; // domingo
+const PESAGEM_H = "09:00"; // domingo: peso e cintura
+const PESAGEM_SAB_H = "07:40"; // sábado: só o peso, em jejum, antes do café das 08:00
 const JANELA_DIETA = 60; // minutos em que o aviso ainda pode sair depois de ficar devido
 const minDe = (hhmm) => { const [h, m] = hhmm.split(":").map(Number); return h * 60 + m; };
 
@@ -40,6 +41,13 @@ function gerarDieta({ dieta, cfg, agora, log }) {
     if (log && (log[key] || log[key.replace(/[.\/]/g, "_")])) return out;
     out.push({ tipo: "dieta-pesagem", key, titulo: "Pesagem da semana", corpo: "Em jejum: peso e cintura na altura do umbigo. Anote no painel da Dieta.", email: null, link: "https://painel-de-metas.web.app/dieta/" });
     return out;
+  }
+  if (agora.dow === 6) {
+    const med = dieta && dieta.med && dieta.med[agora.data];
+    const quando = minDe(PESAGEM_SAB_H);
+    const key = `pesagem|${agora.data}`;
+    if (!(med && !med.del && med.p) && agora.min >= quando && agora.min < quando + JANELA_DIETA && !(log && (log[key] || log[key.replace(/[.\/]/g, "_")])))
+      out.push({ tipo: "dieta-pesagem", key, titulo: "Pesagem de sábado", corpo: "Em jejum, antes do café: só o peso. Anote no painel da Dieta.", email: null, link: "https://painel-de-metas.web.app/dieta/" });
   }
   const feitas = (dieta && dieta.days && dieta.days[agora.data]) || {};
   const plano = agora.dow === 6 ? PLANO_SABADO : PLANO;

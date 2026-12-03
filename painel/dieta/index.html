@@ -154,6 +154,7 @@ button{font:inherit;color:inherit}
 .shs{margin:8px 0 14px;font-size:13px;line-height:1.45;color:var(--mute)}
 .shb label{display:grid;gap:6px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 .shb input{width:100%;box-sizing:border-box;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:0;padding:11px 10px;font:inherit;font-size:18px;font-variant-numeric:tabular-nums;-webkit-appearance:none;appearance:none;min-height:46px}
+.shr label[hidden]{display:none}
 .shr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
 .sherr{min-height:18px;margin:8px 0 0;font-size:13px;color:#ff6b6b}
 .shbt{display:flex;gap:8px;margin-top:6px}
@@ -355,7 +356,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="shT">
   <div class="shb">
     <h2 id="shT">Pesagem de domingo</h2>
-    <p class="shs">De manhã, em jejum, depois do banheiro. Cintura com a fita na altura do umbigo, sem apertar e sem encolher a barriga.</p>
+    <p class="shs" id="shS">De manhã, em jejum, depois do banheiro. Cintura com a fita na altura do umbigo, sem apertar e sem encolher a barriga.</p>
     <label>Data<input type="date" id="shD"></label>
     <div class="shr"><label>Peso (kg)<input id="shP" type="text" inputmode="decimal" placeholder="0,0" autocomplete="off"></label><label>Cintura (cm)<input id="shC" type="text" inputmode="decimal" placeholder="0,0" autocomplete="off"></label></div>
     <p class="sherr" id="shErr" role="alert"></p>
@@ -367,7 +368,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='a3f4860378db';
+var VERSAO='5179b6070d5f';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -794,7 +795,7 @@ function buildToday(){
   var steps=plan.map(function(m){return'<i style="flex:'+mealMac(m,curKey,true).k+'"></i>'}).join('');
   v.innerHTML=dnavHTML()+'<h1 class="hero">'+DOWF[d.getDay()]+'</h1>'+
    (fut?'<p class="futn">Prévia do dia: dá para escolher as trocas e montar a marmita. Para marcar, espere o dia chegar.</p>':'')+
-   (dom&&!fut?pesCardHTML(curKey):'')+
+   ((dom||d.getDay()===6)&&!fut?pesCardHTML(curKey):'')+
    '<section class="stats" aria-label="Macros do dia">'+
    '<div class="krow"><div class="kv"><span id="kNow">0</span><span class="ku">/ '+fmtN(T.k)+' kcal'+(dom?' de teto':'')+'</span></div><div class="kp" id="kPct">0%</div></div>'+
    '<div class="steps" id="steps">'+steps+'</div>'+
@@ -908,9 +909,10 @@ function updAgua(){var row=$('#mr-agua');if(!row)return;var v=aguaDe(curKey),m=m
 /* ---------- pesagem semanal (domingo) ---------- */
 var fmt1=function(n){return n.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})};
 function medTxt(x){return[x.p?fmt1(x.p)+' kg':'',x.c?fmt1(x.c)+' cm':''].filter(Boolean).join(' · ')}
-function pesCardHTML(key){var x=medDe(key);
-  return x?'<div class="pes ok"><div><b>Pesagem da semana</b><span>'+medTxt(x)+'</span></div><button type="button" id="pesBt">Editar</button></div>'
-   :'<div class="pes"><div><b>Pesagem da semana</b><span>Pendente: peso e cintura</span></div><button type="button" id="pesBt">Registrar</button></div>'}
+function pesFalta(key){var w=dateOf(key).getDay(),x=medDe(key);return w===6?!(x&&x.p):w===0?!x:false}
+function pesCardHTML(key){var x=medDe(key),sab=dateOf(key).getDay()===6;
+  return !pesFalta(key)?'<div class="pes ok"><div><b>Pesagem da semana</b><span>'+medTxt(x)+'</span></div><button type="button" id="pesBt">Editar</button></div>'
+   :'<div class="pes"><div><b>Pesagem da semana</b><span>Pendente: '+(sab?'só o peso':'peso e cintura')+'</span></div><button type="button" id="pesBt">Registrar</button></div>'}
 function ligaPesCard(){var b=$('#pesBt');if(b)b.addEventListener('click',function(){abrirPes(curKey)})}
 var shKey=null,pesDisp=0;
 function numBR(v){v=String(v||'').trim().replace(',','.');return v===''?0:parseFloat(v)}
@@ -919,7 +921,10 @@ function abrirPes(key){
   $('#shD').value=key;$('#shD').max=hojeKey;
   $('#shP').value=x&&x.p?fmt1(x.p):'';$('#shC').value=x&&x.c?fmt1(x.c):'';
   $('#shErr').textContent='';$('#shDel').hidden=!x;
-  $('#shT').textContent=dateOf(key).getDay()===0?'Pesagem de domingo':'Registrar medida';
+  var w=dateOf(key).getDay(),soPeso=w===6&&!(x&&x.c);
+  $('#shT').textContent=w===0?'Pesagem de domingo':w===6?'Pesagem de sábado':'Registrar medida';
+  $('#shC').parentNode.hidden=soPeso;$('.shr').style.gridTemplateColumns=soPeso?'1fr':'';
+  $('#shS').textContent=soPeso?'De manhã, em jejum, depois do banheiro e antes do pré-treino. A cintura fica para domingo.':'De manhã, em jejum, depois do banheiro. Cintura com a fita na altura do umbigo, sem apertar e sem encolher a barriga.';
   $('#sheet').hidden=false;
 }
 function fecharPes(){$('#sheet').hidden=true;shKey=null}
@@ -929,6 +934,7 @@ $('#shOk').addEventListener('click',function(){
   if(!KEYRE.test(k)||k>hojeKey){$('#shErr').textContent='Escolha uma data até hoje.';return}
   if(isNaN(pp)||isNaN(cc)||(pp&&(pp<30||pp>250))||(cc&&(cc<40||cc>200))){$('#shErr').textContent='Confira os números: peso em kg (ex.: 82,4) e cintura em cm (ex.: 90).';return}
   if(!pp&&!cc){$('#shErr').textContent='Preencha o peso, a cintura ou os dois.';return}
+  if($('#shC').parentNode.hidden){var ant=medDe(k);cc=ant&&ant.c||0}
   var r={t:Date.now()};if(pp)r.p=Math.round(pp*10)/10;if(cc)r.c=Math.round(cc*10)/10;
   (state.med=state.med||{})[k]=r;writeLocal();scheduleFlush();fecharPes();
   showToast('Medida salva: '+medTxt(r),null);rerender();
@@ -938,9 +944,9 @@ $('#shDel').addEventListener('click',function(){var k=$('#shD').value;if(!medDe(
 $('#shNo').addEventListener('click',function(){if(shKey===hojeKey)pesDisp=Date.now();fecharPes()});
 $('#sheet').addEventListener('click',function(e){if(e.target===$('#sheet'))$('#shNo').click()});
 function rerender(){var y=window.scrollY;if(view==='hoje'){buildToday();updateToday()}else buildHist();window.scrollTo(0,y)}
-/* todo domingo a caixa abre sozinha até ser preenchida; "Agora não" segura por 2 horas */
+/* sábado (só peso) e domingo (peso e cintura): a caixa abre sozinha até ser preenchida; "Agora não" segura por 2 horas */
 function checaPesagem(){
-  if(!$('#sheet').hidden||dateOf(hojeKey).getDay()!==0||medDe(hojeKey))return;
+  if(!$('#sheet').hidden||!pesFalta(hojeKey))return;
   if(pesDisp&&Date.now()-pesDisp<2*3600000)return;
   abrirPes(hojeKey);
 }
@@ -969,15 +975,20 @@ function graficoHTML(id,tit,pts,un){
    '<text x="'+(X(pts.length-1)+9).toFixed(1)+'" y="'+(Y(last.v)+4).toFixed(1)+'" fill="#fff" font-size="12" font-weight="700">'+fmt1(last.v)+'</text>'+
    '<text x="'+L+'" y="'+(H-6)+'" fill="#8f8f8f" font-size="10" font-weight="600">'+ddmm(pts[0].k)+'</text>'+
    (pts.length>1?'<text x="'+(W-Rr)+'" y="'+(H-6)+'" fill="#8f8f8f" font-size="10" font-weight="600" text-anchor="end">'+ddmm(last.k)+'</text>':'')+
-   pts.map(function(x,i){return'<circle class="hit" data-g="'+id+'" data-t="'+ddmm(x.k)+' · '+fmt1(x.v)+' '+un+'" cx="'+X(i).toFixed(1)+'" cy="'+Y(x.v).toFixed(1)+'" r="14" fill="transparent" style="cursor:pointer"/>'}).join('')+
+   pts.map(function(x,i){return'<circle class="hit" data-g="'+id+'" data-t="'+(x.n?'Semana até ':'')+ddmm(x.k)+' · '+fmt1(x.v)+' '+un+(x.n?(x.n>1?' (média de '+x.n+')':' (1 pesagem)'):'')+'" cx="'+X(i).toFixed(1)+'" cy="'+Y(x.v).toFixed(1)+'" r="14" fill="transparent" style="cursor:pointer"/>'}).join('')+
    '</svg>';
   return'<div class="mch"><header><b>'+tit+'</b><span>'+head+'</span></header>'+svg+'<p class="cap" id="cap-'+id+'">Toque num ponto para ver a data.</p></div>';
 }
+/* semana = segunda a domingo; o ponto leva a data do domingo e a média das pesagens da semana (sábado e domingo) */
+function mediasSemana(l){var g={},ord=[];
+  l.filter(function(x){return x.p}).forEach(function(x){var w=dateOf(x.k).getDay(),dom=w===0?x.k:addDias(x.k,7-w);if(!g[dom]){g[dom]=[];ord.push(dom)}g[dom].push(x.p)});
+  return ord.sort().map(function(k){var a=g[k],m=a.reduce(function(s,v){return s+v},0)/a.length;return{k:k,v:Math.round(m*10)/10,n:a.length}});
+}
 function medidasHTML(){
   var l=medidas();
-  var h='<div class="mtop"><div class="h2">Peso e cintura (domingos)</div><button type="button" class="mbtn" id="medAdd">Registrar</button></div>';
-  if(!l.length)return h+'<p class="mvazio">Nenhuma medida ainda. Todo domingo a caixa abre sozinha; dá para registrar em outro dia pelo botão acima.</p>';
-  h+=graficoHTML('p','Peso',l.filter(function(x){return x.p}).map(function(x){return{k:x.k,v:x.p}}),'kg');
+  var h='<div class="mtop"><div class="h2">Peso (sáb e dom) e cintura (dom)</div><button type="button" class="mbtn" id="medAdd">Registrar</button></div>';
+  if(!l.length)return h+'<p class="mvazio">Nenhuma medida ainda. Sábado (peso) e domingo (peso e cintura) a caixa abre sozinha; dá para registrar em outro dia pelo botão acima.</p>';
+  h+=graficoHTML('p','Peso · média da semana',mediasSemana(l),'kg');
   h+=graficoHTML('c','Cintura',l.filter(function(x){return x.c}).map(function(x){return{k:x.k,v:x.c}}),'cm');
   h+='<ul class="mlist">'+l.slice().reverse().map(function(x){return'<li><button type="button" data-k="'+x.k+'"><small>'+DOW[dateOf(x.k).getDay()]+' '+ddmm(x.k)+'</small><span>'+(x.p?fmt1(x.p)+' kg':'—')+'</span><span>'+(x.c?fmt1(x.c)+' cm':'—')+'</span></button></li>'}).join('')+'</ul>';
   return h;

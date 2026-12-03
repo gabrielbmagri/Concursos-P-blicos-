@@ -55,6 +55,8 @@ assert.deepStrictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("202
 assert.strictEqual(gerarDieta({ dieta: { days: {}, med: { "2026-12-06": { p: 82, t: 1 } } }, cfg: {}, agora: ag("2026-12-06T12:10:00Z"), log: {} }).length, 0, "pesagem já registrada");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-12-06T12:10:00Z"), log: { "pesagem|2026-12-06": 1 } }).length, 0, "pesagem: dedupe");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: { pausaAte: "2026-12-07" }, agora: ag("2026-12-06T12:10:00Z"), log: {} }).length, 0, "pausa cala a pesagem");
+assert.deepStrictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-12-05T10:45:00Z"), log: {} }).map((x) => x.tipo), ["dieta-pesagem", "dieta-s1"], "sábado 07:45: pesagem e café");
+assert.deepStrictEqual(gerarDieta({ dieta: { days: {}, med: { "2026-12-05": { p: 82, t: 1 } } }, cfg: {}, agora: ag("2026-12-05T10:45:00Z"), log: {} }).map((x) => x.tipo), ["dieta-s1"], "sábado: peso já registrado");
 assert.strictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-10T16:00:00Z"), log: {} }).length, 0, "13:00 fora da janela");
 /* sábado tem plano próprio: 12:50 em Brasília avisa o almoço das 13:00 (s3); às 11:20 avisa o pós-treino (s2) */
 assert.deepStrictEqual(gerarDieta({ dieta: { days: {} }, cfg: {}, agora: ag("2026-11-28T15:50:00Z"), log: {} }).map((x) => x.tipo), ["dieta-s3"], "sábado: almoço das 13:00");
