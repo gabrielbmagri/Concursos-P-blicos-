@@ -10,7 +10,7 @@ Uso: python3 dados/cpa/montar.py
 """
 import json, pathlib, random, re, sys, datetime
 R = pathlib.Path(__file__).resolve().parent
-OUT = R.parent.parent / "painel" / "cpa" / "simulados"
+OUT = R.parent.parent / "arquivo" / "cpa-painel" / "simulados"  # painel da CPA desativado em 12/2026
 OUT.mkdir(parents=True, exist_ok=True)
 L = "ABCD"
 grupos = {}

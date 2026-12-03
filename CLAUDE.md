@@ -5,14 +5,14 @@ Repositório dos painéis de estudo. Fale sempre em português, de forma direta 
 ## O que existe
 
 - **Painel da Câmara dos Deputados** (principal): `painel/template.html` + `dados/cronograma.json` → `python3 painel/build.py` gera `painel/index.html`. Abas de metas, revisões, questões, Ankis, desempenho, jornada, lembretes e biblioteca. Detalhes em `painel/LEIA-ME.md`.
-- **Painel da CPA (Anbima)**: `painel/cpa/` (página única, verde, simulados de 50 questões). Os 15 simulados prontos são montados a partir de `dados/cpa/fontes/` com `python3 dados/cpa/montar.py`. Formato e regras em `painel/cpa/FORMATO-SIMULADO.md`.
+- **Painel da CPA (Anbima)**: DESATIVADO em 03/12/2026 (usuário aprovado). O código saiu do site e foi guardado em `arquivo/cpa-painel/`; os dados dele continuam no Firestore (`usuarios/{id}/cpa` e `cpa_simulados`). Para reativar, mova a pasta de volta para `painel/cpa/` e publique.
 - **Lembretes** (push e e-mail): `functions/`, ver `functions/LEMBRETES.md`. A pausa fica em `pausaAte` e o botão geral em `desligado: true` (Firestore `notif/config`); os dois calam todos os avisos, inclusive os da dieta.
 
 ## Publicar
 
 **Antes de publicar:** rode `git fetch --all` e confira se algum branch `claude/*` tem commits que o seu não tem (`git log HEAD..origin/<branch>`). Várias sessões publicam o mesmo site; o deploy sobe a pasta `painel/` inteira e apaga o que outra sessão publicou. Junte (`git merge`) antes de publicar e mande o resultado para `main`.
 
-Dieta, Academia e CPA (`painel/dieta/`, `painel/academia/`, `painel/cpa/`) mostram "Nova versão disponível" quando a versão no ar muda: rode `python3 painel/carimbar.py` (o `build.py` já chama) antes de publicar, senão o aviso não aparece.
+Dieta e Academia (`painel/dieta/`, `painel/academia/`) mostram "Nova versão disponível" quando a versão no ar muda: rode `python3 painel/carimbar.py` (o `build.py` já chama) antes de publicar, senão o aviso não aparece.
 
 Hosting no projeto Firebase `educacional-511014`, sites `painel-de-metas` e `educacional-511014`, pasta pública `painel`. A conta de serviço é enviada pelo usuário na conversa (nunca grave a chave no repositório nem a mostre):
 
@@ -32,7 +32,7 @@ Preferências do usuário quando ele volta de uma pausa:
 ## Situação atual (09/11/2026)
 
 - Câmara: estudos pausados; o usuário volta "semana que vem" e ainda vai dizer o dia. Quando disser: atualizar `plano.json` (`inicio` = dia da volta, dias parados em `dias_sem_estudo`), diluir revisões pendentes, ajustar `pausaAte`, build e deploy.
-- CPA: prova sem data marcada; o usuário define a data no próprio painel.
+- CPA: aprovado em 03/12/2026; painel desativado.
 
 ## Questões, Ankis e simulados
 
