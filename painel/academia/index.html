@@ -307,7 +307,7 @@ input,select,textarea{font-size:16px!important}
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='55ce7d07147e';
+var VERSAO='f490067fc36e';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -335,9 +335,9 @@ var EX=[
  {id:'e3',n:'Puxada aberta na máquina',s:'4 × 10'},
  {id:'e4',n:'Remada fechada na máquina',s:'4 × 10'},
  {id:'e5',n:'Puxada com triângulo',s:'4 × 10'},
- {id:'e6',n:'Elevação lateral',s:'4 × 10'},
+ {id:'e6',n:'Elevação lateral + frontal (conjugado, peso menor)',s:'4 × falha + 10',desde:'2026-12-05',antes:'Elevação lateral'}, /* desde 05/12/2026: conjugado, lateral até a falha */
  {id:'e7',n:'Voador inverso',s:'4 × 10'},
- {id:'e8',n:'Bíceps na corda',s:'4 × 10'},
+ {id:'e8',n:'Bíceps na polia: barra reta + inversa (conjugado)',s:'4 × 10 + 10',desde:'2026-12-05',antes:'Bíceps na corda'}, /* desde 05/12/2026: barra no lugar da corda */
  {id:'e9',n:'Tríceps francês na corda (acima da cabeça)',s:'4 × 10'},
  {id:'e10',n:'Elevação de pernas na paralela',s:'4 × 10'}
 ];
@@ -353,6 +353,9 @@ var dateOf=function(k){var p=k.split('-').map(Number);return new Date(p[0],p[1]-
 var ddmm=function(k){var d=dateOf(k);return pad(d.getDate())+'/'+pad(d.getMonth()+1)};
 var KEYRE=/^\d{4}-\d{2}-\d{2}$/;
 var IDS=EX.map(function(e){return e.id});
+var DESDE={};EX.forEach(function(e){if(e.desde)DESDE[e.id]=e.desde});
+/* nome que o exercício tinha naquele dia (o histórico antigo mostra o nome antigo) */
+function nomeEm(e,k){return e.desde&&k<e.desde&&e.antes?e.antes:e.n}
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 /* PR: número em kg, com vírgula ou ponto */
 function prNum(v){if(v==null)return null;var n=parseFloat(String(v).replace(',','.'));return isFinite(n)&&n>0?n:null}
@@ -474,13 +477,14 @@ function bestPR(id,antesDe){
   var best=null,when=null;
   Object.keys(state.days).forEach(function(k){
     if(antesDe&&k>=antesDe)return;
+    if(DESDE[id]&&k<DESDE[id])return; /* PR do exercício antigo não conta */
     var n=prNum(state.days[k].pr[id]);
     if(n!=null&&(best==null||n>best)){best=n;when=k}
   });
   return best==null?null:{v:best,k:when};
 }
 function lastPR(id,antesDe){
-  var ks=Object.keys(state.days).filter(function(k){return k<antesDe&&prNum(state.days[k].pr[id])!=null}).sort();
+  var ks=Object.keys(state.days).filter(function(k){return k<antesDe&&!(DESDE[id]&&k<DESDE[id])&&prNum(state.days[k].pr[id])!=null}).sort();
   if(!ks.length)return null;var k=ks[ks.length-1];return{v:prNum(state.days[k].pr[id]),k:k};
 }
 
@@ -603,7 +607,7 @@ function buildHist(){
       '<span class="st'+(n>=EX.length?' ok':'')+'">'+(n>=EX.length?'Completo':n+'/'+EX.length)+'</span></button>';
     html+='<div class="dbody" '+(open?'':'hidden')+'>'+EX.map(function(e){
       var on=!!day.d[e.id];
-      return'<div class="hx'+(on?' done':'')+'"><span class="c" role="button" data-k="'+k+'" data-id="'+e.id+'" aria-label="Marcar '+esc(e.n)+'">'+CHECK_SVG+'</span><span>'+esc(e.n)+'</span><span><input type="text" inputmode="decimal" data-k="'+k+'" data-id="'+e.id+'" value="'+esc(day.pr[e.id]||'')+'" placeholder="PR kg" aria-label="PR de '+esc(e.n)+'"></span></div>';
+      return'<div class="hx'+(on?' done':'')+'"><span class="c" role="button" data-k="'+k+'" data-id="'+e.id+'" aria-label="Marcar '+esc(nomeEm(e,k))+'">'+CHECK_SVG+'</span><span>'+esc(nomeEm(e,k))+'</span><span><input type="text" inputmode="decimal" data-k="'+k+'" data-id="'+e.id+'" value="'+esc(day.pr[e.id]||'')+'" placeholder="PR kg" aria-label="PR de '+esc(e.n)+'"></span></div>';
     }).join('')+'</div></li>';
   });
   html+='</ul><p class="fine">Toque num treino para ver os detalhes e corrigir um exercício ou um PR esquecido.</p>';
