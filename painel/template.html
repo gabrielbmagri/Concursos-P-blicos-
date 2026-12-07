@@ -972,6 +972,34 @@ html[data-tema="labs"] .btn.conc .ck{background:rgba(127,127,127,.35)}
 html[data-tema="labs"] .btn.conc .ck svg{stroke:var(--bg)}
 html[data-tema="labs"] .btn.conc.ini .ck svg{stroke:none;fill:var(--bg)}
 html[data-tema="labs"] .hm i.fol{background:repeating-linear-gradient(45deg,var(--soft2),var(--soft2) 3px,var(--soft) 3px,var(--soft) 6px)}
+.ing-hero{border:1px solid var(--line);border-radius:22px;padding:20px;background:linear-gradient(160deg,var(--soft),transparent)}
+.ing-h{margin:6px 0 0;font:800 24px/1.2 var(--display,var(--font))}
+.ing-xp{height:12px;border-radius:99px;background:var(--soft2,var(--soft));overflow:hidden}.ing-xp i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--green),var(--gold,#c9a227));transition:width .4s}
+.ing-xpl{display:flex;justify-content:space-between;gap:10px;margin-top:8px;font-size:13px;color:var(--fg2);flex-wrap:wrap}
+.ing-steps{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.ing-step{display:flex;gap:14px;border:1px solid var(--line);border-radius:18px;padding:14px 16px;min-width:0}
+.ing-step.done{background:var(--good-t)}
+.ing-n{flex:0 0 40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-size:20px}
+.ing-step.done .ing-n{background:var(--green);color:#fff}.ing-n svg{width:18px;height:18px;stroke:currentColor}
+.ing-b{flex:1;min-width:0}.ing-st{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.ing-xpb{font-size:12px;font-weight:800;color:var(--fg3);white-space:nowrap}.ing-step.done .ing-xpb{color:var(--green)}
+.ing-sub{font-size:13px;margin-top:2px}.ing-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.ing-score{font-size:13px;margin-top:6px}.ing-stars{color:var(--gold,#c9a227);letter-spacing:2px}.ing-stars.big{font-size:30px}
+.ing-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:20px}.ing-others{display:flex;gap:8px;flex-wrap:wrap}
+.ing-lsn{margin-top:12px}.ing-lsn h3,.ing-txt h3{margin:4px 0 8px;font-size:18px}.ing-lsn p{margin:0 0 10px;line-height:1.5}
+.ing-ex{width:100%;border-collapse:collapse;font-size:14px}.ing-ex td{padding:7px 6px;border-top:1px solid var(--line);vertical-align:top}.ing-ex td:first-child{font-weight:700;width:45%}
+.ing-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px;font-size:13px}
+.ing-txt{line-height:1.65;font-size:16px}.ing-par{margin:0 0 12px}
+.ing-s{cursor:pointer;border-radius:4px}.ing-s:hover{background:var(--soft)}.ing-s.on{background:var(--blue-t)}
+.ing-pt{display:block;margin:4px 0 8px;padding:8px 10px;border-left:3px solid var(--blue);background:var(--soft);font-size:14px;line-height:1.45;color:var(--fg2)}
+.ing-det{margin:10px 0;border:1px solid var(--line);border-radius:14px;padding:10px 14px}.ing-det summary{cursor:pointer;font-weight:700;font-size:14px}.ing-det .ing-txt{font-size:14px;margin-top:10px}
+.ing-sc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:12px;text-align:center;margin-bottom:12px}.ing-sc b{display:block;font-size:20px}.ing-sc span{font-size:12px;color:var(--fg3)}
+.ing-item{border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px}.ing-item.ok{border-color:var(--green)}.ing-item.er{border-color:var(--red)}
+.ing-ih{display:flex;gap:10px;align-items:center;font-size:13px}.ing-ih b{width:24px;height:24px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:12px}
+.ing-e{margin:8px 0 0;font-size:15px;line-height:1.5}.ing-r{margin-left:auto;font-weight:800;font-size:12px;padding:3px 10px;border-radius:99px}
+.ing-r.ok{background:var(--good-t);color:var(--green)}.ing-r.er{background:var(--bad-t);color:var(--red)}.ing-r.bl{background:var(--soft);color:var(--fg2)}
+.ing-cm{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:14px}.ing-cm p{margin:6px 0 0;line-height:1.5}
+.gbtn.ing-bl{background:var(--slate,#64748b)}.ing-fim{text-align:center}
 </style>
 
 <div class="wrap" id="app"></div>
@@ -1047,7 +1075,7 @@ const getM=id=>{if(BY[id])return BY[id];if(id.endsWith("~RG")){const n=parseInt(
 
 /* ---------- estado ---------- */
 let menu=false, demo=false, real={}, DEMO={}, sel=0, tab="semana", onlyPend=false, openMat={};
-try{const tb=sessionStorage.getItem("painel-tab");if(["semana","jornada","revisoes","simulados","questoes","desempenho","plano","info","ankis","biblioteca","vade","lembretes"].includes(tb))tab=tb}catch(e){}
+try{const tb=sessionStorage.getItem("painel-tab");if(["semana","jornada","revisoes","simulados","questoes","desempenho","plano","info","ankis","ingles","biblioteca","vade","lembretes"].includes(tb))tab=tb}catch(e){}
 let col=null, sync="local", demoChosen=null, A=null, RL=[], WM=[], IM={by:{},rows:[]};
 let imp={name:"",rows:[],err:"",msg:"",date:""};
 let CARDS={},REVD={},SM={},FILES={},LOCALF={};
@@ -1135,7 +1163,7 @@ function initFirebase(){
         fb.runsub=fb.rcol.onSnapshot(sn=>{const m={};sn.forEach(d=>{m[d.id]=d.data()});REVD=m;render()},()=>{});
         fb.scol=ub.collection("simulados");fb.fcol=ub.collection("arquivos");fb.pcol=ub.collection("arquivo_partes");
         fb.sunsub=fb.scol.onSnapshot(sn=>{const m={};sn.forEach(d=>{m[d.id]=d.data()});SM=m;fb.sReady=true;maybeBackup();render()},()=>{fb.sReady=true;maybeBackup()});
-        fb.qcol=ub.collection("questoes");fb.qunsub=fb.qcol.onSnapshot(sn=>{const m={};sn.forEach(d=>{m[d.id]=d.data()});QS=m;render()},()=>{});
+        fb.qcol=ub.collection("questoes");fb.qunsub=fb.qcol.onSnapshot(sn=>{const m={};sn.forEach(d=>{m[d.id]=d.data()});QS=m;fb.qReady=true;render()},()=>{fb.qReady=true});
         fb.funsub=fb.fcol.onSnapshot(sn=>{const m={};sn.forEach(d=>{m[d.id]=d.data()});FILES=m;render()},()=>{});
         fb.ncol=ub.collection("notif");if(fb.nunsub)fb.nunsub();
         fb.nunsub=fb.ncol.onSnapshot(sn=>{const m={};sn.forEach(d=>{m[d.id]=d.data()});NT=m;if(tab==="lembretes")render()},()=>{});
@@ -2429,7 +2457,7 @@ function qbSession(){
   }
   const last=qb.i+1>=tot;
   const nav=`<div class="qnav"><button class="btn alt" data-act="qb-prev" ${qb.i?"":"disabled"}>‹ Anterior</button><button class="btn ${a?"":"alt"}" data-act="qb-next">${last?"Finalizar":"Próxima ›"}</button></div>`;
-  return `<section class="sec" style="margin-top:20px">${head}${conf}<div class="ak-card" style="align-items:stretch;zoom:${FZS[fzI()]}">${metaL}${q.as||q.sb?`<div class="muted" style="font-size:13px">${esc([q.as,q.sb].filter(Boolean).join(" · "))}</div>`:""}<div class="ak-q" style="font-weight:600">${esc(q.e)}</div>${ans}</div>${nav}</section>`;
+  return `<section class="sec" style="margin-top:20px">${head}${conf}<div class="ak-card" style="align-items:stretch;zoom:${FZS[fzI()]}">${metaL}${q.k==="ING"?ingTxtDet(q):""}${q.as||q.sb?`<div class="muted" style="font-size:13px">${esc([q.as,q.sb].filter(Boolean).join(" · "))}</div>`:""}<div class="ak-q" style="font-weight:600">${esc(q.e)}</div>${ans}</div>${nav}</section>`;
 }
 function qbRepGroups(list){
   const g={};
@@ -3025,7 +3053,7 @@ function akSession(){
   const id=ak.queue[ak.i],tot=ak.queue.length;
   if(id==null||!CARDS[id]){
     const s=ak.ses,p=s.n?Math.round(s.ok/s.n*100):0;
-    return `<section class="sec" style="margin-top:20px"><div class="ak-card" style="align-items:flex-start"><div class="eyebrow">Sessão concluída</div><div class="ak-q">${s.n} ${s.n===1?"resposta":"respostas"}, ${p}% sem errar</div><p class="muted" style="margin:0">Tempo líquido: ${fmtH(qt.asess)}${s.n?` · ${Math.round(qt.asess/s.n)} s por cartão`:""}.</p><p class="muted" style="margin:0">${s.ok} acertos · ${s.er} erros. Os cartões que você errou voltam logo e entram no modo "Só os que errei".</p></div><div class="ak-btns one"><button class="gbtn g0" data-act="fin-home">Voltar ao início</button></div>${(()=>{const sm=ak.rv?getM(ak.rv):null;return sm&&sm.rg&&!isDone(sm)?`<button class="btn conc" style="margin-top:12px;width:100%" data-act="mt-conc" data-id="${sm.id}"><span class="ck">${CHECK}</span><span class="ct"><b>Concluir a revisão geral</b><small>+10 XP</small></span></button>`:""})()}</section>`;
+    return `<section class="sec" style="margin-top:20px"><div class="ak-card" style="align-items:flex-start"><div class="eyebrow">Sessão concluída</div><div class="ak-q">${s.n} ${s.n===1?"resposta":"respostas"}, ${p}% sem errar</div><p class="muted" style="margin:0">Tempo líquido: ${fmtH(qt.asess)}${s.n?` · ${Math.round(qt.asess/s.n)} s por cartão`:""}.</p><p class="muted" style="margin:0">${s.ok} acertos · ${s.er} erros. Os cartões que você errou voltam logo e entram no modo "Só os que errei".</p></div><div class="ak-btns one"><button class="gbtn g0" data-act="fin-home">${retTab==="ingles"?"Voltar à missão":"Voltar ao início"}</button></div>${(()=>{const sm=ak.rv?getM(ak.rv):null;return sm&&sm.rg&&!isDone(sm)?`<button class="btn conc" style="margin-top:12px;width:100%" data-act="mt-conc" data-id="${sm.id}"><span class="ck">${CHECK}</span><span class="ct"><b>Concluir a revisão geral</b><small>+10 XP</small></span></button>`:""})()}</section>`;
   }
   const c=CARDS[id],pct=Math.round(ak.i/tot*100),ce=c.t==="CE",answered=ak.rev;
   const front=c.t==="L"?lacF(c.f):esc(c.f);
@@ -3825,7 +3853,137 @@ function vmOpen(metaId,i){
   render();window.scrollTo(0,0);
 }
 
-const TABS=[["semana","Início"],["jornada","Jornada"],["revisoes","Revisões"],["simulados","Simulados"],["questoes","Questões"],["desempenho","Desempenho"],["plano","Plano"],["info","Informações"],["ankis","Ankis"],["biblioteca","Biblioteca"],["vade","Vade Mecum"],["lembretes","Lembretes"]];
+/* ---------- Inglês: missão semanal (tudo da semana num lugar só) ---------- */
+const ING=D.ing||{},INGK=Object.keys(ING);
+const ing={mid:"",tx:"",tr:{},all:false,ans:{},redo:{},synced:{}};
+let retTab="";
+const ingAss=mid=>{const m=BY[mid];return m?m.a:"Inglês"};
+function ingDocs(mid){
+  const M=ING[mid],as=ingAss(mid),qs=[],cs=[];
+  M.itens.forEach((it,i)=>{const [cad,t,e,g,c,df,sb]=it;qs.push([qbId("ING",e),{k:"ING",mid,as,cad,t,e,g,o:[],c,cr:T0(),ix:i,df:normDf(df)||"",sb,ok:0,er:0,bl:0,last:"",lt:"",fav:0,nt:""}])});
+  M.vocab.forEach(([f,v,x])=>cs.push([cardId("ING",f),{k:"ING",mid,as,b:"Inglês · "+M.titulo,sb:"Vocabulário",t:"P",f,v,x,cr:T0(),reps:0,ivl:0,ez:2.5,lap:0,ok:0,er:0,due:"",ult:"",last:0}]));
+  return {qs,cs};
+}
+function ingSync(mid){
+  if(demo||!ING[mid]||ing.synced[mid])return;
+  if(fb.on&&!(fb.user&&fb.qReady&&fb.cReady))return;
+  ing.synced[mid]=1;
+  const {qs,cs}=ingDocs(mid),nq=qs.filter(([id])=>!QS[id]),nc=cs.filter(([id])=>!CARDS[id]);
+  if(nq.length)qsWrite(nq);if(nc.length)cardsWrite(nc);
+}
+const ingNum=mid=>INGK.indexOf(mid)+1;
+function ingDefault(){return INGK.find(id=>BY[id]&&!isDone(BY[id]))||INGK[INGK.length-1]}
+const ingItems=(mid,cad)=>ING[mid].itens.map((it,i)=>({id:qbId("ING",it[2]),it,i})).filter(x=>!cad||x.it[0]===cad);
+const ingPrev=(x,q)=>{const g=x.it[3];return {resp:q.last==="ok"?g:q.last==="er"?(g==="C"?"E":"C"):"",res:q.last,prev:true}};
+function ingShown(x,tid){const a=ing.ans[x.id];if(a)return a;const q=QS[x.id];return q&&q.last&&!ing.redo[tid]?ingPrev(x,q):null}
+const ingStars=l=>l>=9?3:l>=7?2:l>=5?1:0;
+function ingSt(mid){
+  const M=ING[mid],p=(P()[mid]||{}).ig||{},ai=akMetaInfo(mid);
+  const tx=M.textos.map(T=>{
+    const l=ingItems(mid,T.cad),f=l.map(x=>ing.ans[x.id]||(QS[x.id]&&QS[x.id].last?{res:QS[x.id].last}:null)).filter(Boolean);
+    const ok=f.filter(a=>a.res==="ok").length,er=f.filter(a=>a.res==="er").length;
+    return {T,n:l.length,f:f.length,ok,er,liq:ok-er,done:l.length>0&&f.length===l.length};
+  });
+  const nv=ai.n?ai.nov:M.vocab.length,voc={n:ai.n||M.vocab.length,nov:nv,done:ai.n>0&&ai.nov===0,ai};
+  const steps=[{k:"kit",xp:10,done:!!p.kit},{k:"voc",xp:15,done:voc.done}].concat(tx.map(x=>({k:x.T.id,xp:x.T.desafio?35:20,done:x.done})));
+  const xp=steps.reduce((s,x)=>s+(x.done?x.xp:0),0),tot=steps.reduce((s,x)=>s+x.xp,0);
+  return {M,p,tx,voc,steps,xp,tot,all:steps.every(x=>x.done)};
+}
+function ingStart(mid){const m=BY[mid];if(demo||!m||isDone(m))return;const p=real[mid]||{};if(!p.st&&!p.st0)startStudy(mid)}
+function ingAnswer(id,resp){
+  const mid=ing.mid,x=ingItems(mid).find(z=>z.id===id);if(!x)return;
+  const res=resp===""?"bl":resp===x.it[3]?"ok":"er";
+  ing.ans[id]={resp,res};
+  const q=QS[id];
+  if(!demo&&q){qsWrite([[id,{...q,[res]:(q[res]||0)+1,last:res,lt:T0()}]]);const rv=qb.rv;qb.rv="";qbLog(q,res);qb.rv=rv}
+  ingStart(mid);render();
+}
+function ingTxtBody(T,key,tapable){
+  return T.p.map((par,pi)=>`<p class="ing-par">${par.map(([en,pt],si)=>{const k=key+"-"+pi+"-"+si,on=ing.all||ing.tr[k];return tapable?`<span class="ing-s ${on?"on":""}" data-act="ing-s" data-k="${k}" role="button" tabindex="0">${esc(en)} </span>${on?`<span class="ing-pt">${esc(pt)}</span>`:""}`:`${esc(en)} `}).join("")}</p>`).join("");
+}
+function ingTxtDet(q){
+  const M=ING[q.mid];if(!M)return "";const T=M.textos.find(x=>x.cad===q.cad);if(!T)return "";
+  return `<details class="ing-det"><summary>Ver o texto: ${esc(T.titulo)}</summary><div class="ing-txt">${ingTxtBody(T,"",false)}</div></details>`;
+}
+const ING_IC={kit:"📘",voc:"🃏",T1:"📄",T2:"📄",T3:"🏆"};
+function ingStepHtml(n,icon,title,sub,xp,done,act,extra){
+  return `<div class="ing-step ${done?"done":""}"><div class="ing-n" aria-hidden="true">${done?CHECK:icon}</div><div class="ing-b"><div class="ing-st"><b>${n}. ${title}</b><span class="ing-xpb">${done?"+"+xp+" XP":xp+" XP"}</span></div><div class="muted ing-sub">${sub}</div>${extra||""}<div class="ing-act">${act}</div></div></div>`;
+}
+function ingMissionHtml(mid){
+  const S=ingSt(mid),M=S.M,m=BY[mid],pr=P()[mid]||{},done=m&&isDone(m),w=m?WK[ew(m)]:null,pc=Math.round(S.xp/S.tot*100);
+  const ai=S.voc.ai,akMode=!ai.n?"tudo":ai.nov===ai.n?"tudo":ai.nov?"novos":ai.hoje?"hoje":"tudo";
+  const vocAct=ai.n?`<button class="chip pri" data-act="ak-meta" data-id="${mid}" data-m="${akMode}" data-ret="ingles">${ai.nov===ai.n?"Estudar os "+ai.n+" cartões":ai.nov?"Ver os "+ai.nov+" que faltam":ai.hoje?"Revisar "+ai.hoje+" de hoje":"Revisar todos"}</button>${ai.err?`<button class="chip" data-act="ak-meta" data-id="${mid}" data-m="erros" data-ret="ingles">Só os que errei (${ai.err})</button>`:""}`:`<span class="muted">${demo?"Os cartões aparecem na sua conta.":"Preparando os cartões…"}</span>`;
+  const tot=S.tx.reduce((a,x)=>({ok:a.ok+x.ok,er:a.er+x.er,f:a.f+x.f,n:a.n+x.n}),{ok:0,er:0,f:0,n:0});
+  const steps=[
+    ingStepHtml(1,ING_IC.kit,"Kit de prova",`${M.kit.length} lições curtas para consultar quando travar`,10,S.steps[0].done,`<button class="chip ${S.steps[0].done?"":"pri"}" data-act="ing-tx" data-v="kit">${S.steps[0].done?"Rever o kit":"Abrir o kit"}</button>`),
+    ingStepHtml(2,ING_IC.voc,"Vocabulário no Anki",`${S.voc.n} cartões desta missão · ${S.voc.n-S.voc.nov} já vistos`,15,S.steps[1].done,vocAct),
+  ].concat(S.tx.map((x,i)=>{
+    const st=x.T.desafio?ingStars(x.liq):0,sub=x.T.desafio?`Valendo nota de prova: ${x.n} itens, certo +1, errado −1. Meta: +5.`:`${esc(x.T.titulo)} · ${x.n} itens comentados`;
+    const extra=x.f?`<div class="ing-score">${x.f}/${x.n} respondidos · ${x.ok} ${x.ok===1?"certo":"certos"} · ${x.er} ${x.er===1?"errado":"errados"} · líquido <b>${x.liq>0?"+":""}${x.liq}</b>${x.T.desafio&&x.done?` <span class="ing-stars" aria-label="${st} de 3 estrelas">${"★".repeat(st)}${"☆".repeat(3-st)}</span>`:""}</div>`:"";
+    return ingStepHtml(i+3,ING_IC[x.T.id]||"📄",x.T.desafio?"Desafio: "+esc(x.T.titulo):"Texto "+(i+1),sub,x.T.desafio?35:20,x.done,`<button class="chip ${x.done?"":"pri"}" data-act="ing-tx" data-v="${x.T.id}">${x.done?"Rever":x.f?"Continuar":"Ler e responder"}</button>`,extra);
+  }));
+  const conc=done?`<div class="msg">Missão concluída${pr.dt?" em "+fmtDay(pr.dt):""}. Os cartões continuam voltando no Anki para revisão.</div>`
+    :S.all?`<button class="btn conc" style="width:100%" data-act="ing-conc"><span class="ck">${CHECK}</span><span class="ct"><b>Concluir a missão</b><small>conta como a meta de Inglês da semana</small></span></button>`
+    :`<p class="muted" style="margin-top:14px">Complete as ${S.steps.length} etapas para liberar a conclusão. Pode fazer em partes ao longo da semana.</p>`;
+  const others=INGK.map(id=>{const mm=BY[id],d=mm&&isDone(mm);return `<button class="chip ${id===mid?"pri":""}" data-act="ing-mis" data-id="${id}">Missão ${ingNum(id)}${d?" ✓":""}</button>`}).join("");
+  return `<section class="sec" style="margin-top:20px">
+    <div class="ing-hero"><div class="eyebrow">Inglês · Missão ${ingNum(mid)} de ${INGK.length}${w?" · semana de "+fmtDay(w.i):""}</div>
+      <h2 class="ing-h">${esc(M.titulo)}</h2><p class="muted" style="margin:4px 0 12px">${esc(M.foco)}</p>
+      <div class="ing-xp" role="progressbar" aria-valuenow="${S.xp}" aria-valuemin="0" aria-valuemax="${S.tot}"><i style="width:${pc}%"></i></div>
+      <div class="ing-xpl"><b>${S.xp}/${S.tot} XP</b><span>${S.steps.filter(x=>x.done).length} de ${S.steps.length} etapas${tot.f?` · placar ${tot.ok-tot.er>0?"+":""}${tot.ok-tot.er}`:""}</span></div>
+    </div>
+    <div class="ing-steps">${steps.join("")}</div>
+    ${conc}
+    <div class="ing-foot"><div class="ing-others">${others}</div>${m?`<button class="chip" data-act="ing-sheet" data-id="${mid}">Ficha da meta</button>`:""}</div>
+  </section>`;
+}
+function ingKitHtml(mid){
+  const S=ingSt(mid),M=S.M;
+  return `${M.kit.map((L,i)=>`<div class="card ing-lsn"><div class="eyebrow">Lição ${i+1}</div><h3>${esc(L.t)}</h3><p>${esc(L.p)}</p><table class="ing-ex">${L.ex.map(([a,b])=>`<tr><td lang="en">${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")}</table></div>`).join("")}
+  ${S.p.kit?`<div class="msg">Kit concluído. Volte aqui sempre que travar num item.</div>`:`<button class="btn" data-act="ing-kit">Li o kit (+10 XP)</button>`}`;
+}
+function ingTextHtml(mid,T){
+  const l=ingItems(mid,T.cad);let ok=0,er=0,f=0;
+  const items=l.map((x,i)=>{
+    const a=ingShown(x,T.id),[,,e,g,c,df,sb]=x.it;
+    if(a){f++;if(a.res==="ok")ok++;else if(a.res==="er")er++}
+    const r=a?(a.res==="ok"?`<span class="ing-r ok">Acertou</span>`:a.res==="er"?`<span class="ing-r er">Errou</span>`:`<span class="ing-r bl">Em branco</span>`):"";
+    return `<div class="ing-item ${a?a.res:""}"><div class="ing-ih"><b>${i+1}</b><span class="muted">${esc(sb)} · ${esc(DFN[normDf(df)]||"")}</span>${r}</div><p lang="en" class="ing-e">${esc(e)}</p>
+      ${a?`<div class="ing-cm"><b>Gabarito: ${g==="C"?"Certo":"Errado"}</b>${a.prev?` <span class="muted">(resposta anterior)</span>`:""}<p>${esc(c)}</p></div>`
+        :`<div class="ak-btns" style="grid-template-columns:1fr 1fr 1fr;margin-top:10px"><button class="gbtn g3" data-act="ing-ans" data-id="${x.id}" data-v="C">Certo</button><button class="gbtn g1" data-act="ing-ans" data-id="${x.id}" data-v="E">Errado</button><button class="gbtn ing-bl" data-act="ing-ans" data-id="${x.id}" data-v="">Branco</button></div>`}</div>`;
+  }).join("");
+  const liq=ok-er,st=ingStars(liq),fim=f===l.length;
+  const score=`<div class="card ing-sc"><div><b>${f}/${l.length}</b><span>respondidos</span></div><div><b>${ok}</b><span>certos</span></div><div><b>${er}</b><span>errados</span></div><div><b>${liq>0?"+":""}${liq}</b><span>líquido</span></div></div>`;
+  const fb_=fim?(T.desafio?`<div class="msg ing-fim"><span class="ing-stars big">${"★".repeat(st)}${"☆".repeat(3-st)}</span><br>${liq>=9?"Nível de prova alto. Excelente!":liq>=7?"Muito bom: acima da meta.":liq>=5?"Meta batida: +5 é o que você precisa na prova.":"Ainda abaixo de +5. Releia os comentários dos erros e lembre: na dúvida, deixe em branco."}</div>`:`<div class="msg">Texto concluído. Leia com calma os comentários dos itens que errou.</div>`):"";
+  return `<div class="ing-tools"><button class="chip ${ing.all?"pri":""}" data-act="ing-all">${ing.all?"Esconder a tradução":"Mostrar toda a tradução"}</button><span class="muted">Toque numa frase para ver a tradução.</span></div>
+    <div class="card ing-txt" lang="en"><div class="eyebrow">${T.desafio?"Desafio":esc(T.cad)}</div><h3>${esc(T.titulo)}</h3>${ingTxtBody(T,T.id,true)}<div class="muted" style="font-size:12px">Texto elaborado para estudo.</div></div>
+    <div class="eyebrow" style="margin:22px 0 8px">Julgue os itens a seguir, de acordo com o texto${T.desafio?" · certo +1, errado −1, branco 0":""}.</div>
+    ${score}${items}${fb_}
+    <div class="bar-act" style="margin-top:16px">${f?`<button class="btn alt" data-act="ing-redo" data-v="${T.id}">Refazer este texto</button>`:""}<button class="btn" data-act="ing-back">Voltar à missão</button></div>`;
+}
+function ingHtml(){
+  if(!INGK.length)return `<section class="sec"><p class="muted">Nenhuma missão de Inglês cadastrada.</p></section>`;
+  if(!ing.mid||!ING[ing.mid])ing.mid=ingDefault();
+  const mid=ing.mid;ingSync(mid);
+  if(!ing.tx)return ingMissionHtml(mid);
+  const M=ING[mid],T=M.textos.find(x=>x.id===ing.tx);
+  const title=ing.tx==="kit"?"Kit de prova":T?(T.desafio?"Desafio":T.cad):"";
+  return `<section class="sec" style="margin-top:20px"><div class="ak-top"><button class="chip" data-act="ing-back">‹ Missão ${ingNum(mid)}</button><span>${esc(title)}</span></div>${ing.tx==="kit"?ingKitHtml(mid):T?ingTextHtml(mid,T):""}</section>`;
+}
+function ingClick(a,t){
+  if(a==="ing-tx"){ing.tx=t.dataset.v;ing.all=false;ingStart(ing.mid);render();window.scrollTo(0,0);return true}
+  if(a==="ing-back"){ing.tx="";render();window.scrollTo(0,0);return true}
+  if(a==="ing-s"){const k=t.dataset.k;ing.tr[k]=!ing.tr[k];render();return true}
+  if(a==="ing-all"){ing.all=!ing.all;render();return true}
+  if(a==="ing-ans"){ingAnswer(t.dataset.id,t.dataset.v);return true}
+  if(a==="ing-redo"){const T=ING[ing.mid].textos.find(x=>x.id===t.dataset.v);if(T){ing.redo[T.id]=1;ingItems(ing.mid,T.cad).forEach(x=>{delete ing.ans[x.id]})}render();window.scrollTo(0,0);return true}
+  if(a==="ing-kit"){if(!demo){const p=real[ing.mid]||{};saveMeta(ing.mid,{ig:{...(p.ig||{}),kit:1}});ingStart(ing.mid)}ing.tx="";render();window.scrollTo(0,0);return true}
+  if(a==="ing-conc"){concluirMeta(ing.mid);render();window.scrollTo(0,0);return true}
+  if(a==="ing-mis"){ing.mid=t.dataset.id;ing.tx="";render();window.scrollTo(0,0);return true}
+  if(a==="ing-sheet"){openSheet(t.dataset.id);return true}
+  return false;
+}
+const TABS=[["semana","Início"],["jornada","Jornada"],["revisoes","Revisões"],["simulados","Simulados"],["questoes","Questões"],["desempenho","Desempenho"],["plano","Plano"],["info","Informações"],["ankis","Ankis"],["ingles","Inglês"],["biblioteca","Biblioteca"],["vade","Vade Mecum"],["lembretes","Lembretes"]];
 function render(){
   try{sessionStorage.setItem("painel-tab",tab)}catch(e){}
   {const t=temaAtual();const m=modoAtual();document.documentElement.dataset.tema=t;document.documentElement.dataset.modo=m;const mt=document.querySelector('meta[name="theme-color"]');if(mt)mt.setAttribute('content',t==='labs'?(m==='escuro'?'#000000':'#ffffff'):m==='escuro'?'#1b1c20':t==='olimpo'?'#14284f':'#087a40')}
@@ -3837,7 +3995,7 @@ function render(){
   LOCKON=lockOn();LIB=libEff();
   IM=importMap();A=agg();RL=reviewList();JC=null;xpCheck();if(tab==="ankis"||tab==="desempenho"||tab==="semana"||tab==="jornada")AKS=akStats();
   const dueNow=RL.filter(r=>!r.done&&r.late>=0).length;
-  const body={semana:homeHtml,lembretes:lembretesHtml,jornada:jornadaHtml,revisoes:revHtml,simulados:simHtml,questoes:qbHtml,desempenho:perfTab,plano:planHtml,info:infoHtml,ankis:ankiHtml,biblioteca:bibHtml,vade:vadeHtml}[tab]();
+  const body={semana:homeHtml,lembretes:lembretesHtml,jornada:jornadaHtml,revisoes:revHtml,simulados:simHtml,questoes:qbHtml,desempenho:perfTab,plano:planHtml,info:infoHtml,ankis:ankiHtml,ingles:ingHtml,biblioteca:bibHtml,vade:vadeHtml}[tab]();
   const label=fb.on?(sync==="erro"?"Erro ao sincronizar":""):sync==="db"?"Sincronizado entre aparelhos":sync==="erro"?"Erro ao sincronizar":"Salvo neste aparelho";
   const html=`
   ${!fb.on&&tab==="semana"?`<header class="top"><div><div class="eyebrow">${esc(D.curso)}</div><h1>Painel de metas</h1></div>
@@ -3962,7 +4120,7 @@ function ensureCfg(){if(!demo&&!real["cfg-semana"])save("cfg-semana",{lib:fronti
 
 /* ---------- modo estudando e material da meta ---------- */
 const mt={busy:"",err:""};
-const hasEnr=d=>!!(d&&(d.lk||d.nt||(d.vd&&d.vd.length)||(d.ar&&d.ar.length)||d.st||d.st0));
+const hasEnr=d=>!!(d&&(d.ig||d.lk||d.nt||(d.vd&&d.vd.length)||(d.ar&&d.ar.length)||d.st||d.st0));
 const fmtDur=ms=>{const m=Math.round(ms/60000);if(m<1)return "menos de 1 min";if(m<60)return m+" min";const h=Math.floor(m/60),r=m%60;if(h<48)return h+" h"+(r?" "+r+" min":"");const d=Math.floor(h/24),hh=h%24;return d+" d"+(hh?" "+hh+" h":"")};
 const fmtH=s=>{s=Math.round(s||0);if(s<=0)return "0 min";if(s<60)return "<1 min";const m=Math.round(s/60);return m<60?m+" min":Math.floor(m/60)+"h"+String(m%60).padStart(2,"0")};
 const fmtClock=s=>{s=Math.floor(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60,z=n=>String(n).padStart(2,"0");return (h?h+":"+z(m):m)+":"+z(x)};
@@ -4076,7 +4234,9 @@ function launchAnkiDia(){
   const n=akBuild("jornada").length;if(!n){ak.set=null;ak.modo="hoje";return false}
   akStart();ak.set=null;ak.modo="hoje";return true}
 function launchSpecial(id){
-  const m=getM(id);if(!m||demo)return false;
+  const m=getM(id);if(!m)return false;
+  if(m.k==="ING"&&ING[m.id]){closeSheet();ing.mid=m.id;ing.tx="";tab="ingles";menu=false;render();window.scrollTo(0,0);return true}
+  if(demo)return false;
   if(m.rg){const {set,n}=weekCards(m);if(!n)return false;
     closeSheet();ak.mat="";ak.mid="";ak.bar="";ak.tipo="";ak.sb="";ak.set=set;ak.modo="tudo";ak.rvNext=id;tab="ankis";menu=false;ak.view="home";akStart();ak.set=null;return true}
   if(isCad(m)){const ids=weekErrIds(m);if(!ids.length)return false;
@@ -4206,7 +4366,7 @@ function sheetSave(force){
   if(tot_(draft)){doc.c=draft.c;doc.e=draft.e;doc.b=draft.b}
   if(draft.nc!=null)doc.nc=draft.nc;if(draft.ne!=null)doc.ne=draft.ne;if(draft.tl!=null)doc.tl=draft.tl;
   if(old.mw!=null)doc.mw=old.mw;
-  ["lk","nt","vd","ar"].forEach(k=>{if(old[k])doc[k]=old[k]});if(old.st&&!done)doc.st=old.st;if(old.st0&&!done)doc.st0=old.st0;if(done){const t0=old.st0||old.st;if(old.dur)doc.dur=old.dur;else if(t0)doc.dur=Math.max(0,Date.now()-t0)}
+  ["lk","nt","vd","ar","ig"].forEach(k=>{if(old[k])doc[k]=old[k]});if(old.st&&!done)doc.st=old.st;if(old.st0&&!done)doc.st0=old.st0;if(done){const t0=old.st0||old.st;if(old.dur)doc.dur=old.dur;else if(t0)doc.dur=Math.max(0,Date.now()-t0)}
   if(done||tot_(draft)||draft.nc!=null||draft.tl!=null)doc.dt=draft.dt||ymd(new Date());
   if(empty_(doc)){save(sheetId,null)}else save(sheetId,doc);
   closeSheet();
@@ -4248,11 +4408,11 @@ document.addEventListener("click",e=>{
   if(a==="ak-day"){if(!launchAnkiDia())toastXp("Anki do dia","Nenhum cartão pendente das matérias em revisão hoje.");return}
   if(a==="vm-open"){vmOpen(t.dataset.id,+t.dataset.i||0);return}
   if(a==="sp-go"){if(!launchSpecial(t.dataset.id))closeSheet();return}
-  if(a==="fin-home"){qb.view="home";ak.view="home";qb.confirm=false;tab="semana";menu=false;render();window.scrollTo(0,0);return}
+  if(a==="fin-home"){qb.view="home";ak.view="home";qb.confirm=false;tab=retTab||"semana";retTab="";menu=false;render();window.scrollTo(0,0);return}
   if(a==="mt-conc"){concluirMeta(t.dataset.id);qb.view="home";ak.view="home";tab="semana";render();window.scrollTo(0,0);return}
   if(a==="menu"){menu=true;render();return}
   if(a==="menu-close"){if(e.target===t){menu=false;render()}return}
-  if(a==="tab"){tab=t.dataset.v;menu=false;render();window.scrollTo(0,0);return}
+  if(a==="tab"){tab=t.dataset.v;retTab="";if(tab==="ingles")ing.tx="";menu=false;render();window.scrollTo(0,0);return}
   if(a==="wk"){sel=Math.max(0,Math.min(lastWk,sel+ +t.dataset.d));render();return}
   if(a==="cur"){sel=homeWeek();render();return}
   if(a==="unlock-next"){const n=Math.min(lastWk,libEff()+1);sel=n;cfgSave({lib:n});window.scrollTo(0,0);return}
@@ -4268,6 +4428,7 @@ document.addEventListener("click",e=>{
   if(a==="bib-delno"){bib.ask="";render();return}
   if(a==="bib-delok"){const f=t.dataset.f,fm=FILES[f];fileDel(f);if(fm&&/^meta:/.test(fm.esc||"")){const mid=fm.esc.slice(5);saveMeta(mid,{ar:((real[mid]||{}).ar||[]).filter(x=>x!==f)})}bib.ask="";bib.msg="Arquivo excluído.";render();return}
   if(a.slice(0,3)==="qb-"&&qbClick(a,t,e))return;
+  if(a.slice(0,4)==="ing-"&&ingClick(a,t))return;
   if(a.slice(0,3)==="mt-"&&mtClick(a,t))return;
   if(a==="bz-nav"){const c=document.getElementById("bz-car");if(c&&c.children.length){c.scrollBy({left:(+t.dataset.d)*(c.children[0].offsetWidth+12),behavior:"smooth"})}return}
   if(a==="bz-lay"){bib.lay=t.dataset.v;bib.ci=0;render();return}
@@ -4275,7 +4436,7 @@ document.addEventListener("click",e=>{
   if(a.slice(0,3)==="sm-"){smClick(a,t,e);return}
   if(a==="save"){sheetSave();return}
   if(a==="mt-done"){sheetSave(true);return}
-  if(a==="clear"){const o=real[sheetId]||{},d={};["lk","nt","vd","ar"].forEach(k=>{if(o[k])d[k]=o[k]});if(empty_(d))save(sheetId,null);else save(sheetId,d);closeSheet();return}
+  if(a==="clear"){const o=real[sheetId]||{},d={};["lk","nt","vd","ar","ig"].forEach(k=>{if(o[k])d[k]=o[k]});if(empty_(d))save(sheetId,null);else save(sheetId,d);closeSheet();return}
   if(a==="move"){moveTo(sheetId,+t.dataset.w);return}
   if(a==="movesel"){moveTo(sheetId,+$("#f-mw").value);return}
   if(a==="template"){downloadTemplate();return}
@@ -4296,12 +4457,12 @@ document.addEventListener("click",e=>{
   if(a==="ak-go"){closeSheet();tab="ankis";menu=false;ak.view="home";render();window.scrollTo(0,0);return}
   if(a==="ak-meta"){
     const m=BY[t.dataset.id];if(!m)return;
-    ak.mat=m.k;ak.mid=m.id;ak.bar="";ak.tipo="";ak.sb="";ak.modo=t.dataset.m||"hoje";ak.rvNext=t.dataset.rv||"";
+    ak.mat=m.k;ak.mid=m.id;ak.bar="";ak.tipo="";ak.sb="";ak.modo=t.dataset.m||"hoje";ak.rvNext=t.dataset.rv||"";retTab=t.dataset.ret||"";
     closeSheet();tab="ankis";menu=false;ak.view="home";akStart();return}
   if(a==="ak-sub"){const m=BY[t.dataset.mid];ak.mat=t.dataset.k;ak.mid=m?m.id:"";ak.bar="";ak.tipo="";ak.sb=t.dataset.sb;ak.modo="tudo";ak.rvNext="";tab="ankis";menu=false;ak.view="home";akStart();ak.sb="";return}
   if(a==="ak-modo"){ak.modo=t.dataset.m;ak.err="";render();return}
   if(a==="ak-start"){akStart();return}
-  if(a==="ak-quit"){ak.view="home";tab="semana";menu=false;render();window.scrollTo(0,0);return}
+  if(a==="ak-quit"){ak.view="home";tab=retTab||"semana";retTab="";menu=false;render();window.scrollTo(0,0);return}
   if(a==="ak-show"){ak.rev=true;render();return}
   if(a==="ak-pick"){ak.pick=t.dataset.v;ak.rev=true;render();return}
   if(a==="ak-grade"){akAnswer(+t.dataset.g);return}

@@ -1,0 +1,1807 @@
+{
+ "missoes": {
+  "S1-ING": {
+   "titulo": "Ler sem traduzir tudo",
+   "foco": "Como a prova cobra, cognatos, falsos cognatos e palavras extremas",
+   "kit": [
+    {
+     "t": "Como o Inglês cai na sua prova",
+     "p": "São cerca de 10 itens C/E sobre 1 ou 2 textos, com enunciados em inglês. Certo vale +1, errado vale −1 e branco vale 0. A meta realista é +5: responder com segurança uns 6 ou 7 itens e deixar o resto em branco. Regra de ouro: só marque quando encontrar no texto o trecho que confirma ou desmente o item.",
+     "ex": [
+      [
+       "According to the second paragraph, ...",
+       "De acordo com o segundo parágrafo, ... (vá direto ao parágrafo indicado)"
+      ],
+      [
+       "It can be inferred from the text that ...",
+       "Pode-se inferir do texto que ... (cuidado: inferência não é invenção)"
+      ],
+      [
+       "... could be rewritten as ... without altering the meaning",
+       "... poderia ser reescrito como ... sem alterar o sentido"
+      ]
+     ]
+    },
+    {
+     "t": "Cognatos: seus aliados",
+     "p": "A maior parte do vocabulário técnico se parece com o português. Leia confiando nos cognatos e não pare em cada palavra desconhecida: o sentido geral da frase costuma bastar.",
+     "ex": [
+      [
+       "democracy, government, transparency",
+       "democracia, governo, transparência"
+      ],
+      [
+       "transcription, technology, essential",
+       "transcrição, tecnologia, essencial"
+      ],
+      [
+       "institution, information, recognition",
+       "instituição, informação, reconhecimento"
+      ]
+     ]
+    },
+    {
+     "t": "Falsos cognatos que derrubam",
+     "p": "Algumas palavras parecem português mas significam outra coisa. A banca adora usá-las no item ou no texto.",
+     "ex": [
+      [
+       "actually",
+       "na verdade, de fato (não é 'atualmente', que é currently)"
+      ],
+      [
+       "eventually",
+       "finalmente, com o tempo (não é 'eventualmente')"
+      ],
+      [
+       "pretend",
+       "fingir (não é 'pretender', que é intend)"
+      ],
+      [
+       "realize",
+       "perceber, dar-se conta"
+      ],
+      [
+       "attend",
+       "comparecer, frequentar (não é 'atender')"
+      ],
+      [
+       "assist",
+       "ajudar"
+      ],
+      [
+       "library",
+       "biblioteca (não é 'livraria', que é bookstore)"
+      ],
+      [
+       "resume",
+       "retomar (o currículo é résumé ou CV)"
+      ]
+     ]
+    },
+    {
+     "t": "Palavras extremas e palavras cautelosas",
+     "p": "Se o item usa palavra extrema e o texto é cauteloso, o item tende a ser Errado. Compare sempre a força das palavras do item com a do texto.",
+     "ex": [
+      [
+       "always, never, only, all, none",
+       "sempre, nunca, apenas, todos, nenhum (extremas)"
+      ],
+      [
+       "exclusively, entirely, completely, must, cannot",
+       "exclusivamente, inteiramente, completamente, deve, não pode (extremas)"
+      ],
+      [
+       "may, might, can, some, often",
+       "pode, talvez, pode, alguns, frequentemente (cautelosas)"
+      ],
+      [
+       "likely, tend to, suggest, usually",
+       "provável, tender a, sugerir, geralmente (cautelosas)"
+      ]
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "id": "T1",
+     "cad": "Texto 1",
+     "titulo": "Machines that listen",
+     "p": [
+      [
+       [
+        "Many parliaments now use automatic speech recognition to produce the first version of their official records.",
+        "Muitos parlamentos agora usam reconhecimento automático de fala para produzir a primeira versão de seus registros oficiais."
+       ],
+       [
+        "The software listens to the debates and turns speech into text in a few seconds.",
+        "O programa escuta os debates e transforma a fala em texto em poucos segundos."
+       ],
+       [
+        "However, this draft is not the final record.",
+        "No entanto, esse rascunho não é o registro final."
+       ],
+       [
+        "Professional editors still review every line before it is published.",
+        "Redatores profissionais ainda revisam cada linha antes de ela ser publicada."
+       ]
+      ],
+      [
+       [
+        "The machine works well when speakers talk clearly and one at a time.",
+        "A máquina funciona bem quando os oradores falam com clareza e um de cada vez."
+       ],
+       [
+        "Problems appear when members interrupt each other, use regional expressions or quote names that the system has never heard.",
+        "Os problemas aparecem quando os parlamentares interrompem uns aos outros, usam expressões regionais ou citam nomes que o sistema nunca ouviu."
+       ],
+       [
+        "In these situations, the text may contain errors that change the meaning of a sentence.",
+        "Nessas situações, o texto pode conter erros que mudam o sentido de uma frase."
+       ]
+      ],
+      [
+       [
+        "For this reason, most experts describe the process as a partnership.",
+        "Por isso, a maioria dos especialistas descreve o processo como uma parceria."
+       ],
+       [
+        "The computer offers speed, and the human editor offers judgment.",
+        "O computador oferece velocidade, e o redator humano oferece discernimento."
+       ],
+       [
+        "Neither of them, they argue, can produce a reliable record alone.",
+        "Nenhum dos dois, argumentam eles, consegue produzir sozinho um registro confiável."
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "T2",
+     "cad": "Texto 2",
+     "titulo": "Plain language in the law",
+     "p": [
+      [
+       [
+        "Laws are written for citizens, but many people find them difficult to read.",
+        "As leis são escritas para os cidadãos, mas muitas pessoas as acham difíceis de ler."
+       ],
+       [
+        "Long sentences, technical terms and old expressions often hide the main message.",
+        "Frases longas, termos técnicos e expressões antigas muitas vezes escondem a mensagem principal."
+       ],
+       [
+        "In recent years, several governments have started plain language programmes to make official texts easier to understand.",
+        "Nos últimos anos, vários governos começaram programas de linguagem simples para tornar os textos oficiais mais fáceis de entender."
+       ]
+      ],
+      [
+       [
+        "Plain language does not mean simple ideas.",
+        "Linguagem simples não significa ideias simples."
+       ],
+       [
+        "A complex rule can be explained in clear words, as long as the writer chooses short sentences, active verbs and familiar vocabulary.",
+        "Uma regra complexa pode ser explicada com palavras claras, desde que quem escreve escolha frases curtas, verbos na voz ativa e vocabulário familiar."
+       ],
+       [
+        "Supporters say that clear texts reduce mistakes and save time for both citizens and public servants.",
+        "Os defensores dizem que textos claros reduzem erros e economizam tempo tanto para os cidadãos quanto para os servidores públicos."
+       ]
+      ],
+      [
+       [
+        "Critics, on the other hand, worry that simplifying legal language could create ambiguity.",
+        "Os críticos, por outro lado, temem que simplificar a linguagem jurídica possa criar ambiguidade."
+       ],
+       [
+        "Lawyers sometimes prefer traditional terms because their meaning has been tested in courts for decades.",
+        "Os advogados às vezes preferem termos tradicionais porque o sentido deles foi testado nos tribunais por décadas."
+       ],
+       [
+        "The challenge, therefore, is to be clear without losing precision.",
+        "O desafio, portanto, é ser claro sem perder a precisão."
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "T3",
+     "cad": "Desafio",
+     "titulo": "From the floor to the record",
+     "desafio": true,
+     "p": [
+      [
+       [
+        "Every day, the words spoken in the plenary must become a written record that anyone can consult.",
+        "Todos os dias, as palavras ditas no plenário precisam se tornar um registro escrito que qualquer pessoa possa consultar."
+       ],
+       [
+        "This record is more than a transcript.",
+        "Esse registro é mais do que uma transcrição."
+       ],
+       [
+        "Editors remove repetitions and false starts, correct obvious slips and organise the text into paragraphs, but they must not change what the speaker meant.",
+        "Os redatores retiram repetições e começos truncados, corrigem lapsos evidentes e organizam o texto em parágrafos, mas não podem mudar o que o orador quis dizer."
+       ]
+      ],
+      [
+       [
+        "This balance is not always easy.",
+        "Esse equilíbrio nem sempre é fácil."
+       ],
+       [
+        "A speaker may use irony, leave a sentence unfinished or refer to a document without naming it.",
+        "Um orador pode usar ironia, deixar uma frase inacabada ou se referir a um documento sem nomeá-lo."
+       ],
+       [
+        "In such cases, editors usually listen to the recording again and, if necessary, check the documents mentioned in the debate.",
+        "Nesses casos, os redatores geralmente ouvem a gravação de novo e, se necessário, conferem os documentos mencionados no debate."
+       ],
+       [
+        "Their goal is a text that is readable and, at the same time, faithful.",
+        "O objetivo deles é um texto legível e, ao mesmo tempo, fiel."
+       ]
+      ],
+      [
+       [
+        "Some observers believe that artificial intelligence will soon make this work unnecessary.",
+        "Alguns observadores acreditam que a inteligência artificial em breve tornará esse trabalho desnecessário."
+       ],
+       [
+        "Others disagree.",
+        "Outros discordam."
+       ],
+       [
+        "They point out that software can copy words, but it cannot yet decide which hesitations are relevant or how to present a heated exchange without taking sides.",
+        "Eles observam que um programa consegue copiar palavras, mas ainda não consegue decidir quais hesitações são relevantes nem como apresentar uma discussão acalorada sem tomar partido."
+       ],
+       [
+        "For them, technology is a tool that changes the job rather than replacing it.",
+        "Para eles, a tecnologia é uma ferramenta que muda o trabalho em vez de substituí-lo."
+       ]
+      ]
+     ]
+    }
+   ],
+   "itens": [
+    [
+     "Texto 1",
+     "CE",
+     "According to the first paragraph, the text produced by the software is published immediately, without human review.",
+     "E",
+     "Errado. O 1º parágrafo diz \"this draft is not the final record\" e \"Professional editors still review every line before it is published\". Pista: \"still\" (ainda) e \"before it is published\" (antes de ser publicado). Lição: vá ao parágrafo indicado e procure a frase que confirma ou desmente.",
+     "fácil",
+     "Informação específica"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "The word \"However\" (third sentence of the first paragraph) introduces an idea that contrasts with the previous sentence.",
+     "C",
+     "Certo. \"However\" = no entanto. A frase anterior diz que o programa transforma fala em texto em segundos; a seguinte contrasta: esse rascunho não é o registro final. Lição: however, but, yet e nevertheless marcam contraste.",
+     "fácil",
+     "Conectivos"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "The text states that automatic speech recognition never makes mistakes when several members speak at the same time.",
+     "E",
+     "Errado. O 2º parágrafo diz o contrário: os problemas aparecem quando os parlamentares se interrompem (\"interrupt each other\"). Além disso, \"never\" é palavra extrema, sinal de alerta. Lição: palavra extrema no item + texto cauteloso = provável Errado.",
+     "fácil",
+     "Palavras extremas"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "In the second paragraph, the expression \"may contain errors\" indicates a possibility, not a certainty.",
+     "C",
+     "Certo. \"May\" expressa possibilidade (pode conter). Se fosse certeza, o texto diria \"contains\" ou \"will contain\". Lição: may e might = possibilidade; must = obrigação ou dedução forte.",
+     "médio",
+     "Modais"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "In the last sentence of the text, the pronoun \"they\" refers to \"most experts\".",
+     "C",
+     "Certo. Quem \"argumenta\" são os especialistas citados na frase \"most experts describe the process as a partnership\". Teste: troque \"they\" por \"most experts\" e veja se a frase faz sentido. Lição: o referente costuma estar na frase anterior.",
+     "médio",
+     "Referência pronominal"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "The author concludes that human editors can produce a reliable record without the help of computers.",
+     "E",
+     "Errado. A última frase diz \"Neither of them ... can produce a reliable record alone\": nenhum dos dois (nem o computador nem o redator) consegue sozinho. Lição: \"neither\" = nenhum dos dois; \"alone\" = sozinho.",
+     "médio",
+     "Compreensão geral"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "According to the first paragraph, all citizens find laws easy to read.",
+     "E",
+     "Errado. O texto diz que \"many people find them difficult to read\" (muitas pessoas as acham difíceis). O item trocou \"many\" por \"all\" e inverteu \"difficult\" para \"easy\". Lição: confira o quantificador (all, many, some, few).",
+     "fácil",
+     "Palavras extremas"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "The text states that plain language programmes require governments to remove complex ideas from the law.",
+     "E",
+     "Errado. O 2º parágrafo começa com \"Plain language does not mean simple ideas\": a regra pode continuar complexa, só as palavras ficam claras. Lição: frases com \"does not mean\" costumam desfazer exatamente o equívoco que o item comete.",
+     "médio",
+     "Informação específica"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "The expression \"as long as\" (second sentence of the second paragraph) could be replaced by \"provided that\" without changing the meaning of the sentence.",
+     "C",
+     "Certo. \"As long as\" e \"provided that\" significam \"desde que\" (condição). A troca mantém o sentido e a correção. Lição: as long as = provided that = desde que.",
+     "médio",
+     "Reescrita"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "In the third paragraph, \"their meaning\" refers to the meaning of the traditional terms.",
+     "C",
+     "Certo. \"Lawyers sometimes prefer traditional terms because their meaning has been tested in courts\": o sentido testado nos tribunais é o dos termos tradicionais. Lição: \"their\" concorda com um plural próximo; teste cada candidato (lawyers × terms).",
+     "médio",
+     "Referência pronominal"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "\"On the other hand\" (first sentence of the third paragraph) introduces a view that differs from that of the supporters mentioned in the second paragraph.",
+     "C",
+     "Certo. Os defensores (supporters) elogiam os textos claros; os críticos, por outro lado, temem ambiguidade. Lição: on the other hand = por outro lado (contraste entre pontos de vista).",
+     "fácil",
+     "Conectivos"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "The word \"therefore\" (last sentence of the text) could be correctly replaced by \"however\", without altering the meaning of the sentence.",
+     "E",
+     "Errado. \"Therefore\" (portanto) indica conclusão; \"however\" (no entanto) indica contraste. A troca muda o sentido. Lição: therefore, thus, hence = conclusão; however, yet, nevertheless = contraste.",
+     "médio",
+     "Conectivos"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "According to the first paragraph, the official record is a literal transcript of everything that was said in the plenary.",
+     "E",
+     "Errado. O texto diz \"This record is more than a transcript\" e explica que os redatores retiram repetições e corrigem lapsos. Lição: \"more than\" = mais do que; o registro não é transcrição literal.",
+     "fácil",
+     "Compreensão geral"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "Based on the first paragraph, editors may correct obvious slips, provided that they keep what the speaker meant.",
+     "C",
+     "Certo. Os redatores \"correct obvious slips ... but they must not change what the speaker meant\". O item é uma paráfrase fiel. Lição: paráfrase fiel e completa costuma ser Certo.",
+     "médio",
+     "Informação específica"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the first paragraph, \"must not\" expresses a prohibition.",
+     "C",
+     "Certo. \"Must not\" = não pode, é proibido. Atenção: \"do not have to\" significaria apenas \"não é obrigado\". Lição: must not = proibição; don't have to = falta de obrigação.",
+     "médio",
+     "Modais"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "The text states that editors always need to check the documents mentioned in a debate.",
+     "E",
+     "Errado. O texto diz que os redatores \"usually\" ouvem a gravação e, \"if necessary\", conferem os documentos. O item trocou o condicional por \"always\". Lição: usually, if necessary e sometimes não autorizam always.",
+     "médio",
+     "Palavras extremas"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the second paragraph, \"Their goal\" refers to the goal of the editors.",
+     "C",
+     "Certo. A frase anterior fala dos redatores (\"editors usually listen to the recording again\"); o objetivo é deles. Lição: teste a substituição: \"The editors' goal is a text that is readable\".",
+     "fácil",
+     "Referência pronominal"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the last sentence of the second paragraph, the word \"faithful\" means accurate in relation to what was actually said.",
+     "C",
+     "Certo. \"Faithful\" = fiel. No contexto, fiel ao que foi dito, em oposição a apenas legível. Lição: o par readable × faithful (legível × fiel) resume o trabalho de registro.",
+     "médio",
+     "Vocabulário"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "According to the third paragraph, all observers agree that artificial intelligence will soon eliminate the editors' work.",
+     "E",
+     "Errado. \"Some observers believe ... Others disagree\": não há consenso. O item usou \"all\" e \"agree\". Lição: \"some ... others\" sinaliza divergência.",
+     "fácil",
+     "Palavras extremas"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "The word \"yet\" in \"it cannot yet decide\" indicates that the software is not able to do this at present, although it might be in the future.",
+     "C",
+     "Certo. Em frase negativa, \"yet\" = ainda: \"ainda não consegue decidir\". Isso deixa aberta a possibilidade futura. Lição: not yet = ainda não; yet no início de frase = no entanto.",
+     "difícil",
+     "Vocabulário"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "The segment \"rather than replacing it\" could be rewritten as \"instead of replacing it\" without altering the meaning of the sentence.",
+     "C",
+     "Certo. \"Rather than\" e \"instead of\" significam \"em vez de\". A troca mantém o sentido e a correção (ambos aceitam verbo com -ing). Lição: rather than = instead of = em vez de.",
+     "médio",
+     "Reescrita"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "It can be inferred from the text that the author considers readability more important than fidelity.",
+     "E",
+     "Errado. O texto coloca os dois no mesmo nível: \"readable and, at the same time, faithful\". Nada sugere hierarquia. Lição: inferência precisa de apoio no texto; \"at the same time\" indica equilíbrio.",
+     "difícil",
+     "Inferência"
+    ]
+   ],
+   "vocab": [
+    [
+     "speech",
+     "fala; discurso",
+     "automatic speech recognition = reconhecimento automático de fala"
+    ],
+    [
+     "record",
+     "registro; ata",
+     "the official record = o registro oficial"
+    ],
+    [
+     "draft",
+     "rascunho; minuta",
+     "this draft is not the final record"
+    ],
+    [
+     "review",
+     "revisar; revisão",
+     "editors review every line"
+    ],
+    [
+     "however",
+     "no entanto (contraste)",
+     "However, this draft is not final."
+    ],
+    [
+     "still",
+     "ainda",
+     "editors still review every line"
+    ],
+    [
+     "may / might",
+     "pode (possibilidade); talvez",
+     "the text may contain errors"
+    ],
+    [
+     "each other",
+     "um ao outro; uns aos outros",
+     "members interrupt each other"
+    ],
+    [
+     "reliable",
+     "confiável",
+     "a reliable record"
+    ],
+    [
+     "neither",
+     "nenhum dos dois",
+     "Neither of them can do it alone."
+    ],
+    [
+     "alone",
+     "sozinho",
+     "cannot produce a record alone"
+    ],
+    [
+     "plain",
+     "simples; claro",
+     "plain language = linguagem simples"
+    ],
+    [
+     "as long as",
+     "desde que (condição)",
+     "= provided that"
+    ],
+    [
+     "on the other hand",
+     "por outro lado",
+     "introduz outro ponto de vista"
+    ],
+    [
+     "therefore",
+     "portanto (conclusão)",
+     "= thus, hence"
+    ],
+    [
+     "worry",
+     "preocupar-se; temer",
+     "critics worry that..."
+    ],
+    [
+     "slip",
+     "lapso; deslize",
+     "correct obvious slips"
+    ],
+    [
+     "faithful",
+     "fiel",
+     "readable and faithful"
+    ],
+    [
+     "not ... yet",
+     "ainda não",
+     "it cannot yet decide"
+    ],
+    [
+     "rather than",
+     "em vez de",
+     "= instead of"
+    ],
+    [
+     "actually",
+     "na verdade; de fato (falso cognato)",
+     "atualmente = currently"
+    ],
+    [
+     "eventually",
+     "finalmente; com o tempo (falso cognato)",
+     "eventualmente = occasionally"
+    ],
+    [
+     "pretend",
+     "fingir (falso cognato)",
+     "pretender = intend"
+    ],
+    [
+     "realize",
+     "perceber (falso cognato)",
+     "She realized the mistake."
+    ],
+    [
+     "attend",
+     "comparecer (falso cognato)",
+     "attend a session = comparecer a uma sessão"
+    ],
+    [
+     "unnecessary",
+     "desnecessário",
+     "prefixo un- = negação"
+    ]
+   ]
+  },
+  "S2-ING": {
+   "titulo": "Quem é quem no texto",
+   "foco": "Referência pronominal, conectivos e reescrita sem mudar o sentido",
+   "kit": [
+    {
+     "t": "Referência pronominal",
+     "p": "Muitos itens perguntam a quem um pronome se refere. Método: volte à frase anterior, liste os candidatos (substantivos com o mesmo número) e teste a substituição. Se a frase continuar fazendo sentido, achou.",
+     "ex": [
+      [
+       "it / its",
+       "ele, ela (coisa) / seu, sua"
+      ],
+      [
+       "they / them / their",
+       "eles / os, as / deles"
+      ],
+      [
+       "this / these",
+       "este, isto / estes"
+      ],
+      [
+       "which",
+       "que, o qual (coisas)"
+      ],
+      [
+       "who / whose",
+       "que, quem (pessoas) / cujo"
+      ]
+     ]
+    },
+    {
+     "t": "Conectivos de contraste",
+     "p": "Indicam oposição. Se o item diz que o conectivo \"introduz uma conclusão\" e ele é de contraste, o item está Errado.",
+     "ex": [
+      [
+       "however, but, yet",
+       "no entanto, mas, porém"
+      ],
+      [
+       "although, even though",
+       "embora (+ oração)"
+      ],
+      [
+       "whereas, while",
+       "ao passo que, enquanto"
+      ],
+      [
+       "nevertheless, nonetheless",
+       "ainda assim, mesmo assim"
+      ],
+      [
+       "despite, in spite of",
+       "apesar de (+ substantivo ou -ing)"
+      ],
+      [
+       "on the other hand",
+       "por outro lado"
+      ]
+     ]
+    },
+    {
+     "t": "Causa, conclusão e adição",
+     "p": "Saber o tipo do conectivo resolve a maioria dos itens de reescrita.",
+     "ex": [
+      [
+       "because, since, as, due to",
+       "porque, já que, como, devido a (causa)"
+      ],
+      [
+       "therefore, thus, hence, so, consequently",
+       "portanto, assim, por isso, logo, consequentemente (conclusão)"
+      ],
+      [
+       "moreover, furthermore, in addition, besides",
+       "além disso (adição)"
+      ],
+      [
+       "instead",
+       "em vez disso (alternativa)"
+      ]
+     ]
+    },
+    {
+     "t": "Reescrita sem mudar o sentido",
+     "p": "Para o item \"could be rewritten as ... without altering the meaning\", confira duas coisas: o sentido (mesmo tipo de conectivo, mesmo tempo verbal, mesma negação) e a gramática (although pede oração; despite pede substantivo ou -ing).",
+     "ex": [
+      [
+       "Although it rained, they voted.",
+       "= Despite the rain, they voted. (correto)"
+      ],
+      [
+       "Since it is late, we stop.",
+       "= Because it is late, we stop. (since de causa)"
+      ],
+      [
+       "He left. Therefore, ...",
+       "≠ He left. However, ... (conclusão ≠ contraste)"
+      ]
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "id": "T1",
+     "cad": "Texto 1",
+     "titulo": "The first parliamentary reporters",
+     "p": [
+      [
+       [
+        "Before recording equipment existed, parliaments depended on reporters who wrote speeches by hand.",
+        "Antes de existirem equipamentos de gravação, os parlamentos dependiam de taquígrafos que escreviam os discursos à mão."
+       ],
+       [
+        "These professionals used shorthand, a system of symbols that allowed them to write as fast as people speak.",
+        "Esses profissionais usavam taquigrafia, um sistema de símbolos que lhes permitia escrever tão rápido quanto as pessoas falam."
+       ],
+       [
+        "Their notes were later turned into full texts, which were printed and distributed.",
+        "Suas anotações eram depois transformadas em textos completos, que eram impressos e distribuídos."
+       ]
+      ],
+      [
+       [
+        "The job required more than speed.",
+        "O trabalho exigia mais do que velocidade."
+       ],
+       [
+        "Reporters had to understand the subject of the debate, recognise every member and follow discussions that sometimes became chaotic.",
+        "Os taquígrafos precisavam entender o assunto do debate, reconhecer cada parlamentar e acompanhar discussões que às vezes ficavam caóticas."
+       ],
+       [
+        "Although their names rarely appeared in the published record, their work shaped how citizens learned about political decisions.",
+        "Embora seus nomes raramente aparecessem no registro publicado, o trabalho deles moldou a forma como os cidadãos tomavam conhecimento das decisões políticas."
+       ]
+      ],
+      [
+       [
+        "Today, few reporters use traditional shorthand.",
+        "Hoje, poucos taquígrafos usam a taquigrafia tradicional."
+       ],
+       [
+        "Nevertheless, the core of the profession has survived: listening carefully, understanding the context and producing a text that others can trust.",
+        "Ainda assim, o núcleo da profissão sobreviveu: ouvir com atenção, entender o contexto e produzir um texto em que os outros possam confiar."
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "T2",
+     "cad": "Texto 2",
+     "titulo": "Fact-checking the debate",
+     "p": [
+      [
+       [
+        "During important votes, false information can spread online faster than official explanations.",
+        "Durante votações importantes, informações falsas podem se espalhar na internet mais rápido do que as explicações oficiais."
+       ],
+       [
+        "For this reason, some legislatures have created teams that monitor social media and publish short notes explaining what was actually approved.",
+        "Por isso, alguns legislativos criaram equipes que monitoram as redes sociais e publicam notas curtas explicando o que foi de fato aprovado."
+       ],
+       [
+        "These notes are written in simple language and include links to the original documents.",
+        "Essas notas são escritas em linguagem simples e incluem links para os documentos originais."
+       ]
+      ],
+      [
+       [
+        "The teams avoid commenting on political opinions.",
+        "As equipes evitam comentar opiniões políticas."
+       ],
+       [
+        "Their task is to correct facts, such as numbers, dates or the content of a bill, whereas the debate about values remains with the members.",
+        "A tarefa delas é corrigir fatos, como números, datas ou o conteúdo de um projeto de lei, ao passo que o debate sobre valores continua com os parlamentares."
+       ],
+       [
+        "Since credibility is essential, every note is reviewed by at least two people before it is posted.",
+        "Como a credibilidade é essencial, cada nota é revisada por pelo menos duas pessoas antes de ser publicada."
+       ]
+      ],
+      [
+       [
+        "Results are encouraging, but limited.",
+        "Os resultados são animadores, mas limitados."
+       ],
+       [
+        "Corrections rarely reach as many people as the original rumours.",
+        "As correções raramente alcançam tantas pessoas quanto os boatos originais."
+       ],
+       [
+        "Consequently, the teams are now testing videos and visual summaries, hoping to reach audiences that do not read long texts.",
+        "Consequentemente, as equipes agora testam vídeos e resumos visuais, na esperança de alcançar públicos que não leem textos longos."
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "T3",
+     "cad": "Desafio",
+     "titulo": "Personal data in public debates",
+     "desafio": true,
+     "p": [
+      [
+       [
+        "Parliaments publish an enormous amount of information: speeches, votes, committee reports and petitions.",
+        "Os parlamentos publicam uma quantidade enorme de informações: discursos, votos, relatórios de comissões e petições."
+       ],
+       [
+        "Transparency is a democratic value, and citizens have the right to know how their representatives act.",
+        "A transparência é um valor democrático, e os cidadãos têm o direito de saber como seus representantes agem."
+       ],
+       [
+        "Yet these documents often contain personal data, such as names of witnesses, addresses or details about health.",
+        "No entanto, esses documentos muitas vezes contêm dados pessoais, como nomes de testemunhas, endereços ou detalhes sobre saúde."
+       ]
+      ],
+      [
+       [
+        "Data protection laws require public bodies to handle such information carefully.",
+        "As leis de proteção de dados exigem que os órgãos públicos tratem essas informações com cuidado."
+       ],
+       [
+        "This does not mean hiding the work of parliament.",
+        "Isso não significa esconder o trabalho do parlamento."
+       ],
+       [
+        "Instead, it means publishing what is necessary for public control and protecting what could expose individuals to unnecessary risks.",
+        "Em vez disso, significa publicar o que é necessário para o controle público e proteger o que poderia expor as pessoas a riscos desnecessários."
+       ],
+       [
+        "A speech by a member, for example, is public by nature, while the home address of a citizen who sent a petition usually is not.",
+        "O discurso de um parlamentar, por exemplo, é público por natureza, enquanto o endereço residencial de um cidadão que enviou uma petição geralmente não é."
+       ]
+      ],
+      [
+       [
+        "Finding the right balance demands clear internal rules and trained staff.",
+        "Encontrar o equilíbrio certo exige regras internas claras e servidores treinados."
+       ],
+       [
+        "Without them, institutions may either publish too much and harm people's privacy or publish too little and weaken transparency.",
+        "Sem eles, as instituições podem publicar demais e prejudicar a privacidade das pessoas ou publicar de menos e enfraquecer a transparência."
+       ],
+       [
+        "Both mistakes, experts warn, damage public trust.",
+        "Os dois erros, alertam os especialistas, prejudicam a confiança do público."
+       ]
+      ]
+     ]
+    }
+   ],
+   "itens": [
+    [
+     "Texto 1",
+     "CE",
+     "In the first paragraph, \"them\" in \"allowed them to write\" refers to \"these professionals\".",
+     "C",
+     "Certo. A taquigrafia permitia que os profissionais (os reporters) escrevessem rápido. Teste: \"allowed these professionals to write\". Lição: them = os, as (objeto) e retoma um plural anterior.",
+     "fácil",
+     "Referência pronominal"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "In the last sentence of the first paragraph, \"which\" refers to \"their notes\".",
+     "E",
+     "Errado. \"Their notes were later turned into full texts, which were printed\": o que era impresso eram os textos completos (full texts), o substantivo imediatamente antes de \"which\". Lição: \"which\" costuma retomar o termo logo antes da vírgula.",
+     "médio",
+     "Referência pronominal"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "According to the second paragraph, speed was the only skill reporters needed.",
+     "E",
+     "Errado. \"The job required more than speed\": era preciso entender o assunto, reconhecer os parlamentares e acompanhar discussões. O item usou \"only\". Lição: \"more than\" desmente \"only\".",
+     "fácil",
+     "Palavras extremas"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "\"Although\" (last sentence of the second paragraph) could be replaced by \"Even though\" without altering the meaning of the sentence.",
+     "C",
+     "Certo. Os dois significam \"embora\" e são seguidos de oração. A troca é correta. Lição: although = even though; despite exigiria substantivo (\"Despite the rarity of their names\").",
+     "médio",
+     "Conectivos"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "The text informs that the reporters' names frequently appeared in the published record.",
+     "E",
+     "Errado. O texto diz \"their names rarely appeared\" (raramente). Lição: rarely, seldom e hardly ever = quase nunca; são o oposto de frequently.",
+     "fácil",
+     "Informação específica"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "\"Nevertheless\" (third paragraph) introduces an idea that contrasts with the fact that few reporters use traditional shorthand today.",
+     "C",
+     "Certo. Poucos usam a taquigrafia, ainda assim o núcleo da profissão sobreviveu. Lição: nevertheless = ainda assim (contraste).",
+     "médio",
+     "Conectivos"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "According to the first paragraph, the notes published by the teams explain what was in fact approved.",
+     "C",
+     "Certo. \"Actually\" = de fato, na verdade (falso cognato: não é \"atualmente\"). As notas explicam o que foi de fato aprovado. Lição: actually = in fact.",
+     "fácil",
+     "Vocabulário"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "The main task of the teams is to defend the political opinions of the majority.",
+     "E",
+     "Errado. \"The teams avoid commenting on political opinions\"; a tarefa é corrigir fatos. Lição: o item inventou uma finalidade que o texto nega expressamente.",
+     "fácil",
+     "Compreensão geral"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "In the second paragraph, \"whereas\" expresses contrast.",
+     "C",
+     "Certo. \"Whereas\" = ao passo que: as equipes corrigem fatos, ao passo que o debate sobre valores fica com os parlamentares. Lição: whereas e while (neste uso) indicam contraste.",
+     "médio",
+     "Conectivos"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "In the last sentence of the second paragraph, \"Since\" could be replaced by \"Because\" without altering the meaning of the sentence.",
+     "C",
+     "Certo. Aqui \"since\" indica causa (já que, como). Atenção: \"since\" também pode indicar tempo (desde), mas não neste caso. Lição: identifique o sentido de since pelo contexto.",
+     "médio",
+     "Conectivos"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "According to the third paragraph, corrections usually reach more people than the original rumours.",
+     "E",
+     "Errado. \"Corrections rarely reach as many people as the original rumours\": raramente alcançam tantas pessoas. Lição: \"as many as\" = tantos quanto; com \"rarely\", o sentido é negativo.",
+     "médio",
+     "Comparativos"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "\"Consequently\" (last sentence of the text) introduces a consequence of the fact that corrections do not reach as many people as the rumours.",
+     "C",
+     "Certo. Como as correções alcançam pouca gente, as equipes testam vídeos. Lição: consequently = consequentemente (consequência).",
+     "fácil",
+     "Conectivos"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "According to the first paragraph, parliamentary documents never contain personal data.",
+     "E",
+     "Errado. O texto diz que esses documentos \"often contain personal data\" (frequentemente contêm). Lição: never × often.",
+     "fácil",
+     "Palavras extremas"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "\"Yet\" (last sentence of the first paragraph) is used to introduce a contrast.",
+     "C",
+     "Certo. No início de frase, \"yet\" = no entanto: a transparência é um valor, no entanto os documentos têm dados pessoais. Lição: yet no início = contraste; not ... yet = ainda não.",
+     "médio",
+     "Conectivos"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "The text states that data protection laws oblige parliaments to stop publishing their work.",
+     "E",
+     "Errado. \"This does not mean hiding the work of parliament\". A lei exige cuidado, não silêncio. Lição: frases com \"does not mean\" desmontam a leitura exagerada.",
+     "médio",
+     "Compreensão geral"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the second paragraph, \"This\" (second sentence) refers to the requirement that public bodies handle personal information carefully.",
+     "C",
+     "Certo. \"This\" retoma a ideia da frase anterior inteira: a exigência de tratar os dados com cuidado. Lição: this e that podem retomar uma ideia inteira, não só uma palavra.",
+     "difícil",
+     "Referência pronominal"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the second paragraph, \"Instead\" introduces what the requirement actually means, as an alternative to the idea of hiding the work of parliament.",
+     "C",
+     "Certo. \"This does not mean hiding ... Instead, it means publishing what is necessary\". Lição: instead = em vez disso; introduz a alternativa correta.",
+     "médio",
+     "Conectivos"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "According to the text, a speech delivered by a member of parliament is public by nature.",
+     "C",
+     "Certo. É literal: \"A speech by a member, for example, is public by nature\". Lição: item literal com a mesma informação do texto = Certo.",
+     "fácil",
+     "Informação específica"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "The text states that the home address of a citizen who sent a petition must always be published.",
+     "E",
+     "Errado. O endereço \"usually is not\" público. O item usou \"must always\". Lição: usually not × must always.",
+     "fácil",
+     "Palavras extremas"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the third paragraph, \"them\" in \"Without them\" refers to \"clear internal rules and trained staff\".",
+     "C",
+     "Certo. Sem regras claras e servidores treinados, as instituições erram. Lição: teste a substituição: \"Without clear internal rules and trained staff, institutions may...\".",
+     "médio",
+     "Referência pronominal"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "According to the third paragraph, publishing too little information is presented as harmless.",
+     "E",
+     "Errado. Publicar de menos \"weakens transparency\", e os dois erros \"damage public trust\". Lição: \"both mistakes\" = os dois erros são ruins.",
+     "médio",
+     "Inferência"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the last sentence of the second paragraph, \"while\" expresses contrast, as \"whereas\" does.",
+     "C",
+     "Certo. O discurso é público, enquanto o endereço do cidadão geralmente não é. Lição: while pode indicar tempo (enquanto, durante) ou contraste (ao passo que); aqui é contraste.",
+     "médio",
+     "Conectivos"
+    ]
+   ],
+   "vocab": [
+    [
+     "it / its",
+     "ele, ela (coisa) / seu, sua",
+     "retoma um singular"
+    ],
+    [
+     "they / them / their",
+     "eles / os, as / deles",
+     "retoma um plural"
+    ],
+    [
+     "which",
+     "que; o qual (coisas)",
+     "full texts, which were printed"
+    ],
+    [
+     "who",
+     "que; quem (pessoas)",
+     "reporters who wrote speeches"
+    ],
+    [
+     "whose",
+     "cujo",
+     "a member whose speech..."
+    ],
+    [
+     "although / even though",
+     "embora (+ oração)",
+     "Although their names rarely appeared..."
+    ],
+    [
+     "despite / in spite of",
+     "apesar de (+ substantivo ou -ing)",
+     "Despite the rain..."
+    ],
+    [
+     "whereas",
+     "ao passo que (contraste)",
+     "facts, whereas values..."
+    ],
+    [
+     "while",
+     "enquanto; ao passo que",
+     "tempo ou contraste, conforme o contexto"
+    ],
+    [
+     "nevertheless / nonetheless",
+     "ainda assim; mesmo assim",
+     "contraste"
+    ],
+    [
+     "yet (início de frase)",
+     "no entanto",
+     "Yet these documents..."
+    ],
+    [
+     "since",
+     "já que (causa); desde (tempo)",
+     "Since credibility is essential..."
+    ],
+    [
+     "due to",
+     "devido a",
+     "due to the noise"
+    ],
+    [
+     "consequently",
+     "consequentemente",
+     "consequência"
+    ],
+    [
+     "thus / hence",
+     "assim; por isso",
+     "conclusão"
+    ],
+    [
+     "moreover / furthermore",
+     "além disso",
+     "adição"
+    ],
+    [
+     "instead",
+     "em vez disso",
+     "Instead, it means..."
+    ],
+    [
+     "rarely",
+     "raramente",
+     "= seldom, hardly ever"
+    ],
+    [
+     "few / a few",
+     "poucos / alguns",
+     "few = quase nenhum; a few = alguns"
+    ],
+    [
+     "spread",
+     "espalhar(-se)",
+     "false information can spread"
+    ],
+    [
+     "reach",
+     "alcançar",
+     "reach as many people as..."
+    ],
+    [
+     "require",
+     "exigir",
+     "laws require public bodies to..."
+    ],
+    [
+     "handle",
+     "lidar com; tratar",
+     "handle information carefully"
+    ],
+    [
+     "harm",
+     "prejudicar; dano",
+     "harm people's privacy"
+    ],
+    [
+     "weaken",
+     "enfraquecer",
+     "weaken transparency"
+    ],
+    [
+     "trust",
+     "confiança; confiar",
+     "public trust"
+    ],
+    [
+     "shorthand",
+     "taquigrafia",
+     "reporters used shorthand"
+    ],
+    [
+     "witness",
+     "testemunha",
+     "names of witnesses"
+    ],
+    [
+     "staff",
+     "equipe; servidores",
+     "trained staff"
+    ],
+    [
+     "bill",
+     "projeto de lei",
+     "the content of a bill"
+    ]
+   ]
+  },
+  "S3-ING": {
+   "titulo": "Ritmo de prova",
+   "foco": "Modais, tempos verbais, comparativos, negação escondida e roteiro de prova",
+   "kit": [
+    {
+     "t": "Modais e grau de certeza",
+     "p": "O modal define a força da afirmação. A banca troca um pelo outro para mudar o sentido.",
+     "ex": [
+      [
+       "must",
+       "dever (obrigação) ou dedução forte"
+      ],
+      [
+       "must not",
+       "não poder (proibição)"
+      ],
+      [
+       "do not have to",
+       "não precisar (sem obrigação)"
+      ],
+      [
+       "should",
+       "deveria (recomendação, expectativa)"
+      ],
+      [
+       "may / might",
+       "pode, talvez (possibilidade)"
+      ],
+      [
+       "can / could",
+       "conseguir, poder (capacidade, possibilidade)"
+      ],
+      [
+       "will / would",
+       "futuro, certeza / hipótese"
+      ]
+     ]
+    },
+    {
+     "t": "Tempos verbais que mudam o sentido",
+     "p": "Reconheça a forma e você entende quando a ação acontece.",
+     "ex": [
+      [
+       "they publish",
+       "presente simples: fato geral, rotina"
+      ],
+      [
+       "they have published",
+       "present perfect: do passado até agora, ainda relevante"
+      ],
+      [
+       "they published",
+       "passado simples: ação terminada"
+      ],
+      [
+       "they will publish",
+       "futuro"
+      ],
+      [
+       "it is reviewed / it was reviewed / it has been reviewed",
+       "voz passiva: é, foi, tem sido revisado"
+      ]
+     ]
+    },
+    {
+     "t": "Comparativos e negação escondida",
+     "p": "Comparações e prefixos negativos invertem o sentido sem usar \"not\".",
+     "ex": [
+      [
+       "more / less ... than; -er than",
+       "mais / menos ... do que"
+      ],
+      [
+       "the most / the least",
+       "o mais / o menos"
+      ],
+      [
+       "as ... as / not as ... as",
+       "tão ... quanto / não tão ... quanto"
+      ],
+      [
+       "un-, in-, im-, dis-, ir-",
+       "prefixos de negação: unreliable, inaccurate, impossible, disagree"
+      ],
+      [
+       "-less",
+       "sem: careless (descuidado), useless (inútil)"
+      ],
+      [
+       "hardly, barely, seldom",
+       "quase não, mal, raramente"
+      ]
+     ]
+    },
+    {
+     "t": "Roteiro de 2 minutos por item",
+     "p": "1) Leia o item e marque a palavra-chave e a localização (\"second paragraph\"). 2) Vá ao trecho. 3) Compare extremos, modais, negações, conectivos e referência. 4) Achou a prova, marque. Ficou em dúvida, deixe em branco. Meta: 6 ou 7 respostas seguras = cerca de +5.",
+     "ex": [
+      [
+       "Item com always / only / never",
+       "procure no texto a palavra cautelosa que o derruba"
+      ],
+      [
+       "Item de reescrita",
+       "mesmo tipo de conectivo + gramática correta"
+      ],
+      [
+       "Item de referência",
+       "teste a substituição na frase"
+      ]
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "id": "T1",
+     "cad": "Texto 1",
+     "titulo": "Interpreting in a multilingual assembly",
+     "p": [
+      [
+       [
+        "In some international assemblies, members may speak in their own language while interpreters translate their words in real time.",
+        "Em algumas assembleias internacionais, os membros podem falar na própria língua enquanto intérpretes traduzem suas palavras em tempo real."
+       ],
+       [
+        "The system allows people from different countries to debate without a common language.",
+        "O sistema permite que pessoas de países diferentes debatam sem uma língua comum."
+       ],
+       [
+        "However, it has been criticised for being expensive and for depending on a small number of highly qualified professionals.",
+        "No entanto, ele tem sido criticado por ser caro e por depender de um pequeno número de profissionais altamente qualificados."
+       ]
+      ],
+      [
+       [
+        "Interpreters must work in short shifts because simultaneous interpretation is extremely tiring.",
+        "Os intérpretes precisam trabalhar em turnos curtos porque a interpretação simultânea é extremamente cansativa."
+       ],
+       [
+        "They are usually replaced after a short period.",
+        "Eles geralmente são substituídos depois de um período curto."
+       ],
+       [
+        "Even so, mistakes can happen, especially when a speaker reads a prepared text too quickly.",
+        "Mesmo assim, erros podem acontecer, especialmente quando um orador lê um texto preparado rápido demais."
+       ]
+      ],
+      [
+       [
+        "Machine translation has improved, but it is still less reliable than human interpretation in sensitive political debates.",
+        "A tradução automática melhorou, mas ainda é menos confiável do que a interpretação humana em debates políticos delicados."
+       ],
+       [
+        "Most assemblies, therefore, use it only to prepare documents, not to translate speeches live.",
+        "A maioria das assembleias, portanto, a usa apenas para preparar documentos, não para traduzir discursos ao vivo."
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "T2",
+     "cad": "Texto 2",
+     "titulo": "Captions for everyone",
+     "p": [
+      [
+       [
+        "Live captions were first introduced to help deaf and hard-of-hearing citizens follow parliamentary sessions.",
+        "As legendas ao vivo foram introduzidas inicialmente para ajudar cidadãos surdos e com deficiência auditiva a acompanhar as sessões parlamentares."
+       ],
+       [
+        "Today, they are used by a much larger audience.",
+        "Hoje, elas são usadas por um público muito maior."
+       ],
+       [
+        "Many people watch videos on their phones without sound, and captions allow them to understand the debate in noisy places.",
+        "Muitas pessoas assistem a vídeos no celular sem som, e as legendas permitem que elas entendam o debate em lugares barulhentos."
+       ]
+      ],
+      [
+       [
+        "Producing accurate captions is harder than it seems.",
+        "Produzir legendas precisas é mais difícil do que parece."
+       ],
+       [
+        "Speakers overlap, technical terms are frequent and the text has to appear on the screen almost instantly.",
+        "Os oradores falam ao mesmo tempo, os termos técnicos são frequentes e o texto precisa aparecer na tela quase instantaneamente."
+       ],
+       [
+        "Unreliable captions can be worse than none, because viewers may trust information that is incorrect.",
+        "Legendas pouco confiáveis podem ser piores do que nenhuma, porque os espectadores podem confiar em informações incorretas."
+       ]
+      ],
+      [
+       [
+        "For that reason, some parliaments combine automatic systems with human correctors who fix the most important errors before or shortly after broadcast.",
+        "Por isso, alguns parlamentos combinam sistemas automáticos com corretores humanos que consertam os erros mais importantes antes ou logo depois da transmissão."
+       ],
+       [
+        "The aim is not perfection, which is impossible in real time, but a level of accuracy that does not mislead the public.",
+        "O objetivo não é a perfeição, que é impossível em tempo real, mas um nível de precisão que não engane o público."
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "T3",
+     "cad": "Desafio",
+     "titulo": "Accents and voice technology",
+     "desafio": true,
+     "p": [
+      [
+       [
+        "Voice assistants and transcription tools are trained on large collections of recorded speech.",
+        "Assistentes de voz e ferramentas de transcrição são treinados com grandes coleções de fala gravada."
+       ],
+       [
+        "When some accents are underrepresented in these collections, the systems tend to make more mistakes with them.",
+        "Quando alguns sotaques estão sub-representados nessas coleções, os sistemas tendem a cometer mais erros com eles."
+       ],
+       [
+        "Several studies have reported that this problem affects regional varieties of many languages.",
+        "Vários estudos relataram que esse problema afeta variedades regionais de muitas línguas."
+       ]
+      ],
+      [
+       [
+        "Such errors are not only a technical issue.",
+        "Esses erros não são apenas uma questão técnica."
+       ],
+       [
+        "If a transcription tool frequently misunderstands a speaker from a particular region, the written record of that person's words may be less accurate than the record of others.",
+        "Se uma ferramenta de transcrição entende mal com frequência um orador de determinada região, o registro escrito das palavras dessa pessoa pode ser menos preciso do que o registro dos outros."
+       ],
+       [
+        "In a parliament, where every member should be represented equally, this would be unacceptable.",
+        "Num parlamento, onde todo parlamentar deveria ser representado igualmente, isso seria inaceitável."
+       ]
+      ],
+      [
+       [
+        "Developers have suggested two solutions: collecting more diverse recordings and allowing human reviewers to correct the output.",
+        "Os desenvolvedores sugeriram duas soluções: coletar gravações mais diversas e permitir que revisores humanos corrijam o resultado."
+       ],
+       [
+        "Neither solution is cheap.",
+        "Nenhuma das duas soluções é barata."
+       ],
+       [
+        "Nonetheless, many institutions consider them necessary, since a fair record is part of a fair democracy.",
+        "Ainda assim, muitas instituições as consideram necessárias, já que um registro justo faz parte de uma democracia justa."
+       ]
+      ]
+     ]
+    }
+   ],
+   "itens": [
+    [
+     "Texto 1",
+     "CE",
+     "In the first sentence of the text, \"may\" indicates that members are allowed to speak in their own language.",
+     "C",
+     "Certo. Aqui \"may\" indica permissão ou possibilidade: os membros podem falar na própria língua. Lição: may = pode (permissão ou possibilidade); must = deve.",
+     "médio",
+     "Modais"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "The form \"has been criticised\" (first paragraph) indicates criticism that started in the past and is still relevant.",
+     "C",
+     "Certo. É present perfect na voz passiva (tem sido criticado): ação que vem do passado e continua relevante. Lição: has/have + particípio = do passado até agora.",
+     "médio",
+     "Tempos verbais"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "According to the second paragraph, interpreters can work for long periods without rest.",
+     "E",
+     "Errado. Eles trabalham \"in short shifts\" (turnos curtos) porque a tarefa é \"extremely tiring\". Lição: confira o adjetivo (short × long).",
+     "fácil",
+     "Informação específica"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "In the second paragraph, \"must\" expresses necessity.",
+     "C",
+     "Certo. \"Interpreters must work in short shifts\": precisam, é necessário. Lição: must = obrigação ou necessidade; must not = proibição.",
+     "fácil",
+     "Modais"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "According to the third paragraph, machine translation is now more reliable than human interpretation in sensitive political debates.",
+     "E",
+     "Errado. O texto diz \"still less reliable than human interpretation\" (ainda menos confiável). O item inverteu o comparativo. Lição: less ... than × more ... than.",
+     "fácil",
+     "Comparativos"
+    ],
+    [
+     "Texto 1",
+     "CE",
+     "The text states that most assemblies use machine translation to translate speeches live.",
+     "E",
+     "Errado. \"Most assemblies ... use it only to prepare documents, not to translate speeches live.\" Lição: \"only ... not\" delimita o uso; o item afirma justamente o uso excluído.",
+     "médio",
+     "Informação específica"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "According to the first paragraph, captions are nowadays used exclusively by deaf and hard-of-hearing citizens.",
+     "E",
+     "Errado. Foram criadas \"first\" para esse público, mas hoje \"they are used by a much larger audience\". Lição: \"exclusively\" é extrema; \"first\" (inicialmente) não é \"only\".",
+     "fácil",
+     "Palavras extremas"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "In the first paragraph, \"them\" in \"captions allow them to understand\" refers to \"many people\".",
+     "C",
+     "Certo. As legendas permitem que as pessoas que veem vídeos sem som entendam o debate. Lição: teste: \"captions allow many people to understand\".",
+     "médio",
+     "Referência pronominal"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "The word \"Unreliable\" (second paragraph) is formed with a negative prefix and means that cannot be trusted.",
+     "C",
+     "Certo. un- (não) + reliable (confiável) = não confiável. Lição: un-, in-, im-, dis- e ir- negam a palavra.",
+     "fácil",
+     "Vocabulário"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "The author states that incorrect captions are always better than having no captions at all.",
+     "E",
+     "Errado. \"Unreliable captions can be worse than none\": podem ser piores do que nenhuma. O item inverteu o comparativo e usou \"always\". Lição: worse than = pior do que.",
+     "médio",
+     "Comparativos"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "According to the third paragraph, the aim of these parliaments is to achieve perfect captions in real time.",
+     "E",
+     "Errado. \"The aim is not perfection, which is impossible in real time\". O objetivo é precisão que não engane. Lição: \"not X, but Y\" = o objetivo é Y.",
+     "médio",
+     "Compreensão geral"
+    ],
+    [
+     "Texto 2",
+     "CE",
+     "In the last sentence of the text, \"which\" refers to \"perfection\".",
+     "C",
+     "Certo. A perfeição é que é impossível em tempo real. Lição: \"which\" retoma o termo imediatamente anterior à vírgula.",
+     "médio",
+     "Referência pronominal"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "According to the first paragraph, transcription tools make the same number of mistakes with every accent.",
+     "E",
+     "Errado. Com sotaques sub-representados, os sistemas \"tend to make more mistakes\". Lição: \"more mistakes with them\" desmente \"the same number\".",
+     "fácil",
+     "Compreensão geral"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "The expression \"tend to\" (first paragraph) suggests a general tendency rather than an absolute rule.",
+     "C",
+     "Certo. \"Tend to\" = tender a, costumar. É expressão cautelosa. Lição: tend to, usually e often não equivalem a always.",
+     "médio",
+     "Palavras extremas"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the first paragraph, \"them\" in \"make more mistakes with them\" refers to \"some accents\".",
+     "C",
+     "Certo. Os sistemas erram mais com os sotaques sub-representados. Lição: teste a substituição: \"more mistakes with some accents\".",
+     "médio",
+     "Referência pronominal"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In \"underrepresented\", the prefix \"under-\" indicates that some accents appear in insufficient quantity in the collections.",
+     "C",
+     "Certo. under- = abaixo, insuficiente: sub-representado. O oposto seria over- (overrepresented). Lição: under- = de menos; over- = demais.",
+     "médio",
+     "Vocabulário"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "According to the second paragraph, the problem described is merely technical.",
+     "E",
+     "Errado. \"Such errors are not only a technical issue\": também afetam a igualdade de representação. Lição: \"not only\" = não apenas; \"merely\" = meramente.",
+     "médio",
+     "Compreensão geral"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the second paragraph, \"should\" expresses an ideal or an expectation.",
+     "C",
+     "Certo. \"Every member should be represented equally\": todo parlamentar deveria ser representado igualmente. Lição: should = deveria (expectativa, recomendação).",
+     "médio",
+     "Modais"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "The text presents two solutions and states that both of them are inexpensive.",
+     "E",
+     "Errado. \"Neither solution is cheap\": nenhuma é barata. Lição: neither = nenhum dos dois; inexpensive = barato.",
+     "médio",
+     "Informação específica"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "\"Nonetheless\" (last sentence of the text) could be replaced by \"Nevertheless\" without altering the meaning of the sentence.",
+     "C",
+     "Certo. Os dois significam \"ainda assim\" (contraste). Lição: nonetheless = nevertheless.",
+     "fácil",
+     "Conectivos"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "In the last sentence of the text, \"since\" introduces a reason.",
+     "C",
+     "Certo. As instituições consideram as soluções necessárias porque um registro justo faz parte de uma democracia justa. Lição: since = já que (causa) neste contexto.",
+     "médio",
+     "Conectivos"
+    ],
+    [
+     "Desafio",
+     "CE",
+     "It can be inferred from the text that, for the author, a fair record has nothing to do with democracy.",
+     "E",
+     "Errado. A última frase liga diretamente as duas ideias: \"a fair record is part of a fair democracy\". Lição: \"is part of\" = faz parte de.",
+     "fácil",
+     "Inferência"
+    ]
+   ],
+   "vocab": [
+    [
+     "must",
+     "dever (obrigação); dedução forte",
+     "Interpreters must work in short shifts."
+    ],
+    [
+     "must not",
+     "não poder (proibição)",
+     "≠ don't have to"
+    ],
+    [
+     "don't have to",
+     "não precisar",
+     "You don't have to answer every item."
+    ],
+    [
+     "should",
+     "deveria",
+     "every member should be represented equally"
+    ],
+    [
+     "could",
+     "poderia; conseguia",
+     "possibilidade ou capacidade no passado"
+    ],
+    [
+     "would",
+     "seria; -ria (hipótese)",
+     "this would be unacceptable"
+    ],
+    [
+     "has been + particípio",
+     "tem sido; foi (present perfect passivo)",
+     "it has been criticised"
+    ],
+    [
+     "unreliable",
+     "não confiável",
+     "un- = negação"
+    ],
+    [
+     "underrepresented",
+     "sub-representado",
+     "under- = de menos"
+    ],
+    [
+     "overlap",
+     "sobrepor-se; falar ao mesmo tempo",
+     "speakers overlap"
+    ],
+    [
+     "shift",
+     "turno",
+     "short shifts"
+    ],
+    [
+     "tiring",
+     "cansativo",
+     "extremely tiring"
+    ],
+    [
+     "even so",
+     "mesmo assim",
+     "contraste"
+    ],
+    [
+     "nonetheless",
+     "ainda assim",
+     "= nevertheless"
+    ],
+    [
+     "tend to",
+     "tender a; costumar",
+     "expressão cautelosa"
+    ],
+    [
+     "issue",
+     "questão; problema",
+     "a technical issue"
+    ],
+    [
+     "fair",
+     "justo",
+     "a fair record"
+    ],
+    [
+     "mislead",
+     "enganar; induzir ao erro",
+     "does not mislead the public"
+    ],
+    [
+     "accuracy / accurate",
+     "precisão / preciso",
+     "a level of accuracy"
+    ],
+    [
+     "aim",
+     "objetivo",
+     "The aim is not perfection."
+    ],
+    [
+     "hardly / barely",
+     "quase não; mal",
+     "negação escondida"
+    ],
+    [
+     "seldom",
+     "raramente",
+     "= rarely"
+    ],
+    [
+     "careless",
+     "descuidado",
+     "-less = sem"
+    ],
+    [
+     "worse than",
+     "pior do que",
+     "can be worse than none"
+    ],
+    [
+     "less ... than",
+     "menos ... do que",
+     "less reliable than"
+    ],
+    [
+     "the most",
+     "o mais",
+     "the most important errors"
+    ],
+    [
+     "output",
+     "resultado; saída",
+     "correct the output"
+    ],
+    [
+     "merely",
+     "meramente; apenas",
+     "= only"
+    ],
+    [
+     "not only",
+     "não apenas",
+     "not only a technical issue"
+    ]
+   ]
+  }
+ }
+}

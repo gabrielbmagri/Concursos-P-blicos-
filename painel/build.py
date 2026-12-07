@@ -25,6 +25,7 @@ data = {
     "ideias": src["meta"].get("ideias_discursiva", []),
     "med": json.load(open(root.parent / "dados" / "meditacoes.json", encoding="utf-8")),
     "info": json.load(open(root.parent / "dados" / "informacoes.json", encoding="utf-8")),
+    "ing": json.load(open(root.parent / "dados" / "ingles.json", encoding="utf-8"))["missoes"],
     "rev": {"iv": src["meta"]["revisoes"]["intervalos_dias"], "i": src["meta"]["revisoes"]["itens"], "pd": src["meta"]["revisoes"].get("por_desempenho"),
             "d1": src["meta"]["revisoes"].get("primeira_dias", 1), "cap": src["meta"]["revisoes"].get("max_por_dia"),
             "ret": src["meta"]["revisoes"].get("retomada"), "dsem": src["meta"]["revisoes"].get("dias_semana")},

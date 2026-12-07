@@ -5,6 +5,7 @@ Repositório dos painéis de estudo. Fale sempre em português, de forma direta 
 ## O que existe
 
 - **Painel da Câmara dos Deputados** (principal): `painel/template.html` + `dados/cronograma.json` → `python3 painel/build.py` gera `painel/index.html`. Abas de metas, revisões, questões, Ankis, desempenho, jornada, lembretes e biblioteca. Detalhes em `painel/LEIA-ME.md`.
+- **Inglês** (aba do menu e meta semanal ING): cada meta S1/S2/S3-ING abre uma missão gamificada com kit de prova, vocabulário no Anki, 2 textos e o desafio (itens C/E respondidos na própria tela). Conteúdo em `dados/ingles_conteudo.py` (gera `dados/ingles.json`; o build embute). Itens e cartões entram sozinhos no banco do usuário ao abrir a missão (matéria ING, `mid` = id da meta). Nova missão: acrescente em `MISSOES` com o id da meta.
 - **Painel da CPA (Anbima)**: DESATIVADO em 03/12/2026 (usuário aprovado). O código saiu do site e foi guardado em `arquivo/cpa-painel/`; os dados dele continuam no Firestore (`usuarios/{id}/cpa` e `cpa_simulados`). Para reativar, mova a pasta de volta para `painel/cpa/` e publique.
 - **Lembretes** (push e e-mail): `functions/`, ver `functions/LEMBRETES.md`. A pausa fica em `pausaAte` e o botão geral em `desligado: true` (Firestore `notif/config`); os dois calam todos os avisos, inclusive os da dieta.
 
