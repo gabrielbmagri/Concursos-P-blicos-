@@ -24,3 +24,5 @@ Distribuição dentro da semana (vale em toda reorganização): as metas pendent
 `sem_fechamento` (ex.: `["S5"]`): semanas que ficam sem caderno de erros de domingo e sem revisão semanal, por terem só um dia de estudo (por exemplo, depois de uma pausa). A semana seguinte volta a ter os dois.
 
 Volta de 07/12/2026: `dias_uteis` = 6 (segunda a sábado), `metas_por_semana` = 18 (3 por dia) e `ajustes_por_semana` S10 = 12 (2 por dia). O ritmo diário do painel fica em `meta.ritmo_diario` do cronograma, e o teto de revisões em `meta.revisoes` (`primeira_dias`, `max_por_dia`, `retomada`, `dias_semana`).
+
+Vagas fixas por semana (desde 07/12/2026): `reserva_por_semana` (ex.: `{"ING": 1, "POR": 2}`) faz TODAS as metas contarem no teto (`metas_por_semana` e `ajustes_por_semana`), com vagas garantidas para essas matérias, que também não passam disso. O resto do teto vai para as demais metas, na ordem do plano. Substitui `contar_apenas`, `outros_por_semana` e `limite_por_semana`. No painel, `"todas": true` em `meta.ritmo_diario` faz Português e Inglês contarem na meta do dia.

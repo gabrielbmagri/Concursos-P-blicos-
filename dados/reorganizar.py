@@ -100,7 +100,21 @@ def reorganizar(crono, plano, estado):
         DU = plano.get("dias_uteis", 6)
         cap = 0 if dias == 0 else max(1, round(base * dias / DU))
         contar = plano.get("contar_apenas")  # ex.: ["teoria_questoes"]: só a primeira passada conta no ritmo
-        if contar:
+        reserva = plano.get("reserva_por_semana")  # ex.: {"ING": 1, "POR": 2}: tudo conta no teto, com vagas fixas por matéria
+        if reserva:
+            cont = collections.Counter(m["materia"] for m in novas[i] if not m.get("legado") and m["tipo"] != "domingo")
+            pega = []
+            for m in fila:  # primeiro as vagas fixas (Inglês, Português), na ordem do plano
+                k = m["materia"]
+                if k in reserva and cont[k] < reserva[k] and len(pega) < cap:
+                    cont[k] += 1; pega.append(m)
+            ids = {m["id"] for m in pega}
+            for m in fila:  # depois o resto, na ordem do plano; as matérias reservadas não passam da sua vaga
+                if m["id"] in ids or m["materia"] in reserva: continue
+                if len(pega) < cap:
+                    pega.append(m); ids.add(m["id"])
+            fila = [m for m in fila if m["id"] not in ids]
+        elif contar:
             cap_o = 0 if dias == 0 else max(1, round(plano.get("outros_por_semana", 10) * dias / DU))  # blocos de questões, inglês etc.
             if not any(m["tipo"] in contar for m in fila) and "outros_depois_por_semana" in plano:  # acabou a primeira passada: semanas de questões
                 cap_o = 0 if dias == 0 else max(1, round(plano["outros_depois_por_semana"] * dias / DU))

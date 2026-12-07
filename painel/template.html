@@ -3290,8 +3290,8 @@ function missionsCalc(){
   const T=ymd(today()),cw=A.cw,w=WK[cw],L=(WM[cw]||[]).filter(m=>grp(m)!=="dom"),dn=Math.max(1,Math.min(6,dday(today(),pd(w.i))+1));
   const dtOf=m=>(P()[m.id]||{}).dt||"";
   /* ritmo diário a partir de 28/10: 3 metas de primeira passada por dia útil (seg a sex); antes disso vale o ritmo antigo */
-  const novo=T>="2026-10-28",dow=today().getDay(),Lf=novo?L.filter(m=>m.t==="teoria_questoes"):L,doneT=Lf.filter(m=>isDone(m)&&dtOf(m)===T).length,doneB=Lf.filter(m=>isDone(m)&&dtOf(m)<T).length;
-  const rit=(D.rit||[]).filter(x=>x.desde<=T).pop()||{metas:3,dias:[1,2,3,4,5]}; /* ritmo do dia (cronograma: ritmo_diario) */
+  const rit=(D.rit||[]).filter(x=>x.desde<=T).pop()||{metas:3,dias:[1,2,3,4,5]}; /* ritmo do dia (cronograma: ritmo_diario); "todas": Português e Inglês também contam */
+  const novo=T>="2026-10-28",dow=today().getDay(),Lf=novo?L.filter(m=>rit.todas?(m.t==="teoria_questoes"||m.t==="questoes"||m.t==="ingles"):m.t==="teoria_questoes"):L,doneT=Lf.filter(m=>isDone(m)&&dtOf(m)===T).length,doneB=Lf.filter(m=>isDone(m)&&dtOf(m)<T).length;
   const alvo=!novo?doneT:(FOL.includes(T)||!rit.dias.includes(dow))?doneT:Math.max(doneT,Math.min(rit.metas,Lf.filter(m=>!isDone(m)).length+doneT));
   const due=RL.filter(r=>!r.done&&r.late>=0).length,rvT=RL.filter(r=>r.done&&r.doc&&r.doc.dt===T).length;
   const Tk=T0();
