@@ -994,12 +994,36 @@ html[data-tema="labs"] .hm i.fol{background:repeating-linear-gradient(45deg,var(
 .ing-pt{display:block;margin:4px 0 8px;padding:8px 10px;border-left:3px solid var(--blue);background:var(--soft);font-size:14px;line-height:1.45;color:var(--fg2)}
 .ing-det{margin:10px 0;border:1px solid var(--line);border-radius:14px;padding:10px 14px}.ing-det summary{cursor:pointer;font-weight:700;font-size:14px}.ing-det .ing-txt{font-size:14px;margin-top:10px}
 .ing-sc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:12px;text-align:center;margin-bottom:12px}.ing-sc b{display:block;font-size:20px}.ing-sc span{font-size:12px;color:var(--fg3)}
-.ing-item{border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px}.ing-item.ok{border-color:var(--green)}.ing-item.er{border-color:var(--red)}
+.ing-item{border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px}.ing-item.ok{border-color:var(--good)}.ing-item.er{border-color:var(--bad)}
 .ing-ih{display:flex;gap:10px;align-items:center;font-size:13px}.ing-ih b{width:24px;height:24px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:12px}
 .ing-e{margin:8px 0 0;font-size:15px;line-height:1.5}.ing-r{margin-left:auto;font-weight:800;font-size:12px;padding:3px 10px;border-radius:99px}
 .ing-r.ok{background:var(--good-t);color:var(--green)}.ing-r.er{background:var(--bad-t);color:var(--red)}.ing-r.bl{background:var(--soft);color:var(--fg2)}
 .ing-cm{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:14px}.ing-cm p{margin:6px 0 0;line-height:1.5}
 .gbtn.ing-bl{background:var(--slate,#64748b)}.ing-fim{text-align:center}
+/* Labs: cor só em sinais pontuais (acerto/concluído, erro/atraso, em execução) */
+html[data-tema="labs"]{--good:#0a8a43;--good-t:#e7f5ec;--bad:#d92d20;--bad-t:#fdecea;--run:#1f5eff;--run-t:#ebf0ff}
+html[data-tema="labs"][data-modo="escuro"]{--good:#35d07f;--good-t:#0e2618;--bad:#ff5a4d;--bad-t:#2c1210;--run:#7b9cff;--run-t:#121a33}
+html[data-tema="labs"] .msg{background:var(--soft)}html[data-tema="labs"] .msg.err{background:var(--bad-t)}
+html[data-tema="labs"] .row.done .chk{background:var(--good);border-color:var(--good)}
+html[data-tema="labs"] .row.stu .chk{border-color:var(--run)}html[data-tema="labs"] .row.stu .chk::after{background:var(--run)}
+html[data-tema="labs"] .rb.stu{background:var(--run-t);color:var(--run);box-shadow:inset 0 0 0 1px var(--run)}
+html[data-tema="labs"] .next.study{border:2px solid var(--run);box-shadow:inset 4px 0 0 var(--run)}
+html[data-tema="labs"] .next.study .l{color:var(--run)}
+html[data-tema="labs"] .sh-st.go{background:var(--run-t);box-shadow:inset 3px 0 0 var(--run)}
+html[data-tema="labs"] .sh-st.ok{background:var(--good-t);color:var(--good)}
+html[data-tema="labs"] .late,html[data-tema="labs"] .pill.late{color:var(--bad);text-decoration:none}
+html[data-tema="labs"] .gbtn.g3{background:var(--bg);color:var(--good);border-color:var(--good)}
+html[data-tema="labs"] .gbtn.g1{background:var(--bg);color:var(--bad);border-color:var(--bad)}
+html[data-tema="labs"] .gbtn.g3:active{background:var(--good);color:var(--bg)}html[data-tema="labs"] .gbtn.g1:active{background:var(--bad);color:var(--bg)}
+html[data-tema="labs"] .qopt.bad{border-style:solid}
+html[data-tema="labs"] .rb.bbgood{background:var(--good-t);color:var(--good);box-shadow:inset 0 0 0 1px var(--good)}
+html[data-tema="labs"] .rb.bbbad{background:var(--bad-t);color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+html[data-tema="labs"] .ing-step.done{background:var(--bg);border-color:var(--good)}html[data-tema="labs"] .ing-step.done .ing-n{background:var(--good);color:var(--bg)}
+html[data-tema="labs"] .ing-xp i{background:var(--fg)}html[data-tema="labs"] .ing-stars{color:var(--fg)}
+.ing-r.ok{color:var(--good)}.ing-r.er{color:var(--bad)}
+html[data-tema="labs"] .gbtn.ing-bl{background:var(--bg);color:var(--fg2);border-color:var(--line)}
+html[data-tema="labs"] .ing-hero,html[data-tema="labs"] .ing-step,html[data-tema="labs"] .ing-item,html[data-tema="labs"] .ing-cm,html[data-tema="labs"] .ing-det,html[data-tema="labs"] .ing-xp,html[data-tema="labs"] .ing-xp i,html[data-tema="labs"] .ing-r,html[data-tema="labs"] .ing-sc{border-radius:0}
+html[data-tema="labs"] .ing-hero{background:var(--bg);border-color:var(--fg)}
 </style>
 
 <div class="wrap" id="app"></div>
