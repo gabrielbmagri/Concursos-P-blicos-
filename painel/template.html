@@ -1041,7 +1041,8 @@ const RGTXT={w:"Feche a semana: escreva de memória o esqueleto de cada assunto 
   g:["Para cada assunto da lista abaixo, escreva de memória os pontos principais, sem olhar o material.","Confira com os seus resumos e marque o que esqueceu.","Resolva de 5 a 10 questões novas só do que ficou faltando e lance o resultado aqui.","Veja no painel o desempenho e o caderno de erros da semana e ajuste a próxima semana."]};
 const revCache={};
 function revMeta(b,st){const id=b.id+"~R"+st;if(revCache[id])return revCache[id];const t=RVTXT[st];return revCache[id]={id,rv:true,base:b,step:st,k:b.k,a:b.a,e:b.e,wi:b.wi,i:RV.i,t:"rev_dyn",rp:1,w:t.w,g:t.g,ls:b.ls,tp:b.tp,ft:b.ft}}
-function rgMeta(wi){return {id:WK[wi].id+"~RG",rg:true,k:"RG",a:"Revisão semanal",wi,i:RV.i,t:"rev_dyn",rp:1,w:RGTXT.w,g:RGTXT.g,tp:(WM[wi]||[]).filter(m=>m.t==="teoria_questoes").map(m=>m.a)}}
+const rgCad=wi=>!!(D.rgsab&&WK[wi].i>=D.rgsab); /* desde 07/12/2026 o caderno de erros da semana é feito na revisão de sábado */
+function rgMeta(wi){return {id:WK[wi].id+"~RG",rg:true,k:"RG",a:rgCad(wi)?"Revisão semanal e caderno de erros":"Revisão semanal",wi,i:RV.i,t:"rev_dyn",rp:1,w:rgCad(wi)?RGTXT.w+" Inclui o caderno de erros da semana.":RGTXT.w,g:rgCad(wi)?RGTXT.g.concat(["Caderno de erros: refaça as questões que errou na semana e anote por que errou cada uma."]):RGTXT.g,tp:(WM[wi]||[]).filter(m=>m.t==="teoria_questoes").map(m=>m.a)}}
 const getM=id=>{if(BY[id])return BY[id];if(id.endsWith("~RG")){const n=parseInt(id.slice(1),10)-1;return n>=0&&n<WK.length?rgMeta(n):null}const i=id.indexOf("~R");if(i<0)return null;const b=BY[id.slice(0,i)];return b?revMeta(b,+id.slice(i+2)):null};
 
 /* ---------- estado ---------- */
@@ -1455,11 +1456,13 @@ function reviewList(){
 function capRev(out,T){
   if(!RV.cap)return;
   const ret=RV.ret?pd(RV.ret):null,dias=RV.dsem||[1,2,3,4,5,6],n={};
+  /* teto do dia: número fixo ou lista [{desde,max}] (3 a partir de 14/12; 6 a partir de 06/01, sem metas novas) */
+  const capDe=k=>Array.isArray(RV.cap)?((RV.cap.filter(x=>x.desde<=k).pop()||RV.cap[0]).max):RV.cap;
   out.forEach(r=>{if(r.done&&r.doc&&r.doc.dt&&(!ret||r.doc.dt>=RV.ret))n[r.doc.dt]=(n[r.doc.dt]||0)+1});
   const pend=out.filter(r=>!r.done).sort((a,b)=>a.due-b.due||(a.id<b.id?-1:1));
   for(const r of pend){
     let d=ret&&r.due<ret?ret:r.due;
-    while(!dias.includes(d.getDay())||(n[ymd(d)]||0)>=RV.cap)d=addDays(d,1);
+    while(!dias.includes(d.getDay())||(n[ymd(d)]||0)>=capDe(ymd(d)))d=addDays(d,1);
     n[ymd(d)]=(n[ymd(d)]||0)+1;r.due=d;r.late=stuLate(r.doc,false,dday(T,d));
   }
   for(let i=out.length-1;i>=0;i--)if(!out[i].done&&out[i].due>=EXAM)out.splice(i,1);
@@ -1736,7 +1739,7 @@ function revHtml(){
   return `
   <section class="sec" style="margin-top:20px">
     <h2>Revisões</h2>
-    <p class="lead">Cada assunto que você conclui gera uma sequência de 4 revisões: 72 horas, 7, 15 e 30 dias. No máximo 3 revisões por dia, de segunda a sábado; quando um dia enche, a revisão passa para o próximo dia com vaga. Cada uma vale 20 questões e 15 cartões de Anki. A próxima só é agendada depois que você conclui a anterior e conta a partir do dia da conclusão, então um atraso nunca deixa duas revisões do mesmo assunto coladas. Todo sábado há também a revisão semanal.</p>
+    <p class="lead">Cada assunto que você conclui gera uma sequência de 4 revisões: 72 horas, 7, 15 e 30 dias. No máximo 3 revisões por dia, de segunda a sábado; quando um dia enche, a revisão passa para o próximo dia com vaga. Cada uma vale 20 questões e 15 cartões de Anki. A próxima só é agendada depois que você conclui a anterior e conta a partir do dia da conclusão, então um atraso nunca deixa duas revisões do mesmo assunto coladas. Todo sábado há também a revisão semanal, que inclui o caderno de erros da semana.</p>
     ${rvPanelHtml()}
     <div class="kpis" style="margin-top:16px">
       <div class="kpi red"><div class="lab">Atrasadas</div><div class="num">${over.length}</div><div class="sub">Já passaram do dia previsto</div></div>

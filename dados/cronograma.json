@@ -8,7 +8,7 @@
   "prova_obs": "data provável (Anexo I do edital) — conferir comunicados",
   "versao": 7,
   "gerado": "2026-10-08",
-  "regra_blocos": "Cada meta de estudo é um assunto: teoria e questões, com a lei seca dentro da própria meta. Não há metas por horas. As revisões não ficam no cronograma: cada assunto concluído gera uma revisão para 7 dias depois; ao concluí-la nasce a de 15 dias e depois a de 30 dias, contadas a partir da revisão anterior. Todo domingo há ainda uma revisão geral da semana. Simulados e discursivas não são programados: você os cadastra no painel, com data e composição. Português: a partir da semana 2, dois blocos gerais de 30 questões por semana, sem assuntos separados e sem revisões de 7, 15 e 30 dias; as metas antigas de Português (marcadas como legado) só aparecem quando já têm registro. Replanejamento de 19/10/2026: as metas pendentes das semanas 1 e 2 foram realocadas para a semana 3 e as das semanas seguintes escorreram para a frente, sem mudar a ordem, no limite de 18 metas na semana 3 e 16 nas seguintes (até a semana 8). Os cadernos de erros e as revisões gerais das semanas 1 e 2 foram dispensados. Revisões (a partir de 29/10/2026): 24 horas, 7, 15 e 30 dias, em cadeia: a próxima só é agendada depois de concluir a anterior, contada a partir da conclusão. Cada revisão vale 20 questões e 15 cartões de Anki na jornada. Metas 'prazos' (REG-PRZ) são exclusivas de prazos, números e contagens do Legislativo. Volta de 07/12/2026: 2 metas por dia de segunda a sábado na semana de 07/12 (revisão geral no sábado, simulado no domingo) e 3 metas por dia de segunda a sábado a partir de 14/12. Revisões: a primeira passa de 24 horas para 72 horas; nenhuma revisão na semana de 07/12; a partir de 14/12, no máximo 3 por dia de segunda a sábado; quando o dia enche, a revisão vai para o próximo dia com vaga (as pendentes também).",
+  "regra_blocos": "Cada meta de estudo é um assunto: teoria e questões, com a lei seca dentro da própria meta. Não há metas por horas. As revisões não ficam no cronograma: cada assunto concluído gera uma revisão para 7 dias depois; ao concluí-la nasce a de 15 dias e depois a de 30 dias, contadas a partir da revisão anterior. Todo domingo há ainda uma revisão geral da semana. Simulados e discursivas não são programados: você os cadastra no painel, com data e composição. Português: a partir da semana 2, dois blocos gerais de 30 questões por semana, sem assuntos separados e sem revisões de 7, 15 e 30 dias; as metas antigas de Português (marcadas como legado) só aparecem quando já têm registro. Replanejamento de 19/10/2026: as metas pendentes das semanas 1 e 2 foram realocadas para a semana 3 e as das semanas seguintes escorreram para a frente, sem mudar a ordem, no limite de 18 metas na semana 3 e 16 nas seguintes (até a semana 8). Os cadernos de erros e as revisões gerais das semanas 1 e 2 foram dispensados. Revisões (a partir de 29/10/2026): 24 horas, 7, 15 e 30 dias, em cadeia: a próxima só é agendada depois de concluir a anterior, contada a partir da conclusão. Cada revisão vale 20 questões e 15 cartões de Anki na jornada. Metas 'prazos' (REG-PRZ) são exclusivas de prazos, números e contagens do Legislativo. Volta de 07/12/2026: 2 metas por dia de segunda a sábado na semana de 07/12 (revisão geral no sábado, simulado no domingo) e 3 metas por dia de segunda a sábado a partir de 14/12. Revisões: a primeira passa de 24 horas para 72 horas; nenhuma revisão na semana de 07/12; a partir de 14/12, no máximo 3 por dia de segunda a sábado; quando o dia enche, a revisão vai para o próximo dia com vaga (as pendentes também). A partir de 06/01/2027 (fim da primeira passada), até 6 revisões por dia. Desde 07/12/2026 o caderno de erros da semana é feito na revisão geral de sábado (não há mais caderno de erros no domingo).",
   "materias": {
    "REG": {
     "nome": "Proc. Legislativo + Regimentos",
@@ -116,7 +116,16 @@
     }
    },
    "primeira_dias": 3,
-   "max_por_dia": 3,
+   "max_por_dia": [
+    {
+     "desde": "2026-12-14",
+     "max": 3
+    },
+    {
+     "desde": "2027-01-06",
+     "max": 6
+    }
+   ],
    "retomada": "2026-12-14",
    "dias_semana": [
     1,
@@ -1747,33 +1756,6 @@
      "semana_plano": "S3"
     },
     {
-     "id": "S10-DOM2",
-     "semana": "S10",
-     "ordem": 13,
-     "bloco": null,
-     "materia": "DOM",
-     "materia_nome": "Domingo — revisão da semana",
-     "prova": "-",
-     "assunto": "Caderno de erros da semana",
-     "edital": null,
-     "tipo": "domingo",
-     "o_que_fazer": "Refaça as questões erradas da semana sem ver o comentário.",
-     "como_concluir": "Concluída quando: atividade feita e resultado lançado no painel (simulado/discursiva/registro).",
-     "tec_filtro": null,
-     "tec_url": null,
-     "resumo_ia": null,
-     "repeticoes": 1,
-     "status": "pendente",
-     "guia": [
-      "Abra o seu caderno de erros com as questões erradas da semana.",
-      "Responda de novo cada uma sem olhar o comentário.",
-      "Marque \"refiz e acertei\" ou \"errei de novo\". Quem errou de novo volta para a revisão geral da semana.",
-      "Se tiver feito questões em outro lugar, importe a planilha na aba Questões para o caderno ficar completo."
-     ],
-     "seq": 1540,
-     "semana_plano": "S10"
-    },
-    {
      "id": "S10-POR1",
      "semana": "S10",
      "ordem": 3,
@@ -2480,33 +2462,6 @@
      "seq": 640,
      "semana_plano": "S5",
      "semana_original": "S5"
-    },
-    {
-     "id": "S11-DOM2",
-     "semana": "S11",
-     "ordem": 12,
-     "bloco": null,
-     "materia": "DOM",
-     "materia_nome": "Domingo — revisão da semana",
-     "prova": "-",
-     "assunto": "Caderno de erros da semana",
-     "edital": null,
-     "tipo": "domingo",
-     "o_que_fazer": "Refaça as questões erradas da semana sem ver o comentário.",
-     "como_concluir": "Concluída quando: atividade feita e resultado lançado no painel (simulado/discursiva/registro).",
-     "tec_filtro": null,
-     "tec_url": null,
-     "resumo_ia": null,
-     "repeticoes": 1,
-     "status": "pendente",
-     "guia": [
-      "Abra o seu caderno de erros com as questões erradas da semana.",
-      "Responda de novo cada uma sem olhar o comentário.",
-      "Marque \"refiz e acertei\" ou \"errei de novo\". Quem errou de novo volta para a revisão geral da semana.",
-      "Se tiver feito questões em outro lugar, importe a planilha na aba Questões para o caderno ficar completo."
-     ],
-     "seq": 1680,
-     "semana_plano": "S11"
     },
     {
      "id": "S11-POR1",
@@ -3537,33 +3492,6 @@
      "semana_plano": "S6"
     },
     {
-     "id": "S12-DOM2",
-     "semana": "S12",
-     "ordem": 10,
-     "bloco": null,
-     "materia": "DOM",
-     "materia_nome": "Domingo — revisão da semana",
-     "prova": "-",
-     "assunto": "Caderno de erros da semana",
-     "edital": null,
-     "tipo": "domingo",
-     "o_que_fazer": "Refaça as questões erradas da semana sem ver o comentário.",
-     "como_concluir": "Concluída quando: atividade feita e resultado lançado no painel (simulado/discursiva/registro).",
-     "tec_filtro": null,
-     "tec_url": null,
-     "resumo_ia": null,
-     "repeticoes": 1,
-     "status": "pendente",
-     "guia": [
-      "Abra o seu caderno de erros com as questões erradas da semana.",
-      "Responda de novo cada uma sem olhar o comentário.",
-      "Marque \"refiz e acertei\" ou \"errei de novo\". Quem errou de novo volta para a revisão geral da semana.",
-      "Se tiver feito questões em outro lugar, importe a planilha na aba Questões para o caderno ficar completo."
-     ],
-     "seq": 1800,
-     "semana_plano": "S12"
-    },
-    {
      "id": "S12-POR1",
      "semana": "S12",
      "ordem": 5,
@@ -4559,33 +4487,6 @@
      "semana_original": "S8"
     },
     {
-     "id": "S13-DOM2",
-     "semana": "S13",
-     "ordem": 11,
-     "bloco": null,
-     "materia": "DOM",
-     "materia_nome": "Domingo — revisão da semana",
-     "prova": "-",
-     "assunto": "Caderno de erros da semana",
-     "edital": null,
-     "tipo": "domingo",
-     "o_que_fazer": "Refaça as questões erradas da semana sem ver o comentário.",
-     "como_concluir": "Concluída quando: atividade feita e resultado lançado no painel (simulado/discursiva/registro).",
-     "tec_filtro": null,
-     "tec_url": null,
-     "resumo_ia": null,
-     "repeticoes": 1,
-     "status": "pendente",
-     "guia": [
-      "Abra o seu caderno de erros com as questões erradas da semana.",
-      "Responda de novo cada uma sem olhar o comentário.",
-      "Marque \"refiz e acertei\" ou \"errei de novo\". Quem errou de novo volta para a revisão geral da semana.",
-      "Se tiver feito questões em outro lugar, importe a planilha na aba Questões para o caderno ficar completo."
-     ],
-     "seq": 1930,
-     "semana_plano": "S13"
-    },
-    {
      "id": "S13-POR1",
      "semana": "S13",
      "ordem": 5,
@@ -5478,33 +5379,6 @@
      "seq": 1350,
      "semana_plano": "S9",
      "semana_original": "S9"
-    },
-    {
-     "id": "S14-DOM2",
-     "semana": "S14",
-     "ordem": 11,
-     "bloco": null,
-     "materia": "DOM",
-     "materia_nome": "Domingo — revisão da semana",
-     "prova": "-",
-     "assunto": "Caderno de erros da semana",
-     "edital": null,
-     "tipo": "domingo",
-     "o_que_fazer": "Refaça as questões erradas da semana sem ver o comentário.",
-     "como_concluir": "Concluída quando: atividade feita e resultado lançado no painel (simulado/discursiva/registro).",
-     "tec_filtro": null,
-     "tec_url": null,
-     "resumo_ia": null,
-     "repeticoes": 1,
-     "status": "pendente",
-     "guia": [
-      "Abra o seu caderno de erros com as questões erradas da semana.",
-      "Responda de novo cada uma sem olhar o comentário.",
-      "Marque \"refiz e acertei\" ou \"errei de novo\". Quem errou de novo volta para a revisão geral da semana.",
-      "Se tiver feito questões em outro lugar, importe a planilha na aba Questões para o caderno ficar completo."
-     ],
-     "seq": 2060,
-     "semana_plano": "S14"
     },
     {
      "id": "S14-POR1",

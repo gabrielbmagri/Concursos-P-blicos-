@@ -31,7 +31,7 @@ Preferências do usuário quando ele volta de uma pausa:
 
 ## Situação atual (07/12/2026)
 
-- Câmara: voltou em 07/12/2026. Semana de 07/12: 2 metas por dia de segunda a sábado, revisão geral no sábado, simulado no domingo, sem revisões. A partir de 14/12: 3 metas por dia de segunda a sábado. Revisões: a primeira em 72h (não 24h), nenhuma antes de 14/12 e no máximo 3 por dia de segunda a sábado; dia cheio empurra para o próximo com vaga (lógica `capRev` no template; parâmetros em `meta.revisoes` e `meta.ritmo_diario` do cronograma).
+- Câmara: voltou em 07/12/2026. Semana de 07/12: 2 metas por dia de segunda a sábado, revisão geral no sábado, simulado no domingo, sem revisões. A partir de 14/12: 3 metas por dia de segunda a sábado. Revisões: a primeira em 72h (não 24h), nenhuma antes de 14/12 e no máximo 3 por dia de segunda a sábado; dia cheio empurra para o próximo com vaga (lógica `capRev` no template; parâmetros em `meta.revisoes` e `meta.ritmo_diario` do cronograma). A partir de 06/01/2027, até 6 revisões por dia. O caderno de erros da semana é feito na revisão geral de sábado (plano: `sem_caderno_domingo`).
 - CPA: aprovado em 03/12/2026; painel desativado.
 
 ## Questões, Ankis e simulados

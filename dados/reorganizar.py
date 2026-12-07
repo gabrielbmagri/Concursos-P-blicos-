@@ -126,7 +126,7 @@ def reorganizar(crono, plano, estado):
         for m in pega:
             m.setdefault("semana_original", m["semana"])
             m["semana"] = s["id"]
-        doms = domingos[s["id"]] if pega and s["id"] not in set(plano.get("sem_fechamento", [])) else []
+        doms = domingos[s["id"]] if pega and s["id"] not in set(plano.get("sem_fechamento", [])) and s["id"] not in set(plano.get("sem_caderno_domingo", [])) else []  # sem_caderno_domingo: caderno de erros vai para a revisão geral de sábado
         novas[i] = pega + [m for m in doms if m["id"] not in {x["id"] for x in pega}] + novas[i]
         resumo.append((s["id"], dias, cap, len(pega)))
     if plano.get("cortar_excedente") and fila:
