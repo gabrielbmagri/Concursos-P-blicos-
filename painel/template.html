@@ -1021,10 +1021,10 @@ const grp=m=>GRP[m.t]||"estudo";
 const lastWk=WK.length-1;
 
 /* revisões: 7, 15 e 30 dias por assunto + revisão geral todo domingo */
-const RV1_START="2026-10-28"; /* metas concluídas a partir desta data ganham a revisão de 24h */
+const RV1_START="2026-10-28"; /* metas concluídas a partir desta data ganham a primeira revisão (24h; 72h desde 07/12/2026) */
 const PRIM_Q=50, AK_REV=15;       /* questões por meta de primeira passada; cartões de Anki por revisão */
 const RVTXT={
-  1:{t:"Revisão de 24 horas",w:"Escreva de memória o que lembra do assunto, resolva 20 questões novas e refaça as que errou.",
+  1:{t:"Primeira revisão (72 horas)",w:"Escreva de memória o que lembra do assunto, resolva 20 questões novas e refaça as que errou.",
      g:["Feche o material e escreva de memória tudo o que lembra deste assunto.","Confira com o seu resumo ou com a lei seca indicada acima e marque o que esqueceu.","Resolva 20 questões novas deste assunto.","Refaça as que errou e lance o resultado aqui."]},
   7:{t:"Revisão de 7 dias",w:"Escreva de memória o que lembra do assunto, resolva 20 questões novas e refaça as que errou.",
      g:["Feche o material e escreva de memória tudo o que lembra deste assunto.","Confira com o seu resumo ou com a lei seca indicada acima e marque o que esqueceu.","Resolva 20 questões novas deste assunto.","Refaça as que errou e lance o resultado aqui."]},
@@ -1033,7 +1033,9 @@ const RVTXT={
   30:{t:"Revisão de 30 dias",w:"Faça primeiro as questões e depois confira onde errou. É a revisão final deste assunto.",
      g:["Resolva 20 questões difíceis ou mistas deste assunto, sem consultar nada.","Confira onde errou e releia só esses trechos.","Lance o resultado aqui. Com esta revisão, o assunto completa o ciclo de revisões."]}
 };
-const rvStepTxt=st=>st===1?"Revisão de 24h":`Revisão de ${st} dias`;
+const D1=RV.d1||1; /* a 1ª revisão (etapa "~R1") vence em D1 dias: 3 = 72 horas desde a volta de 07/12/2026 */
+const rvDias=st=>st===1?D1:st;
+const rvStepTxt=st=>st===1?(D1===1?"Revisão de 24h":`Revisão de ${D1*24}h`):`Revisão de ${st} dias`;
 const rvChain=bp=>bp&&bp.dt&&bp.dt<RV1_START?[7,15,30]:[1,7,15,30];
 const RGTXT={w:"Feche a semana: escreva de memória o esqueleto de cada assunto estudado, resolva questões só do que faltou e confira o desempenho e o caderno de erros.",
   g:["Para cada assunto da lista abaixo, escreva de memória os pontos principais, sem olhar o material.","Confira com os seus resumos e marque o que esqueceu.","Resolva de 5 a 10 questões novas só do que ficou faltando e lance o resultado aqui.","Veja no painel o desempenho e o caderno de erros da semana e ajuste a próxima semana."]};
@@ -1427,7 +1429,7 @@ function metaPerf(b){
 const perfTxt=pf=>pf.nivel?`${NV[pf.nivel]} · ${pc(pf.r)} em ${pf.n} questões${pf.firme?"":" (provisório)"}`:`Sem classificação ainda · ${pf.n} de ${PD.minimo_questoes} questões (usa o prazo de Razoável)`;
 
 /* ---------- revisões ---------- */
-const rgItem=wi=>{const id=WK[wi].id+"~RG",doc=P()[id],due=pd(WK[wi].f);return {id,rg:true,wi,due,done:!!(doc&&(doc.r||0)>=1),doc,late:stuLate(doc,!!(doc&&(doc.r||0)>=1),dday(today(),due))}};
+const rgItem=wi=>{const id=WK[wi].id+"~RG",doc=P()[id],due=D.rgsab&&WK[wi].i>=D.rgsab?addDays(pd(WK[wi].f),-1):pd(WK[wi].f); /* desde 07/12/2026 a revisão geral é no sábado */return {id,rg:true,wi,due,done:!!(doc&&(doc.r||0)>=1),doc,late:stuLate(doc,!!(doc&&(doc.r||0)>=1),dday(today(),due))}};
 /* revisão adiantada que está sendo estudada conta como pendente de hoje, para não sumir dos indicadores */
 const stuLate=(doc,done,late)=>!done&&doc&&doc.st&&late<0?0:late;
 function reviewList(){
@@ -1437,15 +1439,30 @@ function reviewList(){
     const bp=p[b.id];if(!bp||(bp.r||0)<1||!bp.dt)continue;
     let prev=bp.dt;const pf=metaPerf(b),ch=rvChain(bp);
     for(let ix=0;ix<ch.length;ix++){
-      const st=ch[ix],id=b.id+"~R"+st,doc=p[id],days=ch.length===3?pf.dias[ix]:st,done=!!(doc&&(doc.r||0)>=1);
+      const st=ch[ix],id=b.id+"~R"+st,doc=p[id],days=ch.length===3?pf.dias[ix]:rvDias(st),done=!!(doc&&(doc.r||0)>=1);
       let due=addDays(pd(prev),days);if(!done&&D.adi&&D.adi[id])due=pd(D.adi[id]); /* reagendada (pausa nos estudos) */
       if(!done&&due>=EXAM)break;
       out.push({id,b,st,ix,n:ch.length,days,pf,due,done,doc,late:stuLate(doc,done,dday(T,due))});
       if(!done)break;prev=doc.dt||ymd(due);
     }
   }
+  capRev(out,T);
   for(let wi=0;wi<lastWk;wi++)if(wi<=cw&&WK[wi].rg!==0)out.push(rgItem(wi));
   return out;
+}
+/* no máximo RV.cap revisões por dia (seg a sáb), nenhuma antes da retomada; dia cheio empurra para o próximo com vaga.
+   Feitas contam no dia em que foram feitas. As que caem no dia da prova ou depois saem da lista. */
+function capRev(out,T){
+  if(!RV.cap)return;
+  const ret=RV.ret?pd(RV.ret):null,dias=RV.dsem||[1,2,3,4,5,6],n={};
+  out.forEach(r=>{if(r.done&&r.doc&&r.doc.dt&&(!ret||r.doc.dt>=RV.ret))n[r.doc.dt]=(n[r.doc.dt]||0)+1});
+  const pend=out.filter(r=>!r.done).sort((a,b)=>a.due-b.due||(a.id<b.id?-1:1));
+  for(const r of pend){
+    let d=ret&&r.due<ret?ret:r.due;
+    while(!dias.includes(d.getDay())||(n[ymd(d)]||0)>=RV.cap)d=addDays(d,1);
+    n[ymd(d)]=(n[ymd(d)]||0)+1;r.due=d;r.late=stuLate(r.doc,false,dday(T,d));
+  }
+  for(let i=out.length-1;i>=0;i--)if(!out[i].done&&out[i].due>=EXAM)out.splice(i,1);
 }
 
 /* ---------- agregação ---------- */
@@ -1577,7 +1594,7 @@ function revRow(r){
   const steps=`<span class="steps" aria-label="${doneC} de ${r.n} revisões feitas">${Array.from({length:r.n},(_,i)=>`<i class="${i<doneC?"d":""}"></i>`).join("")}</span>`;
   return `<li class="row ${r.done?"done":stu?"stu":""}" data-act="open" data-id="${r.id}" tabindex="0" role="button">
     <button class="chk" data-act="toggle" data-id="${r.id}" aria-label="${r.done?"Desmarcar":stu?"Concluir":"Começar a estudar"} revisão: ${esc(r.b.a)}">${CHECK}</button>
-    <div class="rt"><div class="t">${esc(r.b.a)}</div><div class="s">${tagHtml(r.b)}<span class="rb">${r.st===1?"24 horas":r.days+" dias"} · ${r.ix+1}ª de ${r.n}</span>${stu?`<span class="rb stu">Estudando</span>`:""}${akChip(r.b.id,r.id)}${r.done?`<span>feita em ${fmtDay(r.doc.dt)}</span>`:`<span>${dueTxt(r)}</span>`}${steps}</div>${lsLine(r.b)}</div>${res}</li>`;
+    <div class="rt"><div class="t">${esc(r.b.a)}</div><div class="s">${tagHtml(r.b)}<span class="rb">${r.st===1?D1*24+" horas":r.days+" dias"} · ${r.ix+1}ª de ${r.n}</span>${stu?`<span class="rb stu">Estudando</span>`:""}${akChip(r.b.id,r.id)}${r.done?`<span>feita em ${fmtDay(r.doc.dt)}</span>`:`<span>${dueTxt(r)}</span>`}${steps}</div>${lsLine(r.b)}</div>${res}</li>`;
 }
 function homeHtml(){
   const w=WK[sel],ws=weekStats(sel),T=today(),cw=A.cw,L=WM[sel];
@@ -1667,7 +1684,7 @@ function homeHtml(){
   const revSec=`  <section class="sec" aria-label="Revisões de hoje">
     <div class="sec-h"><h2>Revisões de hoje</h2><button class="chip" data-act="tab" data-v="revisoes">Ver todas${open.length?` (${open.length})`:""}</button></div>
     ${rvPanelHtml()}
-    ${dueNow?`<ul class="list" style="border-top:2px solid var(--fg)">${[...over,...tod].slice(0,5).map(revRow).join("")}</ul>${dueNow>5?`<p class="muted" style="font-size:13px;margin:8px 2px 0">e mais ${dueNow-5} na aba Revisões</p>`:""}`:`<div class="empty">${open.length?`Nenhuma revisão vencida. A próxima é em ${fmtDay(open.slice().sort((a,b)=>a.due-b.due)[0].due)}.`:"Nenhuma revisão ainda. Conclua uma meta de estudo e a primeira revisão aparece 24 horas depois."}</div>`}
+    ${dueNow?`<ul class="list" style="border-top:2px solid var(--fg)">${[...over,...tod].slice(0,5).map(revRow).join("")}</ul>${dueNow>5?`<p class="muted" style="font-size:13px;margin:8px 2px 0">e mais ${dueNow-5} na aba Revisões</p>`:""}`:`<div class="empty">${open.length?`Nenhuma revisão vencida. A próxima é em ${fmtDay(open.slice().sort((a,b)=>a.due-b.due)[0].due)}.`:"Nenhuma revisão ainda. Conclua uma meta de estudo e a primeira revisão aparece 72 horas depois."}</div>`}
   </section>`;
   const cadM=L.find(isCad),rgOk=sel<lastWk&&WK[sel].rg!==0,rgI=rgOk?rgItem(sel):null;
   const nErr=qbList().filter(q=>q.e&&q.last==="er").length,nCards=rgOk?weekCards({wi:sel}).n:0;
@@ -1719,7 +1736,7 @@ function revHtml(){
   return `
   <section class="sec" style="margin-top:20px">
     <h2>Revisões</h2>
-    <p class="lead">Cada assunto que você conclui gera uma sequência de 4 revisões: 24 horas, 7, 15 e 30 dias. Cada uma vale 20 questões e 15 cartões de Anki. A próxima só é agendada depois que você conclui a anterior e conta a partir do dia da conclusão, então um atraso nunca deixa duas revisões do mesmo assunto coladas. Todo domingo há também a revisão semanal.</p>
+    <p class="lead">Cada assunto que você conclui gera uma sequência de 4 revisões: 72 horas, 7, 15 e 30 dias. No máximo 3 revisões por dia, de segunda a sábado; quando um dia enche, a revisão passa para o próximo dia com vaga. Cada uma vale 20 questões e 15 cartões de Anki. A próxima só é agendada depois que você conclui a anterior e conta a partir do dia da conclusão, então um atraso nunca deixa duas revisões do mesmo assunto coladas. Todo sábado há também a revisão semanal.</p>
     ${rvPanelHtml()}
     <div class="kpis" style="margin-top:16px">
       <div class="kpi red"><div class="lab">Atrasadas</div><div class="num">${over.length}</div><div class="sub">Já passaram do dia previsto</div></div>
@@ -1727,7 +1744,7 @@ function revHtml(){
       <div class="kpi teal"><div class="lab">Próximos 7 dias</div><div class="num">${nxt7.length}</div><div class="sub">Já agendadas</div></div>
       <div class="kpi green"><div class="lab">Concluídas</div><div class="num">${done.length}</div><div class="sub">de ${RL.length} criadas até agora</div></div>
     </div>
-    ${open.length||done.length?"":`<div class="empty" style="margin-top:20px">Nenhuma revisão ainda. Conclua uma meta de estudo e a primeira revisão aparece 24 horas depois.</div>`}
+    ${open.length||done.length?"":`<div class="empty" style="margin-top:20px">Nenhuma revisão ainda. Conclua uma meta de estudo e a primeira revisão aparece 72 horas depois.</div>`}
     ${sec("Atrasadas",over)}${sec("Para hoje",tod)}${sec("Próximos 7 dias",nxt7)}${sec("Mais adiante",later,15)}${sec("Concluídas recentemente",done,10)}
   </section>`;
 }
@@ -3250,7 +3267,7 @@ function planXp(){
   /* cada revisão que ainda cabe antes da prova vale 10 XP + as questões dela (20); metas feitas antes de 28/10 seguem a cadeia antiga */
   ALL.forEach(m=>{if(m.t!=="teoria_questoes"||hid(m)||m.k==="POR"||m.wi>=9)return;
     const doc=P()[m.id],ch=rvChain(doc);let prev=doc&&doc.dt?pd(doc.dt):addDays(pd(WK[ew(m)].i),3);
-    for(const st of ch){prev=addDays(prev,st);if(prev>=EXAM)break;revs+=10+rq}});
+    for(const st of ch){prev=addDays(prev,rvDias(st));if(prev>=EXAM)break;revs+=10+rq}});
   revs+=lastWk*10;
   return {metas,q,revs,total:metas+q+revs};
 }
@@ -3271,7 +3288,8 @@ function missionsCalc(){
   const dtOf=m=>(P()[m.id]||{}).dt||"";
   /* ritmo diário a partir de 28/10: 3 metas de primeira passada por dia útil (seg a sex); antes disso vale o ritmo antigo */
   const novo=T>="2026-10-28",dow=today().getDay(),Lf=novo?L.filter(m=>m.t==="teoria_questoes"):L,doneT=Lf.filter(m=>isDone(m)&&dtOf(m)===T).length,doneB=Lf.filter(m=>isDone(m)&&dtOf(m)<T).length;
-  const alvo=!novo?doneT:(FOL.includes(T)||dow===0||dow===6)?doneT:Math.max(doneT,Math.min(3,Lf.filter(m=>!isDone(m)).length+doneT));
+  const rit=(D.rit||[]).filter(x=>x.desde<=T).pop()||{metas:3,dias:[1,2,3,4,5]}; /* ritmo do dia (cronograma: ritmo_diario) */
+  const alvo=!novo?doneT:(FOL.includes(T)||!rit.dias.includes(dow))?doneT:Math.max(doneT,Math.min(rit.metas,Lf.filter(m=>!isDone(m)).length+doneT));
   const due=RL.filter(r=>!r.done&&r.late>=0).length,rvT=RL.filter(r=>r.done&&r.doc&&r.doc.dt===T).length;
   const Tk=T0();
   /* Anki do dia: só as revisões. Cada revisão vale 15 cartões do assunto (ou o que passar disso, se fizer mais); "para hoje" do Anki não entra na conta */

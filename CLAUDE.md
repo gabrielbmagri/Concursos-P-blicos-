@@ -29,9 +29,9 @@ Preferências do usuário quando ele volta de uma pausa:
 - Nunca jogar tudo o que está pendente num único dia. Diluir revisões atrasadas ao longo da semana (no máximo 2 atrasadas por dia), incluindo caderno de erros, e ajustar as metas a partir do dia da volta.
 - Desligar os lembretes durante a pausa (`pausaAte` = dia da volta).
 
-## Situação atual (09/11/2026)
+## Situação atual (07/12/2026)
 
-- Câmara: estudos pausados; o usuário volta "semana que vem" e ainda vai dizer o dia. Quando disser: atualizar `plano.json` (`inicio` = dia da volta, dias parados em `dias_sem_estudo`), diluir revisões pendentes, ajustar `pausaAte`, build e deploy.
+- Câmara: voltou em 07/12/2026. Semana de 07/12: 2 metas por dia de segunda a sábado, revisão geral no sábado, simulado no domingo, sem revisões. A partir de 14/12: 3 metas por dia de segunda a sábado. Revisões: a primeira em 72h (não 24h), nenhuma antes de 14/12 e no máximo 3 por dia de segunda a sábado; dia cheio empurra para o próximo com vaga (lógica `capRev` no template; parâmetros em `meta.revisoes` e `meta.ritmo_diario` do cronograma).
 - CPA: aprovado em 03/12/2026; painel desativado.
 
 ## Questões, Ankis e simulados

@@ -22,3 +22,5 @@ Ritmo por primeira passada (a partir de 28/10/2026): `contar_apenas: ["teoria_qu
 Distribuição dentro da semana (vale em toda reorganização): as metas pendentes de cada semana são intercaladas para que a mesma matéria nunca fique em seguida e cada matéria fique espalhada de forma proporcional; a ordem das metas de uma mesma matéria entre si (a do plano) nunca muda. `limite_por_semana` (ex.: `{"POR": 2}`) limita quantas metas visíveis de uma matéria entram na semana; o que passar vai para a semana seguinte.
 
 `sem_fechamento` (ex.: `["S5"]`): semanas que ficam sem caderno de erros de domingo e sem revisão semanal, por terem só um dia de estudo (por exemplo, depois de uma pausa). A semana seguinte volta a ter os dois.
+
+Volta de 07/12/2026: `dias_uteis` = 6 (segunda a sábado), `metas_por_semana` = 18 (3 por dia) e `ajustes_por_semana` S10 = 12 (2 por dia). O ritmo diário do painel fica em `meta.ritmo_diario` do cronograma, e o teto de revisões em `meta.revisoes` (`primeira_dias`, `max_por_dia`, `retomada`, `dias_semana`).
