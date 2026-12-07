@@ -31,7 +31,7 @@ Preferências do usuário quando ele volta de uma pausa:
 
 ## Situação atual (07/12/2026)
 
-- Câmara: voltou em 07/12/2026. Português e Inglês contam como meta: por semana, 1 de Inglês e 2 de Português dentro do total (`reserva_por_semana` no plano). Semana de 07/12: 2 metas por dia de segunda a sábado (12 na semana), revisão geral no sábado, simulado no domingo, sem revisões. A partir de 14/12: 3 metas por dia de segunda a sábado (18 na semana). Revisões: a primeira em 72h (não 24h), nenhuma antes de 14/12 e no máximo 3 por dia de segunda a sábado; dia cheio empurra para o próximo com vaga (lógica `capRev` no template; parâmetros em `meta.revisoes` e `meta.ritmo_diario` do cronograma). A partir de 06/01/2027, até 6 revisões por dia. O caderno de erros da semana é feito na revisão geral de sábado (plano: `sem_caderno_domingo`).
+- Câmara: voltou em 07/12/2026. Português e Inglês contam como meta: por semana, 1 de Inglês e 2 de Português dentro do total (`reserva_por_semana` no plano). Nas semanas S13 e S14 o Inglês sai e entram Processo legislativo II e III. Semana de 07/12: 2 metas por dia de segunda a sábado (12 na semana), revisão geral no sábado, simulado no domingo, sem revisões. A partir de 14/12: 3 metas por dia de segunda a sábado (18 na semana). Revisões: a primeira em 72h (não 24h), nenhuma antes de 14/12 e no máximo 3 por dia de segunda a sábado; dia cheio empurra para o próximo com vaga (lógica `capRev` no template; parâmetros em `meta.revisoes` e `meta.ritmo_diario` do cronograma). A partir de 06/01/2027, até 6 revisões por dia. O caderno de erros da semana é feito na revisão geral de sábado (plano: `sem_caderno_domingo`).
 - CPA: aprovado em 03/12/2026; painel desativado.
 
 ## Questões, Ankis e simulados

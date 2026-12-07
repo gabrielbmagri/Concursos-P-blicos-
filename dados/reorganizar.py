@@ -78,7 +78,10 @@ def reorganizar(crono, plano, estado):
     # fila: tudo o que falta estudar, na ordem original
     fila = [m for s in W if s["id"] not in fixas for m in s["metas"]
             if m["tipo"] != "domingo" and not oculta(m) and m["id"] not in concluidas and m["id"] not in fora]
-    fila.sort(key=lambda m: m["seq"])
+    # antes_de: {"id": "id_alvo"} faz a meta entrar na fila logo antes de outra (sem mudar o seq gravado)
+    antes = plano.get("antes_de", {}); seqs = {m["id"]: m["seq"] for m in todas}
+    chave = lambda m: (seqs[antes[m["id"]]] - 1 + list(antes).index(m["id"]) / 100) if m["id"] in antes and antes[m["id"]] in seqs else m["seq"]
+    fila.sort(key=chave)
     domingos = {s["id"]: [m for m in s["metas"] if m["tipo"] == "domingo"] for s in W}
     # cadernos de erros já feitos nunca somem; os dos demais dependem de a semana ter estudo
     novas = []
@@ -100,7 +103,7 @@ def reorganizar(crono, plano, estado):
         DU = plano.get("dias_uteis", 6)
         cap = 0 if dias == 0 else max(1, round(base * dias / DU))
         contar = plano.get("contar_apenas")  # ex.: ["teoria_questoes"]: só a primeira passada conta no ritmo
-        reserva = plano.get("reserva_por_semana")  # ex.: {"ING": 1, "POR": 2}: tudo conta no teto, com vagas fixas por matéria
+        reserva = ajustes.get(s["id"], {}).get("reserva", plano.get("reserva_por_semana"))  # ex.: {"ING": 1, "POR": 2}: tudo conta no teto, com vagas fixas por matéria (ajustes_por_semana pode trocar por semana)
         if reserva:
             cont = collections.Counter(m["materia"] for m in novas[i] if not m.get("legado") and m["tipo"] != "domingo")
             pega = []

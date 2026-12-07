@@ -11,6 +11,20 @@
  "ajustes_por_semana": {
   "S10": {
    "metas": 12
+  },
+  "S13": {
+   "metas": 18,
+   "reserva": {
+    "ING": 0,
+    "POR": 2
+   }
+  },
+  "S14": {
+   "metas": 18,
+   "reserva": {
+    "ING": 0,
+    "POR": 2
+   }
   }
  },
  "cortar_excedente": true,
@@ -28,5 +42,9 @@
  "reserva_por_semana": {
   "ING": 1,
   "POR": 2
+ },
+ "antes_de": {
+  "S9-G1d": "S9-GREV",
+  "S9-G1e": "S9-GREV"
  }
 }
