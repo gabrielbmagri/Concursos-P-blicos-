@@ -34,3 +34,7 @@ Regras:
 ## Estrutura de cada pedido
 
 Cada meta recebe no mínimo 160 questões em um único arquivo .txt: 50 em `# Caderno: Aprendizado` (ordem pedagógica cumulativa, com destaque para múltipla escolha e comentários que ensinam), 30 em `# Caderno: Revisão mista` e 4 cadernos de 20 questões inéditas, `Revisão 24h`, `Revisão 7 dias`, `Revisão 15 dias` e `Revisão 30 dias`. No painel, o atalho de questões da meta usa o caderno Aprendizado na primeira passada, e cada revisão usa o caderno do seu prazo (ou a Revisão mista, se faltar), em ordem aleatória. As metas de Prazos e números têm um caderno só, `Prazos e números`, com no mínimo 100 questões.
+
+## Câmara dos Deputados
+
+Para a Câmara, o estilo, os comandos e as técnicas de erro vêm de `dados/referencias-cd/PADRAO-CD.md` (provas anteriores da CD e simulado do cargo). A prova é só Certo/Errado: a múltipla escolha fica no caderno Aprendizado, e na Revisão mista e nos cadernos de revisão predomina o item C/E, com cerca de metade em situação hipotética ("Nessa situação, ...").

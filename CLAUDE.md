@@ -36,6 +36,8 @@ Preferências do usuário quando ele volta de uma pausa:
 
 ## Questões, Ankis e simulados
 
+- **"Monte X com base nas nossas referências da CD"** (e qualquer pedido de questões inéditas, simulado, Anki ou discursiva da Câmara): a referência PRINCIPAL são as provas anteriores da Câmara e o simulado do cargo, em `dados/referencias-cd/`. Leia antes `dados/referencias-cd/PADRAO-CD.md` (formato, estilo, técnicas de erro e receitas) e consulte os textos em `dados/referencias-cd/texto/`. O simulado do Estratégia não vai para o git (direito autoral, repositório público): fica só na Biblioteca do usuário.
+
 - Itens do Portal de Questões ANBIMA (marcados como confidenciais) nunca vão para `painel/` nem para o git: o usuário os anexa pelo painel e eles ficam só na conta dele. Use-os como referência de estilo e de temas para escrever questões próprias.
 
 - Método de questões e de Ankis: `painel/FORMATO-QUESTOES.md` e `painel/FORMATO-BARALHOS.md` (progressão pedagógica, fidelidade à banca, gabarito comentado que ensina, sem estatísticas inventadas).

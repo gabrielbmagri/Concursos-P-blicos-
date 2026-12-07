@@ -56,3 +56,7 @@ Regras:
 ## Como o estudo funciona
 
 Depois de ver a resposta, você escolhe Errei, Difícil, Bom ou Fácil. O painel agenda o próximo dia de cada cartão (o intervalo aparece no botão). Cartões errados voltam na mesma sessão. Os intervalos nunca passam do dia anterior à prova.
+
+## Câmara dos Deputados
+
+Para a Câmara, use também `dados/referencias-cd/PADRAO-CD.md`: cartões com as distinções que a banca explora (Presidente × Mesa, prazos, quóruns, atribuições × prerrogativas) e o artigo no verso.
