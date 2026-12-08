@@ -63,8 +63,8 @@ Metas: as de Português e Inglês ficam em `META_BANCO` no `montar.py`; nas dema
 Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S1-ING (44)
 - [x] S2-ING (38)
-- [ ] S3-ING
-- [ ] S4-ING
+- [x] S3-ING (38)
+- [x] S4-ING (44)
 - [ ] S5-ING
 - [ ] S6-ING
 - [ ] S7-ING
@@ -104,3 +104,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: PL S6-G6e (47) e S6-G6f (43). PL 692/900. Próximo: S6-G6g (RICD 186–200).
 - 08/12/2026: PL S6-G6g (42), S7-G10a (43) e S7-G10b (42). Fila de PL concluída: 819/900. Próximo: Inglês S1-ING.
 - 08/12/2026: Inglês S1-ING (44) e S2-ING (38). ING 82/360. Próximo: S3-ING.
+- 08/12/2026: Inglês S3-ING (38) e S4-ING (44). ING 164/360. Próximo: S5-ING.
