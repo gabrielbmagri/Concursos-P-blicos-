@@ -91,8 +91,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S5-L6a gêneros e tipos textuais
 - [x] S5-L6b intertextualidade, retextualização e paráfrase
 - [x] S6-L7a variação linguística
-- [ ] S6-L7b oralidade × escrita, normas e gramáticas
-- [ ] S7-L8 funções da linguagem, retórica e oratória parlamentar
+- [x] S6-L7b oralidade × escrita, normas e gramáticas
+- [x] S7-L8 funções da linguagem, retórica e oratória parlamentar
 - [ ] S7-L9a comunicações oficiais I
 - [ ] S8-L9b comunicações oficiais II
 - [ ] S8-L10 noções de lógica
@@ -190,3 +190,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: LIN S3-L4 (38) e S4-L5a (33). LIN 267/900. Próximo: S4-L5b.
 - 08/12/2026: LIN S4-L5b (33) e S5-L6a (33). LIN 333/900. Próximo: S5-L6b.
 - 08/12/2026: LIN S5-L6b (33) e S6-L7a (34). LIN 400/900. Próximo: S6-L7b.
+- 08/12/2026: LIN S6-L7b (30) e S7-L8 (38). LIN 468/900. Próximo: S7-L9a.
