@@ -1080,7 +1080,7 @@ const BY=Object.fromEntries(ALL.map(m=>[m.id,m]));
 const hid=m=>!!m.lg&&!P()[m.id];
 const EXAM=pd(D.prova), START=pd(WK[0].i);
 const DEMO_TODAY="2026-11-12";
-const BUILD="2026-12-08T16:28:01Z";
+const BUILD="2026-12-08T20:49:42Z";
 const rp=m=>m.rp||1;
 const planItems=m=>m.i||(m.t==="simulado"?(+((/(\d+) itens/.exec(m.a)||[])[1])||(/completo/.test(m.a)?180:60)):0);
 const hasItems=m=>!!m.i||m.t==="simulado";
@@ -2366,9 +2366,25 @@ function qbAnswer(resp){
   const id=qb.queue[qb.i],q=QS[id];if(!q||qb.sans[id])return;
   const res=resp===""?"bl":resp===q.g?"ok":"er";
   qtTick();
-  qb.sans[id]={resp,res};
+  qb.sans[id]={resp,res,prev:{...q},day:T0(),sec:qt.tq[id]||0,h:String(new Date().getHours()),rv:qb.rv||""};
   qsWrite([[id,{...q,[res]:(q[res]||0)+1,last:res,lt:T0(),ts:rd1((q.ts||0)+(qt.tq[id]||0))}]]);
   qbLog(q,res);qtAnswer(q,id,res);
+  render();
+}
+function qbUndo(){
+  const id=qb.queue[qb.i],a=qb.sans[id],q=QS[id];if(!a||!q)return;
+  const res=a.res,f=res==="ok"?"c":res==="er"?"e":"b";
+  if(a.prev)qsWrite([[id,{...a.prev,nt:q.nt,fav:q.fav}]]);
+  if(!demo){
+    const lid="imp-qb-"+a.day,d=real[lid];
+    if(d){const rows=(d.rows||[]).map(r=>({...r}));const r=rows.find(x=>x.k===q.k&&(x.mid||"")===(q.mid||"")&&(x.ass||"")===(q.as||"")&&(x.rv||"")===a.rv);if(r&&r[f]>0){r[f]--;save(lid,{...d,rows})}}
+    const day=qt.pend[a.day]||(qt.pend[a.day]={rows:{},hh:{}}),key=q.k+"|"+(q.mid||"")+"|"+a.rv;
+    const r=day.rows[key]||(day.rows[key]={k:q.k,mid:q.mid||"",rv:a.rv,s:0,n:0,tc:0,te:0,tb:0});
+    r.n--;r[res==="ok"?"tc":res==="er"?"te":"tb"]-=a.sec;
+    const hh=day.hh[a.h]||(day.hh[a.h]={s:0,c:0,e:0,b:0});hh[f]--;
+    qtFlush(true);
+  }
+  delete qb.sans[id];qd(id).sel="";qb.confirm=false;
   render();
 }
 const qd=id=>qb.dr[id]||(qb.dr[id]={sel:"",strike:{}});
@@ -2549,7 +2565,7 @@ function qbOpts(q,st,id){
   const d=qd(id);
   return q.o.map((tx,i)=>{const L=LTR[i],isG=q.g===L,isR=st&&st.resp===L;
     const cls=["qopt",st?(isG?"ok":isR?"bad":""):(d.sel===L?"sel":""),!st&&d.strike[i]?"strk":""].join(" ");
-    return `<div class="qrow"><button class="${cls}" ${st?"disabled":`data-act="qb-sel" data-v="${L}"`}><span class="lt">${L}</span><span class="tx">${esc(tx)}</span></button>${st?"":`<button class="qx" data-act="qb-strike" data-i="${i}" aria-label="${d.strike[i]?"Desfazer o risco":"Riscar"} da alternativa ${L}">${d.strike[i]?"↺":"✕"}</button>`}</div>`}).join("");
+    return `<div class="qrow"><button class="${cls}" ${st?"disabled":`data-act="qb-ans" data-v="${L}"`}><span class="lt">${L}</span><span class="tx">${esc(tx)}</span></button>${st?"":`<button class="qx" data-act="qb-strike" data-i="${i}" aria-label="${d.strike[i]?"Desfazer o risco":"Riscar"} da alternativa ${L}">${d.strike[i]?"↺":"✕"}</button>`}</div>`}).join("");
 }
 function qbSession(){
   const id=qb.queue[qb.i],q=QS[id];
@@ -2565,16 +2581,14 @@ function qbSession(){
   let ans="";
   if(!a){
     ans=q.t==="CE"?`<div class="ak-btns two"><button class="gbtn g3" data-act="qb-ans" data-v="C">Certo</button><button class="gbtn g1" data-act="qb-ans" data-v="E">Errado</button></div>`
-      :`<div style="margin-top:6px">${qbOpts(q,null,id)}</div><div class="bar-act"><button class="btn" data-act="qb-ans" data-v="${d.sel}" ${d.sel?"":"disabled"}>Confirmar resposta</button></div>`;
+      :`<div style="margin-top:6px">${qbOpts(q,null,id)}</div>`;
     ans+=`<div style="margin-top:12px;text-align:center"><button class="link" data-act="qb-blank">Não sei: ver a resposta (conta como em branco)</button></div>`;
   }else{
     const ok=a.res==="ok";
     ans=`<div class="qres ${a.res}">${ok?"Você acertou":a.res==="bl"?"Em branco":"Você errou"}<small>Gabarito: ${gTxt}${!ok&&a.resp?` · sua resposta: ${q.t==="CE"?(a.resp==="C"?"Certo":"Errado"):a.resp}`:""}</small></div>
     ${q.t==="ME"?`<div style="margin-top:8px">${qbOpts(q,a,id)}</div>`:""}
     ${cmGabHtml(q,a.resp,a.res,true)}
-    <label class="lbl" for="qb-nt" style="margin-top:14px">Meu comentário</label>
-    <textarea class="in" id="qb-nt" style="min-height:80px;font-family:var(--font)" placeholder="Anote o que errou, uma pegadinha, uma dúvida">${esc(q.nt||"")}</textarea>
-    <div class="bar-act"><button class="chip" data-act="qb-fav" data-id="${id}" aria-pressed="${!!q.fav}">${q.fav?"★ Bizu (favorita)":"☆ Favoritar como bizu"}</button></div>`;
+    <div class="bar-act"><button class="chip" data-act="qb-undo">↺ Desfazer resposta</button><button class="chip" data-act="qb-fav" data-id="${id}" aria-pressed="${!!q.fav}">${q.fav?"★ Bizu (favorita)":"☆ Favoritar como bizu"}</button></div>`;
   }
   const last=qb.i+1>=tot;
   const nav=`<div class="qnav"><button class="btn alt" data-act="qb-prev" ${qb.i?"":"disabled"}>‹ Anterior</button><button class="btn ${a?"":"alt"}" data-act="qb-next">${last?"Finalizar":"Próxima ›"}</button></div>`;
@@ -2723,6 +2737,7 @@ function qbClick(a,t,e){
   if(a==="qb-strike"){const id=qb.queue[qb.i],d=qd(id),i=t.dataset.i;d.strike[i]=!d.strike[i];if(d.strike[i]&&d.sel===LTR[+i])d.sel="";render();return true}
   if(a==="qb-ans"){qbAnswer(t.dataset.v);return true}
   if(a==="qb-blank"){qbAnswer("");return true}
+  if(a==="qb-undo"){qbUndo();return true}
   if(a==="qb-prev"){qbGo(qb.i-1);return true}
   if(a==="qb-next"){if(qb.i+1>=qb.queue.length)qbFinish();else qbGo(qb.i+1);return true}
   if(a==="qb-go"){qbGo(+t.dataset.i);return true}
