@@ -149,7 +149,7 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 
 ### Reforço por relevância (pedido de 08/12/2026, antes de CP)
 Português: os 5 assuntos que somam ~77% da prova tinham só 55% do banco. Inglês: o usuário não tem afinidade; só o que cai e dá para aprender a tempo (compreensão, tempos verbais, conectivos, referência). Nada de idioms raros.
-- [ ] S8-P10b interpretação, tipologia e inferência (+70; arquivo por_p10b.py)
+- [x] S8-P10 reforço: interpretação, tipologia e inferência (+70; por_p10c.py 36 e por_p10d.py 34)
 - [ ] S2-P2a2 termos da oração (+35; por_p2a2.py)
 - [ ] S7-P9a2 reescrita I, substituição e sentido (+35; por_p9a2.py)
 - [ ] S6-P6b colocação pronominal, tempos e modos (+20) e S3-P3b pontuação (+20)
@@ -171,6 +171,7 @@ Português: os 5 assuntos que somam ~77% da prova tinham só 55% do banco. Ingl�
 
 
 ### Simulados 3 a 10 (SÓ DEPOIS DO BANCO COMPLETO)
+Pedido do usuário (08/12/2026): os simulados devem ser o mais fiéis possível à prova real, em três eixos: (1) relevância, com a distribuição de assuntos pela incidência medida nas provas anteriores, sem assunto que historicamente não cai; (2) nível, com dificuldade igual à da Cebraspe na CD (2025 e 2026), nem mais fácil nem mais "decoreba"; (3) formato, com textos motivadores, comandos que agrupam, extensão dos itens, técnicas de erro e mistura de fontes como em `PADRAO-CD.md`. Antes de cada simulado, compare uma amostra dos itens com os das provas em `dados/referencias-cd/texto/` e ajuste.
 Decisão do usuário em 08/12/2026: terminar primeiro todos os blocos de questões e só então montar os simulados. Antes de montar, analise as provas anteriores em `dados/referencias-cd/` e meça a incidência de cada assunto (o que a banca mais cobra e como cobra). Distribua os itens de cada simulado por essa incidência, cubra todos os assuntos do edital ao longo dos 8 simulados e varie a peça da discursiva entre eles.
 
 Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mostra n/meta por assunto.
@@ -222,3 +223,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: RI S4-G5a (37) e S4-G5b (32). RI 152/300. Próximo: S7-G9.
 - 08/12/2026: RI S7-G9 (45) e S8-G10c (38). Fila de RI concluída: 235/300. Próximo: CP S1-CP1.
 - 08/12/2026: simulados com modo prova e modo estudo separados (nota e média só do modo prova, botão Deixar em branco). Fila ganhou o reforço por relevância de Português e Inglês antes de CP.
+- 08/12/2026: POR reforço de interpretação (por_p10c 36 + por_p10d 34). POR 431/540. Próximo: S2-P2a2 termos da oração.
