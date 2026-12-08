@@ -161,7 +161,7 @@ Português: os 5 assuntos que somam ~77% da prova tinham só 55% do banco. Ingl�
 Metas por relevância (≈300, não 500): CP1 60 (2 arquivos), CP3 50 (2 arquivos), CP2 35, CP4a 25, CP4b 30, CP8 30, CP5a 20, CP5b 15, CP6 20, CP7 15. Formato da prova de 2025: texto motivador (conceito ou autor) e itens de nível alto, com autores clássicos (Dahl, Linz, Sartori, Lijphart, Abranches, Duverger, Weber, Bobbio, Montesquieu).
 - [x] S1-CP1 regimes, sistemas e formas de governo (cp_cp1a 30 + cp_cp1b 30)
 - [ ] S2-CP2 representação e partidos
-- [ ] S3-CP3 poderes e relações entre poderes
+- [x] S3-CP3 poderes e relações entre poderes (cp_cp3a 25 + cp_cp3b 25)
 - [ ] S4-CP4a sistemas eleitorais I
 - [ ] S5-CP4b sistemas eleitorais II
 - [ ] S6-CP5a teoria do Estado
@@ -229,3 +229,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: POR reforço colocação e tempos (por_p6b 20) e pontuação (por_p3b 20). POR 540/540, reforço de Português concluído. Próximo: S4-ING2.
 - 08/12/2026: ING reforço (ing_s4b 30, ing_s7b 20, ing_s5b 20). ING 430/430. Reforço por relevância concluído. Próximo: CP S1-CP1.
 - 08/12/2026: CP S1-CP1 (60: regimes e democracia; formas e sistemas de governo). CP 60/300. Próximo: S3-CP3 (coalizão e Lijphart, pela incidência), depois S2-CP2.
+- 08/12/2026: CP S3-CP3 (50: separação de poderes, Lijphart, presidencialismo de coalizão). CP 110/300. Próximo: S2-CP2.
