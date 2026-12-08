@@ -37,7 +37,7 @@ Metas: as de Português e Inglês ficam em `META_BANCO` no `montar.py`; nas dema
 - [x] S5-P5a (12)
 
 ### Simulado 2
-- [ ] Simulado 2: P1 + P2, 90 + 90 itens, e a discursiva, com uma peça diferente da do Simulado 1. Faça depois de Português.
+- [x] Simulado 2: P1 + P2, 90 + 90 itens, e a discursiva, com uma peça diferente da do Simulado 1. Faça depois de Português.
 
 ### Processo legislativo (cerca de 50 por assunto)
 - [x] S1-G1a (46)
@@ -100,3 +100,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: S8-P10 (74) publicado. Português 114/360.
 - 08/12/2026: S7-P9a (37), S6-P6 (26), S3-P3 (22). Português 198/360.
 - 08/12/2026: Português completo (360/360). Próximo: Simulado 2.
+- 08/12/2026: Simulado 2 pronto (peça: ata sucinta de reunião de comissão). Próximo: PL S2-G1c em diante.
