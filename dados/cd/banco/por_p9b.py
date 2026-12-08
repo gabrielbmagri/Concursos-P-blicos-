@@ -1,0 +1,57 @@
+# Banco POR · S7-P9b — Reescrita II: reorganização de períodos e níveis de formalidade. Textos próprios.
+A = "S7-P9b"
+TEXTOS = {
+    "T14": {"titulo": "Texto XIV", "corpo": [
+        "Em reunião realizada na última semana, a comissão examinou o relatório sobre a situação das bibliotecas públicas municipais. O documento aponta que grande parte dessas instituições funciona em prédios inadequados, com acervos desatualizados e horários de atendimento incompatíveis com a rotina de quem trabalha. Os dados foram obtidos por meio de questionários enviados às prefeituras, das quais pouco mais da metade respondeu.",
+        "Diante desse quadro, os membros da comissão decidiram convidar representantes do Ministério da Cultura para uma audiência pública. Pretende-se discutir não apenas a destinação de recursos, mas também mecanismos que permitam às bibliotecas ampliar o horário de funcionamento.",
+    ]},
+    "T15": {"titulo": "Texto XV", "corpo": [
+        "Senhor Diretor,",
+        "Comunico a Vossa Senhoria que o prazo para a entrega dos relatórios trimestrais foi prorrogado até o dia 30 do corrente mês, em razão da instabilidade verificada no sistema eletrônico de protocolo. Solicito, por gentileza, que a informação seja repassada às chefias das unidades subordinadas a essa diretoria.",
+        "Coloco-me à disposição para eventuais esclarecimentos.",
+    ]},
+}
+GRUPOS = [
+    {"m": "POR", "tx": "T14", "cmd": "Julgue os itens a seguir, que apresentam propostas de reescrita para trechos do texto XIV. Considere que devem ser preservados a correção gramatical, o sentido original e o nível de formalidade do texto.", "itens": [
+        (A, "C", "Proposta para o primeiro período do texto: A comissão examinou, em reunião realizada na última semana, o relatório sobre a situação das bibliotecas públicas municipais.",
+         "O adjunto adverbial foi deslocado para o interior da oração, isolado por vírgulas. Correção e sentido preservados.", ""),
+        (A, "E", "Proposta para o início do segundo período do texto: O documento aponta que a maioria dessas instituições tá funcionando em prédios inadequados.",
+         "\"Tá\" é forma reduzida da oralidade, incompatível com o registro formal do texto. Técnica: troca de registro.", "Tá, pra, a gente, pessoal: marcas de informalidade."),
+        (A, "C", "Proposta para o último período do primeiro parágrafo: Os dados foram obtidos por meio de questionários que se enviaram às prefeituras; pouco mais da metade delas respondeu.",
+         "O relativo \"das quais\" foi desfeito em uma nova oração com \"delas\", que retoma \"prefeituras\". O sentido se mantém.", ""),
+        (A, "E", "O último período do primeiro parágrafo poderia ser reescrito, sem a preposição antes do relativo, como Os dados foram obtidos por meio de questionários enviados às prefeituras, que pouco mais da metade respondeu.",
+         "Sem a preposição \"de\", perde-se a ideia de parte (metade das prefeituras) e o \"que\" fica ambíguo, podendo retomar \"questionários\".", ""),
+        (A, "C", "Proposta para o primeiro período do segundo parágrafo: Os membros da comissão, diante desse quadro, decidiram convidar representantes do Ministério da Cultura para uma audiência pública.",
+         "Deslocamento do adjunto adverbial para depois do sujeito, entre vírgulas.", ""),
+        (A, "E", "Proposta para o primeiro período do segundo parágrafo: Diante desse quadro, os membros da comissão resolveram chamar o pessoal do Ministério da Cultura para uma audiência pública.",
+         "\"O pessoal\" é expressão coloquial, inadequada ao registro do texto.", ""),
+        (A, "E", "Proposta para o início do último período do texto: A gente pretende discutir não apenas a destinação de recursos.",
+         "\"A gente\" é marca de informalidade e ainda altera a voz do texto, que é impessoal.", ""),
+        (A, "E", "No último período do texto, a forma verbal \"Pretende-se\" poderia ser flexionada no plural — Pretendem-se —, para concordar com \"mecanismos\".",
+         "O sujeito de \"Pretende-se\" é a oração infinitiva \"discutir...\"; sujeito oracional exige verbo no singular.", "Sujeito oracional: verbo no singular."),
+        (A, "C", "A substituição de \"mecanismos que permitam às bibliotecas ampliar o horário de funcionamento\" por mecanismos que permitam que as bibliotecas ampliem o horário de funcionamento preservaria a correção e o sentido do texto.",
+         "A oração reduzida de infinitivo foi desenvolvida em oração com \"que\" e verbo no subjuntivo.", ""),
+        (A, "E", "Proposta para o segundo período do texto: O documento aponta que grande parte dessas instituições funciona em prédios inadequados. Além disso, os acervos estão desatualizados, e os horários de atendimento são incompatíveis com a rotina de quem trabalha.",
+         "Na reescrita, as informações sobre acervos e horários deixam de ser atribuídas ao documento e passam a valer para todas as bibliotecas, e não só para \"grande parte\" delas. Técnica: generalização na reescrita.", "Ao dividir o período, confira se o sujeito/fonte da afirmação continua o mesmo."),
+    ]},
+    {"m": "POR", "tx": "T15", "cmd": "Acerca de propostas de reescrita para trechos do texto XV, que apresenta comunicação oficial, julgue os itens seguintes, considerando a correção gramatical, o sentido e a formalidade exigidos nesse tipo de texto.", "itens": [
+        (A, "C", "A expressão \"Vossa Senhoria\" poderia ser abreviada para V. Sa., sem prejuízo da correção.",
+         "A abreviatura do pronome de tratamento é admitida no corpo do texto.", ""),
+        (A, "C", "O trecho \"Comunico a Vossa Senhoria que o prazo\" poderia ser reescrito como Comunico-lhe que o prazo, sem prejuízo da correção e da formalidade.",
+         "Pronomes de tratamento levam a concordância para a terceira pessoa; \"lhe\" é a forma oblíqua adequada.", ""),
+        (A, "E", "O trecho \"subordinadas a essa diretoria\" poderia ser reescrito como subordinadas a vossa diretoria, sem prejuízo da correção gramatical.",
+         "Com pronome de tratamento, os possessivos ficam na terceira pessoa: \"sua diretoria\". \"Vossa\" seria segunda pessoa do plural.", "Vossa Senhoria → sua, seu, lhe (3ª pessoa)."),
+        (A, "E", "A substituição de \"foi prorrogado\" por foi esticado preservaria o nível de formalidade do texto.",
+         "\"Esticar\" um prazo é expressão coloquial.", ""),
+        (A, "C", "A substituição de \"em razão da\" por em virtude da preservaria a correção, o sentido e a formalidade do texto.",
+         "Ambas são locuções prepositivas causais.", ""),
+        (A, "C", "O trecho \"Solicito, por gentileza, que a informação seja repassada\" poderia ser reescrito como Solicito, por gentileza, que se repasse a informação, sem prejuízo da correção e do sentido.",
+         "Passiva analítica convertida em passiva sintética, com o verbo concordando com \"a informação\".", ""),
+        (A, "E", "O último parágrafo do texto poderia ser reescrito como Me coloco à disposição para eventuais esclarecimentos, sem prejuízo da correção.",
+         "A norma-padrão não admite pronome átono em início de período.", ""),
+        (A, "C", "O primeiro período do segundo parágrafo poderia ser reorganizado da seguinte forma, sem prejuízo da correção e do sentido: Comunico a Vossa Senhoria que, em razão da instabilidade verificada no sistema eletrônico de protocolo, o prazo para a entrega dos relatórios trimestrais foi prorrogado até o dia 30 do corrente mês.",
+         "A expressão causal continua ligada à prorrogação, agora antecipada e isolada por vírgulas dentro da oração subordinada.", "Ao deslocar a causa, confira se ela continua presa ao mesmo verbo."),
+        (A, "C", "A substituição de \"do corrente mês\" por deste mês preservaria a correção, o sentido e a formalidade do texto.",
+         "\"Corrente mês\" e \"este mês\" designam o mês em curso; ambas são adequadas ao registro formal.", ""),
+    ]},
+]

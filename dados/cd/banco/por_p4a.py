@@ -1,0 +1,52 @@
+# Banco POR · S3-P4a — Concordância verbal. Textos próprios.
+A = "S3-P4a"
+TEXTOS = {
+    "T18": {"titulo": "Texto XVIII", "corpo": [
+        "Mais de dois terços dos municípios brasileiros têm menos de vinte mil habitantes. Nessas localidades, a maior parte dos serviços públicos depende de transferências da União e dos estados, o que torna as prefeituras vulneráveis a cortes orçamentários. Faltam, em muitas delas, profissionais qualificados para elaborar projetos e prestar contas dos recursos recebidos.",
+        "Houve, nas últimas décadas, diversas tentativas de reduzir essas desigualdades. Programas de capacitação, consórcios intermunicipais e fundos de compensação foram criados com esse objetivo. Os resultados, no entanto, variam bastante de uma região para outra, e cada um dos programas precisa ser avaliado separadamente.",
+    ]},
+}
+GRUPOS = [
+    {"m": "POR", "tx": "T18", "cmd": "No que se refere à concordância verbal no texto XVIII, julgue os itens a seguir.", "itens": [
+        (A, "E", "No primeiro período do texto, a forma verbal \"têm\" poderia ser empregada no singular — tem —, para concordar com a expressão \"Mais de\".",
+         "Com \"mais de\" + numeral, o verbo concorda com o numeral: dois terços têm.", "Mais de um → singular. Mais de dois terços → plural."),
+        (A, "C", "O acento gráfico em \"têm\" marca a concordância com o sujeito plural \"Mais de dois terços dos municípios brasileiros\".",
+         "\"Têm\" (plural) diferencia-se de \"tem\" (singular) pelo acento.", ""),
+        (A, "C", "Em \"a maior parte dos serviços públicos depende\", a forma verbal poderia ser flexionada no plural — dependem —, sem prejuízo da correção gramatical.",
+         "Com expressão partitiva seguida de especificador plural, o verbo pode concordar com o núcleo (parte) ou com o especificador (serviços).", "A maioria dos / grande parte dos + plural: singular ou plural."),
+        (A, "E", "No primeiro parágrafo, a forma verbal \"torna\" deveria ser flexionada no plural, para concordar com \"transferências\".",
+         "O sujeito de \"torna\" é o pronome \"o que\", que retoma toda a ideia anterior: singular.", ""),
+        (A, "E", "A forma verbal \"Faltam\" poderia ser substituída por Falta, sem prejuízo da correção gramatical, já que o sujeito está posposto.",
+         "O sujeito \"profissionais qualificados\" é plural; posposto ou não, o verbo concorda com ele.", ""),
+        (A, "E", "A forma verbal \"Houve\" poderia ser flexionada no plural — Houveram —, para concordar com \"diversas tentativas\".",
+         "\"Haver\" no sentido de existir/ocorrer é impessoal.", ""),
+        (A, "C", "A substituição de \"Houve\" por Ocorreram preservaria a correção gramatical do texto.",
+         "\"Ocorrer\" é pessoal e concorda com o sujeito \"diversas tentativas\".", "Haver (impessoal) → existir/ocorrer (concordam)."),
+        (A, "E", "No segundo período do segundo parágrafo, a locução \"foram criados\" poderia ser substituída por foi criado, para concordar com o núcleo mais próximo, \"fundos\".",
+         "O sujeito composto está anteposto ao verbo: concordância obrigatória no plural.", "Sujeito composto anteposto: plural. Posposto: plural ou o mais próximo."),
+        (A, "E", "No último período do texto, a forma verbal \"precisa\" poderia ser flexionada no plural — precisam —, para concordar com \"programas\".",
+         "O núcleo do sujeito é \"cada um\": verbo no singular.", ""),
+    ]},
+    {"m": "POR", "cmd": "Julgue os itens a seguir, quanto à concordância verbal segundo a norma-padrão.", "itens": [
+        (A, "C", "Está gramaticalmente correto o período Fui eu quem redigiu o parecer.",
+         "Com \"quem\", o verbo pode ficar na terceira pessoa do singular ou concordar com o antecedente (quem redigi).", ""),
+        (A, "E", "Está gramaticalmente correto o período Fomos nós que redigiu o parecer.",
+         "Com \"que\", o verbo concorda com o antecedente: nós que redigimos.", "Eu que fiz / nós que fizemos. Quem: 3ª pessoa ou concordância."),
+        (A, "C", "Está gramaticalmente correto o período Os Estados Unidos aprovaram a medida.",
+         "Nome próprio plural precedido de artigo leva o verbo ao plural.", ""),
+        (A, "E", "Está gramaticalmente correto o período Devem haver muitas emendas ao projeto.",
+         "O verbo auxiliar acompanha a impessoalidade de \"haver\": deve haver.", ""),
+        (A, "E", "Está gramaticalmente correto o período Fazem dez anos que a lei foi aprovada.",
+         "\"Fazer\" indicando tempo decorrido é impessoal: faz dez anos.", ""),
+        (A, "C", "Está gramaticalmente correto o período Um dos deputados que discursaram ontem pediu a palavra novamente.",
+         "\"Discursaram\" concorda com o antecedente do relativo (deputados); \"pediu\" concorda com \"Um\".", ""),
+        (A, "E", "Está gramaticalmente correto o período Vossa Excelência deveis comparecer à sessão.",
+         "Pronomes de tratamento levam o verbo para a terceira pessoa: deve.", ""),
+        (A, "C", "Está gramaticalmente correto o período Precisa-se de servidores com experiência em redação.",
+         "Verbo transitivo indireto + se (índice de indeterminação): singular.", ""),
+        (A, "C", "Está gramaticalmente correto o período Mais de um parlamentar votou contra o requerimento.",
+         "\"Mais de um\" leva, em regra, o verbo ao singular.", ""),
+        (A, "C", "Está gramaticalmente correto o período Mais de um deputado se cumprimentaram ao fim da sessão.",
+         "Com \"mais de um\", o verbo vai ao plural quando há ideia de reciprocidade (um cumprimentou o outro).", "Mais de um: singular, salvo reciprocidade ou repetição da expressão."),
+    ]},
+]

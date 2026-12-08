@@ -1,0 +1,45 @@
+# Banco POR · S6-P8 — Coesão: referenciação, substituição, conectores. Texto próprio.
+A = "S6-P8"
+TEXTOS = {
+    "T19": {"titulo": "Texto XIX", "corpo": [
+        "O arquivo da Casa guarda documentos produzidos desde o Império. Entre eles, estão atas manuscritas, projetos de lei rejeitados e correspondências trocadas com outras instituições. Esse acervo, cuja consulta é aberta ao público, permite reconstituir debates que moldaram o país.",
+        "Pesquisadores o utilizam com frequência. Alguns buscam informações sobre parlamentares específicos; outros se interessam por temas, como a abolição da escravatura ou a criação da Justiça Eleitoral. Em ambos os casos, a organização dos documentos é decisiva: sem ela, encontrar um registro seria tarefa quase impossível.",
+        "Por esse motivo, os arquivistas da Casa dedicam parte considerável do seu tempo à descrição dos itens. Cada documento recebe uma ficha com data, autoria e assunto, o que facilita sua localização. Trata-se de um trabalho silencioso, mas sem o qual a memória institucional se perderia.",
+    ]},
+}
+GRUPOS = [
+    {"m": "POR", "tx": "T19", "cmd": "Com relação aos mecanismos de coesão empregados no texto XIX, julgue os itens a seguir.", "itens": [
+        (A, "C", "No segundo período do texto, o pronome \"eles\" retoma \"documentos\".",
+         "\"Entre eles [os documentos], estão atas manuscritas...\"", ""),
+        (A, "C", "A expressão \"Esse acervo\" retoma, de forma resumitiva, o conjunto de documentos mencionado nos períodos anteriores.",
+         "Hiperônimo/termo resumidor: \"acervo\" engloba atas, projetos e correspondências.", "Retomada por termo que resume = coesão lexical."),
+        (A, "E", "O pronome relativo \"cuja\" estabelece relação de posse entre \"consulta\" e \"público\".",
+         "\"Cuja\" liga \"acervo\" (possuidor) a \"consulta\" (possuído): a consulta do acervo.", "Cujo: possuidor antes, coisa possuída depois."),
+        (A, "E", "No primeiro período do segundo parágrafo, o pronome \"o\", em \"o utilizam\", retoma \"país\".",
+         "Retoma \"acervo\": os pesquisadores utilizam o acervo.", ""),
+        (A, "C", "Os pronomes \"Alguns\" e \"outros\" referem-se a \"Pesquisadores\".",
+         "Dividem os pesquisadores em dois grupos.", ""),
+        (A, "C", "A expressão \"Em ambos os casos\" retoma as duas formas de busca descritas no período anterior.",
+         "Busca por parlamentares e busca por temas.", ""),
+        (A, "E", "No segundo parágrafo, a palavra \"como\" introduz uma comparação entre os temas pesquisados.",
+         "\"Como\" introduz exemplos de temas (= por exemplo).", ""),
+        (A, "C", "No último período do segundo parágrafo, o pronome \"ela\" retoma \"a organização dos documentos\".",
+         "\"Sem ela [a organização], encontrar um registro seria tarefa quase impossível.\"", ""),
+        (A, "C", "A expressão \"Por esse motivo\" retoma a ideia de que a organização dos documentos é decisiva para a pesquisa.",
+         "Por isso os arquivistas dedicam tempo à descrição dos itens.", ""),
+        (A, "E", "A substituição de \"Por esse motivo\" por No entanto preservaria a coerência do texto.",
+         "\"No entanto\" é adversativo, e não há oposição entre a importância da organização e o trabalho dos arquivistas.", ""),
+        (A, "E", "No último parágrafo, o possessivo \"seu\", em \"do seu tempo\", refere-se a \"Casa\".",
+         "Refere-se a \"os arquivistas\": o tempo dos arquivistas.", ""),
+        (A, "C", "A expressão \"o que\", em \"o que facilita sua localização\", retoma a informação de que cada documento recebe uma ficha.",
+         "O fato de haver ficha é o que facilita a localização.", ""),
+        (A, "E", "No segundo período do último parágrafo, o possessivo \"sua\" refere-se a \"ficha\".",
+         "Facilita a localização do documento.", ""),
+        (A, "C", "A expressão \"um trabalho silencioso\" retoma a atividade de descrição dos itens realizada pelos arquivistas.",
+         "Nomeação/retomada por expressão nominal avaliativa.", ""),
+        (A, "C", "No último período do texto, \"o qual\" retoma \"trabalho\".",
+         "Sem o trabalho, a memória se perderia.", ""),
+        (A, "C", "A conjunção \"mas\", no último período do texto, poderia ser substituída por porém, sem prejuízo da coesão e da correção.",
+         "Ambas são adversativas: o trabalho é silencioso, mas indispensável.", ""),
+    ]},
+]

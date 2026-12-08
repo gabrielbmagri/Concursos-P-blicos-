@@ -1,0 +1,52 @@
+# Banco POR · S2-P2c — Subordinação (orações e termos). Textos próprios.
+A = "S2-P2c"
+TEXTOS = {
+    "T16": {"titulo": "Texto XVI", "corpo": [
+        "Quando a Constituição de 1988 foi promulgada, muitos acreditavam que os direitos nela previstos seriam implementados rapidamente. A experiência mostrou que a distância entre a norma e a realidade era maior do que se imaginava. Embora o texto constitucional tenha estabelecido metas ambiciosas, sua concretização dependia de leis, de recursos e de uma administração pública que estivesse preparada para executá-las.",
+        "Ainda hoje, há dispositivos que aguardam regulamentação. É necessário que o Congresso Nacional examine essas lacunas com atenção, pois a omissão legislativa, se prolongada, compromete a credibilidade das instituições.",
+    ]},
+}
+GRUPOS = [
+    {"m": "POR", "tx": "T16", "cmd": "Com relação aos aspectos sintáticos do texto XVI, julgue os itens a seguir.", "itens": [
+        (A, "E", "A oração \"Quando a Constituição de 1988 foi promulgada\" expressa a causa do fato mencionado na oração principal.",
+         "\"Quando\" introduz oração subordinada adverbial temporal: situa no tempo a crença mencionada.", ""),
+        (A, "C", "A oração \"que os direitos nela previstos seriam implementados rapidamente\" exerce a função de complemento direto da forma verbal \"acreditavam\".",
+         "Quem acredita acredita em algo; a oração é substantiva e completa o verbo (a preposição \"em\" pode ser omitida antes de \"que\").", ""),
+        (A, "E", "No segundo período do texto, a oração \"que a distância entre a norma e a realidade era maior\" exerce a função de sujeito da forma verbal \"mostrou\".",
+         "O sujeito de \"mostrou\" é \"A experiência\". A oração é objeto direto (substantiva objetiva direta).", ""),
+        (A, "C", "O trecho \"do que se imaginava\" introduz uma comparação.",
+         "Oração subordinada adverbial comparativa, correlacionada a \"maior\".", ""),
+        (A, "E", "A oração iniciada por \"Embora\" expressa a causa de a concretização dos direitos depender de leis, recursos e administração preparada.",
+         "\"Embora\" introduz oração concessiva: admite um fato (metas ambiciosas) que não impede o outro.", "Embora = concessão, nunca causa."),
+        (A, "C", "A oração \"que estivesse preparada para executá-las\" restringe o sentido de \"uma administração pública\".",
+         "Oração subordinada adjetiva restritiva (sem vírgula): especifica que tipo de administração.", ""),
+        (A, "E", "No primeiro período do segundo parágrafo, a oração \"que aguardam regulamentação\" é adjetiva explicativa.",
+         "Sem vírgula, a oração é restritiva: delimita quais dispositivos (os que aguardam regulamentação).", "Adjetiva com vírgula: explicativa. Sem vírgula: restritiva."),
+        (A, "C", "A oração \"que o Congresso Nacional examine essas lacunas com atenção\" exerce a função de sujeito da oração \"É necessário\".",
+         "O que é necessário? Que o Congresso examine. Oração subordinada substantiva subjetiva.", "É + adjetivo + que...: a oração com \"que\" é o sujeito."),
+        (A, "C", "A oração introduzida por \"pois\" apresenta justificativa para a afirmação de que é necessário examinar as lacunas.",
+         "\"Pois\" anteposto ao verbo introduz explicação/justificativa do que foi dito antes.", ""),
+        (A, "C", "O trecho \"se prolongada\" expressa condição.",
+         "Oração adverbial condicional reduzida (\"se for prolongada\").", ""),
+        (A, "C", "A oração \"Quando a Constituição de 1988 foi promulgada\" poderia ser substituída por Promulgada a Constituição de 1988, sem prejuízo do sentido do texto.",
+         "A oração reduzida de particípio mantém a ideia temporal.", ""),
+    ]},
+    {"m": "POR", "cmd": "Julgue os itens a seguir, relativos à sintaxe do período composto.", "itens": [
+        (A, "E", "No período Os técnicos informaram que o sistema voltaria a funcionar à tarde, a oração introduzida por \"que\" é adjetiva, pois retoma o termo \"técnicos\".",
+         "\"Que\" é conjunção integrante; a oração é objeto direto de \"informaram\" (substantiva objetiva direta).", "Teste: troque a oração por ISSO. Se couber, é substantiva."),
+        (A, "C", "No período O projeto de que te falei foi aprovado, a oração \"de que te falei\" é adjetiva restritiva, e a preposição \"de\" decorre da regência de \"falar\".",
+         "Quem fala fala de algo: a preposição exigida pelo verbo vem antes do relativo.", ""),
+        (A, "C", "No período Tenho certeza de que a proposta será aprovada, a oração \"de que a proposta será aprovada\" completa o sentido de um nome.",
+         "Completa \"certeza\": oração substantiva completiva nominal.", ""),
+        (A, "E", "No período Ele trabalhou tanto que adoeceu, a oração \"que adoeceu\" expressa finalidade.",
+         "\"Tanto... que\" expressa consequência (oração consecutiva).", "Tão/tanto/tal... que = consequência."),
+        (A, "C", "No período Conforme determina o regimento, a votação será nominal, a oração inicial expressa conformidade.",
+         "\"Conforme\" é conjunção conformativa.", ""),
+        (A, "E", "No período À medida que os prazos se esgotavam, a tensão aumentava, a oração introduzida por \"À medida que\" expressa causa.",
+         "\"À medida que\" expressa proporção (as duas ações variam juntas).", "À medida que / à proporção que = proporção. Na medida em que = causa."),
+        (A, "C", "No período É importante votar, a oração reduzida de infinitivo exerce a função de sujeito.",
+         "O que é importante? Votar. Oração subordinada substantiva subjetiva reduzida de infinitivo.", ""),
+        (A, "E", "No período Caso a sessão se prolongue, o horário será revisto, a substituição de \"Caso\" por Se preservaria a correção gramatical, mantidas as demais palavras.",
+         "\"Se\" pede o futuro do subjuntivo (se a sessão se prolongar); \"caso\" pede o presente do subjuntivo (caso se prolongue).", "Caso + presente do subj.; se + futuro do subj."),
+    ]},
+]

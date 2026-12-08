@@ -25,16 +25,16 @@ Metas: as de Português e Inglês ficam em `META_BANCO` no `montar.py`; nas dema
 - [x] S7-P9a reescrita I (36)
 - [x] S6-P6 colocação pronominal, tempos e modos (26)
 - [x] S3-P3 pontuação (22)
-- [ ] S7-P9b (19)
-- [ ] S2-P2c (19)
-- [ ] S5-P5b (19)
-- [ ] S3-P4a (19)
-- [ ] S6-P8 (16)
-- [ ] S2-P2b (15)
-- [ ] S4-P4b (15)
-- [ ] S1-P1a (14)
-- [ ] S1-P1b (14)
-- [ ] S5-P5a (12)
+- [x] S7-P9b (19)
+- [x] S2-P2c (19)
+- [x] S5-P5b (19)
+- [x] S3-P4a (19)
+- [x] S6-P8 (16)
+- [x] S2-P2b (15)
+- [x] S4-P4b (15)
+- [x] S1-P1a (14)
+- [x] S1-P1b (14)
+- [x] S5-P5a (12)
 
 ### Simulado 2
 - [ ] Simulado 2: P1 + P2, 90 + 90 itens, e a discursiva, com uma peça diferente da do Simulado 1. Faça depois de Português.
@@ -99,3 +99,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 ## Registro das rodadas
 - 08/12/2026: S8-P10 (74) publicado. Português 114/360.
 - 08/12/2026: S7-P9a (37), S6-P6 (26), S3-P3 (22). Português 198/360.
+- 08/12/2026: Português completo (360/360). Próximo: Simulado 2.

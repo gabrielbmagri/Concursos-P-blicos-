@@ -1,0 +1,37 @@
+# Banco POR · S4-P4b — Concordância nominal. Frases próprias.
+A = "S4-P4b"
+TEXTOS = {}
+GRUPOS = [
+    {"m": "POR", "cmd": "Julgue os itens a seguir, quanto à concordância nominal segundo a norma-padrão.", "itens": [
+        (A, "E", "Está gramaticalmente correto o período É proibido a entrada de pessoas não autorizadas no plenário.",
+         "Com o substantivo determinado por artigo, o adjetivo concorda: é proibida a entrada.", "É proibido entrada / é proibida a entrada."),
+        (A, "C", "Está gramaticalmente correto o período É proibido entrada de pessoas não autorizadas.",
+         "Sem determinante, a expressão fica invariável.", ""),
+        (A, "C", "Está gramaticalmente correto o período Seguem anexas as cópias dos pareceres.",
+         "\"Anexo\" é adjetivo e concorda com o substantivo.", ""),
+        (A, "E", "Está gramaticalmente correto o período Seguem anexo as cópias dos pareceres.",
+         "Sem \"em\", \"anexo\" é adjetivo e deve concordar: anexas. Invariável é a locução \"em anexo\".", ""),
+        (A, "C", "Está gramaticalmente correto o período As servidoras ficaram meio preocupadas com o prazo.",
+         "\"Meio\" é advérbio (= um pouco) e não varia.", ""),
+        (A, "E", "Está gramaticalmente correto o período As servidoras ficaram meias preocupadas com o prazo.",
+         "Advérbio é invariável: meio preocupadas.", ""),
+        (A, "C", "Está gramaticalmente correto o período Bastantes emendas foram apresentadas ao projeto.",
+         "\"Bastante\" junto a substantivo é pronome/adjetivo (= muitas) e varia.", "Bastante + substantivo: varia. + adjetivo/verbo: não varia."),
+        (A, "E", "Está gramaticalmente correto o período Os deputados estavam bastantes atentos.",
+         "Junto a adjetivo, \"bastante\" é advérbio e não varia.", ""),
+        (A, "C", "Está gramaticalmente correto o período A sessão terminou ao meio-dia e meia.",
+         "Meia (hora) concorda com o substantivo implícito.", ""),
+        (A, "C", "Está gramaticalmente correto o período Elas mesmas redigiram o parecer.",
+         "\"Mesmo\" com valor de próprio concorda com o termo a que se refere.", ""),
+        (A, "E", "Está gramaticalmente correto o período As propostas eram menas complexas.",
+         "\"Menos\" é invariável; não existe a forma \"menas\" na norma-padrão.", ""),
+        (A, "C", "Está gramaticalmente correto o período Foram analisados o projeto e a emenda.",
+         "Adjetivo/particípio referente a substantivos de gêneros diferentes: masculino plural.", ""),
+        (A, "C", "Está gramaticalmente correto o período Ele estudou a língua e a literatura portuguesa.",
+         "Adjetivo posposto a dois substantivos pode concordar com o mais próximo ou ir ao plural.", ""),
+        (A, "C", "Está gramaticalmente correto o período Obrigadas, disseram as deputadas ao presidente.",
+         "\"Obrigado\" concorda com quem agradece.", ""),
+        (A, "E", "Está gramaticalmente correto o período O deputado declarou estar quites com a Justiça Eleitoral.",
+         "\"Quite\" concorda com o termo a que se refere: o deputado está quite.", ""),
+    ]},
+]

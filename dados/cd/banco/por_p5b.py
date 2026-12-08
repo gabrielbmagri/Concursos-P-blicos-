@@ -1,0 +1,52 @@
+# Banco POR · S5-P5b — Crase. Textos próprios.
+A = "S5-P5b"
+TEXTOS = {
+    "T17": {"titulo": "Texto XVII", "corpo": [
+        "A participação da sociedade na elaboração das leis não se limita às audiências públicas. Desde a criação dos portais de acompanhamento legislativo, qualquer cidadão pode enviar sugestões à comissão responsável pela análise de uma proposta, assistir às reuniões a distância e manifestar-se em enquetes. Essas ferramentas, porém, ainda são pouco conhecidas pela população, e muitos as associam apenas a especialistas.",
+        "Para mudar essa situação, algumas casas legislativas passaram a promover visitas guiadas de estudantes às suas dependências, com atividades que vão das 9 h às 17 h. A ideia é aproximar os jovens do Parlamento e mostrar-lhes que a política não se resume a disputas eleitorais.",
+    ]},
+}
+GRUPOS = [
+    {"m": "POR", "tx": "T17", "cmd": "Julgue os itens a seguir, a respeito do emprego do sinal indicativo de crase no texto XVII.", "itens": [
+        (A, "C", "No primeiro período do texto, o emprego do acento grave em \"às audiências públicas\" justifica-se pela regência de \"limitar-se\" e pela presença do artigo definido feminino plural.",
+         "Limitar-se a + as audiências = às audiências.", "Crase = preposição a + artigo a(s)."),
+        (A, "E", "A supressão do acento grave em \"enviar sugestões à comissão\" preservaria a correção gramatical do texto.",
+         "\"Enviar algo a alguém\": a preposição se funde ao artigo de \"a comissão\". Sem acento, faltaria a preposição.", ""),
+        (A, "C", "Em \"assistir às reuniões\", o acento grave decorre do fato de o verbo assistir, no sentido de ver, exigir a preposição a.",
+         "Assistir (presenciar) é transitivo indireto: assistir a algo.", ""),
+        (A, "E", "Em \"assistir às reuniões a distância\", o emprego do acento grave em \"a distância\" seria obrigatório.",
+         "Sem determinação da distância, a tendência da norma é não acentuar (a distância). Acentua-se quando ela é determinada: à distância de dez metros.", ""),
+        (A, "E", "Em \"muitos as associam apenas a especialistas\", o \"a\" deveria receber o acento grave, pois o verbo associar exige preposição.",
+         "Não há artigo feminino antes de \"especialistas\" (palavra no plural sem artigo); há apenas a preposição.", "\"a\" singular + palavra no plural = só preposição, sem crase."),
+        (A, "E", "Seria correto empregar o acento grave no \"a\" de \"Desde a criação\".",
+         "A preposição já é \"desde\"; o \"a\" é apenas artigo.", ""),
+        (A, "C", "Em \"visitas guiadas de estudantes às suas dependências\", o acento grave poderia ser suprimido, com o ajuste para a suas dependências, sem prejuízo da correção.",
+         "Antes de possessivo feminino o artigo é facultativo; sem ele, fica só a preposição, no singular.", ""),
+        (A, "E", "A supressão do acento grave em \"das 9 h às 17 h\" preservaria a correção gramatical do texto.",
+         "Na indicação de horas determinadas, em correlação com \"das\", a crase é obrigatória.", "Das... às (horas) / de... a (sem artigo)."),
+    ]},
+    {"m": "POR", "cmd": "Julgue os itens seguintes, quanto ao emprego do acento indicativo de crase.", "itens": [
+        (A, "C", "Está correto o emprego do acento grave no período Refiro-me à servidora que atendeu o público ontem.",
+         "Referir-se a + a servidora.", ""),
+        (A, "E", "Está correto o emprego do acento grave no período O relatório foi entregue à Vossa Excelência.",
+         "Pronomes de tratamento (exceto senhora, senhorita e dona) não admitem artigo; logo, não há crase.", "Sem crase antes de Vossa Excelência, Vossa Senhoria etc."),
+        (A, "C", "Está correto o emprego do acento grave no período A reunião ocorreu à tarde, na sala da comissão.",
+         "Locução adverbial feminina de tempo: à tarde.", ""),
+        (A, "E", "Está correto o emprego do acento grave no período O deputado começou à discursar.",
+         "Não há crase antes de verbo.", ""),
+        (A, "E", "Está correto o emprego do acento grave no período Os documentos foram encaminhados à Brasília.",
+         "Brasília não admite artigo (venho de Brasília); sem artigo, sem crase. Só haveria crase com especificador: à Brasília dos anos 60.", "Volto DA → crase. Volto DE → sem crase."),
+        (A, "C", "Está correto o emprego do acento grave no período A emenda será submetida à votação na próxima sessão.",
+         "Submeter algo a algo + a votação.", ""),
+        (A, "C", "Está correto o emprego do acento grave no período Os servidores dirigiram-se àquela sala.",
+         "Dirigir-se a + aquela = àquela.", ""),
+        (A, "E", "Está correto o emprego do acento grave no período A proposta foi enviada à uma comissão especial.",
+         "Não há crase antes de artigo indefinido.", ""),
+        (A, "C", "Está correto o emprego do acento grave no período O texto foi redigido à moda dos antigos regimentos.",
+         "Locução \"à moda de\".", ""),
+        (A, "E", "Está correto o emprego do acento grave no período Ele chegou à casa depois da sessão, considerando-se que casa designa o próprio lar.",
+         "\"Casa\" no sentido de lar, sem especificador, não admite artigo: chegou a casa.", ""),
+        (A, "C", "Está correto o emprego do acento grave no período Entregamos o parecer à relatora e à secretária da comissão.",
+         "Entregar algo a alguém + artigo feminino em ambos os termos.", ""),
+    ]},
+]
