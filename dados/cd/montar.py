@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""Monta o sistema de questões da Câmara (painel/questoes/).
+"""Monta o sistema de questões da Câmara (painel/cd/).
 
 Fontes:
   dados/cd/simulados/sNN_p1.py, sNN_p2.py, sNN_disc.py  -> simulado NN (P1 = itens 1–90, P2 = 91–180, discursiva)
   dados/cd/banco/*.py                                   -> banco de treino (TEXTOS e GRUPOS, mesmo formato)
 Item: (meta_id, "C"/"E", enunciado, comentário, para lembrar)
 
-Saída: painel/questoes/dados/index.json, banco.json e sNN.json.
+Saída: painel/cd/dados/index.json, banco.json e sNN.json.
 Uso: python3 dados/cd/montar.py
 """
 import json, pathlib, re, sys, hashlib, datetime, importlib.util
 
 R = pathlib.Path(__file__).resolve().parent
 ROOT = R.parent.parent
-OUT = ROOT / "painel" / "questoes" / "dados"
+OUT = ROOT / "painel" / "cd" / "dados"
 OUT.mkdir(parents=True, exist_ok=True)
 
 MATERIAS = [
