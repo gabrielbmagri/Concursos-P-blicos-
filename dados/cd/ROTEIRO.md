@@ -76,11 +76,11 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S5-F1b diarização, português do Brasil e ferramentas
 - [x] S7-F2a degravação e revisão de transcrições
 - [x] S8-F2b pós-processamento de transcrições
-- [ ] S9-F3 IA no parlamento, LGPD, direitos autorais e segurança em pipelines
+- [x] S9-F3 IA no parlamento, LGPD, direitos autorais e segurança em pipelines
 
 
 ### Linguística (LIN)
-- [ ] S1-L1a signo linguístico I
+- [x] S1-L1a signo linguístico I
 - [ ] S1-L1b signo II: referente, referência, sentido, denotação e conotação
 - [ ] S2-L2a categorias semânticas I
 - [ ] S2-L2b categorias semânticas II: aspecto e papéis semânticos
@@ -184,3 +184,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: Inglês S7, S8 e S9-ING. Inglês completo (360/360). Próximo: ASR.
 - 08/12/2026: ASR S4-F1a (49) e S5-F1b (42). ASR 91/250. Filas das demais matérias acrescentadas. Próximo: S7-F2a.
 - 08/12/2026: ASR S7-F2a (38) e S8-F2b (35). ASR 164/250. Próximo: S9-F3.
+- 08/12/2026: ASR S9-F3 (42): ASR completo (206). LIN S1-L1a (41). Próximo: S1-L1b.
