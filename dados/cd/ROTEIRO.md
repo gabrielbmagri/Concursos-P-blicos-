@@ -55,9 +55,9 @@ Metas: as de Português e Inglês ficam em `META_BANCO` no `montar.py`; nas dema
 - [x] S5-G6d (43)
 - [x] S6-G6e (47)
 - [x] S6-G6f (43)
-- [ ] S6-G6g
-- [ ] S7-G10a
-- [ ] S7-G10b
+- [x] S6-G6g (42)
+- [x] S7-G10a (43)
+- [x] S7-G10b (42)
 
 ### Inglês (meta 360)
 Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
@@ -102,3 +102,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: PL S4-G6a (49) e S5-G6b (47). PL 514/900. Próximo: S5-G6c (RICD 126–140).
 - 08/12/2026: PL S5-G6c (45) e S5-G6d (43). PL 602/900. Próximo: S6-G6e (RICD 156–170).
 - 08/12/2026: PL S6-G6e (47) e S6-G6f (43). PL 692/900. Próximo: S6-G6g (RICD 186–200).
+- 08/12/2026: PL S6-G6g (42), S7-G10a (43) e S7-G10b (42). Fila de PL concluída: 819/900. Próximo: Inglês S1-ING.
