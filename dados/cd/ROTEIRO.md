@@ -93,8 +93,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S6-L7a variação linguística
 - [x] S6-L7b oralidade × escrita, normas e gramáticas
 - [x] S7-L8 funções da linguagem, retórica e oratória parlamentar
-- [ ] S7-L9a comunicações oficiais I
-- [ ] S8-L9b comunicações oficiais II
+- [x] S7-L9a comunicações oficiais I
+- [x] S8-L9b comunicações oficiais II
 - [ ] S8-L10 noções de lógica
 - [ ] S9-L11a LC 95/1998 I (arts. 1 a 11)
 - [ ] S9-L11b LC 95/1998 II (arts. 12 a 19)
@@ -191,3 +191,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: LIN S4-L5b (33) e S5-L6a (33). LIN 333/900. Próximo: S5-L6b.
 - 08/12/2026: LIN S5-L6b (33) e S6-L7a (34). LIN 400/900. Próximo: S6-L7b.
 - 08/12/2026: LIN S6-L7b (30) e S7-L8 (38). LIN 468/900. Próximo: S7-L9a.
+- 08/12/2026: LIN S7-L9a (32) e S8-L9b (32). LIN 532/900. Próximo: S8-L10.
