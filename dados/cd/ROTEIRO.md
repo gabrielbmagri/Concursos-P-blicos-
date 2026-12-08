@@ -49,8 +49,8 @@ Metas: as de Português e Inglês ficam em `META_BANCO` no `montar.py`; nas dema
 - [x] S3-G4a
 - [x] S3-G4b (60)
 - [x] S3-G4c (46)
-- [ ] S4-G6a
-- [ ] S5-G6b
+- [x] S4-G6a (49)
+- [x] S5-G6b (47)
 - [ ] S5-G6c
 - [ ] S5-G6d
 - [ ] S6-G6e
@@ -99,3 +99,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: PL S9-G1d (46) e S9-G1e (41). PL 276/900. Próximo: S3-G4a (RICD arts. 25–64).
 - 08/12/2026: PL S3-G4a (46). PL 322/900. Simulados 3–10 adiados para depois do banco (pedido do usuário).
 - 08/12/2026: PL S3-G4b (60) e S3-G4c (46). PL 418/900. Próximo: S4-G6a (RICD 95 em diante).
+- 08/12/2026: PL S4-G6a (49) e S5-G6b (47). PL 514/900. Próximo: S5-G6c (RICD 126–140).
