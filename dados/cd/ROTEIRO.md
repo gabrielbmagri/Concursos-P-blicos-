@@ -143,8 +143,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S2-G3b RICD arts. 13 a 24
 - [x] S4-G5a RICD arts. 65 a 79
 - [x] S4-G5b RICD arts. 80 a 94
-- [ ] S7-G9 RICD arts. 226 a 251 e 262 a 273
-- [ ] S8-G10c Regimento Comum, Título I e Título IV (até o art. 103)
+- [x] S7-G9 RICD arts. 226 a 251 e 262 a 273
+- [x] S8-G10c Regimento Comum, Título I e Título IV (até o art. 103)
 
 
 ### Ciência Política (CP)
@@ -210,3 +210,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: CON S6-K6b (34) e S7-K4 (30). Fila de CON concluída (325/450). Próximo: RI S2-G3a.
 - 08/12/2026: RI S2-G3a (41) e S2-G3b (42). RI 83/300. Próximo: S4-G5a.
 - 08/12/2026: RI S4-G5a (37) e S4-G5b (32). RI 152/300. Próximo: S7-G9.
+- 08/12/2026: RI S7-G9 (45) e S8-G10c (38). Fila de RI concluída: 235/300. Próximo: CP S1-CP1.
