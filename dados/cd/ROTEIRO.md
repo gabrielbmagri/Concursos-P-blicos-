@@ -74,8 +74,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 ### Reconhecimento de fala, transcrição e IA (ASR, cerca de 50 por assunto)
 - [x] S4-F1a ASR: fundamentos, modelos end-to-end, LLMs multimodais de áudio
 - [x] S5-F1b diarização, português do Brasil e ferramentas
-- [ ] S7-F2a degravação e revisão de transcrições
-- [ ] S8-F2b pós-processamento de transcrições
+- [x] S7-F2a degravação e revisão de transcrições
+- [x] S8-F2b pós-processamento de transcrições
 - [ ] S9-F3 IA no parlamento, LGPD, direitos autorais e segurança em pipelines
 
 
@@ -183,3 +183,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: Inglês S5-ING (38) e S6-ING (38). ING 240/360. Próximo: S7-ING. (Painel: questões respondem com um clique, botão Desfazer, sem campo de comentário.)
 - 08/12/2026: Inglês S7, S8 e S9-ING. Inglês completo (360/360). Próximo: ASR.
 - 08/12/2026: ASR S4-F1a (49) e S5-F1b (42). ASR 91/250. Filas das demais matérias acrescentadas. Próximo: S7-F2a.
+- 08/12/2026: ASR S7-F2a (38) e S8-F2b (35). ASR 164/250. Próximo: S9-F3.
