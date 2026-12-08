@@ -160,10 +160,10 @@ Português: os 5 assuntos que somam ~77% da prova tinham só 55% do banco. Ingl�
 ### Ciência Política (CP)
 Metas por relevância (≈300, não 500): CP1 60 (2 arquivos), CP3 50 (2 arquivos), CP2 35, CP4a 25, CP4b 30, CP8 30, CP5a 20, CP5b 15, CP6 20, CP7 15. Formato da prova de 2025: texto motivador (conceito ou autor) e itens de nível alto, com autores clássicos (Dahl, Linz, Sartori, Lijphart, Abranches, Duverger, Weber, Bobbio, Montesquieu).
 - [x] S1-CP1 regimes, sistemas e formas de governo (cp_cp1a 30 + cp_cp1b 30)
-- [ ] S2-CP2 representação e partidos
+- [x] S2-CP2 representação e partidos (31)
 - [x] S3-CP3 poderes e relações entre poderes (cp_cp3a 25 + cp_cp3b 25)
-- [ ] S4-CP4a sistemas eleitorais I
-- [ ] S5-CP4b sistemas eleitorais II
+- [x] S4-CP4a sistemas eleitorais I (25)
+- [x] S5-CP4b sistemas eleitorais II (30)
 - [ ] S6-CP5a teoria do Estado
 - [ ] S7-CP5b formação dos Estados nacionais
 - [ ] S8-CP6 formação do Estado brasileiro
@@ -230,3 +230,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: ING reforço (ing_s4b 30, ing_s7b 20, ing_s5b 20). ING 430/430. Reforço por relevância concluído. Próximo: CP S1-CP1.
 - 08/12/2026: CP S1-CP1 (60: regimes e democracia; formas e sistemas de governo). CP 60/300. Próximo: S3-CP3 (coalizão e Lijphart, pela incidência), depois S2-CP2.
 - 08/12/2026: CP S3-CP3 (50: separação de poderes, Lijphart, presidencialismo de coalizão). CP 110/300. Próximo: S2-CP2.
+- 08/12/2026: CP S2-CP2 (31), S4-CP4a (25), S5-CP4b (30). CP 196/300. Próximo: S9-CP8 (política internacional, pela incidência), depois CP5a, CP5b, CP6, CP7.
