@@ -67,9 +67,9 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S4-ING (44)
 - [x] S5-ING (38)
 - [x] S6-ING (38)
-- [ ] S7-ING
-- [ ] S8-ING
-- [ ] S9-ING
+- [x] S7-ING (44)
+- [x] S8-ING (38)
+- [x] S9-ING (38)
 
 ### Reconhecimento de fala, transcrição e IA (ASR, cerca de 50 por assunto)
 
@@ -106,3 +106,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: Inglês S1-ING (44) e S2-ING (38). ING 82/360. Próximo: S3-ING.
 - 08/12/2026: Inglês S3-ING (38) e S4-ING (44). ING 164/360. Próximo: S5-ING.
 - 08/12/2026: Inglês S5-ING (38) e S6-ING (38). ING 240/360. Próximo: S7-ING. (Painel: questões respondem com um clique, botão Desfazer, sem campo de comentário.)
+- 08/12/2026: Inglês S7, S8 e S9-ING. Inglês completo (360/360). Próximo: ASR.
