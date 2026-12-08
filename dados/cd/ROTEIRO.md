@@ -85,8 +85,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S2-L2a categorias semânticas I
 - [x] S2-L2b categorias semânticas II: aspecto e papéis semânticos
 - [x] S3-L3 leitura e interpretação
-- [ ] S3-L4 semântica lexical e formação de palavras
-- [ ] S4-L5a teoria da enunciação
+- [x] S3-L4 semântica lexical e formação de palavras
+- [x] S4-L5a teoria da enunciação
 - [ ] S4-L5b análise do discurso
 - [ ] S5-L6a gêneros e tipos textuais
 - [ ] S5-L6b intertextualidade, retextualização e paráfrase
@@ -187,3 +187,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: ASR S9-F3 (42): ASR completo (206). LIN S1-L1a (41). Próximo: S1-L1b.
 - 08/12/2026: LIN S1-L1b (38) e S2-L2a (39). LIN 118/900. Próximo: S2-L2b.
 - 08/12/2026: LIN S2-L2b (41) e S3-L3 (37). LIN 196/900. Próximo: S3-L4.
+- 08/12/2026: LIN S3-L4 (38) e S4-L5a (33). LIN 267/900. Próximo: S4-L5b.
