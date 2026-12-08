@@ -1024,6 +1024,22 @@ html[data-tema="labs"] .ing-xp i{background:var(--fg)}html[data-tema="labs"] .in
 html[data-tema="labs"] .gbtn.ing-bl{background:var(--bg);color:var(--fg2);border-color:var(--line)}
 html[data-tema="labs"] .ing-hero,html[data-tema="labs"] .ing-step,html[data-tema="labs"] .ing-item,html[data-tema="labs"] .ing-cm,html[data-tema="labs"] .ing-det,html[data-tema="labs"] .ing-xp,html[data-tema="labs"] .ing-xp i,html[data-tema="labs"] .ing-r,html[data-tema="labs"] .ing-sc{border-radius:0}
 html[data-tema="labs"] .ing-hero{background:var(--bg);border-color:var(--fg)}
+.gab{margin-top:14px;border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--bg)}
+.gab h3{margin:0 0 6px;font-size:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.gab p{margin:8px 0;font-size:15px;line-height:1.55}
+.gres.ok{color:var(--good)}.gres.er{color:var(--bad)}.gres.bl{color:var(--fg2)}
+.gab-d{margin-top:8px}.gab-d summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--fg2);padding:4px 0}.gab-d p{font-size:14px}
+.gab-obs{color:var(--fg2)}
+.gab-peg{margin-top:10px;padding:8px 12px;border-radius:10px;background:var(--bad-t);font-size:14px;line-height:1.5}
+.dica{margin-top:10px;padding:8px 12px;border-left:3px solid var(--good);border-radius:8px;background:var(--good-t);font-size:14px;line-height:1.5}
+.qopt.ro{cursor:default}.qopt.ro .tx{min-width:0}
+.qwhy{margin-top:6px;font-size:13.5px;line-height:1.45;color:var(--fg2);font-weight:500}
+.qwhy-d{margin-top:4px}.qwhy-d summary{cursor:pointer;font-size:12.5px;font-weight:700;color:var(--fg3);list-style:none}.qwhy-d summary::-webkit-details-marker{display:none}.qwhy-d summary::before{content:"+ "}.qwhy-d[open] summary::before{content:"− "}
+html[data-tema="labs"] .gab,html[data-tema="labs"] .gab-peg,html[data-tema="labs"] .dica{border-radius:0}
+html[data-tema="labs"] .gab{border-color:var(--fg)}
+html[data-tema="labs"] .gab-peg{background:var(--bg);border:1px solid var(--bad)}
+html[data-tema="labs"] .dica{background:var(--bg);border-left-color:var(--good)}
+html[data-tema="labs"] .gab-d summary,html[data-tema="labs"] .qwhy-d summary{text-transform:uppercase;letter-spacing:.12em;font-size:11px}
 </style>
 
 <div class="wrap" id="app"></div>
@@ -1064,7 +1080,7 @@ const BY=Object.fromEntries(ALL.map(m=>[m.id,m]));
 const hid=m=>!!m.lg&&!P()[m.id];
 const EXAM=pd(D.prova), START=pd(WK[0].i);
 const DEMO_TODAY="2026-11-12";
-const BUILD="2026-12-07T11:12:31Z";
+const BUILD="2026-12-08T09:10:20Z";
 const rp=m=>m.rp||1;
 const planItems=m=>m.i||(m.t==="simulado"?(+((/(\d+) itens/.exec(m.a)||[])[1])||(/completo/.test(m.a)?180:60)):0);
 const hasItems=m=>!!m.i||m.t==="simulado";
@@ -2448,7 +2464,88 @@ function fzStep(d){const i=Math.max(0,Math.min(FZS.length-1,fzI()+d));LS.set("pa
 
 const dfTag=df=>df?`<span class="rb df-${df}">${DFN[df]}</span>`:"";
 const qbTag=k=>SUBJ.includes(k)?`<span class="tag" style="--c:var(--m-${k})"><i></i>${SHORT[k]}</span>`:"";
+/* ---------- gabarito comentado: separa o comentário por alternativa (estilo da correção da CPA) ---------- */
+const CM_VB=/^(?:e|é|não|nem|só|também|erra|errou|inverte|invertem|descreve|descrevem|ignora|ignoram|confunde|confundem|contraria|contrariam|contradiz|traz|trazem|trata|tratam|afirma|afirmam|seria|seriam|atribui|atribuem|refere-se|referem-se|mistura|misturam|exige|exigem|exigiria|define|definem|corresponde|correspondem|nega|negam|omite|omitem|lista|listam|mantém|troca|trocam|permite|permitem|cria|criam|apaga|apagam|restringe|restringem|amplia|ampliam|reduz|reduzem|diz|dizem|cita|citam|está|estão|estaria|apresenta|apresentam|aponta|usa|usam|faz|fazem|associa|associam|limita|limitam|estende|estendem|inclui|incluem|exclui|excluem|descarta|condiciona|transforma|substitui|substituem|generaliza|generalizam|supõe|sugere|considera|admite|admitem|prevê|preveem|tem|têm|pode|podem|poderia|vale|valem|serve|indica|indicam|mantêm|altera|alteram|acrescenta|acrescentam|retira|retiram|desloca|deslocam|elimina|eliminam|exagera|exageram|reverte|copia|copiam|repete|repetem|propõe|propõem|aplica|aplicam|coloca|colocam|parte|partem|fica|ficam|vai|vão|soa|soam|equivale|equivalem|desconsidera|desconsideram|menciona|mencionam|reproduz|reproduzem|pertence|pertencem|é|são|foi|era)[\s,.:;]/i;
+const CM_LAB=[["lic",/^Li[çc][ãa]o(?:\s+principal)?\s*:\s*/i],["peg",/^Pegadinha\s*:\s*/i],["obs",/^(?:Observa[çc][ãa]o|Aten[çc][ãa]o|Nota)\s*:\s*/i]];
+const cmCap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):s;
+function cmRefs(s,n){
+  // "Letra B (correta): ...", "Alternativas A e C: ...", "A inverte...", "D e E não têm base."
+  let m=/^(?:Letras?|Alternativas?|Itens?)\s+([A-E](?:\s*(?:,|e|ou)\s*[A-E])*)\b\s*(?:\([^)]*\))?\s*[:.,\-–—]?\s*/i.exec(s);
+  if(!m){m=/^([A-E](?:\s*(?:,|e)\s*[A-E])*)(?:\s*\([^)]*\))?(?=[\s,:)])\s*[:)\-–—]?\s*/.exec(s);
+    if(m){const rest=s.slice(m[0].length),multi=/[,e]\s*[A-E]/.test(m[1]),hasColon=/[:)]\s*$/.test(m[0]);
+      if(!multi&&!hasColon&&(m[1]==="A"||m[1]==="E")&&!CM_VB.test(rest+" "))m=null}}
+  if(!m)return null;
+  const L=[...new Set(m[1].toUpperCase().match(/[A-E]/g))].filter(x=>LTR.indexOf(x)<n);
+  return L.length?{L,rest:s.slice(m[0].length)}:null;
+}
+function cmSplit(r,n){
+  // "B inverte essa relação, C inventa restrição e E contraria o art. 24" -> uma parte por letra
+  const out=[];let L=r.L,txt=r.rest;
+  for(;;){
+    const re=/(?:,|;|\s+e)\s+(?=[A-E][\s,:)])/g;let m,cut=-1,nx=null;
+    while((m=re.exec(txt))){const rr=cmRefs(txt.slice(m.index+m[0].length),n);if(rr){cut=m.index;nx=rr;break}}
+    if(cut<0){out.push({L,rest:txt});break}
+    out.push({L,rest:txt.slice(0,cut)});L=nx.L;txt=nx.rest;
+  }
+  return out;
+}
+function cmParse(q){
+  const out={main:"",why:{},lic:"",peg:"",obs:"",ok:false};
+  const c=String(q.c||"").replace(/\s+/g," ").trim();if(!c)return out;
+  const ss=c.split(/(?<=[.;!?])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ(“"])/);
+  const n=q.t==="ME"?q.o.length:0,pre=[],seg={},dem=[];let cur=null,lab=null;
+  ss.forEach(s=>{
+    const lb=CM_LAB.find(([,re])=>re.test(s));
+    if(lb){lab=lb[0];out[lab]+=(out[lab]?" ":"")+cmCap(s.replace(lb[1],""));return}
+    if(n&&/^(?:As|Todas as|Nas)\s+(?:demais|outras)\b/i.test(s)){lab=null;cur=null;dem.push(s);return}
+    const r=n?cmRefs(s,n):null;
+    if(r){lab=null;cmSplit(r,n).forEach(x=>{cur=x.L;let t=cmCap(x.rest.trim().replace(/[,;]$/,""));if(t&&!/[.!?)]$/.test(t))t+=".";cur.forEach(L=>{(seg[L]||(seg[L]=[])).push(t)})});return}
+    if(lab){out[lab]+=" "+s;return}
+    if(cur)cur.forEach(L=>seg[L].push(s));else pre.push(s);
+  });
+  Object.keys(seg).forEach(L=>{const t=seg[L].filter(Boolean).join(" ");if(t)out.why[L]=t});
+  if(dem.length){const t=dem.join(" ");LTR.slice(0,n).forEach(L=>{if(L!==q.g&&!out.why[L])out.why[L]=t})}
+  const src=pre.concat(seg[q.g]||[]);
+  if(n&&!Object.keys(out.why).some(L=>L!==q.g)&&src.length>1){
+    // comentário que cita as alternativas pelo conteúdo ("A cassação é ..., a renúncia ...")
+    const keys=LTR.slice(0,n).map((L,i)=>{const w=norm(q.o[i]).split(" ").filter(x=>x.length>=5);return {L,k:w.length&&w.length<=4?w[0]:null}});
+    src.slice(1).join(" ").split(/(?<=[.;])\s+|,\s+(?=(?:a|o|as|os|na|no)\s)|\s+e\s+(?=(?:a|o|as|os)\s)/).forEach(cl=>{
+      const nc=" "+norm(cl)+" ",hit=keys.filter(x=>x.k&&x.L!==q.g&&nc.indexOf(" "+x.k)>=0);
+      if(hit.length===1){const L=hit[0].L;let t=cmCap(cl.trim().replace(/[,;]$/,""));if(!/[.!?)]$/.test(t))t+=".";out.why[L]=(out.why[L]?out.why[L]+" ":"")+t}
+    });
+  }
+  let main=pre.join(" ");
+  if(q.t==="CE")main=main.replace(/^(?:Certo|Correto|Errado|Incorreto|Item certo|Item errado)\s*[:.,\-–—]\s*/i,"");
+  if(n&&out.why[q.g]){main=(main?main+" ":"")+out.why[q.g];delete out.why[q.g]}
+  out.main=cmCap(main.trim());
+  out.ok=!!(out.main||Object.keys(out.why).length);
+  if(n&&!Object.keys(out.why).length&&!out.main){out.main=c}
+  return out;
+}
+function cmAltWhy(P,L,open){
+  const w=P.why[L];if(!w)return "";
+  return open?`<div class="qwhy"><b>Por que não:</b> ${esc(w)}</div>`:`<details class="qwhy-d"><summary>Por que não?</summary><div class="qwhy">${esc(w)}</div></details>`;
+}
+function cmGabHtml(q,resp,res,noHead){
+  const P=cmParse(q),gT=q.t==="CE"?(q.g==="C"?"Certo":"Errado"):q.g,me=q.t==="ME";
+  if(!q.c)return `<div class="gab"><h3>Gabarito: ${gT}</h3><p class="muted">Esta questão não veio com comentário.</p></div>`;
+  const outros=me?Object.entries(P.why).filter(([L])=>L!==resp).sort():[];
+  const head=res==null||noHead?"":res==="ok"?`<span class="gres ok">Você acertou</span> · `:res==="er"?`<span class="gres er">Você marcou ${me?resp:(resp==="C"?"Certo":"Errado")}</span> · `:`<span class="gres bl">Em branco</span> · `;
+  return `<div class="gab"><h3>${head}Gabarito: ${gT}</h3>
+    ${P.main?`<p>${esc(P.main)}</p>`:""}
+    ${me&&res==="er"&&P.why[resp]&&!noHead?`<p><b>Por que a ${resp} está errada:</b> ${esc(P.why[resp])}</p>`:""}
+    ${outros.length?`<details class="gab-d"><summary>Por que as outras alternativas estão erradas</summary>${outros.map(([L,w])=>`<p><b>${L})</b> ${esc(w)}</p>`).join("")}</details>`:""}
+    ${P.obs?`<p class="gab-obs"><b>Observação:</b> ${esc(P.obs)}</p>`:""}
+    ${P.peg?`<div class="gab-peg"><b>Pegadinha:</b> ${esc(P.peg)}</div>`:""}
+    ${P.lic?`<div class="dica"><b>Para lembrar:</b> ${esc(P.lic)}</div>`:""}</div>`;
+}
+function cmOptsRO(q,resp){
+  const P=cmParse(q);
+  return q.o.map((tx,i)=>{const L=LTR[i],isG=q.g===L,isR=resp===L&&!isG;
+    return `<div class="qopt ro ${isG?"ok":isR?"bad":""}"><span class="lt">${L}</span><span class="tx">${esc(tx)}${isG?"":cmAltWhy(P,L,isR)}</span></div>`}).join("");
+}
 function qbOpts(q,st,id){
+  if(st)return cmOptsRO(q,st.resp);
   const d=qd(id);
   return q.o.map((tx,i)=>{const L=LTR[i],isG=q.g===L,isR=st&&st.resp===L;
     const cls=["qopt",st?(isG?"ok":isR?"bad":""):(d.sel===L?"sel":""),!st&&d.strike[i]?"strk":""].join(" ");
@@ -2469,12 +2566,12 @@ function qbSession(){
   if(!a){
     ans=q.t==="CE"?`<div class="ak-btns two"><button class="gbtn g3" data-act="qb-ans" data-v="C">Certo</button><button class="gbtn g1" data-act="qb-ans" data-v="E">Errado</button></div>`
       :`<div style="margin-top:6px">${qbOpts(q,null,id)}</div><div class="bar-act"><button class="btn" data-act="qb-ans" data-v="${d.sel}" ${d.sel?"":"disabled"}>Confirmar resposta</button></div>`;
-    ans+=`<div style="margin-top:12px;text-align:center"><button class="link" data-act="qb-blank">Marcar esta questão como em branco</button></div>`;
+    ans+=`<div style="margin-top:12px;text-align:center"><button class="link" data-act="qb-blank">Não sei: ver a resposta (conta como em branco)</button></div>`;
   }else{
     const ok=a.res==="ok";
     ans=`<div class="qres ${a.res}">${ok?"Você acertou":a.res==="bl"?"Em branco":"Você errou"}<small>Gabarito: ${gTxt}${!ok&&a.resp?` · sua resposta: ${q.t==="CE"?(a.resp==="C"?"Certo":"Errado"):a.resp}`:""}</small></div>
     ${q.t==="ME"?`<div style="margin-top:8px">${qbOpts(q,a,id)}</div>`:""}
-    <div class="box" style="margin-top:14px"><b>Gabarito comentado</b><p style="font-weight:500">${q.c?esc(q.c):"Esta questão não veio com comentário."}</p></div>
+    ${cmGabHtml(q,a.resp,a.res,true)}
     <label class="lbl" for="qb-nt" style="margin-top:14px">Meu comentário</label>
     <textarea class="in" id="qb-nt" style="min-height:80px;font-family:var(--font)" placeholder="Anote o que errou, uma pegadinha, uma dúvida">${esc(q.nt||"")}</textarea>
     <div class="bar-act"><button class="chip" data-act="qb-fav" data-id="${id}" aria-pressed="${!!q.fav}">${q.fav?"★ Bizu (favorita)":"☆ Favoritar como bizu"}</button></div>`;
@@ -2576,7 +2673,7 @@ function qbLista(){
   const row=q=>{
     const op=!!qb.open[q.id],n=q.ok+q.er+q.bl,gT=q.t==="CE"?(q.g==="C"?"Certo":"Errado"):q.g;
     return `<li class="qli"><button class="qh" data-act="qb-open" data-id="${q.id}" aria-expanded="${op}"><span class="qt">${esc(q.e)}</span><span class="s">${qbTag(q.k)}<span class="rb">${q.t}</span>${dfTag(q.df)}${q.sb?`<span>${esc(q.sb)}</span>`:q.cad?`<span>${esc(q.cad)}</span>`:""}${n?`<span class="${q.last==="ok"?"up":q.last==="er"?"dn":""}">${q.ok} certas · ${q.er} erradas</span>`:`<span>nova</span>`}${q.fav?`<span class="star">★</span>`:""}${q.nt?`<span>com comentário</span>`:""}</span></button>
-      ${op?`<div class="qd">${q.t==="ME"?q.o.map((t,i)=>`<div class="qopt ${LTR[i]===q.g?"ok":""}" style="cursor:default"><span class="lt">${LTR[i]}</span><span class="tx">${esc(t)}</span></div>`).join(""):""}<p class="qg"><b>Gabarito:</b> ${gT}</p><div class="box"><b>Gabarito comentado</b><p style="font-weight:500">${q.c?esc(q.c):"Sem comentário."}</p></div>
+      ${op?`<div class="qd">${q.t==="ME"?cmOptsRO(q,null):""}${cmGabHtml(q,null,null)}
       <label class="lbl" for="qn-${q.id}" style="margin-top:10px">Meu comentário</label><textarea class="in" id="qn-${q.id}" data-qn="${q.id}" style="min-height:70px;font-family:var(--font)">${esc(q.nt||"")}</textarea>
       <div class="bar-act"><button class="chip" data-act="qb-fav" data-id="${q.id}" aria-pressed="${!!q.fav}">${q.fav?"★ Bizu (favorita)":"☆ Favoritar como bizu"}</button><button class="chip" data-act="qb-one" data-id="${q.id}">Resolver só esta</button>${qb.ask===q.id?`<button class="chip" style="background:var(--red);border-color:var(--red);color:#fff" data-act="qb-delok" data-id="${q.id}">Confirmar exclusão</button><button class="chip" data-act="qb-delno">Cancelar</button>`:`<button class="chip" data-act="qb-delask" data-id="${q.id}">Excluir</button>`}</div></div>`:""}</li>`;
   };
@@ -3973,7 +4070,7 @@ function ingTextHtml(mid,T){
     if(a){f++;if(a.res==="ok")ok++;else if(a.res==="er")er++}
     const r=a?(a.res==="ok"?`<span class="ing-r ok">Acertou</span>`:a.res==="er"?`<span class="ing-r er">Errou</span>`:`<span class="ing-r bl">Em branco</span>`):"";
     return `<div class="ing-item ${a?a.res:""}"><div class="ing-ih"><b>${i+1}</b><span class="muted">${esc(sb)} · ${esc(DFN[normDf(df)]||"")}</span>${r}</div><p lang="en" class="ing-e">${esc(e)}</p>
-      ${a?`<div class="ing-cm"><b>Gabarito: ${g==="C"?"Certo":"Errado"}</b>${a.prev?` <span class="muted">(resposta anterior)</span>`:""}<p>${esc(c)}</p></div>`
+      ${a?`${a.prev?`<div class="muted" style="font-size:12px;margin-top:8px">Resposta anterior</div>`:""}${cmGabHtml({t:"CE",g,c},a.resp,null)}`
         :`<div class="ak-btns" style="grid-template-columns:1fr 1fr 1fr;margin-top:10px"><button class="gbtn g3" data-act="ing-ans" data-id="${x.id}" data-v="C">Certo</button><button class="gbtn g1" data-act="ing-ans" data-id="${x.id}" data-v="E">Errado</button><button class="gbtn ing-bl" data-act="ing-ans" data-id="${x.id}" data-v="">Branco</button></div>`}</div>`;
   }).join("");
   const liq=ok-er,st=ingStars(liq),fim=f===l.length;
