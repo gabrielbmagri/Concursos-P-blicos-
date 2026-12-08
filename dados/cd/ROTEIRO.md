@@ -104,8 +104,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S1-A1 Estado, governo, princípios e organização administrativa
 - [x] S1-A2a ato administrativo I
 - [x] S2-A2b ato administrativo II e parecer
-- [ ] S2-A3 poderes administrativos
-- [ ] S3-A4a Lei 8.112 arts. 2 a 39
+- [x] S2-A3 poderes administrativos
+- [x] S3-A4a Lei 8.112 arts. 2 a 39
 - [ ] S3-A4b Lei 8.112 arts. 40 a 115
 - [ ] S4-A5a Lei 8.112 arts. 116 a 142
 - [ ] S4-A5b PAD (arts. 143 a 182)
@@ -195,3 +195,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: LIN S8-L10 (40) e S9-L11a (37). LIN 609/900. Próximo: S9-L11b.
 - 08/12/2026: LIN S9-L11b (31): LIN completo (640). ADM S1-A1 (40). Próximo: S1-A2a.
 - 08/12/2026: ADM S1-A2a (38) e S2-A2b (34). ADM 112/750. Próximo: S2-A3.
+- 08/12/2026: ADM S2-A3 (33) e S3-A4a (42). ADM 187/750. Próximo: S3-A4b.
