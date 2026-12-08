@@ -53,8 +53,8 @@ Metas: as de Português e Inglês ficam em `META_BANCO` no `montar.py`; nas dema
 - [x] S5-G6b (47)
 - [x] S5-G6c (45)
 - [x] S5-G6d (43)
-- [ ] S6-G6e
-- [ ] S6-G6f
+- [x] S6-G6e (47)
+- [x] S6-G6f (43)
 - [ ] S6-G6g
 - [ ] S7-G10a
 - [ ] S7-G10b
@@ -101,3 +101,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: PL S3-G4b (60) e S3-G4c (46). PL 418/900. Próximo: S4-G6a (RICD 95 em diante).
 - 08/12/2026: PL S4-G6a (49) e S5-G6b (47). PL 514/900. Próximo: S5-G6c (RICD 126–140).
 - 08/12/2026: PL S5-G6c (45) e S5-G6d (43). PL 602/900. Próximo: S6-G6e (RICD 156–170).
+- 08/12/2026: PL S6-G6e (47) e S6-G6f (43). PL 692/900. Próximo: S6-G6g (RICD 186–200).
