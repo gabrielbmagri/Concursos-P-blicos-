@@ -110,8 +110,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S4-A5a Lei 8.112 arts. 116 a 142
 - [x] S4-A5b PAD (arts. 143 a 182)
 - [x] S5-A6 Lei 9.784/1999
-- [ ] S5-A7 responsabilidade civil do Estado
-- [ ] S6-A8 improbidade (Lei 8.429)
+- [x] S5-A7 responsabilidade civil do Estado
+- [x] S6-A8 improbidade (Lei 8.429)
 - [ ] S6-A9 Lei 14.133 I
 - [ ] S7-A10 Lei 14.133 II
 - [ ] S7-A11 governança (Decreto 9.203)
@@ -198,3 +198,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: ADM S2-A3 (33) e S3-A4a (42). ADM 187/750. Próximo: S3-A4b.
 - 08/12/2026: ADM S3-A4b (37) e S4-A5a (37). ADM 261/750. Próximo: S4-A5b.
 - 08/12/2026: ADM S4-A5b (36) e S5-A6 (36). ADM 333/750. Próximo: S5-A7.
+- 08/12/2026: ADM S5-A7 (31) e S6-A8 (37). ADM 401/750. Próximo: S6-A9.
