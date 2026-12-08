@@ -119,8 +119,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 
 
 ### TI e dados (TI)
-- [ ] S1-T4 IA, dados e visualização
-- [ ] S2-T1a Office 365 I
+- [x] S1-T4 IA, dados e visualização
+- [x] S2-T1a Office 365 I
 - [ ] S5-T1b Excel
 - [ ] S8-T2 redes, internet e comunicação
 - [ ] S8-T3 segurança da informação
@@ -201,3 +201,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: ADM S5-A7 (31) e S6-A8 (37). ADM 401/750. Próximo: S6-A9.
 - 08/12/2026: ADM S6-A9 (39) e S7-A10 (37). ADM 477/750. Próximo: S7-A11.
 - 08/12/2026: ADM S7-A11 (37) e S8-A12 (34). Fila de ADM concluída (548/750). Próximo: TI S1-T4.
+- 08/12/2026: TI S1-T4 (36) e S2-T1a (35). TI 71/250. Próximo: S5-T1b.
