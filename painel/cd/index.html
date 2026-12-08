@@ -497,14 +497,18 @@ function contar(lista){
 const itensEscopo=k=>{const l=todos();if(k==="ALL")return l;if(k==="P1"||k==="P2"){const p=+k[1];return l.filter(o=>MAT[o.m]&&MAT[o.m].p===p)}if(MAT[k])return l.filter(o=>o.m===k);return l};
 const escNome=k=>k==="ALL"?"Tudo junto · gerais e específicos":k==="P1"||k==="P2"?`Bloco geral · ${PNOME[+k[1]]}`:/^ERR/.test(k)?"Refazer as erradas":MAT[k]?MAT[k].n:k;
 const pendentes=k=>itensEscopo(k||"ALL").filter(o=>E.tr[o.id]&&!E.tr[o.id].ok);
+const kE=id=>id+"~e";
+function migrarEstudo(){let m=0;for(const id of Object.keys(E.sims)){const s=E.sims[id];if(/~e$/.test(id)||!s||s.modo!=="estudo")continue;if(!E.sims[kE(id)])E.sims[kE(id)]=s;E.del["sims:"+id]=Math.max(Date.now(),(s.ini||0)+1);delete E.sims[id];m++}if(m)salvar()}
 function statsGerais(){
-  const S={treino:contar(todos()),feitos:0,and:0,hist:[],mat:{}};
+  migrarEstudo();
+  const S={treino:contar(todos()),feitos:0,and:0,hist:[],mat:{},media:null};
   IDX.materias.forEach(m=>S.mat[m.k]={c:0,e:0});
   todos().forEach(o=>{const t=E.tr[o.id];if(t&&S.mat[o.m]){if(t.ok)S.mat[o.m].c++;else S.mat[o.m].e++}});
-  IDX.sims.forEach(i=>{const st=E.sims[i.id];if(!st)return;if(!st.fin){S.and++;return}S.feitos++;const F=FULL[i.id];if(!F)return;const N=notaSim(F,st);
+  IDX.sims.forEach(i=>{const st=E.sims[i.id];if(!st||st.modo==="estudo")return;if(!st.fin){S.and++;return}S.feitos++;const F=FULL[i.id];if(!F)return;const N=notaSim(F,st);
     S.hist.push({id:i.id,titulo:i.titulo,t:N.t,ap:N.ap,fim:st.fim||0});
     for(const k in N.mat){if(S.mat[k]){S.mat[k].c+=N.mat[k].c;S.mat[k].e+=N.mat[k].e}}});
   S.hist.sort((x,y)=>x.fim-y.fim);
+  if(S.hist.length)S.media=Math.round(10*S.hist.reduce((a,h)=>a+h.t,0)/S.hist.length)/10;
   return S;
 }
 
@@ -556,7 +560,7 @@ function painelHtml(){
     <div class="kpis">
       <div class="kpi"><div class="lb">Acerto no treino</div><div class="v ${p==null?"":cls(p)}">${p==null?"–":p+"%"}</div><div class="meter"><b style="width:${p||0}%"></b><i style="left:70%"></i></div><div class="s">${tr.f?`${tr.ok} certas · ${tr.er} erradas`:"comece por uma matéria"}</div></div>
       <div class="kpi"><div class="lb">Nota líquida</div><div class="v ${tr.f?(tr.liq>0?"ok":"low"):""}">${tr.f?(tr.liq>0?"+":"")+tr.liq:"–"}</div><div class="s">certas − erradas, como na prova</div></div>
-      <div class="kpi"><div class="lb">Simulados</div><div class="v">${S.feitos}<span class="muted" style="font-size:16px;font-weight:600"> / ${IDX.sims.length}</span></div><div class="s">${S.and?`${S.and} em andamento`:S.hist.length?`último: ${S.hist[S.hist.length-1].t} pontos`:"5 h · 180 itens"}</div></div>
+      <div class="kpi"><div class="lb">Simulados · modo prova</div><div class="v ${S.media==null?"":S.media>=CORTE.t?"ok":"low"}">${S.media==null?"–":num(S.media)}<span class="muted" style="font-size:14px;font-weight:600"> ${S.media==null?"":"média"}</span></div><div class="s">${S.feitos}/${IDX.sims.length} feitos${S.hist.length?` · último ${S.hist[S.hist.length-1].t}`:""}${S.and?` · ${S.and} em andamento`:""}</div></div>
       <div class="kpi"><div class="lb">No banco</div><div class="v">${todos().length}</div><div class="s">${tr.f} resolvidas${ATLAS.length?` · ${ATLAS.length} do Atlas`:""}</div></div>
     </div></div>
   <div class="card"><div class="sec-h"><h2>Treinar por matéria</h2><div class="sp"></div><span class="muted small">Certo ou Errado · correção na hora · filtros e assuntos dentro do treino</span></div>
@@ -565,7 +569,7 @@ function painelHtml(){
   </div>
   <div class="two">
     <div class="card"><div class="sec-h"><h2>Desempenho por matéria</h2><div class="sp"></div><span class="muted small">treino e simulados · linha = 70%</span></div>${desempenhoHtml(S)}</div>
-    <div class="card"><div class="sec-h"><h2>Evolução nos simulados</h2><div class="sp"></div><span class="muted small">nota líquida · corte 54</span></div>${graficoHtml(S)}</div>
+    <div class="card"><div class="sec-h"><h2>Evolução nos simulados</h2><div class="sp"></div><span class="muted small">só modo prova · ${S.media==null?"corte 54":`média ${num(S.media)} · corte 54`}</span></div>${graficoHtml(S)}</div>
   </div>
   <div class="card" style="margin-top:14px"><div class="sec-h"><h2>Refazer as erradas</h2></div>${refazerHtml()}</div>
   <div class="card" style="margin-top:14px"><div class="sec-h"><h2>Simulados completos</h2><div class="sp"></div><span class="muted small">P1 + P2 em 5 h · discursiva em 3 h · impressão no layout do caderno</span></div>${simsHtml()}</div>
@@ -599,7 +603,7 @@ function desempenhoHtml(S){
     return `<div class="blk"><div class="nm">${esc(m.n)}<small>P${m.p} · ${DIST[m.k]} itens</small></div><div class="pc ${cls(q)}">${q==null?"–":q+"%"} <span class="muted small" style="font-weight:500">${n?`${x.c}/${n}`:""}</span></div><div class="bar"><b class="b-${cls(q)}" style="width:${q||0}%"></b><i></i></div></div>`}).join("");
 }
 function graficoHtml(S){
-  const h=S.hist;if(!h.length)return `<div class="empty">Termine a objetiva de um simulado para ver a evolução da nota líquida (corte: 54).</div>`;
+  const h=S.hist;if(!h.length)return `<div class="empty">Termine a objetiva de um simulado no modo prova para ver a evolução da nota líquida e a média (corte: 54). O modo estudo não entra na nota.</div>`;
   const W=520,H=190,pl=40,pr=12,pt=12,pb=26,n=h.length,MX=180,x=i=>n===1?pl+(W-pl-pr)/2:pl+i*(W-pl-pr)/(n-1),y=v=>pt+(1-Math.max(0,v)/MX)*(H-pt-pb);
   const pts=h.map((s,i)=>[x(i),y(s.t)]);
   const grid=[0,54,90,180].map(v=>`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="${v===54?"#c99a1c":"#9fb4aa"}" stroke-opacity="${v===54?1:.35}" stroke-width="${v===54?1.4:1}" ${v===54?'stroke-dasharray="4 4"':""}/><text x="${pl-6}" y="${y(v)+4}" font-size="10.5" fill="#7b9086" text-anchor="end">${v}</text>`).join("");
@@ -629,17 +633,19 @@ function notaDisc(S,d){
 function simsHtml(){
   if(!IDX.sims.length)return `<div class="empty">Nenhum simulado ainda.</div>`;
   return `<div class="sims">${IDX.sims.map(i=>{
-    const st=E.sims[i.id],d=E.disc[i.id],S=FULL[i.id];let cl="",chips="";
-    if(st&&st.fin&&S){const N=notaSim(S,st);cl="done";chips=`<span class="chip ${N.ap?"":"er"}">P1 ${N[1].l} · P2 ${N[2].l} · total ${N.t}</span><span class="chip gr">${N.ap?"acima dos cortes":"abaixo de algum corte"}</span>`}
-    else if(st&&st.fin){cl="done";chips=`<span class="chip">Objetiva finalizada</span>`}
-    else if(st){cl="prog";chips=`<span class="chip run">${Object.keys(st.r||{}).length}/180 marcados · ${st.modo==="estudo"?"modo estudo":fmtT(DUR_OBJ-(st.t||0))+" restantes"}</span>`}
-    else chips=`<span class="chip gr">Não iniciado · 180 itens</span>`;
+    const st=E.sims[i.id],se=E.sims[kE(i.id)],d=E.disc[i.id],S=FULL[i.id];let cl="",chips="";
+    if(st&&st.fin&&S){const N=notaSim(S,st);cl="done";chips=`<span class="chip ${N.ap?"":"er"}">Prova: P1 ${N[1].l} · P2 ${N[2].l} · total ${N.t}</span><span class="chip gr">${N.ap?"acima dos cortes":"abaixo de algum corte"}</span>`}
+    else if(st&&st.fin){cl="done";chips=`<span class="chip">Prova finalizada</span>`}
+    else if(st){cl="prog";chips=`<span class="chip run">Prova: ${Object.keys(st.r||{}).length}/180 marcados · ${fmtT(DUR_OBJ-(st.t||0))} restantes</span>`}
+    else chips=`<span class="chip gr">Prova não iniciada · 180 itens</span>`;
+    if(se&&S){const n=Object.keys(se.r||{}).length,ok=S.itens.filter(o=>(se.r||{})[o.n]===o.g).length;chips+=`<span class="chip ${se.fin?"":"run"}">Estudo: ${n}/180 · ${ok} certos${se.fin?" · concluído":""}</span>`}
     const ND=S&&d?notaDisc(S,d):null;
     if(ND&&ND.cor===3)chips+=`<span class="chip ${ND.tot>=CORTE.d?"":"er"}">Discursiva ${num(ND.tot)}/60</span>`;else if(d&&(d.q1||d.q2||d.pc))chips+=`<span class="chip run">Discursiva em andamento</span>`;
     return `<div class="sim ${cl}"><div style="display:flex;gap:8px;align-items:baseline"><div class="t" style="flex:1">${esc(i.titulo)}</div><span class="muted tiny">${fmtData(i.criado)}</span></div><div class="st">${chips}</div>
-    <div class="act">${!st?`<button class="btn sm" data-a="sim-ini" data-v="${i.id}" data-m="prova">Fazer a objetiva (5 h)</button><button class="btn alt sm" data-a="sim-ini" data-v="${i.id}" data-m="estudo">Modo estudo</button>`
-      :st.fin?`<button class="btn sm" data-a="sim-res" data-v="${i.id}">Ver resultado</button>`:`<button class="btn sm" data-a="sim-cont" data-v="${i.id}">Continuar</button>`}<button class="btn alt sm" data-a="disc" data-v="${i.id}">Discursiva (3 h)</button></div>
-    <div class="pr"><span class="muted tiny" style="align-self:center;margin-right:2px">Imprimir:</span><button class="btn ghost sm" data-a="print" data-v="${i.id}" data-t="obj">Objetiva</button><button class="btn ghost sm" data-a="print" data-v="${i.id}" data-t="disc">Discursiva</button><button class="btn ghost sm" data-a="print" data-v="${i.id}" data-t="gab">Gabarito</button>${st?`<span style="flex:1"></span><button class="btn ghost sm" data-a="sim-zerar" data-v="${i.id}">Refazer do zero</button>`:""}</div></div>`;
+    <div class="act">${!st?`<button class="btn sm" data-a="sim-ini" data-v="${i.id}" data-m="prova">Modo prova (5 h)</button>`
+      :st.fin?`<button class="btn sm" data-a="sim-res" data-v="${i.id}" data-m="prova">Resultado da prova</button>`:`<button class="btn sm" data-a="sim-cont" data-v="${i.id}" data-m="prova">Continuar a prova</button>`}${!se?`<button class="btn alt sm" data-a="sim-ini" data-v="${i.id}" data-m="estudo">Modo estudo</button>`
+      :se.fin?`<button class="btn alt sm" data-a="sim-res" data-v="${i.id}" data-m="estudo">Revisar o estudo</button>`:`<button class="btn alt sm" data-a="sim-cont" data-v="${i.id}" data-m="estudo">Continuar o estudo</button>`}<button class="btn alt sm" data-a="disc" data-v="${i.id}">Discursiva (3 h)</button></div>
+    <div class="pr"><span class="muted tiny" style="align-self:center;margin-right:2px">Imprimir:</span><button class="btn ghost sm" data-a="print" data-v="${i.id}" data-t="obj">Objetiva</button><button class="btn ghost sm" data-a="print" data-v="${i.id}" data-t="disc">Discursiva</button><button class="btn ghost sm" data-a="print" data-v="${i.id}" data-t="gab">Gabarito</button>${st||se?`<span style="flex:1"></span>`:""}${st?`<button class="btn ghost sm" data-a="sim-zerar" data-v="${i.id}">Refazer a prova</button>`:""}${se?`<button class="btn ghost sm" data-a="sim-zerar" data-v="${kE(i.id)}">Refazer o estudo</button>`:""}</div></div>`;
   }).join("")}</div>`;
 }
 
@@ -787,7 +793,7 @@ function responderTreino(v,revelar){
 /* ==================== simulado (ambiente de prova) ==================== */
 const grupoDe=(S,n)=>{for(const p of S.provas)for(const g of p.grupos)if(n>=g.ini&&n<=g.fim)return g;return null};
 function simSesHtml(){
-  const s=UI.ses,S=FULL[s.sid],st=E.sims[s.sid],o=S.itens[s.i],resp=(st.r||{})[o.n]||null,estudo=st.modo==="estudo";
+  const s=UI.ses,S=FULL[s.sid],st=E.sims[s.k],o=S.itens[s.i],resp=(st.r||{})[o.n]||null,estudo=st.modo==="estudo";
   const g=grupoDe(S,o.n),prova=o.n<=90?1:2,prevG=s.i>0&&grupoDe(S,o.n-1)===g;
   const resto=DUR_OBJ-(st.t||0),feitas=Object.keys(st.r||{}).length,corr=estudo&&resp;
   const head=`<div class="cbt-h"><div class="tt"><span class="t1">${esc(S.titulo)}</span><span class="t2">P${prova} · ${PNOME[prova]} · ${estudo?"modo estudo":"simulação do ambiente de prova"}</span></div><span class="qn">Item ${o.n} / 180</span>
@@ -797,7 +803,7 @@ function simSesHtml(){
   const qBody=`<div class="cbt-lb"><span class="nn">Item ${o.n}</span>${esc(MAT[o.m].n)}${estudo?`<span class="as">· ${esc(assNome(o.a))}</span>`:""}</div>
     ${g?`<div class="cmd">${esc(g.cmd)}</div>`:""}<div class="enun">${esc(o.e)}</div>
     <div class="ce">${["C","E"].map(v=>`<button data-a="sresp" data-v="${v}" class="${corr?(o.g===v?"right":resp===v?"wrong":""):resp===v?"sel":""}" ${corr?"disabled":""}><span class="rd"></span>${GT[v]}</button>`).join("")}</div>
-    ${corr?gabHtml(o,resp):!estudo&&resp?`<p class="small muted" style="margin-top:8px">Toque de novo para deixar em branco (branco não desconta).</p>`:""}`;
+    ${corr?gabHtml(o,resp):!estudo?`<div style="margin-top:8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><button class="btn ghost sm" data-a="sbranco" ${resp?"":"disabled"}>Deixar em branco</button><span class="small muted">${resp?"Branco não pontua nem desconta.":"Sem marcação = em branco (não desconta)."}</span></div>`:""}`;
   const main=g&&g.tx?`<div class="cbt-m split"><div class="cbt-case"><div class="in3">${txtHtml(s.sid+":"+g.tx,!prevG||!UI.txtFechado)}</div></div><div class="cbt-q">${qBody}</div></div>`:`<div class="cbt-m"><div class="cbt-q">${qBody}</div></div>`;
   const foot=`<div class="cbt-f">${s.i?`<button class="cbt-b sec" data-a="sant">‹ Anterior</button>`:""}<span class="nt">${feitas} de 180 marcados</span>${s.i<S.itens.length-1?`<button class="cbt-b ${resp?"":"sec"}" data-a="sprox">Próximo ›</button>`:`<button class="cbt-b" data-a="finalizar">Finalizar</button>`}</div>`;
   return `<div class="cbt">${head}${main}${foot}</div>`;
@@ -807,7 +813,7 @@ function gradeHtml(){
   if(s.tipo==="treino"){const ids=tIds(),i=idxCur();
     return `<h2>Mapa da lista</h2><p class="small muted" style="margin:4px 0 0">Verde acertou, vermelho errou. Toque para ir.</p><div class="dots">${ids.map((id,j)=>{const r=E.tr[id],x=feita(id)?(r.ok?"ok":"er"):"";return `<button class="${x} ${j===i?"cur":""}" data-a="ir" data-v="${j}">${j+1}</button>`}).join("")}</div>
     <div class="act" style="margin-top:14px"><button class="btn alt" data-a="mfechar">Fechar</button><button class="btn" data-a="concluir">Concluir e ver resumo</button></div>`}
-  const S=FULL[s.sid],st=E.sims[s.sid],est=st.modo==="estudo";
+  const S=FULL[s.sid],st=E.sims[s.k],est=st.modo==="estudo";
   return `<h2>Folha de respostas</h2><p class="small muted" style="margin:4px 0 0">${est?"Verde acertou, vermelho errou.":"Escuro = marcado. Branco não desconta."} Toque num número para ir.</p>
   <div class="dots">${S.itens.map((o,i)=>{const r=(st.r||{})[o.n];const x=!r?"":est?(r===o.g?"ok":"er"):"an";return `${o.n===1?`<div class="sep">P1 · CONHECIMENTOS BÁSICOS</div>`:o.n===91?`<div class="sep">P2 · CONHECIMENTOS ESPECÍFICOS</div>`:""}<button class="${x} ${i===s.i?"cur":""}" data-a="ir" data-v="${i}">${o.n}${r&&!est?`·${r}`:""}</button>`}).join("")}</div>
   <div class="act" style="margin-top:14px"><button class="btn alt" data-a="mfechar">Fechar</button><button class="btn" data-a="finalizar">Finalizar prova</button></div>`;
@@ -823,7 +829,7 @@ setInterval(()=>{try{tick()}catch(e){}},1000);
 function tick(){
   if(UI.disc){discTick();return}
   const s=UI.ses;if(!s||s.tipo!=="sim"||s.fim||document.hidden||UI.modal&&UI.modal.tipo==="confirma")return;
-  const st=E.sims[s.sid];if(!st||st.fin)return;
+  const st=E.sims[s.k];if(!st||st.fin)return;
   st.t=(st.t||0)+1;LS.set("cd-estado",E);
   const el=$("#tmr"),resto=DUR_OBJ-st.t,est=st.modo==="estudo";if(el){el.textContent=est?fmtT(st.t):fmtT(resto);el.parentNode.classList.toggle("warn",!est&&resto<1800)}
   if(st.t%30===0)salvar();
@@ -831,15 +837,16 @@ function tick(){
 }
 async function abrirSim(id,modo,cont){
   try{await carregarSim(id)}catch(e){UI.msg=e.message;render();return}
-  if(!cont||!E.sims[id]){E.sims[id]={modo,ini:Date.now(),t:0,r:{},rt:{},atual:1};delete E.del["sims:"+id];salvar()}
-  const st=E.sims[id];UI.ses={tipo:"sim",sid:id,i:Math.max(0,Math.min(179,(st.atual||1)-1))};UI.txtFechado=false;render();topoQ();
+  modo=modo==="estudo"?"estudo":"prova";const k=modo==="estudo"?kE(id):id;
+  if(!cont||!E.sims[k]){E.sims[k]={modo,ini:Date.now(),t:0,r:{},rt:{},atual:1};delete E.del["sims:"+k];salvar()}
+  const st=E.sims[k];UI.ses={tipo:"sim",sid:id,k,i:Math.max(0,Math.min(179,(st.atual||1)-1))};UI.txtFechado=false;render();topoQ();
 }
 function finalizar(auto){
-  const s=UI.ses,st=E.sims[s.sid];st.fin=true;st.fim=Date.now();salvar();
+  const s=UI.ses,st=E.sims[s.k];st.fin=true;st.fim=Date.now();salvar();
   UI.modal=null;s.fim=true;UI.res={sid:s.sid,f:"todas"};if(auto)UI.msg="O tempo acabou e a prova foi finalizada.";render();scrollTo(0,0);
 }
 function resultadoHtml(){
-  const sid=UI.ses.sid,S=FULL[sid],st=E.sims[sid],N=notaSim(S,st),f=UI.res.f;
+  const sid=UI.ses.sid,S=FULL[sid],st=E.sims[UI.ses.k],N=notaSim(S,st),f=UI.res.f;
   const bx=p=>{const x=N[p];return `<div class="card"><div class="l">P${p} · corte ${CORTE[p]}</div><div class="v ${x.l>=CORTE[p]?"ok":"low"}">${x.l}</div><div class="l">${x.c} C · ${x.e} E · ${x.b} em branco</div></div>`};
   const lista=S.itens.filter(o=>{const r=(st.r||{})[o.n];return f==="todas"||(f==="er"&&r&&r!==o.g)||(f==="bl"&&!r)||(f==="ok"&&r===o.g)});
   const mats=IDX.materias.filter(m=>N.mat[m.k]);
@@ -847,7 +854,7 @@ function resultadoHtml(){
   return `<div class="sbar"><div class="in2"><button class="iconbtn" data-a="sair">← Painel</button><div class="ti">${esc(S.titulo)} <span>· resultado</span></div></div></div>
   <div class="qwrap">${UI.msg?`<div class="msg">${esc(UI.msg)}</div>`:""}<h2 style="margin-top:4px">Objetivas</h2>
   <div class="big">${bx(1)}${bx(2)}<div class="card"><div class="l">Total · corte ${CORTE.t}</div><div class="v ${N.t>=CORTE.t?"ok":"low"}">${N.t}</div><div class="l">${N.ap?"acima de todos os cortes":"abaixo de algum corte"}</div></div></div>
-  <p class="small muted">Tempo usado: ${fmtT(st.t||0)}${st.modo==="estudo"?" (modo estudo)":""}.</p>
+  <p class="small muted">Tempo usado: ${fmtT(st.t||0)}${st.modo==="estudo"?" · modo estudo: esta nota não entra na média dos simulados.":" · modo prova: esta nota entra na média dos simulados."}</p>
   <h2>Por matéria</h2><div class="card" style="padding:6px 12px"><table class="tbl"><tr><th>Matéria</th><th class="n">C</th><th class="n">E</th><th class="n">Br.</th><th class="n">Líq.</th></tr>
   ${mats.map(m=>{const x=N.mat[m.k];return `<tr><td>${esc(m.n)}</td><td class="n">${x.c}</td><td class="n">${x.e}</td><td class="n">${x.b}</td><td class="n"><b>${x.c-x.e}</b></td></tr>`}).join("")}</table></div>
   <div class="btns">${errIds.length?`<button class="btn" data-a="refazer-ids" data-v="${errIds.join(",")}">Treinar os ${errIds.length} que errei ou deixei em branco</button>`:""}<button class="btn alt" data-a="disc" data-v="${sid}">Ir para a discursiva</button></div>
@@ -993,20 +1000,21 @@ document.addEventListener("click",ev=>{
   if(a==="tzerar"){UI.modal={tipo:"confirma",t:"Apagar as respostas desta lista?",p:"As questões desta lista voltam a ficar como não feitas (aqui e nos outros aparelhos). Os simulados não mudam.",a:"tzerar-ok",ok:"Apagar"};render();return}
   if(a==="tzerar-ok"){const ag=Date.now();tIds().forEach(id=>{if(E.tr[id]){delete E.tr[id];E.del["tr:"+id]=ag}});UI.modal=null;UI.fpan=false;aplicarFiltros({});return}
   if(a==="grade"){UI.modal={tipo:"grade"};render();return}
-  if(a==="ir"){if(UI.ses.tipo==="treino")irIdx(+v);else{UI.ses.i=+v;E.sims[UI.ses.sid].atual=+v+1;salvar();UI.modal=null;render();topoQ()}return}
+  if(a==="ir"){if(UI.ses.tipo==="treino")irIdx(+v);else{UI.ses.i=+v;E.sims[UI.ses.k].atual=+v+1;salvar();UI.modal=null;render();topoQ()}return}
   if(a==="sair"){sair();return}
   /* simulados */
   if(a==="sim-ini"){abrirSim(v,t.dataset.m,false);return}
-  if(a==="sim-cont"){abrirSim(v,null,true);return}
-  if(a==="sim-res"){carregarSim(v).then(()=>{UI.ses={tipo:"sim",sid:v,i:0,fim:true};UI.res={sid:v,f:"todas"};render();scrollTo(0,0)});return}
-  if(a==="sim-zerar"){UI.modal={tipo:"confirma",t:"Refazer do zero?",p:"Apaga as respostas da prova objetiva deste simulado neste e nos outros aparelhos. A discursiva fica como está.",a:"sim-zerar-ok",v,ok:"Apagar e recomeçar"};render();return}
+  if(a==="sim-cont"){abrirSim(v,t.dataset.m,true);return}
+  if(a==="sim-res"){const k=t.dataset.m==="estudo"?kE(v):v;carregarSim(v).then(()=>{UI.ses={tipo:"sim",sid:v,k,i:0,fim:true};UI.res={sid:v,f:"todas"};render();scrollTo(0,0)});return}
+  if(a==="sim-zerar"){UI.modal={tipo:"confirma",t:"Refazer do zero?",p:/~e$/.test(v)?"Apaga as respostas do modo estudo deste simulado neste e nos outros aparelhos. A prova e a discursiva ficam como estão.":"Apaga as respostas do modo prova deste simulado neste e nos outros aparelhos. O estudo e a discursiva ficam como estão.",a:"sim-zerar-ok",v,ok:"Apagar e recomeçar"};render();return}
   if(a==="sim-zerar-ok"){const st=E.sims[v];E.del["sims:"+v]=Math.max(Date.now(),(st&&st.ini||0)+1);delete E.sims[v];salvar();UI.modal=null;render();return}
-  if(a==="sresp"){const s=UI.ses,S=FULL[s.sid],st=E.sims[s.sid],o=S.itens[s.i];st.r=st.r||{};st.rt=st.rt||{};
+  if(a==="sbranco"){const s=UI.ses,st=E.sims[s.k],o=FULL[s.sid].itens[s.i];if(st.r)delete st.r[o.n];st.rt=st.rt||{};st.rt[o.n]=Date.now();salvar();render();return}
+  if(a==="sresp"){const s=UI.ses,S=FULL[s.sid],st=E.sims[s.k],o=S.itens[s.i];st.r=st.r||{};st.rt=st.rt||{};
     if(st.r[o.n]===v&&st.modo!=="estudo")delete st.r[o.n];else st.r[o.n]=v;st.rt[o.n]=Date.now();st.atual=s.i+1;salvar();
     if(st.modo!=="estudo"&&st.r[o.n]&&s.i<S.itens.length-1){render();setTimeout(()=>{if(UI.ses===s&&s.i===S.itens.indexOf(o)&&!UI.modal){s.i++;st.atual=s.i+1;render();topoQ()}},260)}else render();return}
-  if(a==="sdesfazer"){const s=UI.ses,st=E.sims[s.sid],o=FULL[s.sid].itens[s.i];delete st.r[o.n];st.rt[o.n]=Date.now();salvar();render();return}
-  if(a==="sprox"||a==="sant"){const s=UI.ses;s.i+=a==="sprox"?1:-1;E.sims[s.sid].atual=s.i+1;salvar();render();topoQ();return}
-  if(a==="finalizar"){const st=E.sims[UI.ses.sid],br=180-Object.keys(st.r||{}).length;UI.modal={tipo:"confirma",t:"Finalizar a prova?",p:br?`Ficaram ${br} itens em branco. Depois de finalizar você vê a nota e a correção.`:"Depois de finalizar você vê a nota e a correção.",a:"finalizar-ok",ok:"Finalizar"};render();return}
+  if(a==="sdesfazer"){const s=UI.ses,st=E.sims[s.k],o=FULL[s.sid].itens[s.i];delete st.r[o.n];st.rt[o.n]=Date.now();salvar();render();return}
+  if(a==="sprox"||a==="sant"){const s=UI.ses;s.i+=a==="sprox"?1:-1;E.sims[s.k].atual=s.i+1;salvar();render();topoQ();return}
+  if(a==="finalizar"){const st=E.sims[UI.ses.k],br=180-Object.keys(st.r||{}).length;UI.modal={tipo:"confirma",t:"Finalizar a prova?",p:br?`Ficaram ${br} itens em branco. Depois de finalizar você vê a nota e a correção.`:"Depois de finalizar você vê a nota e a correção.",a:"finalizar-ok",ok:"Finalizar"};render();return}
   if(a==="finalizar-ok"){finalizar(false);return}
   if(a==="resf"){UI.res.f=v;render();return}
   if(a==="disc"){UI.ses=null;abrirDisc(v);return}

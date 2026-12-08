@@ -34,11 +34,15 @@ PROVAS = {1: "CONHECIMENTOS BÁSICOS", 2: "CONHECIMENTOS ESPECÍFICOS"}
 # reescrita II 2, subordinação 2, crase 2, concordância verbal 2, e 1 cada em coesão, classes, coordenação e
 # concordância nominal; regência 0). Inglês: ~70% dos itens são de compreensão, então as missões só de compreensão
 # (Ing 1) ficam com 44 e as que somam gramática ou inglês contemporâneo, com 38.
+# Revisão de 08/12/2026 (pedido do usuário: proporção pela relevância): o piso de 12 deixou os 5 assuntos que somam
+# ~77% da prova com só 55% do banco. Reforço de +180 itens neles (interpretação +70, termos +35, reescrita I +35,
+# colocação/tempos +20, pontuação +20) leva a ~70%. Inglês: provas cobram compreensão, tempos e conectivos; idioms e
+# phrasal verbs quase não aparecem, então o reforço vai para compreensão (S4/S7) e gramática de sentido (S5).
 META_PADRAO = 50
 META_BANCO = {
-    "S8-P10": 74, "S2-P2a": 40, "S7-P9a": 36, "S6-P6": 26, "S3-P3": 22, "S7-P9b": 19, "S2-P2c": 19, "S5-P5b": 19,
+    "S8-P10": 144, "S2-P2a": 75, "S7-P9a": 71, "S6-P6": 46, "S3-P3": 42, "S7-P9b": 19, "S2-P2c": 19, "S5-P5b": 19,
     "S3-P4a": 19, "S6-P8": 16, "S2-P2b": 15, "S4-P4b": 15, "S1-P1a": 14, "S1-P1b": 14, "S5-P5a": 12,
-    "S1-ING": 44, "S4-ING": 44, "S7-ING": 44, "S2-ING": 38, "S3-ING": 38, "S5-ING": 38, "S6-ING": 38, "S8-ING": 38, "S9-ING": 38,
+    "S1-ING": 44, "S4-ING": 74, "S7-ING": 64, "S5-ING": 58, "S2-ING": 38, "S3-ING": 38, "S6-ING": 38, "S8-ING": 38, "S9-ING": 38,
 }
 
 erros = []

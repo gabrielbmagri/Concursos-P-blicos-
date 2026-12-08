@@ -147,6 +147,16 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S8-G10c Regimento Comum, Título I e Título IV (até o art. 103)
 
 
+### Reforço por relevância (pedido de 08/12/2026, antes de CP)
+Português: os 5 assuntos que somam ~77% da prova tinham só 55% do banco. Inglês: o usuário não tem afinidade; só o que cai e dá para aprender a tempo (compreensão, tempos verbais, conectivos, referência). Nada de idioms raros.
+- [ ] S8-P10b interpretação, tipologia e inferência (+70; arquivo por_p10b.py)
+- [ ] S2-P2a2 termos da oração (+35; por_p2a2.py)
+- [ ] S7-P9a2 reescrita I, substituição e sentido (+35; por_p9a2.py)
+- [ ] S6-P6b colocação pronominal, tempos e modos (+20) e S3-P3b pontuação (+20)
+- [ ] S4-ING2 compreensão em textos de parlamento, tecnologia e governo (+30; ing_s4b.py, A="S4-ING")
+- [ ] S7-ING2 compreensão: ideia central, detalhe, inferência (+20; ing_s7b.py, A="S7-ING")
+- [ ] S5-ING2 gramática que muda o sentido: tempos, modais, conectivos (+20; ing_s5b.py, A="S5-ING")
+
 ### Ciência Política (CP)
 - [ ] S1-CP1 regimes, sistemas e formas de governo
 - [ ] S2-CP2 representação e partidos
@@ -211,3 +221,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: RI S2-G3a (41) e S2-G3b (42). RI 83/300. Próximo: S4-G5a.
 - 08/12/2026: RI S4-G5a (37) e S4-G5b (32). RI 152/300. Próximo: S7-G9.
 - 08/12/2026: RI S7-G9 (45) e S8-G10c (38). Fila de RI concluída: 235/300. Próximo: CP S1-CP1.
+- 08/12/2026: simulados com modo prova e modo estudo separados (nota e média só do modo prova, botão Deixar em branco). Fila ganhou o reforço por relevância de Português e Inglês antes de CP.
