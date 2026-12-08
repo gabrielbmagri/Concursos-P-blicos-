@@ -37,7 +37,7 @@ Metas: as de Português e Inglês ficam em `META_BANCO` no `montar.py`; nas dema
 - [x] S5-P5a (12)
 
 ### Simulado 2
-- [x] Simulado 2: P1 + P2, 90 + 90 itens, e a discursiva, com uma peça diferente da do Simulado 1. Faça depois de Português.
+- [x] Simulado 2: P1 + P2, 90 + 90 itens, e a discursiva, com uma peça diferente da do Simulado 1.
 
 ### Processo legislativo (cerca de 50 por assunto)
 - [x] S1-G1a (46)
@@ -46,7 +46,7 @@ Metas: as de Português e Inglês ficam em `META_BANCO` no `montar.py`; nas dema
 - [x] S2-G2
 - [x] S9-G1d
 - [x] S9-G1e
-- [ ] S3-G4a
+- [x] S3-G4a
 - [ ] S3-G4b
 - [ ] S3-G4c
 - [ ] S4-G6a
@@ -71,28 +71,22 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [ ] S8-ING
 - [ ] S9-ING
 
-### Simulado 3
+### Reconhecimento de fala, transcrição e IA (ASR, cerca de 50 por assunto)
 
-### Linguagem (LIN, cerca de 50 por assunto)
+### Linguística (LIN)
 
-### Administração (ADM)
+### Direito Administrativo e Administração Pública (ADM)
 
-### Simulado 4
+### TI e dados (TI)
 
-### Constituição (CON)
+### Direito Constitucional (CON)
 
-### Regimento interno (RI)
+### Regimento Interno e Regimento Comum, P1 (RI)
 
-### Simulado 5
+### Ciência Política (CP)
 
-### Assessoramento (ASR)
-
-### TI
-
-### Controle e processo (CP)
-
-### Simulados 6 a 10
-Intercale os simulados 6 a 10 com o que faltar do banco.
+### Simulados 3 a 10 (SÓ DEPOIS DO BANCO COMPLETO)
+Decisão do usuário em 08/12/2026: terminar primeiro todos os blocos de questões e só então montar os simulados. Antes de montar, analise as provas anteriores em `dados/referencias-cd/` e meça a incidência de cada assunto (o que a banca mais cobra e como cobra). Distribua os itens de cada simulado por essa incidência, cubra todos os assuntos do edital ao longo dos 8 simulados e varie a peça da discursiva entre eles.
 
 Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mostra n/meta por assunto.
 
@@ -103,3 +97,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: Simulado 2 pronto (peça: ata sucinta de reunião de comissão). Próximo: PL S2-G1c em diante.
 - 08/12/2026: PL S2-G1c (50) e S2-G2 (44). PL 189/900.
 - 08/12/2026: PL S9-G1d (46) e S9-G1e (41). PL 276/900. Próximo: S3-G4a (RICD arts. 25–64).
+- 08/12/2026: PL S3-G4a (46). PL 322/900. Simulados 3–10 adiados para depois do banco (pedido do usuário).
