@@ -130,8 +130,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S1-K1 princípios fundamentais e direitos sociais
 - [x] S1-K8 Poder Legislativo e estatuto dos parlamentares
 - [x] S2-K2a art. 5.º I
-- [ ] S3-K2b remédios constitucionais
-- [ ] S3-K7 administração pública na CF
+- [x] S3-K2b remédios constitucionais
+- [x] S3-K7 administração pública na CF
 - [ ] S4-K5 direitos políticos e partidos
 - [ ] S5-K6a organização político-administrativa
 - [ ] S6-K6b competências e intervenção
@@ -205,3 +205,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: TI S5-T1b (38) e S8-T2 (35). TI 144/250. Próximo: S8-T3.
 - 08/12/2026: TI S8-T3 (34; fila de TI concluída, 178/250) e CON S1-K1 (41). Próximo: S1-K8.
 - 08/12/2026: CON S1-K8 (45) e S2-K2a (38). CON 124/450. Próximo: S3-K2b.
+- 08/12/2026: CON S3-K2b (31) e S3-K7 (32). CON 187/450. Próximo: S4-K5.
