@@ -153,9 +153,9 @@ Português: os 5 assuntos que somam ~77% da prova tinham só 55% do banco. Ingl�
 - [x] S2-P2a2 termos da oração (+35; por_p2a2.py)
 - [x] S7-P9a2 reescrita I, substituição e sentido (+35; por_p9a2.py)
 - [x] S6-P6b colocação pronominal, tempos e modos (+20) e S3-P3b pontuação (+20)
-- [ ] S4-ING2 compreensão em textos de parlamento, tecnologia e governo (+30; ing_s4b.py, A="S4-ING")
-- [ ] S7-ING2 compreensão: ideia central, detalhe, inferência (+20; ing_s7b.py, A="S7-ING")
-- [ ] S5-ING2 gramática que muda o sentido: tempos, modais, conectivos (+20; ing_s5b.py, A="S5-ING")
+- [x] S4-ING2 compreensão em textos de parlamento, tecnologia e governo (+30; ing_s4b.py, A="S4-ING")
+- [x] S7-ING2 compreensão: ideia central, detalhe, inferência (+20; ing_s7b.py, A="S7-ING")
+- [x] S5-ING2 gramática que muda o sentido: tempos, modais, conectivos (+20; ing_s5b.py, A="S5-ING")
 
 ### Ciência Política (CP)
 - [ ] S1-CP1 regimes, sistemas e formas de governo
@@ -226,3 +226,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: POR reforço de interpretação (por_p10c 36 + por_p10d 34). POR 431/540. Próximo: S2-P2a2 termos da oração.
 - 08/12/2026: POR reforço termos (por_p2a2 35) e reescrita I (por_p9a2 35). POR 500/540. Próximo: S6-P6b e S3-P3b.
 - 08/12/2026: POR reforço colocação e tempos (por_p6b 20) e pontuação (por_p3b 20). POR 540/540, reforço de Português concluído. Próximo: S4-ING2.
+- 08/12/2026: ING reforço (ing_s4b 30, ing_s7b 20, ing_s5b 20). ING 430/430. Reforço por relevância concluído. Próximo: CP S1-CP1.

@@ -1,0 +1,56 @@
+# Banco ING · S5-ING — Gramática que muda o sentido (reforço por relevância): tempos verbais, verbos modais, conectivos e referência. Só os pontos que mais caem e se aprendem rápido. Textos próprios.
+A = "S5-ING"
+TEXTOS = {
+    "S5b_T1": {"titulo": "Text IX", "corpo": [
+        "The committee has already approved the bill, but it will not become law until the plenary votes on it. If the plenary approves it without changes, it will go to the President for signature. Members who oppose the bill could try to delay the vote, although they would need the support of other parties to succeed. The rapporteur, whose report was published last week, said she had consulted more than forty experts before writing it.",
+    ]},
+    "S5b_T2": {"titulo": "Text X", "corpo": [
+        "Unless parliaments invest in digital skills, they may struggle to keep up with new technologies. Staff should be trained regularly, and systems must be tested before they are used in real sessions. Otherwise, a single failure could interrupt an important vote. Nevertheless, technology alone cannot guarantee transparency: rules and attitudes need to change as well.",
+    ]},
+}
+GRUPOS = [
+    {"m": "ING", "tx": "S5b_T1", "cmd": "Judge the following items, concerning the grammar and meaning of text IX.", "itens": [
+        (A, "C", "The verb form \"has already approved\" indicates an action completed before the present moment, with relevance to the current situation of the bill.",
+         "Present perfect com \"already\" (já): ação concluída que importa agora (o projeto está aprovado na comissão).", "already = já; yet = ainda (em negativas/perguntas)."),
+        (A, "E", "In the first sentence, \"until\" could be replaced by unless without changing the meaning of the text.",
+         "\"Until\" = até que (tempo); \"unless\" = a menos que (condição). A troca altera o sentido.", ""),
+        (A, "C", "The sentence \"If the plenary approves it without changes, it will go to the President\" presents a real possibility in the future.",
+         "First conditional: if + presente, will + verbo = possibilidade real.", "If + presente → will: possível. If + passado → would: hipótese."),
+        (A, "E", "In \"could try to delay the vote\", the modal verb expresses certainty.",
+         "\"Could\" expressa possibilidade (poderiam tentar), não certeza.", ""),
+        (A, "C", "The word \"although\" introduces a concession and could be replaced by even though without changing the meaning of the sentence.",
+         "\"Although\" = \"even though\" = embora.", "although = though = even though = embora."),
+        (A, "E", "The word \"whose\" refers to the plenary.",
+         "\"Whose\" (cujo) retoma \"The rapporteur\": o relatório é da relatora.", "whose = cujo, cuja."),
+        (A, "C", "The verb form \"had consulted\" indicates that the consultation took place before the moment the rapporteur made her statement.",
+         "Past perfect (had + particípio): ação anterior a outra ação passada (\"said\").", "Past perfect = passado do passado."),
+        (A, "E", "The pronoun \"it\", in \"before writing it\", refers to the bill.",
+         "\"It\" retoma \"her report\" (o relatório que ela escreveu), mencionado na mesma frase.", ""),
+        (A, "C", "The pronoun \"she\" indicates that the rapporteur is a woman.",
+         "\"She\" é pronome feminino; em inglês, \"rapporteur\" não tem gênero, e o pronome desfaz a dúvida.", ""),
+        (A, "E", "The verb form \"was published\" is in the active voice.",
+         "\"Was published\" (foi publicado) = voz passiva: be + particípio.", "Passiva = be + particípio (is made, was published, will be voted)."),
+    ]},
+    {"m": "ING", "tx": "S5b_T2", "cmd": "Judge the following items according to text X.", "itens": [
+        (A, "C", "The first sentence could be rewritten as If parliaments do not invest in digital skills, they may struggle to keep up with new technologies, without changing its meaning.",
+         "\"Unless\" = \"if... not\" (a menos que = se não).", "unless = if... not."),
+        (A, "E", "The modal verb \"should\", in \"Staff should be trained regularly\", expresses prohibition.",
+         "\"Should\" expressa recomendação (deveria). Proibição seria \"must not\" ou \"cannot\".", ""),
+        (A, "C", "In the text, \"must\" expresses a stronger obligation than \"should\".",
+         "\"Must\" = obrigação forte (tem de); \"should\" = conselho (deveria).", ""),
+        (A, "C", "The word \"Otherwise\" means if this is not done, referring to the training of staff and the testing of systems.",
+         "\"Otherwise\" = caso contrário.", "otherwise = caso contrário."),
+        (A, "E", "The word \"Nevertheless\" introduces a conclusion that follows logically from the previous sentence and could be replaced by therefore.",
+         "\"Nevertheless\" = no entanto (contraste); \"therefore\" = portanto (conclusão). Os sentidos são diferentes.", "nevertheless/nonetheless = no entanto; therefore/thus = portanto."),
+        (A, "C", "The expression \"as well\", at the end of the text, has the same meaning as too.",
+         "\"As well\" = também.", ""),
+        (A, "E", "The pronoun \"they\", in \"before they are used in real sessions\", refers to the staff.",
+         "\"They\" retoma \"systems\" (os sistemas devem ser testados antes de serem usados).", ""),
+        (A, "C", "The expression \"cannot guarantee\" indicates that technology, by itself, is not enough to ensure transparency.",
+         "\"Technology alone cannot guarantee transparency\": regras e atitudes também precisam mudar.", ""),
+        (A, "E", "The expression \"may struggle\" indicates that the difficulty is certain to happen.",
+         "\"May\" = possibilidade (podem ter dificuldade), não certeza.", ""),
+        (A, "C", "In the first sentence, \"keep up with\" means to stay at the same level or pace as something that is changing.",
+         "\"Keep up with\" = acompanhar o ritmo.", "keep up with = acompanhar; catch up = alcançar."),
+    ]},
+]

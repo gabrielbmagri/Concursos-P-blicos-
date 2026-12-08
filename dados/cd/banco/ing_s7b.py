@@ -1,0 +1,58 @@
+# Banco ING · S7-ING — Compreensão de texto (2), reforço por relevância: ideia central, detalhe, inferência, referência pronominal e conectivos. Textos curtos sobre parlamento. Textos próprios.
+A = "S7-ING"
+TEXTOS = {
+    "S7b_T1": {"titulo": "Text VII", "corpo": [
+        "Many national parliaments now allow citizens to submit petitions online. If a petition gathers enough signatures, the issue may be debated in committee or even in the plenary. Supporters say the system brings people closer to their representatives. Critics, on the other hand, point out that most petitions never lead to any change in the law, which can leave participants feeling ignored.",
+        "A study of one such system found that petitioners valued being heard almost as much as winning. When they received a clear explanation of why their proposal had been rejected, they were more likely to trust the institution than those who received no answer at all. The lesson seems simple: the way a parliament says no matters.",
+    ]},
+    "S7b_T2": {"titulo": "Text VIII", "corpo": [
+        "Remote voting was introduced in many legislatures during the pandemic as a temporary measure. Members could take part in sessions from their homes or offices, using secure applications to register their votes. Once the health emergency ended, some parliaments returned fully to in-person sessions, while others kept a hybrid model.",
+        "Defenders of remote participation stress that it reduces travel costs and allows members to stay closer to their constituencies. Opponents fear that it weakens debate, since informal conversations in corridors are an important part of building agreements. There is also a symbolic dimension: for many, a parliament is not only a decision-making body but also a physical place where representatives meet face to face.",
+    ]},
+}
+GRUPOS = [
+    {"m": "ING", "tx": "S7b_T1", "cmd": "Judge the following items according to text VII.", "itens": [
+        (A, "C", "According to the text, a petition that collects enough signatures may be debated by legislators.",
+         "\"If a petition gathers enough signatures, the issue may be debated in committee or even in the plenary\" (gather = reunir, juntar).", ""),
+        (A, "E", "According to the critics mentioned in the text, most petitions lead to changes in the law.",
+         "Os críticos dizem o contrário: \"most petitions never lead to any change in the law\".", ""),
+        (A, "C", "The expression \"on the other hand\" introduces a point of view that contrasts with the one presented in the previous sentence.",
+         "\"On the other hand\" = por outro lado: opõe os críticos aos apoiadores.", "on the other hand = por outro lado."),
+        (A, "E", "According to the study, petitioners cared only about having their proposals approved.",
+         "Eles valorizavam ser ouvidos \"almost as much as winning\" (quase tanto quanto vencer). \"Only\" contradiz o texto.", ""),
+        (A, "C", "It can be inferred from the second paragraph that explaining why a proposal was rejected can increase citizens' trust in the institution.",
+         "Quem recebeu explicação clara \"were more likely to trust the institution\" do que quem não recebeu resposta.", ""),
+        (A, "E", "The pronoun \"they\", in \"they were more likely to trust the institution\", refers to the representatives.",
+         "\"They\" retoma \"petitioners\" (os autores das petições), que receberam a explicação.", "Pronome: procure o substantivo plural mais próximo que faça sentido."),
+        (A, "C", "The sentence \"the way a parliament says no matters\" means that how a refusal is communicated is important.",
+         "\"Matters\" aqui é verbo: \"importa\". O modo de dizer não importa.", "matter (verbo) = importar; It doesn't matter = não importa."),
+        (A, "E", "In the last sentence of the text, the word \"matters\" is a plural noun meaning \"subjects\".",
+         "É verbo no presente (the way [...] matters = o modo [...] importa), não substantivo.", ""),
+        (A, "C", "The text suggests that the way parliament responds to petitions can affect citizens' trust even when the petition is rejected.",
+         "É a lição do texto: \"the way a parliament says no matters\".", ""),
+        (A, "E", "According to the text, online petitions are mandatory in all national parliaments.",
+         "O texto diz \"Many national parliaments now allow\" (permitem), não que sejam obrigatórias em todos.", "allow = permitir; mandatory = obrigatório."),
+    ]},
+    {"m": "ING", "tx": "S7b_T2", "cmd": "Based on text VIII, judge the following items.", "itens": [
+        (A, "C", "According to the text, remote voting was first adopted as a temporary response to the pandemic.",
+         "\"Remote voting was introduced [...] during the pandemic as a temporary measure\".", ""),
+        (A, "E", "The text states that all parliaments abandoned remote participation after the health emergency.",
+         "\"Some parliaments returned fully to in-person sessions, while others kept a hybrid model.\"", ""),
+        (A, "C", "The word \"while\" (end of the first paragraph) establishes a contrast between two groups of parliaments.",
+         "\"While\" aqui = enquanto (contraste): uns voltaram ao presencial, outros mantiveram o híbrido.", "while = enquanto (tempo ou contraste)."),
+        (A, "E", "According to its defenders, remote participation increases travel costs.",
+         "Os defensores dizem que \"it reduces travel costs\".", ""),
+        (A, "C", "Opponents of remote participation believe that informal conversations in corridors help to build agreements.",
+         "\"Informal conversations in corridors are an important part of building agreements.\"", ""),
+        (A, "E", "In \"since informal conversations in corridors are an important part\", the word \"since\" expresses time and could be replaced by from the moment that.",
+         "Aqui \"since\" indica causa (= because, já que). Também pode indicar tempo (desde), mas não neste contexto.", "since = desde (tempo) ou já que (causa)."),
+        (A, "C", "The last sentence indicates that, for many people, a parliament has a meaning that goes beyond its role in making decisions.",
+         "\"Not only a decision-making body but also a physical place where representatives meet face to face.\"", "not only... but also = não só... mas também."),
+        (A, "C", "The word \"constituencies\" refers to the areas or groups of voters that members of parliament represent.",
+         "Constituency = distrito eleitoral, base eleitoral.", ""),
+        (A, "E", "In \"Once the health emergency ended\", the word \"Once\" means only one time.",
+         "No início de oração, \"once\" = assim que, quando.", "once (conjunção) = assim que."),
+        (A, "E", "The main purpose of the text is to argue that remote voting should be made compulsory.",
+         "O texto expõe argumentos de defensores e opositores, sem defender obrigatoriedade (compulsory = obrigatório).", ""),
+    ]},
+]
