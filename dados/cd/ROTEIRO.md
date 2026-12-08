@@ -134,8 +134,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S3-K7 administração pública na CF
 - [x] S4-K5 direitos políticos e partidos
 - [x] S5-K6a organização político-administrativa
-- [ ] S6-K6b competências e intervenção
-- [ ] S7-K4 nacionalidade
+- [x] S6-K6b competências e intervenção
+- [x] S7-K4 nacionalidade
 
 
 ### Regimento Interno e Regimento Comum, P1 (RI)
@@ -207,3 +207,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: CON S1-K8 (45) e S2-K2a (38). CON 124/450. Próximo: S3-K2b.
 - 08/12/2026: CON S3-K2b (31) e S3-K7 (32). CON 187/450. Próximo: S4-K5.
 - 08/12/2026: CON S4-K5 (39) e S5-K6a (35). CON 261/450. Próximo: S6-K6b.
+- 08/12/2026: CON S6-K6b (34) e S7-K4 (30). Fila de CON concluída (325/450). Próximo: RI S2-G3a.
