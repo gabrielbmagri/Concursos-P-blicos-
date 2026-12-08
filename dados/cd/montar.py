@@ -27,6 +27,20 @@ MATERIAS = [
 DIST = {"POR": 22, "ING": 10, "ADM": 18, "CON": 13, "RI": 12, "TI": 15, "LIN": 23, "ASR": 27, "PL": 30, "CP": 10}
 PROVAS = {1: "CONHECIMENTOS BÁSICOS", 2: "CONHECIMENTOS ESPECÍFICOS"}
 
+# Meta de itens novos no banco por assunto. Padrão: 50.
+# Português e Inglês (pedido de 08/12/2026): ~60 itens por semana em cada × 6 semanas até a prova = 360 por matéria,
+# repartidos pela incidência nas provas Cebraspe da CD (2025 e 2026). Português: piso de 12 por assunto + 180
+# proporcionais (52 itens contados: interpretação/tipologia 18, termos 8, reescrita I 7, colocação/tempos 4, pontuação 3,
+# reescrita II 2, subordinação 2, crase 2, concordância verbal 2, e 1 cada em coesão, classes, coordenação e
+# concordância nominal; regência 0). Inglês: ~70% dos itens são de compreensão, então as missões só de compreensão
+# (Ing 1) ficam com 44 e as que somam gramática ou inglês contemporâneo, com 38.
+META_PADRAO = 50
+META_BANCO = {
+    "S8-P10": 74, "S2-P2a": 40, "S7-P9a": 36, "S6-P6": 26, "S3-P3": 22, "S7-P9b": 19, "S2-P2c": 19, "S5-P5b": 19,
+    "S3-P4a": 19, "S6-P8": 16, "S2-P2b": 15, "S4-P4b": 15, "S1-P1a": 14, "S1-P1b": 14, "S5-P5a": 12,
+    "S1-ING": 44, "S4-ING": 44, "S7-ING": 44, "S2-ING": 38, "S3-ING": 38, "S5-ING": 38, "S6-ING": 38, "S8-ING": 38, "S9-ING": 38,
+}
+
 erros = []
 
 def carregar(p):
@@ -182,6 +196,19 @@ hb = hashlib.sha1(bj.encode()).hexdigest()[:8]
 index = {"materias": [{"k": k, "p": p, "n": n, "ass": ass[k]} for k, p, n in MATERIAS], "metaMat": meta_mat,
          "sims": index_sims, "banco": {"arquivo": f"dados/banco.json?v={hb}", "n": len(banco_itens)}}
 (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+pa = {}
+for o in banco_itens:
+    if o["src"] == "B":
+        x = pa.setdefault(o["a"], [0, 0])
+        x[0] += 1
+        x[1] += o["g"] == "C"
+for a_, (n_, c_) in sorted(pa.items()):
+    print(f"  {a_}: {n_}/{META_BANCO.get(a_, META_PADRAO)} itens novos, {c_} certos ({round(100 * c_ / n_)}%)" + ("  <- desequilibrado" if not 0.35 <= c_ / n_ <= 0.65 else ""))
+print("progresso do banco (itens novos / meta):")
+for k, _, _ in MATERIAS:
+    meta_k = sum(META_BANCO.get(a["id"], META_PADRAO) for a in ass[k])
+    feito = sum(min(pa.get(a["id"], [0])[0], META_BANCO.get(a["id"], META_PADRAO)) for a in ass[k])
+    print(f"  {k}: {feito}/{meta_k}")
 por = {}
 for o in banco_itens:
     por[o["m"]] = por.get(o["m"], 0) + 1

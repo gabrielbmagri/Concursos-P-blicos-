@@ -14,4 +14,4 @@ Distribuição fixa: POR 22, ING 10, ADM 18, CON 13, RI 12, TI 15 | LIN 23, ASR 
 `python3 dados/cd/montar.py` valida tudo e grava `painel/questoes/dados/` (index.json, banco.json, sNN.json). Depois publique (ver CLAUDE.md).
 
 ## Próximos passos
-Banco com cerca de 50 itens por assunto, matéria por matéria, e simulados 2 a 10 intercalados.
+Banco: meta de 50 itens novos por assunto; Português e Inglês têm 360 cada (60 por semana × 6 semanas até a prova), repartidos pela incidência nas provas Cebraspe da CD (tabela `META_BANCO` em `montar.py`, que imprime o progresso). Feito: PL S1-G1a e S1-G1b. Depois: resto de PL, Português, Inglês e as demais matérias, com os simulados 2 a 10 intercalados.
