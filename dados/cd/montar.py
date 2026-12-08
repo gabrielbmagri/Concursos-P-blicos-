@@ -38,10 +38,14 @@ PROVAS = {1: "CONHECIMENTOS BÁSICOS", 2: "CONHECIMENTOS ESPECÍFICOS"}
 # ~77% da prova com só 55% do banco. Reforço de +180 itens neles (interpretação +70, termos +35, reescrita I +35,
 # colocação/tempos +20, pontuação +20) leva a ~70%. Inglês: provas cobram compreensão, tempos e conectivos; idioms e
 # phrasal verbs quase não aparecem, então o reforço vai para compreensão (S4/S7) e gramática de sentido (S5).
+# Ciência Política (08/12/2026): 10 itens na prova; na de 2025 caíram formas/sistemas de governo e teoria da democracia
+# (CP1), presidencialismo de coalizão e Lijphart (CP3) e política internacional (CP8). Meta total ~300, com peso nesses.
 META_PADRAO = 50
 META_BANCO = {
     "S8-P10": 144, "S2-P2a": 75, "S7-P9a": 71, "S6-P6": 46, "S3-P3": 42, "S7-P9b": 19, "S2-P2c": 19, "S5-P5b": 19,
     "S3-P4a": 19, "S6-P8": 16, "S2-P2b": 15, "S4-P4b": 15, "S1-P1a": 14, "S1-P1b": 14, "S5-P5a": 12,
+    "S1-CP1": 60, "S3-CP3": 50, "S2-CP2": 35, "S4-CP4a": 25, "S5-CP4b": 30, "S9-CP8": 30,
+    "S6-CP5a": 20, "S7-CP5b": 15, "S8-CP6": 20, "S8-CP7": 15,
     "S1-ING": 44, "S4-ING": 74, "S7-ING": 64, "S5-ING": 58, "S2-ING": 38, "S3-ING": 38, "S6-ING": 38, "S8-ING": 38, "S9-ING": 38,
 }
 
