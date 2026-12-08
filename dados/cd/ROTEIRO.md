@@ -106,8 +106,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S2-A2b ato administrativo II e parecer
 - [x] S2-A3 poderes administrativos
 - [x] S3-A4a Lei 8.112 arts. 2 a 39
-- [ ] S3-A4b Lei 8.112 arts. 40 a 115
-- [ ] S4-A5a Lei 8.112 arts. 116 a 142
+- [x] S3-A4b Lei 8.112 arts. 40 a 115
+- [x] S4-A5a Lei 8.112 arts. 116 a 142
 - [ ] S4-A5b PAD (arts. 143 a 182)
 - [ ] S5-A6 Lei 9.784/1999
 - [ ] S5-A7 responsabilidade civil do Estado
@@ -196,3 +196,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: LIN S9-L11b (31): LIN completo (640). ADM S1-A1 (40). Próximo: S1-A2a.
 - 08/12/2026: ADM S1-A2a (38) e S2-A2b (34). ADM 112/750. Próximo: S2-A3.
 - 08/12/2026: ADM S2-A3 (33) e S3-A4a (42). ADM 187/750. Próximo: S3-A4b.
+- 08/12/2026: ADM S3-A4b (37) e S4-A5a (37). ADM 261/750. Próximo: S4-A5b.
