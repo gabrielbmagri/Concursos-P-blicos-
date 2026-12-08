@@ -87,8 +87,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S3-L3 leitura e interpretação
 - [x] S3-L4 semântica lexical e formação de palavras
 - [x] S4-L5a teoria da enunciação
-- [ ] S4-L5b análise do discurso
-- [ ] S5-L6a gêneros e tipos textuais
+- [x] S4-L5b análise do discurso
+- [x] S5-L6a gêneros e tipos textuais
 - [ ] S5-L6b intertextualidade, retextualização e paráfrase
 - [ ] S6-L7a variação linguística
 - [ ] S6-L7b oralidade × escrita, normas e gramáticas
@@ -188,3 +188,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: LIN S1-L1b (38) e S2-L2a (39). LIN 118/900. Próximo: S2-L2b.
 - 08/12/2026: LIN S2-L2b (41) e S3-L3 (37). LIN 196/900. Próximo: S3-L4.
 - 08/12/2026: LIN S3-L4 (38) e S4-L5a (33). LIN 267/900. Próximo: S4-L5b.
+- 08/12/2026: LIN S4-L5b (33) e S5-L6a (33). LIN 333/900. Próximo: S5-L6b.
