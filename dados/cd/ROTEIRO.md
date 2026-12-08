@@ -139,8 +139,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 
 
 ### Regimento Interno e Regimento Comum, P1 (RI)
-- [ ] S2-G3a RICD arts. 1 a 12
-- [ ] S2-G3b RICD arts. 13 a 24
+- [x] S2-G3a RICD arts. 1 a 12
+- [x] S2-G3b RICD arts. 13 a 24
 - [ ] S4-G5a RICD arts. 65 a 79
 - [ ] S4-G5b RICD arts. 80 a 94
 - [ ] S7-G9 RICD arts. 226 a 251 e 262 a 273
@@ -208,3 +208,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: CON S3-K2b (31) e S3-K7 (32). CON 187/450. Próximo: S4-K5.
 - 08/12/2026: CON S4-K5 (39) e S5-K6a (35). CON 261/450. Próximo: S6-K6b.
 - 08/12/2026: CON S6-K6b (34) e S7-K4 (30). Fila de CON concluída (325/450). Próximo: RI S2-G3a.
+- 08/12/2026: RI S2-G3a (41) e S2-G3b (42). RI 83/300. Próximo: S4-G5a.
