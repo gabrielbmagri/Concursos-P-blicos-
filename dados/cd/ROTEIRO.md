@@ -114,8 +114,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S6-A8 improbidade (Lei 8.429)
 - [x] S6-A9 Lei 14.133 I
 - [x] S7-A10 Lei 14.133 II
-- [ ] S7-A11 governança (Decreto 9.203)
-- [ ] S8-A12 LAI e LGPD
+- [x] S7-A11 governança (Decreto 9.203)
+- [x] S8-A12 LAI e LGPD
 
 
 ### TI e dados (TI)
@@ -200,3 +200,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: ADM S4-A5b (36) e S5-A6 (36). ADM 333/750. Próximo: S5-A7.
 - 08/12/2026: ADM S5-A7 (31) e S6-A8 (37). ADM 401/750. Próximo: S6-A9.
 - 08/12/2026: ADM S6-A9 (39) e S7-A10 (37). ADM 477/750. Próximo: S7-A11.
+- 08/12/2026: ADM S7-A11 (37) e S8-A12 (34). Fila de ADM concluída (548/750). Próximo: TI S1-T4.
