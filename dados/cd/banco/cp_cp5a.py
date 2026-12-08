@@ -1,0 +1,53 @@
+# Banco CP · S6-CP5a — Teoria do Estado: elementos do Estado, soberania (Bodin), contratualistas (Hobbes, Locke, Rousseau), visões marxistas (Marx, Gramsci), formas de Estado (unitário, federal, confederação) e tipos de Estado (liberal, social; Esping-Andersen). Formato da Cebraspe na CD.
+A = "S6-CP5a"
+TEXTOS = {
+    "cp5a_contrato": {"titulo": "Texto CP5-I", "corpo": [
+        "Os autores contratualistas partiram de uma situação hipotética anterior à sociedade política, o estado de natureza, para explicar por que os indivíduos aceitariam submeter-se a uma autoridade comum. As respostas divergem quanto à natureza humana, aos direitos existentes antes do pacto e aos limites do poder que dele resulta.",
+    ]},
+}
+GRUPOS = [
+    {"m": "CP", "tx": "cp5a_contrato", "cmd": "Considerando o texto CP5-I, julgue os itens a seguir, acerca dos autores contratualistas.", "itens": [
+        (A, "C", "Para Hobbes, o estado de natureza é uma condição de guerra de todos contra todos, na qual a vida humana seria solitária, pobre, sórdida, embrutecida e curta.",
+         "\"Leviatã\" (1651): sem poder comum, prevalecem o medo e a insegurança.", ""),
+        (A, "C", "Em Hobbes, o pacto institui um soberano com poder absoluto e indivisível, ao qual os súditos transferem seu direito de governar a si mesmos, em troca de segurança.",
+         "A soberania não pode ser dividida sem destruir o Estado.", "Hobbes: medo → pacto → soberano absoluto."),
+        (A, "E", "Segundo Locke, os indivíduos, ao celebrarem o pacto, renunciam integralmente aos seus direitos naturais em favor do governo, que não pode ser contestado.",
+         "Para Locke, o governo existe para proteger os direitos naturais (vida, liberdade e propriedade), e o povo tem direito de resistência quando o governo os viola.", "Locke: governo limitado + direito de resistência."),
+        (A, "C", "Para Locke, no estado de natureza já existem direitos naturais, como a propriedade, mas falta um juiz imparcial para resolver os conflitos, o que motiva a formação da sociedade política.",
+         "\"Segundo tratado sobre o governo civil\" (1689).", ""),
+        (A, "C", "Rousseau sustenta que a soberania reside na vontade geral, que é inalienável e indivisível e, por isso, não pode ser representada.",
+         "\"Do contrato social\" (1762): os deputados são apenas comissários do povo.", "Rousseau: vontade geral, soberania popular não representável."),
+        (A, "E", "Para Rousseau, a vontade geral corresponde à soma das vontades particulares dos cidadãos, apurada pela maioria dos votos.",
+         "Rousseau distingue vontade geral (voltada ao interesse comum) de vontade de todos (soma das vontades particulares).", ""),
+        (A, "E", "Os contratualistas concebiam o estado de natureza como um período histórico documentado, anterior ao surgimento das primeiras civilizações.",
+         "O texto o descreve como situação \"hipotética\": é um recurso lógico para justificar o poder político.", ""),
+    ]},
+    {"m": "CP", "cmd": "Julgue os itens seguintes, relativos à teoria do Estado.", "itens": [
+        (A, "C", "Jean Bodin definiu a soberania como o poder absoluto e perpétuo de uma república, conceito central na formação do Estado moderno.",
+         "\"Os seis livros da República\" (1576).", ""),
+        (A, "C", "A doutrina tradicional aponta povo, território e soberania (ou governo soberano) como elementos constitutivos do Estado.",
+         "Teoria dos três elementos (Jellinek).", ""),
+        (A, "E", "Os conceitos de povo e de população são sinônimos na teoria do Estado, pois ambos abrangem todas as pessoas que se encontram no território, inclusive estrangeiros de passagem.",
+         "População é conceito demográfico (todos os presentes); povo é conceito jurídico-político (os vinculados ao Estado pela nacionalidade/cidadania).", ""),
+        (A, "C", "No Manifesto Comunista, Marx e Engels afirmam que o poder executivo do Estado moderno é apenas um comitê para gerir os negócios comuns de toda a burguesia.",
+         "Visão instrumental do Estado como expressão da dominação de classe.", ""),
+        (A, "C", "Antonio Gramsci ampliou a noção de Estado ao incluir a sociedade civil e o papel da hegemonia, entendida como direção intelectual e moral obtida também pelo consenso, e não apenas pela coerção.",
+         "Estado ampliado = sociedade política + sociedade civil.", ""),
+        (A, "E", "Na confederação, os Estados-membros abrem mão de sua soberania e subordinam-se a uma constituição comum, sem direito de retirada.",
+         "Na confederação, os Estados conservam a soberania, vinculam-se por tratado e, em regra, têm direito de secessão. O federalismo é que se funda em constituição e veda a secessão.", "Confederação: tratado, soberania, secessão. Federação: constituição, autonomia, indissolubilidade."),
+        (A, "C", "No Estado federal, os entes federados são autônomos, mas não soberanos, pois a soberania pertence ao Estado como um todo.",
+         "No Brasil: União, estados, DF e municípios são autônomos (CF, art. 18); a soberania é da República Federativa.", ""),
+        (A, "E", "O Estado unitário caracteriza-se pela impossibilidade de qualquer descentralização administrativa, devendo todas as decisões ser tomadas pelo governo central.",
+         "Estados unitários podem ser descentralizados administrativamente (regiões, províncias); o que falta é a autonomia política constitucionalmente garantida.", ""),
+        (A, "C", "Na tipologia de Gøsta Esping-Andersen, os Estados de bem-estar social classificam-se em liberal, conservador-corporativo e social-democrata, segundo o grau de desmercantilização e o padrão de estratificação que produzem.",
+         "\"Os três mundos do capitalismo de bem-estar\" (1990).", ""),
+        (A, "E", "O Estado liberal clássico caracteriza-se pela ampla intervenção estatal na economia e pela oferta universal de serviços sociais.",
+         "Essa é a marca do Estado social. O liberal clássico limita-se à garantia das liberdades, da propriedade e da ordem.", ""),
+        (A, "C", "O conceito de Estado de direito pressupõe a submissão do próprio poder estatal ao ordenamento jurídico, com garantia de direitos e controle dos atos do poder público.",
+         "Contraposição ao Estado absoluto, em que o soberano está acima da lei.", ""),
+        (A, "E", "Na teoria do Estado, nação e Estado são conceitos idênticos, de modo que não pode haver Estado formado por mais de uma nação.",
+         "Nação é comunidade cultural ou política; Estado é organização jurídico-política. Há Estados plurinacionais e nações sem Estado.", ""),
+        (A, "C", "Maquiavel é considerado um dos fundadores do pensamento político moderno por tratar a política como esfera autônoma, analisada a partir da realidade efetiva das coisas, e não de ideais morais ou religiosos.",
+         "A \"verità effettuale della cosa\" de \"O Príncipe\".", ""),
+    ]},
+]
