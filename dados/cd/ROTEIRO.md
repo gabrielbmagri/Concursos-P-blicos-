@@ -72,18 +72,93 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S9-ING (38)
 
 ### Reconhecimento de fala, transcrição e IA (ASR, cerca de 50 por assunto)
+- [x] S4-F1a ASR: fundamentos, modelos end-to-end, LLMs multimodais de áudio
+- [x] S5-F1b diarização, português do Brasil e ferramentas
+- [ ] S7-F2a degravação e revisão de transcrições
+- [ ] S8-F2b pós-processamento de transcrições
+- [ ] S9-F3 IA no parlamento, LGPD, direitos autorais e segurança em pipelines
+
 
 ### Linguística (LIN)
+- [ ] S1-L1a signo linguístico I
+- [ ] S1-L1b signo II: referente, referência, sentido, denotação e conotação
+- [ ] S2-L2a categorias semânticas I
+- [ ] S2-L2b categorias semânticas II: aspecto e papéis semânticos
+- [ ] S3-L3 leitura e interpretação
+- [ ] S3-L4 semântica lexical e formação de palavras
+- [ ] S4-L5a teoria da enunciação
+- [ ] S4-L5b análise do discurso
+- [ ] S5-L6a gêneros e tipos textuais
+- [ ] S5-L6b intertextualidade, retextualização e paráfrase
+- [ ] S6-L7a variação linguística
+- [ ] S6-L7b oralidade × escrita, normas e gramáticas
+- [ ] S7-L8 funções da linguagem, retórica e oratória parlamentar
+- [ ] S7-L9a comunicações oficiais I
+- [ ] S8-L9b comunicações oficiais II
+- [ ] S8-L10 noções de lógica
+- [ ] S9-L11a LC 95/1998 I (arts. 1 a 11)
+- [ ] S9-L11b LC 95/1998 II (arts. 12 a 19)
+
 
 ### Direito Administrativo e Administração Pública (ADM)
+- [ ] S1-A1 Estado, governo, princípios e organização administrativa
+- [ ] S1-A2a ato administrativo I
+- [ ] S2-A2b ato administrativo II e parecer
+- [ ] S2-A3 poderes administrativos
+- [ ] S3-A4a Lei 8.112 arts. 2 a 39
+- [ ] S3-A4b Lei 8.112 arts. 40 a 115
+- [ ] S4-A5a Lei 8.112 arts. 116 a 142
+- [ ] S4-A5b PAD (arts. 143 a 182)
+- [ ] S5-A6 Lei 9.784/1999
+- [ ] S5-A7 responsabilidade civil do Estado
+- [ ] S6-A8 improbidade (Lei 8.429)
+- [ ] S6-A9 Lei 14.133 I
+- [ ] S7-A10 Lei 14.133 II
+- [ ] S7-A11 governança (Decreto 9.203)
+- [ ] S8-A12 LAI e LGPD
+
 
 ### TI e dados (TI)
+- [ ] S1-T4 IA, dados e visualização
+- [ ] S2-T1a Office 365 I
+- [ ] S5-T1b Excel
+- [ ] S8-T2 redes, internet e comunicação
+- [ ] S8-T3 segurança da informação
+
 
 ### Direito Constitucional (CON)
+- [ ] S1-K1 princípios fundamentais e direitos sociais
+- [ ] S1-K8 Poder Legislativo e estatuto dos parlamentares
+- [ ] S2-K2a art. 5.º I
+- [ ] S3-K2b remédios constitucionais
+- [ ] S3-K7 administração pública na CF
+- [ ] S4-K5 direitos políticos e partidos
+- [ ] S5-K6a organização político-administrativa
+- [ ] S6-K6b competências e intervenção
+- [ ] S7-K4 nacionalidade
+
 
 ### Regimento Interno e Regimento Comum, P1 (RI)
+- [ ] S2-G3a RICD arts. 1 a 12
+- [ ] S2-G3b RICD arts. 13 a 24
+- [ ] S4-G5a RICD arts. 65 a 79
+- [ ] S4-G5b RICD arts. 80 a 94
+- [ ] S7-G9 RICD arts. 226 a 251 e 262 a 273
+- [ ] S8-G10c Regimento Comum, Título I e Título IV (até o art. 103)
+
 
 ### Ciência Política (CP)
+- [ ] S1-CP1 regimes, sistemas e formas de governo
+- [ ] S2-CP2 representação e partidos
+- [ ] S3-CP3 poderes e relações entre poderes
+- [ ] S4-CP4a sistemas eleitorais I
+- [ ] S5-CP4b sistemas eleitorais II
+- [ ] S6-CP5a teoria do Estado
+- [ ] S7-CP5b formação dos Estados nacionais
+- [ ] S8-CP6 formação do Estado brasileiro
+- [ ] S8-CP7 história do voto e dos partidos
+- [ ] S9-CP8 política internacional e brasileira contemporânea
+
 
 ### Simulados 3 a 10 (SÓ DEPOIS DO BANCO COMPLETO)
 Decisão do usuário em 08/12/2026: terminar primeiro todos os blocos de questões e só então montar os simulados. Antes de montar, analise as provas anteriores em `dados/referencias-cd/` e meça a incidência de cada assunto (o que a banca mais cobra e como cobra). Distribua os itens de cada simulado por essa incidência, cubra todos os assuntos do edital ao longo dos 8 simulados e varie a peça da discursiva entre eles.
@@ -107,3 +182,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: Inglês S3-ING (38) e S4-ING (44). ING 164/360. Próximo: S5-ING.
 - 08/12/2026: Inglês S5-ING (38) e S6-ING (38). ING 240/360. Próximo: S7-ING. (Painel: questões respondem com um clique, botão Desfazer, sem campo de comentário.)
 - 08/12/2026: Inglês S7, S8 e S9-ING. Inglês completo (360/360). Próximo: ASR.
+- 08/12/2026: ASR S4-F1a (49) e S5-F1b (42). ASR 91/250. Filas das demais matérias acrescentadas. Próximo: S7-F2a.
