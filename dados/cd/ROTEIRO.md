@@ -123,11 +123,11 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S2-T1a Office 365 I
 - [x] S5-T1b Excel
 - [x] S8-T2 redes, internet e comunicação
-- [ ] S8-T3 segurança da informação
+- [x] S8-T3 segurança da informação
 
 
 ### Direito Constitucional (CON)
-- [ ] S1-K1 princípios fundamentais e direitos sociais
+- [x] S1-K1 princípios fundamentais e direitos sociais
 - [ ] S1-K8 Poder Legislativo e estatuto dos parlamentares
 - [ ] S2-K2a art. 5.º I
 - [ ] S3-K2b remédios constitucionais
@@ -203,3 +203,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: ADM S7-A11 (37) e S8-A12 (34). Fila de ADM concluída (548/750). Próximo: TI S1-T4.
 - 08/12/2026: TI S1-T4 (36) e S2-T1a (35). TI 71/250. Próximo: S5-T1b.
 - 08/12/2026: TI S5-T1b (38) e S8-T2 (35). TI 144/250. Próximo: S8-T3.
+- 08/12/2026: TI S8-T3 (34; fila de TI concluída, 178/250) e CON S1-K1 (41). Próximo: S1-K8.
