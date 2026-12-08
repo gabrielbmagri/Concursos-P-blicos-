@@ -83,8 +83,8 @@ Textos em inglês. S1/S4/S7-ING têm 44 itens cada; os demais têm 38.
 - [x] S1-L1a signo linguístico I
 - [x] S1-L1b signo II: referente, referência, sentido, denotação e conotação
 - [x] S2-L2a categorias semânticas I
-- [ ] S2-L2b categorias semânticas II: aspecto e papéis semânticos
-- [ ] S3-L3 leitura e interpretação
+- [x] S2-L2b categorias semânticas II: aspecto e papéis semânticos
+- [x] S3-L3 leitura e interpretação
 - [ ] S3-L4 semântica lexical e formação de palavras
 - [ ] S4-L5a teoria da enunciação
 - [ ] S4-L5b análise do discurso
@@ -186,3 +186,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: ASR S7-F2a (38) e S8-F2b (35). ASR 164/250. Próximo: S9-F3.
 - 08/12/2026: ASR S9-F3 (42): ASR completo (206). LIN S1-L1a (41). Próximo: S1-L1b.
 - 08/12/2026: LIN S1-L1b (38) e S2-L2a (39). LIN 118/900. Próximo: S2-L2b.
+- 08/12/2026: LIN S2-L2b (41) e S3-L3 (37). LIN 196/900. Próximo: S3-L4.
