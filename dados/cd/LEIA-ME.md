@@ -2,6 +2,8 @@
 
 Sistema à parte, em `painel-de-metas.web.app/questoes/` (menu do Atlas: "Banco de questões e simulados"). Mesmo login do painel; o progresso fica em `usuarios/{uid}/cd/estado`. As questões C/E do banco do Atlas (`usuarios/{uid}/questoes`) aparecem junto, sem duplicar (só leitura).
 
+Tela: página única no visual do CPA (verde Câmara): contagem, cartões por matéria (P1 e P2), blocos gerais, desempenho, erradas e simulados. O treino abre direto numa tela de prova com filtros embutidos (assuntos, quais questões, origem, ordem), ir para o assunto, próximo assunto, 1ª, aleatória, ocultar feitas e mapa.
+
 ## Fontes
 - `simulados/sNN_p1.py` (itens 1–90), `sNN_p2.py` (91–180) e `sNN_disc.py` (2 questões + peça técnica, com aspectos e padrão de resposta).
 - `banco/*.py`: banco de treino por matéria (mesmo formato: `TEXTOS` e `GRUPOS`).

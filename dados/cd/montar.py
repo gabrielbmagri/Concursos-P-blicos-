@@ -151,8 +151,13 @@ for num in nums:
     index_sims.append({"id": sid, "titulo": sim["titulo"], "criado": sim["criado"], "arquivo": f"dados/s{num:02d}.json?v={h}", "n": len(itens)})
     for k, t in textos.items():
         banco_txt[f"{sid}:{k}"] = t
+    cmd_de = {}
+    for pr in provas:
+        for g in pr["grupos"]:
+            for k in range(g["ini"], g["fim"] + 1):
+                cmd_de[k] = g["cmd"]
     for o in itens:
-        b = dict(o, src=sid, sn=o["n"])
+        b = dict(o, src=sid, sn=o["n"], k=cmd_de.get(o["n"], ""))
         del b["n"]
         if b.get("tx"):
             b["tx"] = f"{sid}:{b['tx']}"
@@ -173,6 +178,7 @@ for p in sorted((R / "banco").glob("*.py")) if (R / "banco").exists() else []:
                 continue
             o["id"] = "B" + hashlib.sha1((o["a"] + "|" + o["e"]).encode()).hexdigest()[:10]
             o["src"] = "B"
+            o["k"] = g["cmd"]
             ch = o["e"].lower()[:90]
             if ch in enunciados:
                 erros.append(f"{p.name}: enunciado repetido de {enunciados[ch]}")
