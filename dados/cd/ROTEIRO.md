@@ -181,7 +181,7 @@ Fila (um item por rodada; publique ao fim de cada simulado):
 - [x] SIM-0 medir a incidência por matéria e assunto nas provas de `dados/referencias-cd/texto/` e gravar em `dados/referencias-cd/INCIDENCIA.md` (assuntos que mais caem, forma de cobrança, nível, extensão média dos itens, % de situações hipotéticas); definir a distribuição de assuntos dos 8 simulados e a peça de cada discursiva
 - [x] SIM-3 Simulado 3 (P1 + P2 + discursiva)
 - [x] SIM-4 Simulado 4
-- [ ] SIM-5 Simulado 5
+- [x] SIM-5 Simulado 5
 - [ ] SIM-6 Simulado 6
 - [ ] SIM-7 Simulado 7
 - [ ] SIM-8 Simulado 8
@@ -248,3 +248,4 @@ Fila (um item por rodada; publique ao fim de cada simulado):
 - 09/12/2026: ASR F4 (44): caso real da Câmara (transição taquígrafo → Registro e Redação, Whisper/Escriba/Azure, WER, vieses, fé pública), pedido do usuário. Pesquisa em `dados/referencias-cd/ASR-CONTEXTO.md`. Próximo: Simulados 3 a 10.
 - 09/12/2026: SIM-0 incidência e cotas em `dados/referencias-cd/INCIDENCIA.md`. Simulado 3 pronto (cotas novas; discursivas: vieses do ASR e fé pública, retextualização; peça: debate com aparte + sumário). Próximo: SIM-4.
 - 09/12/2026: Simulado 4 pronto (P1 49/90 C, P2 51/90 C; ASR com legenda ao vivo × registro oficial e revisão de alucinação/diarização; discursivas: pronunciamento como gênero oral formal, urgência × prioridade; peça: sumário de sessão deliberativa com várias intervenções). Próximo: SIM-5.
+- 09/12/2026: Simulado 5 pronto (P1 51/90 C, P2 51/90 C; ASR com atas automáticas por LLM, CPI com dado sensível e reunião reservada; discursivas: LGPD em transcrições, presidencialismo de coalizão; peça: ata circunstanciada de audiência pública). Próximo: SIM-6.
