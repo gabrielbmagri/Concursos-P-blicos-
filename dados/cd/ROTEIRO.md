@@ -178,8 +178,8 @@ Decisão do usuário em 08/12/2026: terminar primeiro todos os blocos de questõ
 Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mostra n/meta por assunto.
 
 Fila (um item por rodada; publique ao fim de cada simulado):
-- [ ] SIM-0 medir a incidência por matéria e assunto nas provas de `dados/referencias-cd/texto/` e gravar em `dados/referencias-cd/INCIDENCIA.md` (assuntos que mais caem, forma de cobrança, nível, extensão média dos itens, % de situações hipotéticas); definir a distribuição de assuntos dos 8 simulados e a peça de cada discursiva
-- [ ] SIM-3 Simulado 3 (P1 + P2 + discursiva)
+- [x] SIM-0 medir a incidência por matéria e assunto nas provas de `dados/referencias-cd/texto/` e gravar em `dados/referencias-cd/INCIDENCIA.md` (assuntos que mais caem, forma de cobrança, nível, extensão média dos itens, % de situações hipotéticas); definir a distribuição de assuntos dos 8 simulados e a peça de cada discursiva
+- [x] SIM-3 Simulado 3 (P1 + P2 + discursiva)
 - [ ] SIM-4 Simulado 4
 - [ ] SIM-5 Simulado 5
 - [ ] SIM-6 Simulado 6
@@ -246,3 +246,4 @@ Fila (um item por rodada; publique ao fim de cada simulado):
 - 08/12/2026: CP S9-CP8 (30), S6-CP5a (20), S7-CP5b (15). CP 261/300. Próximo: S8-CP6 e S8-CP7.
 - 09/12/2026: CP S8-CP6 (20) e S8-CP7 (17). Fila de CP concluída (298/300): banco completo. Correção do "samba" na tela de questões no celular. Próximo: revisão do ASR (transição taquigrafia → registro com IA), depois Simulados 3 a 10.
 - 09/12/2026: ASR F4 (44): caso real da Câmara (transição taquígrafo → Registro e Redação, Whisper/Escriba/Azure, WER, vieses, fé pública), pedido do usuário. Pesquisa em `dados/referencias-cd/ASR-CONTEXTO.md`. Próximo: Simulados 3 a 10.
+- 09/12/2026: SIM-0 incidência e cotas em `dados/referencias-cd/INCIDENCIA.md`. Simulado 3 pronto (cotas novas; discursivas: vieses do ASR e fé pública, retextualização; peça: debate com aparte + sumário). Próximo: SIM-4.

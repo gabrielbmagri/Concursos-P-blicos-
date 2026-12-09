@@ -1,0 +1,116 @@
+# Simulado 3 — Prova discursiva (P3): 2 questões (15 pontos, até 20 linhas) e 1 peça técnica (30 pontos, até 50 linhas).
+# Cada aspecto: (código, descrição, valor máximo, o que se espera).
+# Peça deste simulado: edição de debate com aparte e intervenções simultâneas + sumário (S1: pronunciamento; S2: ata sucinta).
+
+DISC = {
+    "questoes": [
+        {
+            "n": 1,
+            "titulo": "Questão 1",
+            "linhas": 20,
+            "valor": 15,
+            "motivador": [
+                "Os testes com transcrição automática na Câmara dos Deputados indicaram taxa de erro de palavras média de 25%, com variação de 8% a 50% conforme o contexto. Observou-se erro maior para vozes femininas, padrão já documentado na literatura internacional, e erros sistemáticos em nomes próprios. Como mitigação, adotaram-se a revisão humana obrigatória de todo texto transcrito, roteiros e retrancas, listas lexicais do domínio legislativo e a manutenção da redação humana qualificada como salvaguarda da fé pública.",
+                "Internet: <parlamericas.org> (apresentação da Câmara dos Deputados, 2026, com adaptações).",
+            ],
+            "comando": "Considerando que o fragmento de texto acima tem caráter unicamente motivador, redija um texto dissertativo acerca dos limites dos sistemas de reconhecimento automático de fala na produção do registro oficial dos debates parlamentares. Ao elaborar seu texto, aborde os seguintes aspectos:",
+            "topicos": [
+                "dois tipos de limitação ou de viés desses sistemas, exemplificados;",
+                "duas medidas, técnicas ou organizacionais, capazes de mitigar essas limitações;",
+                "razões pelas quais a redação final humana se mantém como garantia da fé pública do registro.",
+            ],
+            "aspectos": [
+                ("2.1", "Apresentação e estrutura textuais: legibilidade, respeito às margens e indicação de parágrafos", 1.5,
+                 "Texto dissertativo em parágrafos, com introdução breve, desenvolvimento dos três tópicos e fechamento."),
+                ("2.2.1", "Limitações e vieses, com exemplos", 4.5,
+                 "Apresentar DOIS entre: viés de gênero (WER maior para vozes femininas, por sub-representação nos dados de treino, timbre e prosódia); sotaques e variedades regionais menos representados; nomes próprios, siglas e termos regimentais (vocabulário fora do domínio); alucinação (texto inexistente em trechos de silêncio ou ruído, repetições); sobreposição de vozes e diarização falha (fala atribuída ao orador errado); trocas fonéticas que invertem o sentido (\"interpelado\"/\"atropelado\"); falas fora do microfone e elementos não verbais que não estão no áudio. Nota máxima: dois tipos bem caracterizados e exemplificados. Um só, ou dois sem exemplo: metade."),
+                ("2.2.2", "Medidas de mitigação", 4.5,
+                 "Apresentar DUAS entre: revisão humana integral com conferência no áudio (human in the loop); listas lexicais e vocabulário adaptado ao domínio legislativo (pós-processamento ou adaptação do modelo); roteiros da sessão e retrancas para nomes e ordem dos oradores; detecção automática de alucinação com retranscrição por outro serviço; segmentação do áudio e revisão em dupla ou auditoria por amostragem; diversificação dos dados de treino ou avaliação do desempenho por perfil de voz. Nota máxima: duas medidas explicadas (o que fazem e que limitação atacam)."),
+                ("2.2.3", "Redação humana e fé pública", 4.5,
+                 "Explicar que o registro oficial tem valor documental (memória do processo legislativo, interpretação das normas, controle social, transparência e publicidade) e exige um responsável pela fidelidade do texto publicado; que a máquina produz apenas um rascunho e não responde pelo erro; que cabe ao analista identificar oradores, registrar o que o microfone não capta, adequar o texto à norma-padrão sem alterar o conteúdo e decidir sobre trechos duvidosos. Desejável mencionar que a IA muda o lugar do trabalho humano (da digitação para a verificação e a decisão), sem eliminá-lo."),
+            ],
+            "padrao": [
+                "Os sistemas de reconhecimento automático de fala reduziram drasticamente o tempo necessário para obter a primeira versão escrita de uma sessão, mas o desempenho deles está longe de ser uniforme. Uma limitação conhecida é o viés: modelos treinados com dados em que certas vozes estão sub-representadas erram mais com elas, como ocorre com vozes femininas e com sotaques regionais menos frequentes nos dados. Outra é a dificuldade com o vocabulário do domínio: nomes de parlamentares, siglas partidárias e termos regimentais são trocados por palavras foneticamente próximas, e, em trechos de silêncio ou ruído, alguns modelos chegam a produzir frases que ninguém pronunciou.",
+                "Essas falhas podem ser reduzidas. No plano técnico, listas lexicais e vocabulários do domínio legislativo, aplicados no reconhecimento ou no pós-processamento, corrigem de forma consistente nomes e termos recorrentes. No plano organizacional, a revisão humana integral, apoiada nos roteiros da sessão e nas retrancas, permite conferir no áudio cada trecho e atribuir corretamente as falas a seus autores.",
+                "Ainda assim, a redação final continua humana, e não por mera cautela. O registro dos debates é documento oficial: serve à memória do processo legislativo, à interpretação das leis e ao controle exercido pelo cidadão. Alguém precisa responder pela fidelidade do que foi publicado, e um sistema automático não responde por erro algum. Cabe ao analista identificar oradores, registrar o que o microfone não captou e adequar o texto à norma escrita sem alterar o que foi dito. A tecnologia desloca o trabalho humano da digitação para a verificação e a decisão, mas não o substitui como garantia da fé pública.",
+            ],
+        },
+        {
+            "n": 2,
+            "titulo": "Questão 2",
+            "linhas": 20,
+            "valor": 15,
+            "motivador": [
+                "Quem compara a gravação de um debate com o texto publicado percebe que as frases não são as mesmas. Somem as hesitações, as repetições, os \"né\" e os \"então\"; surgem vírgulas, parágrafos e concordâncias que a fala, apressada, deixou pelo caminho. E, no entanto, o leitor do registro reconhece ali o orador, seus argumentos e até seu temperamento. Entre o som e a página, algo muda — e algo precisa permanecer.",
+                "Texto inédito, escrito para este simulado.",
+            ],
+            "comando": "Considerando que o fragmento de texto acima tem caráter unicamente motivador, redija um texto dissertativo acerca da retextualização da fala para a escrita no registro de debates parlamentares. Ao elaborar seu texto, aborde os seguintes aspectos:",
+            "topicos": [
+                "conceito de retextualização e sua diferença em relação à transcrição literal;",
+                "duas operações de retextualização empregadas na edição de discursos, exemplificadas;",
+                "a relação entre fala e escrita entendida como contínuo, e não como oposição estanque.",
+            ],
+            "aspectos": [
+                ("2.1", "Apresentação e estrutura textuais: legibilidade, respeito às margens e indicação de parágrafos", 1.5,
+                 "Texto dissertativo em parágrafos, com introdução, desenvolvimento dos três tópicos e conclusão breve."),
+                ("2.2.1", "Retextualização × transcrição", 4.5,
+                 "Definir retextualização como a passagem de um texto para outro (aqui, da modalidade oral para a escrita), com operações que alteram a forma e preservam o conteúdo e a intenção comunicativa (Marcuschi). Distinguir da transcrição literal, que reproduz a fala com suas marcas (hesitações, repetições, truncamentos) e serve de base para a edição. Nota máxima: conceito + distinção clara."),
+                ("2.2.2", "Duas operações exemplificadas", 4.5,
+                 "Citar DUAS entre: eliminação de marcas interacionais e hesitações (\"né\", \"assim\", \"eh\"); eliminação de repetições e redundâncias sem perda de ênfase relevante; introdução de pontuação e paragrafação; reconstrução de períodos truncados e correção de concordância e regência; substituição de formas reduzidas (\"tá\", \"pra\") pelas plenas; reordenação de tópicos; tratamento do pronome-cópia (\"o projeto, ele trata\" → \"o projeto trata\"). Cada operação com exemplo. Uma só, ou duas sem exemplo: metade."),
+                ("2.2.3", "Contínuo fala-escrita", 4.5,
+                 "Explicar que fala e escrita não se opõem de modo absoluto: há gêneros orais formais (pronunciamento, conferência) e escritos informais (bilhete, mensagem), dispostos num contínuo de gêneros. Relacionar com o registro: o pronunciamento parlamentar é oral e formal, mas traz marcas da produção em tempo real; a edição o aproxima do polo da escrita formal sem apagar a identidade do orador nem tratar a fala como \"erro\"."),
+            ],
+            "padrao": [
+                "Retextualizar é produzir um novo texto a partir de outro, mudando de modalidade, de gênero ou de propósito. No registro dos debates, trata-se da passagem da fala para a escrita: o redator altera a forma para atender às exigências do texto escrito e preserva o conteúdo, os argumentos e a intenção do orador. A transcrição literal é outra coisa: reproduz a fala tal como ocorreu, com hesitações, repetições e truncamentos, e serve como base para a edição.",
+                "Entre as operações de retextualização, destaca-se a eliminação de marcas interacionais e hesitações: em \"eu queria, assim, só fazer um registro, né?\", suprimem-se \"assim\" e \"né\" sem perda de informação. Outra é a reconstrução sintática, que desfaz o pronome-cópia e completa períodos truncados: \"o projeto, ele trata do transporte\" passa a \"o projeto trata do transporte\". Também se introduzem pontuação e paragrafação, que a fala organiza por pausas e entonação.",
+                "Essas operações não pressupõem que a fala seja inferior à escrita. As duas modalidades formam um contínuo: há falas formais, como o pronunciamento em plenário, e escritas informais, como as mensagens instantâneas. O discurso parlamentar é oral e formal, mas carrega marcas da produção em tempo real. Ao editá-lo, o redator o desloca para o polo da escrita formal, mantendo a identidade do orador e sem tratar as marcas da oralidade como erro.",
+            ],
+        },
+    ],
+    "peca": {
+        "titulo": "Peça técnica",
+        "linhas": 50,
+        "valor": 30,
+        "motivador": [
+            "Transcrição literal de trecho da discussão de proposição em sessão deliberativa extraordinária da Câmara dos Deputados, realizada em 3 de dezembro de 2026 (nomes e dados fictícios):",
+            "O SR. PRESIDENTE (Deputado Carlos Nunes) — Com a palavra, para discutir, o Deputado Rui Fontes. V.Exa. dispõe de três minutos.",
+            "O SR. RUI FONTES — Obrigado, Presidente. Olha, esse projeto, o mil duzentos e trinta e quatro, ele... ele trata do transporte escolar rural, né, da renovação da frota. O projeto obriga os municípios a trocar os ônibus escolares a cada dez anos, a cada dez anos. Eu sou favorável, sou favorável, mas eu tenho uma preocupação, que é o seguinte: os municípios pequenos, eles não têm dinheiro pra comprar ônibus novo assim de uma hora pra outra...",
+            "A SRA. LÚCIA PRADO — Deputado, me permite um aparte?",
+            "O SR. RUI FONTES — Pois não, Deputada.",
+            "A SRA. LÚCIA PRADO — É só pra lembrar que o relator incluiu um artigo, o artigo quinto, que dá três anos de prazo pros municípios com menos de vinte mil habitantes, e com ajuda da União. Então essa preocupação, ela já tá contemplada.",
+            "(Intervenções simultâneas fora do microfone.)",
+            "O SR. PRESIDENTE (Deputado Carlos Nunes) — Peço silêncio ao Plenário. Continua com a palavra o Deputado Rui Fontes.",
+            "O SR. RUI FONTES — Agradeço o aparte da Deputada Lúcia Prado. Se é assim, se tem esse prazo de três anos, eu retiro a minha preocupação e vou votar sim. Mas eu queria pedir ao relator que o Ministério da Educação, o MEC, dê apoio técnico pra esses municípios nesse período. É isso, Presidente. Obrigado.",
+        ],
+        "comando": "Na condição de analista legislativo responsável pelo registro e pela redação dos debates, elabore, com base na transcrição literal acima, a versão editada do trecho para publicação no Diário da Câmara dos Deputados, seguida de sumário do pronunciamento do Deputado Rui Fontes, com até cinco linhas. Ao elaborar sua peça, observe os seguintes aspectos:",
+        "topicos": [
+            "fidelidade ao conteúdo, à sequência dos fatos e às posições dos oradores, incluídos o pedido e a concessão do aparte, sem acréscimos nem omissões de informações;",
+            "eliminação das marcas próprias da oralidade e adequação do texto à norma-padrão da língua escrita;",
+            "padronização da identificação dos oradores, das formas de tratamento, dos números e das referências, bem como da marcação das intervenções simultâneas fora do microfone;",
+            "sumário objetivo, impessoal e com até cinco linhas, que permita identificar o tema e a posição do orador.",
+        ],
+        "aspectos": [
+            ("2.1", "Apresentação e estrutura: legibilidade, margens e separação entre as falas e o sumário", 2.0,
+             "Cada intervenção em parágrafo próprio, iniciado pela identificação do orador; a marcação das intervenções simultâneas destacada entre parênteses; sumário ao final, identificado."),
+            ("2.2.1", "Fidelidade ao conteúdo e à sequência", 9.0,
+             "Manter TODAS as informações e a ordem: concessão da palavra (3 minutos); tema do PL n.º 1.234 (transporte escolar rural, renovação da frota a cada 10 anos); apoio do orador com ressalva sobre municípios pequenos sem recursos; pedido e concessão do aparte; conteúdo do aparte (art. 5º do substitutivo/parecer do relator: prazo de 3 anos para municípios com menos de 20 mil habitantes e apoio da União); intervenções simultâneas e pedido de silêncio; agradecimento ao aparte, retirada da preocupação, voto favorável e pedido de apoio técnico do MEC. Desconto de 1,5 ponto por informação omitida, alterada ou acrescentada; desconto maior se a posição de algum orador for invertida."),
+            ("2.2.2", "Retextualização e norma-padrão", 7.0,
+             "Eliminar hesitações e repetições (\"ele... ele\"; \"a cada dez anos, a cada dez anos\"; \"sou favorável, sou favorável\"), marcadores (\"olha\", \"né\", \"assim\", \"é isso\") e pronome-cópia (\"os municípios pequenos, eles não têm\"; \"essa preocupação, ela já tá\"); formas plenas (\"para\", \"está\", \"pelos\"); reconstruir períodos (\"tenho uma preocupação: os municípios pequenos não têm recursos para adquirir novos ônibus de imediato\"). Manter o tom e as escolhas relevantes do orador; não transformar a fala em texto burocrático."),
+            ("2.2.3", "Padronização e marcações", 6.0,
+             "Identificação no padrão da Casa: \"O SR. PRESIDENTE (Deputado Carlos Nunes)\", \"O SR. RUI FONTES (PARTIDO-UF. Sem revisão do orador.)\", \"A SRA. LÚCIA PRADO\"; formas de tratamento (\"Sr. Presidente\", \"V.Exa.\", \"Deputada\"); \"Projeto de Lei n.º 1.234, de 2026\"; \"art. 5º\"; números conforme o manual (\"3 minutos\", \"10 anos\", \"3 anos\", \"20 mil habitantes\"); \"Ministério da Educação — MEC\"; marcação \"(Intervenções simultâneas fora do microfone.)\" mantida, sem reconstituir o que não foi captado."),
+            ("2.2.4", "Sumário", 6.0,
+             "Até cinco linhas, impessoal, com substantivos de ação ou terceira pessoa (\"Apoio ao Projeto de Lei n.º 1.234, de 2026...\"), contendo: tema (renovação da frota do transporte escolar rural), ressalva quanto aos municípios pequenos, esclarecimento obtido em aparte (prazo de 3 anos e apoio da União), voto favorável e pedido de apoio técnico do MEC. Sem opinião do redator nem transcrição de frases."),
+        ],
+        "padrao": [
+            "O SR. PRESIDENTE (Deputado Carlos Nunes) — Concedo a palavra, para discutir, ao Deputado Rui Fontes. V.Exa. dispõe de 3 minutos.",
+            "O SR. RUI FONTES (PARTIDO-UF. Sem revisão do orador.) — Obrigado, Sr. Presidente. O Projeto de Lei n.º 1.234, de 2026, trata do transporte escolar rural e da renovação da frota: obriga os Municípios a substituir os ônibus escolares a cada 10 anos. Sou favorável à proposta, mas tenho uma preocupação: os Municípios pequenos não dispõem de recursos para adquirir ônibus novos de uma hora para outra.",
+            "A SRA. LÚCIA PRADO — V.Exa. me permite um aparte, Deputado?",
+            "O SR. RUI FONTES — Pois não, Deputada.",
+            "A SRA. LÚCIA PRADO — Lembro que o Relator incluiu o art. 5º, que concede prazo de 3 anos aos Municípios com menos de 20 mil habitantes, com apoio da União. Essa preocupação, portanto, já está contemplada.",
+            "(Intervenções simultâneas fora do microfone.)",
+            "O SR. PRESIDENTE (Deputado Carlos Nunes) — Peço silêncio ao Plenário. Continua com a palavra o Deputado Rui Fontes.",
+            "O SR. RUI FONTES — Agradeço à Deputada Lúcia Prado o aparte. Havendo esse prazo de 3 anos, retiro minha preocupação e votarei \"sim\". Peço ao Relator, porém, que o Ministério da Educação — MEC preste apoio técnico a esses Municípios nesse período. Era o que tinha a dizer, Sr. Presidente. Muito obrigado.",
+            "Sumário: Apoio ao Projeto de Lei n.º 1.234, de 2026, que obriga a renovação, a cada 10 anos, da frota do transporte escolar rural. Retirada da ressalva quanto à capacidade financeira dos Municípios pequenos, após esclarecimento, em aparte, sobre o prazo de 3 anos e o apoio da União previstos no art. 5º. Solicitação de apoio técnico do Ministério da Educação aos Municípios no período de adaptação.",
+        ],
+    },
+}
