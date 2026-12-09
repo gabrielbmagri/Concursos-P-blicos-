@@ -177,6 +177,18 @@ Decisão do usuário em 08/12/2026: terminar primeiro todos os blocos de questõ
 
 Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mostra n/meta por assunto.
 
+Fila (um item por rodada; publique ao fim de cada simulado):
+- [ ] SIM-0 medir a incidência por matéria e assunto nas provas de `dados/referencias-cd/texto/` e gravar em `dados/referencias-cd/INCIDENCIA.md` (assuntos que mais caem, forma de cobrança, nível, extensão média dos itens, % de situações hipotéticas); definir a distribuição de assuntos dos 8 simulados e a peça de cada discursiva
+- [ ] SIM-3 Simulado 3 (P1 + P2 + discursiva)
+- [ ] SIM-4 Simulado 4
+- [ ] SIM-5 Simulado 5
+- [ ] SIM-6 Simulado 6
+- [ ] SIM-7 Simulado 7
+- [ ] SIM-8 Simulado 8
+- [ ] SIM-9 Simulado 9
+- [ ] SIM-10 Simulado 10
+
+
 ## Registro das rodadas
 - 08/12/2026: S8-P10 (74) publicado. Português 114/360.
 - 08/12/2026: S7-P9a (37), S6-P6 (26), S3-P3 (22). Português 198/360.
