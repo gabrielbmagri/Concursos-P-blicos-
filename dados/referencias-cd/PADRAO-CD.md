@@ -74,7 +74,7 @@ Para pesquisar, use os `.txt` de `texto/`. Nas provas Cebraspe, o texto foi extr
   - Competências exclusivas do CN × privativas da Câmara.
 - **Registro e Redação:**
   - Linguística: fala × escrita, retextualização, discurso direto e indireto, intertextualidade, argumentação (ethos, pathos, logos).
-  - Reconhecimento de fala e IA (ASR, humano no circuito, dados).
+  - Reconhecimento de fala e IA (ASR, humano no circuito, dados). O cargo deixou de ser de taquígrafo em 2023 e a prova cobra o analista diante da máquina: leia `ASR-CONTEXTO.md` (caso real da Câmara: Escriba, Whisper com Azure de reserva, WER, vieses, fé pública) antes de escrever itens de ASR.
   - Padronização de referências normativas.
   - Sumário de discurso.
 
