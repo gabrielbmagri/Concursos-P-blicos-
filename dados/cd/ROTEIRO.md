@@ -182,7 +182,7 @@ Fila (um item por rodada; publique ao fim de cada simulado):
 - [x] SIM-3 Simulado 3 (P1 + P2 + discursiva)
 - [x] SIM-4 Simulado 4
 - [x] SIM-5 Simulado 5
-- [ ] SIM-6 Simulado 6
+- [x] SIM-6 Simulado 6
 - [ ] SIM-7 Simulado 7
 - [ ] SIM-8 Simulado 8
 - [ ] SIM-9 Simulado 9
@@ -249,3 +249,4 @@ Fila (um item por rodada; publique ao fim de cada simulado):
 - 09/12/2026: SIM-0 incidência e cotas em `dados/referencias-cd/INCIDENCIA.md`. Simulado 3 pronto (cotas novas; discursivas: vieses do ASR e fé pública, retextualização; peça: debate com aparte + sumário). Próximo: SIM-4.
 - 09/12/2026: Simulado 4 pronto (P1 49/90 C, P2 51/90 C; ASR com legenda ao vivo × registro oficial e revisão de alucinação/diarização; discursivas: pronunciamento como gênero oral formal, urgência × prioridade; peça: sumário de sessão deliberativa com várias intervenções). Próximo: SIM-5.
 - 09/12/2026: Simulado 5 pronto (P1 51/90 C, P2 51/90 C; ASR com atas automáticas por LLM, CPI com dado sensível e reunião reservada; discursivas: LGPD em transcrições, presidencialismo de coalizão; peça: ata circunstanciada de audiência pública). Próximo: SIM-6.
+- 09/12/2026: Simulado 6 pronto (P1 52/90 C, P2 52/90 C; ING com o padrão Hansard de 1907; ASR com controle de qualidade, homófonos e erro de número; discursivas: ethos/pathos/logos, controle de qualidade; peça: revisão de saída do ASR com alucinação e diarização). Próximo: SIM-7.
