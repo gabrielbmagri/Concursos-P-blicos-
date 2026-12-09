@@ -166,8 +166,8 @@ Metas por relevância (≈300, não 500): CP1 60 (2 arquivos), CP3 50 (2 arquivo
 - [x] S5-CP4b sistemas eleitorais II (30)
 - [x] S6-CP5a teoria do Estado (20)
 - [x] S7-CP5b formação dos Estados nacionais (15)
-- [ ] S8-CP6 formação do Estado brasileiro
-- [ ] S8-CP7 história do voto e dos partidos
+- [x] S8-CP6 formação do Estado brasileiro (20)
+- [x] S8-CP7 história do voto e dos partidos (17)
 - [x] S9-CP8 política internacional e brasileira contemporânea (30)
 
 
@@ -232,3 +232,4 @@ Para ver os assuntos de cada matéria, rode `python3 dados/cd/montar.py`, que mo
 - 08/12/2026: CP S3-CP3 (50: separação de poderes, Lijphart, presidencialismo de coalizão). CP 110/300. Próximo: S2-CP2.
 - 08/12/2026: CP S2-CP2 (31), S4-CP4a (25), S5-CP4b (30). CP 196/300. Próximo: S9-CP8 (política internacional, pela incidência), depois CP5a, CP5b, CP6, CP7.
 - 08/12/2026: CP S9-CP8 (30), S6-CP5a (20), S7-CP5b (15). CP 261/300. Próximo: S8-CP6 e S8-CP7.
+- 09/12/2026: CP S8-CP6 (20) e S8-CP7 (17). Fila de CP concluída (298/300): banco completo. Correção do "samba" na tela de questões no celular. Próximo: revisão do ASR (transição taquigrafia → registro com IA), depois Simulados 3 a 10.

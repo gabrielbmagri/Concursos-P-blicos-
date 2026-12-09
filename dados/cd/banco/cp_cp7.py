@@ -1,0 +1,43 @@
+# Banco CP · S8-CP7 — História do voto e dos partidos no Brasil: voto censitário e indireto no Império, Lei Saraiva, voto na Primeira República, Código Eleitoral de 1932, sistema partidário de 1945 a 1964, bipartidarismo do regime militar, reforma de 1979, redemocratização e regras da CF/1988. Formato da Cebraspe na CD.
+A = "S8-CP7"
+TEXTOS = {}
+GRUPOS = [
+    {"m": "CP", "cmd": "Acerca da história do voto no Brasil, julgue os itens a seguir.", "itens": [
+        (A, "C", "No Império, o voto era censitário, exigindo-se renda mínima dos votantes, e as eleições para a Câmara eram, até 1881, indiretas.",
+         "Votantes escolhiam eleitores, que elegiam os deputados.", ""),
+        (A, "C", "A Lei Saraiva, de 1881, instituiu a eleição direta e, ao exigir comprovação de renda e alfabetização dos novos alistandos, reduziu drasticamente o número de eleitores.",
+         "Paradoxo apontado por José Murilo de Carvalho: o voto direto veio acompanhado de forte restrição do eleitorado.", ""),
+        (A, "E", "A Constituição de 1891 instituiu o sufrágio universal, estendendo o direito de voto às mulheres e aos analfabetos.",
+         "A Constituição de 1891 excluiu analfabetos, mendigos, praças e religiosos de ordem monástica; o voto feminino só veio em 1932.", ""),
+        (A, "C", "Na Primeira República, o voto não era secreto, o que favorecia o controle dos eleitores pelos chefes políticos locais e as fraudes eleitorais.",
+         "Voto \"a descoberto\", eleições a \"bico de pena\".", ""),
+        (A, "C", "A Constituição de 1934 incorporou ao texto constitucional o voto secreto e o voto feminino, além de reduzir para dezoito anos a idade mínima para votar.",
+         "Consolidou as inovações do Código Eleitoral de 1932.", ""),
+        (A, "C", "A Emenda Constitucional n.º 25/1985 estendeu o direito de voto aos analfabetos, regra mantida pela Constituição de 1988, que tornou facultativo o voto para eles.",
+         "CF, art. 14, § 1.º, II, a.", ""),
+        (A, "E", "Na Constituição de 1988, o voto é obrigatório para os maiores de dezesseis anos e facultativo apenas para os maiores de setenta anos.",
+         "É obrigatório para os maiores de 18 anos e facultativo para analfabetos, maiores de 70 e maiores de 16 e menores de 18 (CF, art. 14, § 1.º).", "Obrigatório 18–70. Facultativo: 16–17, >70, analfabetos."),
+        (A, "C", "A campanha das Diretas Já, de 1984, defendia a aprovação da Emenda Dante de Oliveira, que restabelecia a eleição direta para Presidente da República e foi rejeitada por não alcançar o quórum exigido na Câmara dos Deputados.",
+         "Tancredo Neves foi eleito indiretamente, pelo Colégio Eleitoral, em 1985.", ""),
+        (A, "E", "A primeira eleição direta para Presidente da República após o regime militar ocorreu em 1985, quando Tancredo Neves foi eleito.",
+         "Tancredo foi eleito indiretamente em 1985; a primeira eleição direta pós-regime ocorreu em 1989.", ""),
+    ]},
+    {"m": "CP", "cmd": "Julgue os itens seguintes, relativos à história dos partidos políticos no Brasil.", "itens": [
+        (A, "C", "Durante o Segundo Reinado, a disputa política organizou-se principalmente em torno dos Partidos Conservador e Liberal, e o Partido Republicano surgiu na década de 1870.",
+         "O Manifesto Republicano é de 1870.", ""),
+        (A, "C", "No período de 1945 a 1964, PSD, UDN e PTB foram os principais partidos nacionais, sendo PSD e PTB ligados à herança varguista, e a UDN, à oposição a Vargas.",
+         "A legislação de 1945 passou a exigir partidos de âmbito nacional.", ""),
+        (A, "E", "O Ato Institucional n.º 2, de 1965, instituiu o multipartidarismo, ao permitir a criação livre de partidos de oposição ao regime militar.",
+         "O AI-2 extinguiu os partidos existentes; em seguida, instalou-se o bipartidarismo (ARENA e MDB).", "AI-2 (1965): fim dos partidos → ARENA × MDB."),
+        (A, "C", "A reforma partidária de 1979 extinguiu ARENA e MDB e permitiu a formação de novos partidos, como PDS, PMDB, PT e PDT.",
+         "Lei 6.767/1979, no contexto da abertura.", ""),
+        (A, "E", "O Partido Comunista do Brasil manteve registro legal ininterrupto de 1945 a 1964.",
+         "O PCB obteve registro em 1945, mas teve o registro cassado em 1947.", ""),
+        (A, "C", "A Constituição de 1988 assegura aos partidos autonomia para definir sua estrutura interna e seu funcionamento, devendo seus estatutos estabelecer normas de disciplina e fidelidade partidária.",
+         "CF, art. 17, § 1.º.", ""),
+        (A, "E", "Durante o regime militar, as eleições para Presidente da República continuaram a ser diretas, embora restritas aos candidatos da ARENA e do MDB.",
+         "As eleições presidenciais eram indiretas, realizadas pelo Congresso e, depois, pelo Colégio Eleitoral.", ""),
+        (A, "E", "A reeleição para um único período subsequente de Presidente da República, governadores e prefeitos consta da redação original da Constituição de 1988.",
+         "A reeleição foi introduzida pela Emenda Constitucional n.º 16/1997; a redação original a vedava.", ""),
+    ]},
+]

@@ -152,7 +152,7 @@ h3{font-size:15px;font-weight:650}
 .modal p{margin:8px 0 14px;color:var(--ink2)}
 .modal .act{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
 /* ===== ambiente de prova (treino e simulado) ===== */
-.cbt{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;background:var(--cbg);color:var(--ink);font-size:15px}
+.cbt{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;overscroll-behavior:none;background:var(--cbg);color:var(--ink);font-size:15px}
 .cbt-h{background:linear-gradient(90deg,#041d13,#0a3d29 60%,#0f6b46);color:#fff;padding:calc(6px + env(safe-area-inset-top)) 12px 6px;display:flex;align-items:center;gap:10px;min-height:48px;border-bottom:2px solid var(--au)}
 .cbt-h .tt{display:flex;flex-direction:column;min-width:0;flex:1}
 .cbt-h .t1{font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -175,6 +175,7 @@ h3{font-size:15px;font-weight:650}
 .cbt-ord .tg{display:flex;align-items:center;gap:5px;color:var(--ink);font-weight:600;white-space:nowrap;cursor:pointer}
 .cbt-ord .tg input{width:17px;height:17px;margin:0;accent-color:#0b5a3a}
 .cbt-ord .sp{flex:1}
+@media(max-width:420px){.cbt-tb{gap:3px;padding:5px 6px}.cbt-tb button{padding:5px 7px;font-size:12.5px;gap:4px}.cbt-tb .sp{min-width:2px}}
 @media(max-width:560px){.cbt-ord .lbx{display:none}.cbt-ord select{max-width:34vw}.cbt-tb button .lb2,.cbt-ord .lb2{display:none}}
 .fpan{background:var(--card);border-bottom:1px solid var(--cl);padding:10px 12px 12px;max-height:56vh;overflow:auto;box-shadow:0 10px 20px rgba(4,38,26,.08)}
 .fpan .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
@@ -188,10 +189,11 @@ h3{font-size:15px;font-weight:650}
 .asl input{margin-top:3px;accent-color:#0b5a3a}
 .asl .c{margin-left:auto;color:var(--ink3);white-space:nowrap;font-size:12.5px;font-variant-numeric:tabular-nums}
 .asl .ed{color:var(--ink3);font-size:12px}
-.cbt-m{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.cbt-m{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y pinch-zoom}
+html.emprova,html.emprova body{overflow:hidden;overscroll-behavior:none}
 .cbt-q{max-width:860px;margin:0 auto;padding:16px 16px 28px;font-size:var(--qfs)}
 .cbt-m.split{display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
-.cbt-m.split>div{overflow-y:auto;-webkit-overflow-scrolling:touch;min-height:0}
+.cbt-m.split>div{overflow-y:auto;-webkit-overflow-scrolling:touch;min-height:0;overscroll-behavior:contain}
 .cbt-m.split .cbt-case{border-right:1px solid var(--cl);background:var(--card)}
 .cbt-m.split .cbt-q{max-width:none;margin:0}
 .cbt-case .in3{padding:16px 18px;font-size:var(--qfs);line-height:1.65}
@@ -526,7 +528,7 @@ function render(){
   else if(UI.ses)h=simSesHtml();
   else h=painelHtml();
   app.innerHTML=h+(UI.modal?modalHtml():"");
-  document.body.style.overflow=UI.ses&&!UI.ses.fim||UI.modal?"hidden":"";
+  document.body.style.overflow=UI.ses&&!UI.ses.fim||UI.modal?"hidden":"";document.documentElement.classList.toggle("emprova",!!(UI.ses&&!UI.ses.fim));
   devolveRol(rol);
   if(UI.disc)discPos();
 }
@@ -535,7 +537,13 @@ const ROLS=".cbt-m, .cbt-m>div";
 const chaveRol=()=>{const s=UI.ses;if(!s)return "";if(s.tipo==="treino"){const t=E.trs[s.k];return "t:"+s.k+":"+(t&&t.cur)}return "s:"+s.sid+":"+s.i};
 function guardaRol(){return UI.ses?{k:chaveRol(),p:[...document.querySelectorAll(ROLS)].map(e=>e.scrollTop)}:null}
 function devolveRol(r){if(!r||r.k!==chaveRol())return;const els=[...document.querySelectorAll(ROLS)];if(els.length!==r.p.length)return;els.forEach((e,i)=>e.scrollTop=r.p[i])}
-function topoQ(){document.querySelectorAll(ROLS).forEach(e=>e.scrollTop=0)}
+function topoQ(mesmoTx){
+  const m=$(".cbt-m"),q=$(".cbt-q");
+  if(mesmoTx&&m&&q&&m.classList.contains("split")){
+    if(getComputedStyle(m).display==="block"){m.scrollTop=Math.max(0,q.getBoundingClientRect().top-m.getBoundingClientRect().top+m.scrollTop-6);return}
+    q.scrollTop=0;return}
+  document.querySelectorAll(ROLS).forEach(e=>e.scrollTop=0)}
+const txDe=()=>{const s=UI.ses;if(!s)return null;if(s.tipo==="treino"){const t=E.trs[s.k],o=t&&ITEM[t.cur];return o&&o.tx||null}const S=FULL[s.sid],o=S&&S.itens[s.i];return o&&o.tx||null};
 
 const syncHtml=()=>fb.on&&fb.user?`<span class="sync ${fb.status==="erro"?"err":""}" id="sync"><i></i>${fb.status==="erro"?"Erro ao salvar":"Salvo na nuvem"}</span>`:`<span class="sync" id="sync"><i style="background:var(--ink3);box-shadow:none"></i>Salvo neste aparelho</span>`;
 function paintSync(){const el=$("#sync");if(el)el.outerHTML=syncHtml()}
@@ -706,7 +714,7 @@ function proxPend(dir){
   for(let k=1;k<n;k++){const j=((i+dir*k)%n+n)%n;if(!feita(ids[j]))return j}
   return -1;
 }
-function irIdx(j){const t=tSt(),ids=tIds();if(j<0||j>=ids.length)return;t.cur=ids[j];t.u=Date.now();UI.modal=null;salvar();render();topoQ()}
+function irIdx(j){const t=tSt(),ids=tIds();if(j<0||j>=ids.length)return;const tx0=txDe();t.cur=ids[j];t.u=Date.now();UI.modal=null;salvar();render();topoQ(tx0&&tx0===txDe())}
 function listaAssuntos(){
   const m=new Map(),ids=tIds();ids.forEach((id,i)=>{const o=ITEM[id],a=o.a||"";let x=m.get(a);if(!x){x={a,i,n:0,f:0,m:o.m};m.set(a,x)}x.n++;if(feita(id))x.f++});
   return [...m.values()];
@@ -755,7 +763,7 @@ function treinoHtml(){
   const filtrosAtivos=(t.sel?1:0)+(t.fil!=="todas"?1:0)+(t.src!=="todas"?1:0);
   const head=`<div class="cbt-h"><div class="tt"><span class="t1">${esc(t.nome||escNome(k))}</span><span class="t2">Treino · Certo ou Errado · sem tempo${filtrosAtivos?` · ${plural(filtrosAtivos,"filtro ativo","filtros ativos")}`:""}</span></div><span class="qn">${i+1} / ${ids.length}</span></div>
   <div class="cbt-pg"><b style="width:${100*nf/ids.length}%"></b></div>
-  <div class="cbt-tb"><button data-a="sair" title="Salva e volta ao painel">← Painel</button><button class="${UI.fpan?"on":""}" data-a="fpan">${ICO.filt}<span class="lb2">Filtros${filtrosAtivos?` (${filtrosAtivos})`:""}</span></button><button data-a="grade">${ICO.mapa}<span class="lb2">Mapa</span></button>${done&&!rev?`<button data-a="desfazer" title="Desfazer a resposta">${ICO.undo}<span class="lb2">Desfazer</span></button>`:""}<span class="sp"></span><button data-a="fs" data-v="-1" aria-label="Diminuir letra">A−</button><button data-a="fs" data-v="1" aria-label="Aumentar letra">A+</button><button data-a="concluir">Concluir</button></div>
+  <div class="cbt-tb"><button data-a="sair" title="Salva e volta ao painel">← Painel</button><button class="${UI.fpan?"on":""}" data-a="fpan">${ICO.filt}<span class="lb2">Filtros${filtrosAtivos?` (${filtrosAtivos})`:""}</span></button><button data-a="grade">${ICO.mapa}<span class="lb2">Mapa</span></button><button data-a="desfazer" title="Desfazer a resposta" ${done&&!rev?"":`style="visibility:hidden" disabled tabindex="-1"`}>${ICO.undo}<span class="lb2">Desfazer</span></button><span class="sp"></span><button data-a="fs" data-v="-1" aria-label="Diminuir letra">A−</button><button data-a="fs" data-v="1" aria-label="Aumentar letra">A+</button><button data-a="concluir">Concluir</button></div>
   <div class="cbt-ord"><label class="lbx" for="ord-sel">Ordenar</label><select id="ord-sel" data-ch="ord">${ORDS.map(([v,n])=>`<option value="${v}" ${t.ord===v?"selected":""}>${n}</option>`).join("")}</select>
     <select id="fil-sel" data-ch="fil" aria-label="Quais questões">${FILS.map(([v,n])=>`<option value="${v}" ${t.fil===v?"selected":""}>${n}</option>`).join("")}</select>
     <label class="tg"><input type="checkbox" id="ocultar" data-ch="ocultar" ${ocultaOn()?"checked":""}>Ocultar feitas</label><span class="sp"></span>
@@ -799,7 +807,7 @@ function simSesHtml(){
   const head=`<div class="cbt-h"><div class="tt"><span class="t1">${esc(S.titulo)}</span><span class="t2">P${prova} · ${PNOME[prova]} · ${estudo?"modo estudo":"simulação do ambiente de prova"}</span></div><span class="qn">Item ${o.n} / 180</span>
   <div class="tm ${!estudo&&resto<1800?"warn":""}"><small>${estudo?"Tempo":"Restante"}</small><b id="tmr">${estudo?fmtT(st.t||0):fmtT(resto)}</b></div></div>
   <div class="cbt-pg"><b style="width:${100*feitas/180}%"></b></div>
-  <div class="cbt-tb"><button data-a="sair" title="Salva e volta ao painel">Pausar</button><button data-a="grade">${ICO.mapa}<span class="lb2">Folha de respostas</span></button>${corr?`<button data-a="sdesfazer">${ICO.undo}<span class="lb2">Desfazer</span></button>`:""}<span class="sp"></span><button data-a="fs" data-v="-1">A−</button><button data-a="fs" data-v="1">A+</button><button data-a="finalizar">Finalizar</button></div>`;
+  <div class="cbt-tb"><button data-a="sair" title="Salva e volta ao painel">Pausar</button><button data-a="grade">${ICO.mapa}<span class="lb2">Folha de respostas</span></button>${estudo?`<button data-a="sdesfazer" ${corr?"":'style="visibility:hidden" disabled tabindex="-1"'}>${ICO.undo}<span class="lb2">Desfazer</span></button>`:""}<span class="sp"></span><button data-a="fs" data-v="-1">A−</button><button data-a="fs" data-v="1">A+</button><button data-a="finalizar">Finalizar</button></div>`;
   const qBody=`<div class="cbt-lb"><span class="nn">Item ${o.n}</span>${esc(MAT[o.m].n)}${estudo?`<span class="as">· ${esc(assNome(o.a))}</span>`:""}</div>
     ${g?`<div class="cmd">${esc(g.cmd)}</div>`:""}<div class="enun">${esc(o.e)}</div>
     <div class="ce">${["C","E"].map(v=>`<button data-a="sresp" data-v="${v}" class="${corr?(o.g===v?"right":resp===v?"wrong":""):resp===v?"sel":""}" ${corr?"disabled":""}><span class="rd"></span>${GT[v]}</button>`).join("")}</div>
@@ -1011,9 +1019,9 @@ document.addEventListener("click",ev=>{
   if(a==="sbranco"){const s=UI.ses,st=E.sims[s.k],o=FULL[s.sid].itens[s.i];if(st.r)delete st.r[o.n];st.rt=st.rt||{};st.rt[o.n]=Date.now();salvar();render();return}
   if(a==="sresp"){const s=UI.ses,S=FULL[s.sid],st=E.sims[s.k],o=S.itens[s.i];st.r=st.r||{};st.rt=st.rt||{};
     if(st.r[o.n]===v&&st.modo!=="estudo")delete st.r[o.n];else st.r[o.n]=v;st.rt[o.n]=Date.now();st.atual=s.i+1;salvar();
-    if(st.modo!=="estudo"&&st.r[o.n]&&s.i<S.itens.length-1){render();setTimeout(()=>{if(UI.ses===s&&s.i===S.itens.indexOf(o)&&!UI.modal){s.i++;st.atual=s.i+1;render();topoQ()}},260)}else render();return}
+    if(st.modo!=="estudo"&&st.r[o.n]&&s.i<S.itens.length-1){render();setTimeout(()=>{if(UI.ses===s&&s.i===S.itens.indexOf(o)&&!UI.modal){const tx0=txDe();s.i++;st.atual=s.i+1;render();topoQ(tx0&&tx0===txDe())}},260)}else render();return}
   if(a==="sdesfazer"){const s=UI.ses,st=E.sims[s.k],o=FULL[s.sid].itens[s.i];delete st.r[o.n];st.rt[o.n]=Date.now();salvar();render();return}
-  if(a==="sprox"||a==="sant"){const s=UI.ses;s.i+=a==="sprox"?1:-1;E.sims[s.k].atual=s.i+1;salvar();render();topoQ();return}
+  if(a==="sprox"||a==="sant"){const s=UI.ses,tx0=txDe();s.i+=a==="sprox"?1:-1;E.sims[s.k].atual=s.i+1;salvar();render();topoQ(tx0&&tx0===txDe());return}
   if(a==="finalizar"){const st=E.sims[UI.ses.k],br=180-Object.keys(st.r||{}).length;UI.modal={tipo:"confirma",t:"Finalizar a prova?",p:br?`Ficaram ${br} itens em branco. Depois de finalizar você vê a nota e a correção.`:"Depois de finalizar você vê a nota e a correção.",a:"finalizar-ok",ok:"Finalizar"};render();return}
   if(a==="finalizar-ok"){finalizar(false);return}
   if(a==="resf"){UI.res.f=v;render();return}
