@@ -183,7 +183,7 @@ Fila (um item por rodada; publique ao fim de cada simulado):
 - [x] SIM-4 Simulado 4
 - [x] SIM-5 Simulado 5
 - [x] SIM-6 Simulado 6
-- [ ] SIM-7 Simulado 7
+- [x] SIM-7 Simulado 7
 - [ ] SIM-8 Simulado 8
 - [ ] SIM-9 Simulado 9
 - [ ] SIM-10 Simulado 10
@@ -250,3 +250,4 @@ Fila (um item por rodada; publique ao fim de cada simulado):
 - 09/12/2026: Simulado 4 pronto (P1 49/90 C, P2 51/90 C; ASR com legenda ao vivo × registro oficial e revisão de alucinação/diarização; discursivas: pronunciamento como gênero oral formal, urgência × prioridade; peça: sumário de sessão deliberativa com várias intervenções). Próximo: SIM-5.
 - 09/12/2026: Simulado 5 pronto (P1 51/90 C, P2 51/90 C; ASR com atas automáticas por LLM, CPI com dado sensível e reunião reservada; discursivas: LGPD em transcrições, presidencialismo de coalizão; peça: ata circunstanciada de audiência pública). Próximo: SIM-6.
 - 09/12/2026: Simulado 6 pronto (P1 52/90 C, P2 52/90 C; ING com o padrão Hansard de 1907; ASR com controle de qualidade, homófonos e erro de número; discursivas: ethos/pathos/logos, controle de qualidade; peça: revisão de saída do ASR com alucinação e diarização). Próximo: SIM-7.
+- 09/12/2026: Simulado 7 pronto (P1 50/90 C, P2 52/90 C; ING sobre dados abertos parlamentares; ASR com identificação de oradores por várias fontes e documento lido; discursivas: discurso direto e indireto, questão de ordem; peça: discurso com citação de colega e carta lida + sumário). Próximo: SIM-8.
