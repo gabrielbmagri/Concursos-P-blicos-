@@ -368,7 +368,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='f55930e30253';
+var VERSAO='e6daeaf64a3f';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -432,8 +432,10 @@ var r5=function(n){return Math.max(5,Math.round(n/5)*5)};
 function slot(id,key,food,g,alts,fixo,antes){return{id:id,key:key,food:food,g:g,alts:alts,fixo:fixo||{},antes:antes||null}}
 function opts(s){var g0=s.food==='macarrao'?r5(s.g*fatorMac()):s.g;return[{food:s.food,g:g0}].concat(s.alts.map(function(a){return{food:a,g:s.fixo[a]||r5(g0*FOODS[s.food][s.key]/FOODS[a][s.key])}}))}
 /* padrão do dia: dias antigos mantêm o padrão da época (ex.: frango no lanche antes de 28/11/2026) */
-function padraoDe(s,key){var o=opts(s);if(s.antes&&key<s.antes.ate)return{food:s.antes.food,g:s.antes.g};return o[0]}
-function baseDe(m,key){return m.baseAntes&&key<m.baseAntes.ate?m.baseAntes.base:m.base}
+/* antes/baseAntes: um marco ou uma lista de marcos em ordem de data; vale o primeiro cujo 'ate' ainda não chegou */
+function marco(a,key){if(!a)return null;a=[].concat(a);for(var i=0;i<a.length;i++)if(key<a[i].ate)return a[i];return null}
+function padraoDe(s,key){var o=opts(s),a=marco(s.antes,key);if(a)return{food:a.food,g:a.g};return o[0]}
+function baseDe(m,key){var a=marco(m.baseAntes,key);return a?a.base:m.base}
 /* texto de quantidade: ovo em unidades, o resto em gramas */
 function qtd(o){var F=FOODS[o.food];if(F.un){var u=Math.round(o.g/F.un*10)/10;return[String(u).replace('.',','),(u>1?'ovos fritos':'ovo frito')+' ('+o.g+' g)']}return[o.g+' g',F.n]}
 function chipTxt(o){var F=FOODS[o.food];if(F.un){var u=Math.round(o.g/F.un*10)/10;return String(u).replace('.',',')+' '+(u>1?'ovos fritos':'ovo frito')}return CURTO[o.food]+' '+o.g+' g'}
@@ -447,6 +449,9 @@ var JANTA_ANTES={ate:'2026-11-28',base:{k:113,p:6.7,g:9.3,c:0.3,f:[['1','ovo'],[
 /* plano enxuto desde 30/11/2026: macarrão 140 g e frango 120 g nos almoços e na janta, café sem a banana das 10h.
    Os dias anteriores continuam contados com o plano antigo (A30 = antes de 30/11, com o peso cozido da época). */
 var A30=function(food,g){return{ate:'2026-11-30',food:food,g:g}};
+/* meta de 2.400 kcal desde 14/12/2026 (proteína mantida): macarrão dos almoços 140 → 110 g, almoço em casa sem azeite;
+   sábado: almoço 195 → 150 g de macarrão e 5 ml de azeite, janta 150 → 130 g. A14 guarda o plano anterior para os dias passados. */
+var A14=function(food,g){return{ate:'2026-12-14',food:food,g:g}};
 var SEMANA=[
  {id:'m1',t:'05:30',n:'Saída de casa',k:268,p:7,g:6,c:50,
   f:[['100 g','banana amassada'],['15 g','leite em pó'],['10 g','mel'],['15 g','granola']],
@@ -455,9 +460,10 @@ var SEMANA=[
   f:CREPIOCA.concat([['À vontade','café preto']]),
   antes:{ate:'2026-11-30',k:427,p:21,g:17,c:52,f:CREPIOCA.concat([['100 g','banana (guarde para as 10h)'],['À vontade','café preto']])},
   note:'Versão doce: troque o queijo por canela e 10 g de mel. A conta fica quase igual.'},
- {id:'m3',t:'12:00',n:'Almoço no trabalho',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',145)),slot('prot','p','frango',120,PROT)],base:null,note:''},
- {id:'m4',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',145)),slot('prot','p','frango',120,PROT)],
-  base:{k:50,p:0.5,g:4.5,c:2,f:[['À vontade','alface e tomate'],['5 ml','azeite (1 colher de chá)']]},note:''},
+ {id:'m3',t:'12:00',n:'Almoço no trabalho',slots:[slot('carb','c','macarrao',42.3,CARB,null,[A30('macarrao',145),A14('macarrao',140)]),slot('prot','p','frango',120,PROT)],base:null,note:''},
+ {id:'m4',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','macarrao',42.3,CARB,null,[A30('macarrao',145),A14('macarrao',140)]),slot('prot','p','frango',120,PROT)],
+  base:{k:6,p:0.5,g:0,c:2,f:[['À vontade','alface e tomate'],['À vontade','limão ou vinagre (sem azeite)']]},
+  baseAntes:{ate:'2026-12-14',base:{k:50,p:0.5,g:4.5,c:2,f:[['À vontade','alface e tomate'],['5 ml','azeite (1 colher de chá)']]}},note:''},
  {id:'m5',t:'17:45',n:'Pré-treino',slots:[lancheSlot()],base:LANCHE_BASE,
   note:'Mais ricota: cada 10 g são cerca de 17 kcal. Confira o rótulo do pote.'},
  {id:'m6',t:'21:00',n:'Janta',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',180)),slot('prot','p','frango',120,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
@@ -471,11 +477,12 @@ var SABADO=[
  {id:'s2',t:'11:30',n:'Pós-treino',k:333,p:17,g:6,c:57,
   f:[['300 ml','leite desnatado'],['100 g','banana'],['20 g','leite em pó'],['10 g','mel']],
   note:'Bata no liquidificador e tome logo depois do treino. Se usar whey, some em Alimentos extras.'},
- {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',75,CARB,null,A30('macarrao',235)),slot('prot','p','frango',150,PROT,null,A30('frango',180))],
-  base:{k:90,p:0.5,g:9,c:2,f:[['À vontade','salada (alface e tomate)'],['10 ml','azeite (2 colheres de chá)']]},
+ {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',57.7,CARB,null,[A30('macarrao',235),A14('macarrao',195)]),slot('prot','p','frango',150,PROT,null,A30('frango',180))],
+  base:{k:50,p:0.5,g:4.5,c:2,f:[['À vontade','salada (alface e tomate)'],['5 ml','azeite (1 colher de chá)']]},
+  baseAntes:{ate:'2026-12-14',base:{k:90,p:0.5,g:9,c:2,f:[['À vontade','salada (alface e tomate)'],['10 ml','azeite (2 colheres de chá)']]}},
   note:'Almoço único do sábado, maior para cobrir o segundo almoço da semana.'},
  {id:'s4',t:'16:30',n:'Lanche da tarde',slots:[lancheSlot()],base:LANCHE_BASE,note:''},
- {id:'s5',t:'20:00',n:'Janta',slots:[slot('carb','c','macarrao',58,CARB,null,A30('macarrao',180)),slot('prot','p','frango',125,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
+ {id:'s5',t:'20:00',n:'Janta',slots:[slot('carb','c','macarrao',50,CARB,null,[A30('macarrao',180),A14('macarrao',150)]),slot('prot','p','frango',125,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
 ];
 /* domingo (desde 06/12/2026): deixou de ser livre. Um café cheio, UMA refeição livre, lanche de proteína, um doce e a janta do plano.
    É um teto, não uma meta: cerca de 2.700 kcal, perto do dia de semana. Refeição livre e doce são estimativas. */
