@@ -372,7 +372,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='09338983efb3';
+var VERSAO='69733df58914';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -630,12 +630,11 @@ function ajuste(key){
     livres.push({m:m,i:i,sl:sl});
   });
   ((state.ex||{})[key]||[]).forEach(function(e){soma(fixos,exMac(e))});
-  /* quem absorve: primeiro as refeições depois da última marcada que você não trocou; se não bastar, entram também
-     as trocadas (mantêm o alimento escolhido, só muda a quantidade). Marcada ou travada ("Já preparei") nunca muda.
-     Se nem assim fechar, o painel avisa. */
-  var naoTroc=livres.filter(function(x){return!trocou(key,x.m)});
+  /* quem absorve: todas as refeições depois da última marcada, trocadas ou não (a trocada mantém o alimento
+     escolhido, só muda a quantidade), dividindo a diferença entre elas. Se não bastar, também as não marcadas de antes.
+     Marcada ou travada ("Já preparei") nunca muda. Se nem assim fechar, o painel avisa. */
   var depois=function(a){return a.filter(function(x){return x.i>ultimo})};
-  var cand=[depois(naoTroc),naoTroc,depois(livres),livres].filter(function(a){return a.length});
+  var cand=[depois(livres),livres].filter(function(a){return a.length});
   livres.forEach(function(x){var r=res.q[x.m.id]={};x.sl.forEach(function(s){var o=escolha(key,x.m,s);r[s.id]={food:o.food,g:o.g}})});
   var abs=[],fixBase=fixos;
   function prepara(lista){
@@ -1061,7 +1060,7 @@ function buildToday(){
    '<section class="xtra"'+(fut?' hidden':'')+'><div class="h2">'+(dom?'Comeu fora do plano? Lance aqui':'Alimentos extras do dia')+'</div><ul class="xl" id="exList"></ul>'+
    '<div class="xf"><select id="exF" aria-label="Alimento">'+exOpts()+'</select><input id="exG" type="text" inputmode="decimal" placeholder="g" aria-label="Quantidade"><span class="xu" id="exU">g</span><button type="button" id="exAdd">Somar</button></div>'+
    '<p class="xp" id="exPrev">Escolha o alimento e a quantidade para ver quanto ele soma no dia.</p></section>'+
-   '<p class="fine">Valores estimados pela tabela TACO e por rótulos comuns. Confira o rótulo do que você comprar. Use os botões de carbo e proteína para trocar o alimento de uma refeição: a quantidade sugerida mantém o mesmo carboidrato ou a mesma proteína. O botão destacado é só o padrão do plano, não uma troca. Só aparecem as trocas que ainda deixam o dia fechar. As refeições ainda não marcadas se ajustam sozinhas para fechar as calorias e a proteína do dia: primeiro as que você não trocou; se não bastar, as trocadas também (com o alimento que você escolheu). Se a gordura passar da meta, elas ficam sem o azeite. Preparou a marmita? Toque em Já preparei: as quantidades travam e não mudam mais. Refeição marcada também não muda.</p>';
+   '<p class="fine">Valores estimados pela tabela TACO e por rótulos comuns. Confira o rótulo do que você comprar. Use os botões de carbo e proteína para trocar o alimento de uma refeição: a quantidade sugerida mantém o mesmo carboidrato ou a mesma proteína. O botão destacado é só o padrão do plano, não uma troca. Só aparecem as trocas que ainda deixam o dia fechar. As próximas refeições ainda não marcadas se ajustam sozinhas para fechar as calorias e a proteína do dia, inclusive as que você trocou (com o alimento que você escolheu). Se a gordura passar da meta, elas ficam sem o azeite. Preparou a marmita? Toque em Já preparei: as quantidades travam e não mudam mais. Refeição marcada também não muda.</p>';
   kShown=0;ligaDnav();ligaAgua();ligaPesCard();
   var vf=$('#verFeitos');vf.checked=verFeitos;
   vf.addEventListener('change',function(){verFeitos=vf.checked;try{localStorage.setItem('dieta-verfeitas',verFeitos?'1':'')}catch(e){}updateToday()});
