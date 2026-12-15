@@ -372,7 +372,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='235bb873b23a';
+var VERSAO='31dd06ff9867';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -509,9 +509,10 @@ var SABADO=[
  {id:'s2',t:'11:30',n:'Pós-treino',k:333,p:17,g:6,c:57,
   f:[['300 ml','leite desnatado'],['100 g','banana'],['20 g','leite em pó'],['10 g','mel']],
   note:'Bata no liquidificador e tome logo depois do treino. Se usar whey, some em Alimentos extras.'},
- {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',57.7,CARB,null,[A30('macarrao',235),A14('macarrao',195)]),slot('prot','p','frango',150,PROT,null,A30('frango',180))],
-  base:{k:50,p:0.5,g:4.5,c:2,az:5,f:[['À vontade','salada (alface e tomate)'],['5 ml','azeite (1 colher de chá)']]},
-  baseAntes:{ate:'2026-12-14',base:{k:90,p:0.5,g:9,c:2,f:[['À vontade','salada (alface e tomate)'],['10 ml','azeite (2 colheres de chá)']]}},
+ {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',71.2,CARB,null,[A30('macarrao',235),A14('macarrao',195),A16('macarrao',150)]),slot('prot','p','frango',150,PROT,null,A30('frango',180))],
+  base:null, /* sem salada desde 16/12/2026; o macarrão subiu de 150 para 185 g para manter as calorias */
+  baseAntes:[{ate:'2026-12-14',base:{k:90,p:0.5,g:9,c:2,f:[['À vontade','salada (alface e tomate)'],['10 ml','azeite (2 colheres de chá)']]}},
+   {ate:'2026-12-16',base:{k:50,p:0.5,g:4.5,c:2,az:5,f:[['À vontade','salada (alface e tomate)'],['5 ml','azeite (1 colher de chá)']]}}],
   note:'Almoço único do sábado, maior para cobrir o segundo almoço da semana.'},
  {id:'s4',t:'16:30',n:'Lanche da tarde',slots:lancheSlots(),base:LANCHE_BASE2,baseAntes:LANCHE_ANTES,note:''},
  {id:'s5',t:'20:00',n:'Janta',slots:[slot('carb','c','macarrao',46.2,CARB,null,[A30('macarrao',180),A14('macarrao',150),A16('macarrao',130)]),slot('prot','p','frango',125,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
