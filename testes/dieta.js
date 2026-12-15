@@ -10,8 +10,9 @@
     5. cada refeição: kcal/macros do painel = soma refeita aqui, alimento por alimento
     6. trocas (uma e duas de cada vez, e os pratos de domingo): kcal e proteína fecham;
        se não fecharem, o painel tem de estar avisando
-    7. refeição trocada nunca muda de quantidade; pão do lanche, doces e complementos nunca mudam
-    8. refeição marcada não muda depois (novas trocas, extras)
+    7. pão do lanche, doces e complementos nunca mudam; trocadas só mudam se as não trocadas não bastarem
+    8. refeição marcada ou travada ("Já preparei") não muda depois (novas trocas, extras)
+   13. flexibilidade: trocando todas as refeições principais, o dia ainda fecha
     9. marcar tudo dá o mesmo total que o previsto
    10. quantidades plausíveis (nada abaixo de 40% do plano nas que se ajustam, nada gigante)
    11. salvar e recarregar (norm) mantém as escolhas
@@ -20,7 +21,7 @@ const fs=require('fs'),path=require('path'),http=require('http');
 const {chromium}=require('playwright');
 const ROOT=path.resolve(__dirname,'..'),PAINEL=path.join(ROOT,'painel'),HIST=path.join(__dirname,'dieta-historico.json');
 const ANCORA="setView('hoje');\ninitDb();";
-const EXPOE="window.__D={ajuste:ajuste,previsto:previsto,targetFor:targetFor,planFor:planFor,getState:function(){return state},setState:function(x){state=x;AJ_CACHE={}},setTroca:setTroca,setMeal:setMeal,mealMac:mealMac,qtyOf:qtyOf,escolha:escolha,opts:opts,slotsDe:slotsDe,baseDe:baseDe,semAzDe:semAzDe,FOODS:FOODS,dayStats:dayStats,feito:feito,norm:norm,exMac:exMac};\n";
+const EXPOE="window.__D={travar:travar,travada:travada,trocou:trocou,ajuste:ajuste,previsto:previsto,targetFor:targetFor,planFor:planFor,getState:function(){return state},setState:function(x){state=x;AJ_CACHE={}},setTroca:setTroca,setMeal:setMeal,mealMac:mealMac,qtyOf:qtyOf,escolha:escolha,opts:opts,slotsDe:slotsDe,baseDe:baseDe,semAzDe:semAzDe,FOODS:FOODS,dayStats:dayStats,feito:feito,norm:norm,exMac:exMac};\n";
 
 function servidor(){return new Promise(res=>{const s=http.createServer((rq,rs)=>{let f=path.join(PAINEL,decodeURIComponent(rq.url.split('?')[0]));
   if(!f.startsWith(PAINEL)){rs.writeHead(403);return rs.end()}if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');
@@ -86,15 +87,30 @@ const BASES={
      /* 7. trocadas e fixas não mudam */
      plan.forEach(m=>{const sl=D.slotsDe(m,key)||[];const trocada=lista.some(x=>x[0]===m.id);
        sl.forEach(s=>{const q=D.qtyOf(key,m,s),e=D.escolha(key,m,s);
-         if(trocada||s.fixa)ok(q.food===e.food&&q.g===e.g,`${tipo} ${rot}: ${m.id}.${s.id} era ${e.food} ${e.g} g e virou ${q.g} g (refeição trocada/fixa não pode mudar)`);
+         if(s.fixa)ok(q.food===e.food&&q.g===e.g,`${tipo} ${rot}: ${m.id}.${s.id} era ${e.food} ${e.g} g e virou ${q.g} g (pão do lanche, doce e complemento não podem mudar)`);
+         ok(q.food===e.food,`${tipo} ${rot}: ${m.id}.${s.id} trocou de alimento sozinho (${e.food} → ${q.food})`);
+         /* trocada só muda se alguma não trocada já estiver no piso (as não trocadas absorvem primeiro) */
+         if(trocada&&!s.fixa&&q.g!==e.g){const aj=D.ajuste(key);ok(!!(aj.info),`${tipo} ${rot}: ${m.id} trocada mudou sem ajuste`)}
          /* 10. plausível */
          if(q.food!=='nada'){ok(q.g>=5&&q.g<=800,`${tipo} ${rot}: ${m.id} com ${q.g} g de ${q.food}`);
-           if(!trocada&&!s.fixa)ok(q.g>=e.g*0.38,`${tipo} ${rot}: ${m.id}.${s.id} caiu para ${q.g} g (plano ${e.g} g), abaixo do piso de 40%`)}
+           if(!s.fixa)ok(q.g>=e.g*0.38,`${tipo} ${rot}: ${m.id}.${s.id} caiu para ${q.g} g (plano ${e.g} g), abaixo do piso de 40%`)}
          if(F[q.food].un)ok(q.g/F[q.food].un<=8,`${tipo} ${rot}: ${m.id} com ${q.g/F[q.food].un} unidades de ${q.food}`)})})};
    trocas.forEach(l=>checa(l,l.map(x=>x.join('=')).join(' + ')));
    /* o caso de 15/12/2026: extra lançado com marmitas trocadas (não podem mudar) */
    [20,60,120].forEach(ex=>trocas.forEach(l=>checa(l,l.map(x=>x.join('=')).join(' + '),ex)));
    pares.forEach(l=>checa(l,l.map(x=>x.join('=')).join(' + ')));
+   /* 8b. travadas ("Já preparei") não mudam: trava as duas primeiras com trocas, lança extra e troca depois */
+   for(const l of trocas.concat(pares).filter((_,i)=>i%5===0)){
+     fresh();l.forEach(([mid,sid,f])=>D.setTroca(key,mid,sid,f));const com=plan.filter(m=>D.slotsDe(m,key));
+     const tv=com.slice(1,3);tv.forEach(m=>D.travar(key,m.id,true));const antes=tv.map(m=>JSON.stringify(D.slotsDe(m,key).map(s=>D.qtyOf(key,m,s)))+D.mealMac(m,key).k);
+     [20,60,150].forEach(ex=>{const st=D.getState();st.ex[key]=[{f:'chocolate',g:ex,id:1}];D.setState(st);
+       const ult=com[com.length-1];const sl=D.slotsDe(ult,key);if(sl&&sl[0]){const o=D.opts(sl[0]);if(o[1])D.setTroca(key,ult.id,sl[0].id,o[1].food)}
+       const dep=tv.map(m=>JSON.stringify(D.slotsDe(m,key).map(s=>D.qtyOf(key,m,s)))+D.mealMac(m,key).k);conta('travadas');
+       ok(JSON.stringify(antes)===JSON.stringify(dep),`${tipo} ${l.map(x=>x.join('=')).join(' + ')} + extra ${ex} g: refeição travada mudou (${antes} → ${dep})`)});
+     /* marcar e desmarcar uma travada mantém a trava */
+     D.setMeal(key,tv[0].id,true);D.setMeal(key,tv[0].id,false);ok(D.travada(key,tv[0]),`${tipo}: desmarcar tirou a trava de ${tv[0].id}`);
+     const st2=D.getState(),volta=D.norm(JSON.parse(JSON.stringify(st2)));ok(JSON.stringify(volta.q[key]||{})===JSON.stringify(st2.q[key]||{}),`${tipo}: salvar/recarregar perdeu a trava`);
+   }
    /* 8. marcadas não mudam e 9. marcar tudo = previsto */
    for(const l of trocas.concat(pares).filter((_,i)=>i%7===0)){
      fresh();l.forEach(([mid,sid,f])=>D.setTroca(key,mid,sid,f));const ordem=plan.map(m=>m.id);
@@ -111,6 +127,13 @@ const BASES={
      ok(JSON.stringify(volta.tr[key]||{})===JSON.stringify(st2.tr[key]||{})&&JSON.stringify(volta.q[key]||{})===JSON.stringify(st2.q[key]||{}),`${tipo}: salvar/recarregar perdeu escolhas (${JSON.stringify(st2.tr[key])} / ${JSON.stringify(st2.q[key])})`);
    }
   }
+  /* 13. flexibilidade: troca o carbo (arroz) e a proteína (ovo/frango) das principais; o dia tem de fechar */
+  for(const [key,lista] of [['2026-12-16',[['m2','carb','arroz'],['m3','carb','arroz'],['m3','prot','ovo'],['m4','carb','arroz'],['m6','carb','arroz']]],
+     ['2026-12-16',[['m2','carb','arroz'],['m3','carb','arroz'],['m4','carb','batatadoce'],['m4','prot','atum'],['m6','carb','cuscuz'],['m6','prot','tilapia']]],
+     ['2026-12-19',[['s1','carb','arroz'],['s3','carb','arroz'],['s3','prot','carne'],['s5','carb','arroz']]],
+     ['2026-12-20',[['d7','_v','pizza'],['d9','_v','churrasco']]]]){
+    fresh();lista.forEach(([mid,sid,f])=>D.setTroca(key,mid,sid,f));const T=D.targetFor(key),t=D.previsto(key);conta('flexibilidade');
+    ok(Math.abs(t.k-T.k)<=25&&Math.abs(t.p-T.p)<=5,`flexibilidade ${key} ${JSON.stringify(lista)}: dia fica ${fmt(t)} (meta ${fmt(T)})`)}
   /* 12. histórico */
   fresh();const atual={};for(let d=new Date(2026,10,1);d<new Date(2026,11,15);d.setDate(d.getDate()+1)){
     const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');const T=D.targetFor(k);atual[k]=[T.k,T.p,T.g,T.c]}
