@@ -372,7 +372,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='ef07dcf66676';
+var VERSAO='9b12df7d4829';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -620,8 +620,8 @@ function ajuste(key){
   plan.forEach(function(m,i){if(feito(key,m))ultimo=i});
   plan.forEach(function(m,i){
     var sl=slotsDe(m,key);
-    if(feito(key,m)){soma(fixos,mealMac(m,key));return}
-    if(!sl){soma(fixos,mealMac(m,key,true));return}
+    if(feito(key,m)){soma(fixos,mealMacX(m,key));return}
+    if(!sl){soma(fixos,mealMacX(m,key,true));return}
     livres.push({m:m,i:i,sl:sl});
   });
   ((state.ex||{})[key]||[]).forEach(function(e){soma(fixos,exMac(e))});
@@ -651,14 +651,16 @@ function ajuste(key){
     if(a<0.4||a>2.5){a=a<0.4?0.4:2.5;flag.a=true;if(np&&P.p>0)bb=(R.p-a*C.p)/P.p}
     if(bb<0.4){bb=0.4;flag.b=true}if(bb>2.5){bb=2.5;flag.b=true}
     if(flag.b&&!flag.a&&nc&&C.k>0){a=(R.k-bb*P.k)/C.k;if(a<0.4){a=0.4;flag.a=true}if(a>2.5){a=2.5;flag.a=true}}
-    abs.forEach(function(x){var r=q[x.m.id]={};x.sl.forEach(function(s){var o=res.q[x.m.id][s.id];r[s.id]={food:o.food,g:trava(s,o)?o.g:rq(o.food,o.g*(s.key==='c'?a:bb))}})});
+    abs.forEach(function(x){var r=q[x.m.id]={};x.sl.forEach(function(s){var o=res.q[x.m.id][s.id];r[s.id]={food:o.food,g:trava(s,o)?o.g:rq(o.food,o.g*(s.key==='c'?a:bb)),b:o.g}})});
     var tot=function(){var t=soma(zero(),fixos);abs.forEach(function(x){soma(t,baseMac(baseDe(x.m,key),semAz&&semAz[x.m.id]));x.sl.forEach(function(s){var o=q[x.m.id][s.id];soma(t,macOf(o.food,o.g))})});return t};
     /* sobra do arredondamento: a proteína vai para a última proteína em gramas; as calorias, para o último carbo */
     var ult=function(k,semUn){for(var i=abs.length-1;i>=0;i--)for(var j=abs[i].sl.length-1;j>=0;j--){var s=abs[i].sl[j],o=q[abs[i].m.id][s.id];if(!s.fixa&&!(guarda&&s.protege)&&s.key===k&&(!semUn||!FOODS[o.food].un))return o}return null};
     var t=tot(),op=ult('p',true)||ult('p',false);
-    if(op&&!flag.b&&Math.abs(T.p-t.p)>=2){var Fp=FOODS[op.food];op.g=rq(op.food,Math.max(Fp.un||5,op.g+(T.p-t.p)/(Fp.p/100)));t=tot()}
+    if(op&&!flag.b&&Math.abs(T.p-t.p)>=2){var Fp=FOODS[op.food];op.g=rq(op.food,Math.max(Fp.un||5,op.b*0.4,op.g+(T.p-t.p)/(Fp.p/100)));t=tot()}
     var oc=ult('c',true)||ult('c',false);
-    if(oc&&!flag.a&&Math.abs(T.k-t.k)>=10){var Fc=FOODS[oc.food];oc.g=rq(oc.food,Math.max(5,oc.g+(T.k-t.k)/(Fc.k/100)));t=tot()}
+    if(oc&&!flag.a&&Math.abs(T.k-t.k)>=10){var Fc=FOODS[oc.food];oc.g=rq(oc.food,Math.max(5,oc.b*0.4,oc.g+(T.k-t.k)/(Fc.k/100)));t=tot()}
+    /* não fechou (só ovo para ajustar, piso de 40%, arredondamento grande): marca para o painel avisar */
+    if(Math.abs(t.k-T.k)>25)flag.a=true;if(Math.abs(t.p-T.p)>5)flag.b=true;
     return{q:q,t:t,flag:flag,a:a};
   }
   if(cand.length){
@@ -688,13 +690,15 @@ function qtyOf(key,m,s){
 function semAzDe(key,m){if(feito(key,m)){var c=congelado(key,m);return!!(c&&c._az)}return!!ajuste(key).semAz[m.id]}
 /* refeição fixa que mudou: dias antigos usam a versão da época */
 function verDe(m,key){return m.antes&&key<m.antes.ate?m.antes:m}
-function mealMac(m,key,padrao){
+/* macros exatos da refeição (o ajuste usa estes; a tela mostra arredondado) */
+function mealMacX(m,key,padrao){
   var sl=slotsDe(m,key);
   if(!sl){var v=fixoDe(m,key);return{k:v.k,p:v.p,g:v.g,c:v.c}}
   var r=baseMac(baseDe(m,key),!padrao&&semAzDe(key,m));
   sl.forEach(function(s){var o=padrao?padraoDe(s,key):qtyOf(key,m,s);soma(r,macOf(o.food,o.g))});
-  return{k:Math.round(r.k),p:Math.round(r.p),g:Math.round(r.g),c:Math.round(r.c)};
+  return r;
 }
+function mealMac(m,key,padrao){var r=mealMacX(m,key,padrao);return{k:Math.round(r.k),p:Math.round(r.p),g:Math.round(r.g),c:Math.round(r.c)}}
 function mealFoods(m,key){
   var sl=slotsDe(m,key);
   if(!sl)return fixoDe(m,key).f;
@@ -723,7 +727,7 @@ function pesoNota(m,key){
   return (m.note?m.note+' ':'')+t;
 }
 /* previsão do fim do dia: o que foi marcado + extras + o que falta, já ajustado */
-function previsto(key){var t=zero();planFor(key).forEach(function(m){soma(t,mealMac(m,key))});((state.ex||{})[key]||[]).forEach(function(e){soma(t,exMac(e))});return t}
+function previsto(key){var t=zero();planFor(key).forEach(function(m){soma(t,mealMacX(m,key))});((state.ex||{})[key]||[]).forEach(function(e){soma(t,exMac(e))});return t}
 function targetFor(key){var t=zero();planFor(key).forEach(function(m){var v=m.vars&&m.vars[0],sl=v?v.slots:slotsDe(m,key);if(!sl){soma(t,fixoDe(m,key));return}
   soma(t,baseMac(v?v.base:baseDe(m,key),false));sl.forEach(function(s){var o=padraoDe(s,key);soma(t,macOf(o.food,o.g))})});
   return{k:Math.round(t.k),p:Math.round(t.p),g:Math.round(t.g),c:Math.round(t.c)}}
@@ -873,7 +877,7 @@ function initDb(){
 /* ---------- cálculo ---------- */
 function dayStats(key){
   var d=state.days[key]||{},s={k:0,p:0,g:0,c:0,n:0};
-  planFor(key).forEach(function(m){if(d[m.id]){var x=mealMac(m,key);s.k+=x.k;s.p+=x.p;s.g+=x.g;s.c+=x.c;s.n++}});
+  planFor(key).forEach(function(m){if(d[m.id]){var x=mealMacX(m,key);s.k+=x.k;s.p+=x.p;s.g+=x.g;s.c+=x.c;s.n++}});
   ((state.ex||{})[key]||[]).forEach(function(e){var x=exMac(e);s.k+=x.k;s.p+=x.p;s.g+=x.g;s.c+=x.c});
   s.k=Math.round(s.k);s.p=Math.round(s.p);s.g=Math.round(s.g);s.c=Math.round(s.c);
   return s;

@@ -14,6 +14,8 @@ Repositório dos painéis de estudo. Fale sempre em português, de forma direta 
 
 **Antes de publicar:** rode `git fetch --all` e confira se algum branch `claude/*` tem commits que o seu não tem (`git log HEAD..origin/<branch>`). Várias sessões publicam o mesmo site; o deploy sobe a pasta `painel/` inteira e apaga o que outra sessão publicou. Junte (`git merge`) antes de publicar e mande o resultado para `main`.
 
+**Dieta: contas conferidas.** `python3 painel/build.py` roda `node testes/dieta.js` e para se alguma conta da dieta falhar (metas de 2.400 kcal, trocas, ajuste automático, refeição trocada ou marcada que não pode mudar, dias passados gravados em `testes/dieta-historico.json`). Nunca publique com falha. Mudou o plano de propósito? Ajuste as faixas/bases no teste; mudança em dia passado é erro.
+
 Dieta e Academia (`painel/dieta/`, `painel/academia/`) mostram "Nova versão disponível" quando a versão no ar muda: rode `python3 painel/carimbar.py` (o `build.py` já chama) antes de publicar, senão o aviso não aparece.
 
 Hosting no projeto Firebase `educacional-511014`, sites `painel-de-metas` e `educacional-511014`, pasta pública `painel`. A conta de serviço é enviada pelo usuário na conversa (nunca grave a chave no repositório nem a mostre):

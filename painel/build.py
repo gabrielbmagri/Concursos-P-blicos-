@@ -56,3 +56,11 @@ head = ('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">'
 print("ok", len(frag) // 1024, "KB")
 import runpy
 runpy.run_path(str(root / "carimbar.py"))
+# conferência das contas da dieta: se falhar, o build para (não publique). Para pular sem Playwright: SEM_TESTE_DIETA=1
+import os, shutil, subprocess
+if not os.environ.get("SEM_TESTE_DIETA"):
+    if not shutil.which("node"):
+        sys.exit("ERRO: node não encontrado para conferir a dieta (testes/dieta.js). Instale ou rode com SEM_TESTE_DIETA=1 se não mexeu na dieta.")
+    r = subprocess.run(["node", str(root.parent / "testes" / "dieta.js")], cwd=str(root.parent))
+    if r.returncode != 0:
+        sys.exit("ERRO: a conferência da dieta falhou. Corrija antes de publicar.")

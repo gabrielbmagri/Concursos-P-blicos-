@@ -1,0 +1,126 @@
+#!/usr/bin/env node
+/* Verificação automática das contas da dieta (painel/dieta/index.html).
+   Rode antes de publicar:  node testes/dieta.js
+   O build (painel/build.py) roda este teste e para se alguma regra falhar.
+   Regras conferidas:
+    1. alimentos: calorias batem com 4·P + 4·C + 9·G (pega erro de digitação na tabela)
+    2. bases das refeições: os números digitados batem com os alimentos listados (conta refeita à parte)
+    3. metas do dia: dia de semana, sábado e domingo perto de 2.400 kcal, proteína na faixa
+    4. sem trocas: o previsto do dia é igual à meta
+    5. cada refeição: kcal/macros do painel = soma refeita aqui, alimento por alimento
+    6. trocas (uma e duas de cada vez, e os pratos de domingo): kcal e proteína fecham;
+       se não fecharem, o painel tem de estar avisando
+    7. refeição trocada nunca muda de quantidade; pão do lanche, doces e complementos nunca mudam
+    8. refeição marcada não muda depois (novas trocas, extras)
+    9. marcar tudo dá o mesmo total que o previsto
+   10. quantidades plausíveis (nada abaixo de 40% do plano nas que se ajustam, nada gigante)
+   11. salvar e recarregar (norm) mantém as escolhas
+   12. dias passados: metas iguais às gravadas em testes/dieta-historico.json (mudança no plano não pode alterar o passado) */
+const fs=require('fs'),path=require('path'),http=require('http');
+const {chromium}=require('playwright');
+const ROOT=path.resolve(__dirname,'..'),PAINEL=path.join(ROOT,'painel'),HIST=path.join(__dirname,'dieta-historico.json');
+const ANCORA="setView('hoje');\ninitDb();";
+const EXPOE="window.__D={ajuste:ajuste,previsto:previsto,targetFor:targetFor,planFor:planFor,getState:function(){return state},setState:function(x){state=x;AJ_CACHE={}},setTroca:setTroca,setMeal:setMeal,mealMac:mealMac,qtyOf:qtyOf,escolha:escolha,opts:opts,slotsDe:slotsDe,baseDe:baseDe,semAzDe:semAzDe,FOODS:FOODS,dayStats:dayStats,feito:feito,norm:norm,exMac:exMac};\n";
+
+function servidor(){return new Promise(res=>{const s=http.createServer((rq,rs)=>{let f=path.join(PAINEL,decodeURIComponent(rq.url.split('?')[0]));
+  if(!f.startsWith(PAINEL)){rs.writeHead(403);return rs.end()}if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');
+  if(!fs.existsSync(f)){rs.writeHead(404);return rs.end()}let b=fs.readFileSync(f);
+  if(f===path.join(PAINEL,'dieta','index.html')){const t=b.toString();if(!t.includes(ANCORA)){rs.writeHead(500);return rs.end('ancora')}b=Buffer.from(t.replace(ANCORA,EXPOE+ANCORA))}
+  rs.writeHead(200,{'Content-Type':f.endsWith('.html')?'text/html; charset=utf-8':f.endsWith('.js')?'text/javascript':'application/octet-stream'});rs.end(b)});
+  s.listen(0,'127.0.0.1',()=>res(s))})}
+
+/* bases conferidas à parte: [alimento, gramas] de cada refeição (a partir de 15/12/2026) */
+const BASES={
+ m1:[['banana',100],['leitepo',15],['granola',15]],
+ m2:[],m3:null,m4:null,
+ m5:[['banana',100]],
+ m6:[['azeite',5*0.92]],
+ s1:[['banana',100]],
+ s2:[['leite',300],['banana',100],['leitepo',20]],
+ s3:null,s4:[['banana',100]],s5:[['azeite',5*0.92]],
+ d6:[['banana',100],['leite',200]],d8:null
+};
+
+(async()=>{
+ const srv=await servidor(),porta=srv.address().port;
+ const b=await chromium.launch();const pg=await b.newPage();const errs=[];pg.on('pageerror',e=>errs.push(e.message));
+ await pg.goto(`http://127.0.0.1:${porta}/dieta/index.html`,{waitUntil:'load'});await pg.waitForTimeout(600);
+ const hist=fs.existsSync(HIST)?JSON.parse(fs.readFileSync(HIST,'utf8')):null;
+ const R=await pg.evaluate(([BASES,hist])=>{
+  const D=window.__D,F=D.FOODS,falhas=[],avisos=[],n={};const r=Math.round,ok=(c,msg)=>{if(!c)falhas.push(msg)};
+  const conta=k=>{n[k]=(n[k]||0)+1};
+  const vazio=()=>({since:'2026-11-01',days:{},tr:{},ex:{},med:{},agua:{},q:{}});
+  const fresh=()=>D.setState(vazio());
+  const mac=(f,g)=>{const x=F[f];return{k:x.k*g/100,p:x.p*g/100,g:x.g*g/100,c:x.c*g/100}};
+  const soma=(a,b)=>{a.k+=b.k;a.p+=b.p;a.g+=b.g;a.c+=b.c;return a};const z=()=>({k:0,p:0,g:0,c:0});
+  const fmt=t=>[t.k,t.p,t.g,t.c].map(r).join('/');
+  /* 1. alimentos */
+  Object.keys(F).forEach(f=>{const x=F[f];if(['nada','cerveja'].includes(f))return;const calc=4*x.p+4*x.c+9*x.g;conta('alimentos');
+    ok(Math.abs(calc-x.k)<=Math.max(8,x.k*0.13), /* 13%: a TACO conta a fibra no carbo (banana: 98 kcal, conta dá 110) */`alimento ${f}: ${x.k} kcal na tabela, ${r(calc)} pela conta 4P+4C+9G`)});
+  const DIAS={semana:'2026-12-16',sabado:'2026-12-19',domingo:'2026-12-20'};
+  const FAIXA={semana:[2385,2415,180,195],sabado:[2385,2415,160,180],domingo:[2385,2415,165,185]};
+  for(const [tipo,key] of Object.entries(DIAS)){
+   fresh();const plan=D.planFor(key),T=D.targetFor(key),f=FAIXA[tipo];
+   /* 3. metas */
+   ok(T.k>=f[0]&&T.k<=f[1],`${tipo}: meta de ${T.k} kcal fora de ${f[0]}–${f[1]}`);ok(T.p>=f[2]&&T.p<=f[3],`${tipo}: proteína ${T.p} g fora de ${f[2]}–${f[3]}`);conta('metas');
+   /* 4. sem trocas */
+   const P0=D.previsto(key);ok(Math.abs(P0.k-T.k)<=10&&Math.abs(P0.p-T.p)<=3,`${tipo}: sem trocas o previsto (${fmt(P0)}) difere da meta (${fmt(T)})`);
+   /* 2 e 5. bases e refeições refeitas à parte */
+   plan.forEach(m=>{const sl=D.slotsDe(m,key);if(!sl)return;const base=D.baseDe(m,key);
+     if(m.id in BASES){const lista=BASES[m.id];const esp=(lista||[]).reduce((a,[fd,g])=>soma(a,mac(fd,g)),z());const bb=base||z();conta('bases');
+       ok(Math.abs(bb.k-esp.k)<=4&&Math.abs(bb.p-esp.p)<=1.5&&Math.abs(bb.g-esp.g)<=1.5&&Math.abs(bb.c-esp.c)<=2,`${m.id}: base digitada ${fmt(bb)} ≠ alimentos listados ${fmt(esp)}`)}
+     const t=soma(z(),base?{k:base.k-(D.semAzDe(key,m)&&base.az?F.azeite.k*base.az*0.92/100:0),p:base.p,g:base.g-(D.semAzDe(key,m)&&base.az?base.az*0.92:0),c:base.c}:z());
+     sl.forEach(s=>{const q=D.qtyOf(key,m,s);soma(t,mac(q.food,q.g))});const mm=D.mealMac(m,key);conta('refeições');
+     ok(Math.abs(mm.k-t.k)<=1.5&&Math.abs(mm.p-t.p)<=1.5&&Math.abs(mm.g-t.g)<=1.5&&Math.abs(mm.c-t.c)<=1.5,`${tipo} ${m.id}: painel mostra ${fmt(mm)}, conta refeita dá ${fmt(t)}`)});
+   /* lista de trocas */
+   const trocas=[];plan.forEach(m=>{if(m.vars)m.vars.slice(1).forEach(v=>trocas.push([[m.id,'_v',v.id]]));
+     const sl=m.vars?m.vars[0].slots:D.slotsDe(m,key);if(sl)sl.forEach(s=>D.opts(s).slice(1).forEach(o=>trocas.push([[m.id,s.id,o.food]])))});
+   const pares=[];for(let i=0;i<trocas.length;i++)for(let j=i+1;j<trocas.length;j++){const A=trocas[i][0],B=trocas[j][0];if(A[0]===B[0])continue;pares.push([A,B])}
+   const fixos=()=>{const o={};plan.forEach(m=>(D.slotsDe(m,key)||[]).forEach(s=>{if(s.fixa)o[m.id+'.'+s.id]=D.escolha(key,m,s)}));return o};
+   const checa=(lista,rot,extra)=>{fresh();lista.forEach(([mid,sid,f])=>D.setTroca(key,mid,sid,f));
+     if(extra){const st=D.getState();st.ex[key]=[{f:'chocolate',g:extra,id:1}];D.setState(st);rot+=' + extra de '+extra+' g de chocolate'}
+     const T2=D.targetFor(key),t=D.previsto(key),aj=D.ajuste(key),flag=!!(aj.info&&(aj.info.flag.a||aj.info.flag.b));conta('trocas');
+     const dk=t.k-T2.k,dp=t.p-T2.p;
+     /* 6. fecha ou avisa */
+     if(Math.abs(dk)>25||Math.abs(dp)>5){ok(flag,`${tipo} ${rot}: dia fica ${r(dk)} kcal / ${r(dp)} g de proteína fora da meta SEM aviso`);if(flag)conta('trocas com aviso')}
+     /* 7. trocadas e fixas não mudam */
+     plan.forEach(m=>{const sl=D.slotsDe(m,key)||[];const trocada=lista.some(x=>x[0]===m.id);
+       sl.forEach(s=>{const q=D.qtyOf(key,m,s),e=D.escolha(key,m,s);
+         if(trocada||s.fixa)ok(q.food===e.food&&q.g===e.g,`${tipo} ${rot}: ${m.id}.${s.id} era ${e.food} ${e.g} g e virou ${q.g} g (refeição trocada/fixa não pode mudar)`);
+         /* 10. plausível */
+         if(q.food!=='nada'){ok(q.g>=5&&q.g<=800,`${tipo} ${rot}: ${m.id} com ${q.g} g de ${q.food}`);
+           if(!trocada&&!s.fixa)ok(q.g>=e.g*0.38,`${tipo} ${rot}: ${m.id}.${s.id} caiu para ${q.g} g (plano ${e.g} g), abaixo do piso de 40%`)}
+         if(F[q.food].un)ok(q.g/F[q.food].un<=8,`${tipo} ${rot}: ${m.id} com ${q.g/F[q.food].un} unidades de ${q.food}`)})})};
+   trocas.forEach(l=>checa(l,l.map(x=>x.join('=')).join(' + ')));
+   /* o caso de 15/12/2026: extra lançado com marmitas trocadas (não podem mudar) */
+   [20,60,120].forEach(ex=>trocas.forEach(l=>checa(l,l.map(x=>x.join('=')).join(' + '),ex)));
+   pares.forEach(l=>checa(l,l.map(x=>x.join('=')).join(' + ')));
+   /* 8. marcadas não mudam e 9. marcar tudo = previsto */
+   for(const l of trocas.concat(pares).filter((_,i)=>i%7===0)){
+     fresh();l.forEach(([mid,sid,f])=>D.setTroca(key,mid,sid,f));const ordem=plan.map(m=>m.id);
+     const prim=ordem[1];D.setMeal(key,ordem[0],true);D.setMeal(key,prim,true);const antes=[D.mealMac(plan[0],key),D.mealMac(plan[1],key)];
+     const st=D.getState();(st.ex[key]=st.ex[key]||[]).push({f:'chocolate',g:40,id:1});D.setState(st);
+     const ult=plan[plan.length-1];const sl=D.slotsDe(ult,key);if(sl&&sl[0]){const o=D.opts(sl[0]);if(o[1])D.setTroca(key,ult.id,sl[0].id,o[1].food)}
+     const depois=[D.mealMac(plan[0],key),D.mealMac(plan[1],key)];conta('marcadas');
+     ok(JSON.stringify(antes)===JSON.stringify(depois),`${tipo}: refeição marcada mudou depois de extra/troca (${JSON.stringify(antes)} → ${JSON.stringify(depois)})`);
+     const prev=D.previsto(key);plan.forEach(m=>{if(!D.feito(key,m))D.setMeal(key,m.id,true)});const s=D.dayStats(key);
+     /* até 15 kcal: ao marcar, a sobra do arredondamento (passos de 5 g) é redistribuída entre as que faltam */
+     ok(Math.abs(s.k-prev.k)<=15&&Math.abs(s.p-prev.p)<=3,`${tipo} ${l.map(x=>x.join('=')).join(' + ')}: previsto ${fmt(prev)} mas marcando tudo deu ${fmt(s)}`);
+     /* 11. salvar e recarregar */
+     const st2=D.getState(),volta=D.norm(JSON.parse(JSON.stringify(st2)));
+     ok(JSON.stringify(volta.tr[key]||{})===JSON.stringify(st2.tr[key]||{})&&JSON.stringify(volta.q[key]||{})===JSON.stringify(st2.q[key]||{}),`${tipo}: salvar/recarregar perdeu escolhas (${JSON.stringify(st2.tr[key])} / ${JSON.stringify(st2.q[key])})`);
+   }
+  }
+  /* 12. histórico */
+  fresh();const atual={};for(let d=new Date(2026,10,1);d<new Date(2026,11,15);d.setDate(d.getDate()+1)){
+    const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');const T=D.targetFor(k);atual[k]=[T.k,T.p,T.g,T.c]}
+  if(hist){Object.keys(hist).forEach(k=>{conta('dias passados');ok(JSON.stringify(hist[k])===JSON.stringify(atual[k]),`dia passado ${k}: meta era ${hist[k]} e agora é ${atual[k]}`)})}
+  return{falhas,n,atual};
+ },[BASES,hist]);
+ await b.close();srv.close();
+ if(!hist){fs.writeFileSync(HIST,JSON.stringify(R.atual,null,0).replace(/\],/g,'],\n'));console.log('Histórico gravado em testes/dieta-historico.json.')}
+ errs.forEach(e=>R.falhas.push('erro de JavaScript na página: '+e));
+ console.log('Conferido: '+Object.entries(R.n).map(([k,v])=>v+' '+k).join(', ')+'.');
+ if(R.falhas.length){const u=[...new Set(R.falhas)];console.log('\nFALHOU ('+u.length+'):');u.slice(0,40).forEach(f=>console.log(' - '+f));process.exit(1)}
+ console.log('Tudo certo: nenhuma falha.');
+})().catch(e=>{console.error(e);process.exit(1)});
