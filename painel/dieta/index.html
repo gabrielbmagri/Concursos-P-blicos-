@@ -372,7 +372,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='69733df58914';
+var VERSAO='632d768d9f9c';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -664,9 +664,10 @@ function ajuste(key){
     /* sobra do arredondamento: a proteína vai para a última proteína em gramas; as calorias, para o último carbo */
     var ult=function(k,semUn){for(var i=abs.length-1;i>=0;i--)for(var j=abs[i].sl.length-1;j>=0;j--){var s=abs[i].sl[j],o=q[abs[i].m.id][s.id];if(!s.fixa&&!(guarda&&s.protege)&&!(semGordo&&s.key==='p'&&gordo(o.food))&&s.key===k&&(!semUn||!FOODS[o.food].un))return o}return null};
     var t=tot(),op=ult('p',true)||ult('p',false);
-    if(op&&!flag.b&&Math.abs(T.p-t.p)>=2){var Fp=FOODS[op.food];op.g=Math.max(piso(op.food,op.b),rq(op.food,op.g+(T.p-t.p)/(Fp.p/100)));t=tot()}
+    /* aplica a sobra só se ela deixar o dia mais perto da meta (assim até uma troca pequena, como arroz por macarrão, mexe no frango) */
+    if(op&&!flag.b&&Math.abs(T.p-t.p)>=1){var Fp=FOODS[op.food],g0=op.g;op.g=Math.max(piso(op.food,op.b),rq(op.food,op.g+(T.p-t.p)/(Fp.p/100)));var t2=tot();if(Math.abs(T.p-t2.p)<Math.abs(T.p-t.p))t=t2;else op.g=g0}
     var oc=ult('c',true)||ult('c',false);
-    if(oc&&!flag.a&&Math.abs(T.k-t.k)>=10){var Fc=FOODS[oc.food];oc.g=Math.max(piso(oc.food,oc.b),rq(oc.food,oc.g+(T.k-t.k)/(Fc.k/100)));t=tot()}
+    if(oc&&!flag.a&&Math.abs(T.k-t.k)>=5){var Fc=FOODS[oc.food],c0=oc.g;oc.g=Math.max(piso(oc.food,oc.b),rq(oc.food,oc.g+(T.k-t.k)/(Fc.k/100)));var t3=tot();if(Math.abs(T.k-t3.k)<Math.abs(T.k-t.k))t=t3;else oc.g=c0}
     /* não fechou (só ovo para ajustar, piso de 40%, arredondamento grande): marca para o painel avisar */
     if(Math.abs(t.k-T.k)>25)flag.a=true;if(Math.abs(t.p-T.p)>5)flag.b=true;
     return{q:q,t:t,flag:flag,a:a,bb:bb,np:np};
