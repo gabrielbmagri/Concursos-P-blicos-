@@ -372,7 +372,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='31dd06ff9867';
+var VERSAO='52c97a5a2083';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -431,7 +431,7 @@ var FOODS={
  /* besteiras, para lançar no domingo o que passar do plano (valores médios de rótulos) */
  chocolate:{n:'chocolate ao leite',k:540,p:7.2,g:30.3,c:59.6},
  sorvete:{n:'sorvete de massa',k:200,p:3.5,g:11,c:23},
- brigadeiro:{n:'brigadeiro (1 un ≈ 20 g)',k:420,p:4,g:15,c:68},
+ brigadeiro:{n:'brigadeiro',k:420,p:4,g:15,c:68,un:20,u1:'brigadeiro',uN:'brigadeiros'}, /* 1 un ≈ 20 g */
  pizza:{n:'pizza de mussarela',k:280,p:11,g:11,c:33,un:110,u1:'fatia de pizza',uN:'fatias de pizza'}, /* 1 fatia de pizza grande ≈ 110 g */
  hamburguer:{n:'hambúrguer de lanchonete',k:250,p:13,g:12,c:24},
  batatafrita:{n:'batata frita',k:312,p:3.4,g:15,c:41},
@@ -445,11 +445,14 @@ function atualizaMacarrao(){var f=fatorMac();FOODS.macarrao={n:'macarrão cozido
 var EXTRAS=['carnemagra','picanha','linguica','coracao','farofa','paodealho','lasanha','banana','ovo','ovofrito','atum','tilapia','pao','tapioca','batatadoce','cuscuz','queijo','aveia','granola','mel','docedeleite','leite','leitepo','whey','feijao','arroz','macarrao','frango','carne','batata','mandioca','azeite','chocolate','sorvete','brigadeiro','pizza','hamburguer','batatafrita','refri','cerveja'];
 /* opções de troca: qualquer carbo troca por qualquer carbo, qualquer proteína por qualquer proteína */
 var CARB=['macarrao','arroz','batata','batatadoce','mandioca','cuscuz','tapioca','pao'],PROT=['frango','carne','ovo','ovofrito','atum','tilapia'];
-var CURTO={ovofrito:'ovo frito',ovo:'ovo',macarrao:'macarrão',arroz:'arroz',batata:'batata',batatadoce:'batata-doce',mandioca:'mandioca',cuscuz:'cuscuz',tapioca:'tapioca',pao:'pão',frango:'frango',carne:'carne moída',atum:'atum',tilapia:'tilápia',carnemagra:'alcatra/maminha',picanha:'picanha',linguica:'linguiça',coracao:'coração',farofa:'farofa',paodealho:'pão de alho',lasanha:'lasanha',pizza:'pizza'};
+var CURTO={ovofrito:'ovo frito',ovo:'ovo',macarrao:'macarrão',arroz:'arroz',batata:'batata',batatadoce:'batata-doce',mandioca:'mandioca',cuscuz:'cuscuz',tapioca:'tapioca',pao:'pão',frango:'frango',carne:'carne moída',atum:'atum',tilapia:'tilápia',carnemagra:'alcatra/maminha',picanha:'picanha',linguica:'linguiça',coracao:'coração',farofa:'farofa',paodealho:'pão de alho',lasanha:'lasanha',pizza:'pizza',mel:'mel',docedeleite:'doce de leite',queijo:'queijo',chocolate:'chocolate',sorvete:'sorvete'};
 var r5=function(n){return Math.max(5,Math.round(n/5)*5)};
 function rq(food,g){var F=FOODS[food];return F.un?Math.max(F.un,Math.round(g/F.un)*F.un):r5(g)}
 /* trocas equivalentes: carboidrato troca mantendo os carboidratos; proteína troca mantendo a proteína */
 function slot(id,key,food,g,alts,fixo,antes){return{id:id,key:key,food:food,g:g,alts:alts.filter(function(a){return a!==food}),fixo:fixo||{},antes:antes||null}}
+/* doce ou complemento: troca pelas mesmas calorias e fica fora do ajuste automático (a quantidade não muda) */
+var DOCES=['mel','docedeleite'];
+function doceSlot(food,g,alts,rot,fixo){var x=slot('doce','k',food,g,alts||DOCES,fixo);x.fixa=true;x.rot=rot||'Doce';return x}
 /* ovo no lugar de carne ou frango: no máximo 4 ovos; a proteína que faltar vai para as próximas refeições (com menos gordura) */
 var MAX_OVOS=4;
 function opts(s){var g0=s.food==='macarrao'?r5(s.g*fatorMac()):s.g;return[{food:s.food,g:g0}].concat(s.alts.map(function(a){var F=FOODS[a],g=s.fixo[a]||rq(a,g0*FOODS[s.food][s.key]/F[s.key]);if(/^ovo/.test(a)&&!/^ovo/.test(s.food))g=Math.min(g,MAX_OVOS*F.un);return{food:a,g:g}}))}
@@ -467,15 +470,17 @@ var CREPIOCA=[['2','ovos na crepioca (100 g)'],['40 g','goma de tapioca hidratad
 /* lanche da tarde: 3 ovos fritos por padrão (desde 28/11/2026; o ovo da janta veio para cá), troca por frango com a mesma proteína. Base = pão, ricota, banana e mel */
 /* desde 15/12/2026 o pão é um slot de carbo (troca); a base ficou com o resto e a soma do lanche é a mesma (pão 50 g = 126,5 kcal) */
 var LANCHE_BASE={k:182.5,p:3.3,g:4.65,c:35.05,f:[['30 g','creme de ricota light (1 colher de sopa cheia)'],['100 g','banana'],['10 g','mel']]};
-/* desde 16/12/2026 sem a ricota (−54 kcal); o pão subiu de 50 para 75 g para manter as calorias */
-var LANCHE_BASE2={k:128.9,p:1.3,g:0.1,c:34.4,f:[['100 g','banana'],['10 g','mel (ou 15 g de doce de leite, 1 colher de chá cheia)']]},LANCHE_ANTES={ate:'2026-12-16',base:LANCHE_BASE};
-var A16=function(food,g){return{ate:'2026-12-16',food:food,g:g}};
+/* desde 15/12/2026 sem a ricota (−54 kcal); o pão subiu de 50 para 75 g para manter as calorias */
+var LANCHE_BASE2={k:98,p:1.3,g:0.1,c:26,f:[['100 g','banana']]};
+/* dias anteriores: a mesma base antiga, sem o mel (o mel agora é o slot de doce, com 10 g, então a soma é a mesma) */
+var LANCHE_ANTES={ate:'2026-12-15',base:{k:151.6,p:3.3,g:4.65,c:26.65,f:[['30 g','creme de ricota light (1 colher de sopa cheia)'],['100 g','banana']]}};
+var A15=function(food,g){return{ate:'2026-12-15',food:food,g:g}};
 function lancheSlot(){return slot('prot','p','ovofrito',150,PROT,null,{ate:'2026-11-28',food:'frango',g:60})}
-function lancheSlots(){return[lancheSlot(),slot('carb','c','pao',75,CARB,null,A16('pao',50))]}
+function lancheSlots(){return[lancheSlot(),slot('carb','c','pao',75,CARB,null,A15('pao',50)),doceSlot('mel',10)]}
 /* az = ml de azeite da base: é o que sai primeiro quando a gordura do dia passa da meta */
 var JANTA_BASE={k:40,p:0,g:4.5,c:0,az:5,f:[['5 ml','azeite (1 colher de chá)']]};
-var CAFE_BASE={k:99,p:6.8,g:7.6,c:0.9,f:[['30 g','queijo mussarela ou minas'],['1 pitada','orégano'],['À vontade','café preto']]};
-var CAFE_SAB_BASE={k:243.4,p:8.1,g:7.7,c:39.5,f:[['30 g','queijo mussarela ou minas'],['100 g','banana'],['15 g','mel'],['À vontade','café preto']]};
+var CAFE_BASE={k:0,p:0,g:0,c:0,f:[['À vontade','café preto']]}; /* o queijo virou troca (queijo ou doce de leite) */
+var CAFE_SAB_BASE={k:197.05,p:8.1,g:7.7,c:26.9,f:[['30 g','queijo mussarela ou minas'],['100 g','banana'],['À vontade','café preto']]};
 /* até 27/11/2026 a janta tinha 1 ovo; o histórico desses dias continua contando com ele */
 var JANTA_ANTES={ate:'2026-11-28',base:{k:113,p:6.7,g:9.3,c:0.3,f:[['1','ovo'],['5 ml','azeite (1 colher de chá)']]}};
 /* plano enxuto desde 30/11/2026: macarrão 140 g e frango 120 g nos almoços e na janta, café sem a banana das 10h.
@@ -485,37 +490,37 @@ var A30=function(food,g){return{ate:'2026-11-30',food:food,g:g}};
    sábado: almoço 195 → 150 g de macarrão e 5 ml de azeite, janta 150 → 130 g. A14 guarda o plano anterior para os dias passados. */
 var A14=function(food,g){return{ate:'2026-12-14',food:food,g:g}};
 var SEMANA=[
- {id:'m1',t:'05:30',n:'Saída de casa',k:268,p:7,g:6,c:50,
-  f:[['100 g','banana amassada'],['15 g','leite em pó'],['10 g','mel'],['15 g','granola']],
+ {id:'m1',t:'05:30',n:'Saída de casa',slots:[doceSlot('mel',10)],
+  base:{k:237.1,p:7,g:6,c:41.6,f:[['100 g','banana amassada'],['15 g','leite em pó'],['15 g','granola']]},
   note:'Monte na noite anterior, num potinho.'},
- {id:'m2',t:'07:30',n:'Café no trabalho',slots:[slot('prot','p','ovo',100,PROT),slot('carb','c','tapioca',35,CARB)],base:CAFE_BASE,
+ {id:'m2',t:'07:30',n:'Café no trabalho',slots:[slot('prot','p','ovo',100,PROT),slot('carb','c','tapioca',35,CARB),doceSlot('queijo',30,['docedeleite'],'Complemento')],base:CAFE_BASE,
   fixoAntes:[{ate:'2026-11-30',k:427,p:21,g:17,c:52,f:CREPIOCA.concat([['100 g','banana (guarde para as 10h)'],['À vontade','café preto']])},
    {ate:'2026-12-15',k:329,p:20,g:17,c:26,f:CREPIOCA.concat([['À vontade','café preto']])}],
-  note:'Padrão: crepioca (ovos batidos com a goma). Trocou o carbo? Faça os ovos cozidos ou mexidos sem óleo. Versão doce: troque o queijo por canela e 10 g de mel.'},
+  note:'Padrão: crepioca (ovos batidos com a goma). Trocou o carbo? Faça os ovos cozidos ou mexidos sem óleo. Versão doce: troque o queijo pelo doce de leite.'},
  {id:'m3',t:'12:00',n:'Almoço no trabalho',slots:[slot('carb','c','macarrao',42.3,CARB,null,[A30('macarrao',145),A14('macarrao',140)]),slot('prot','p','frango',120,PROT)],base:null,note:''},
  {id:'m4',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','macarrao',42.3,CARB,null,[A30('macarrao',145),A14('macarrao',140)]),slot('prot','p','frango',120,PROT)],
   base:null,
   baseAntes:[{ate:'2026-12-14',base:{k:50,p:0.5,g:4.5,c:2,f:[['À vontade','alface e tomate'],['5 ml','azeite (1 colher de chá)']]}},
-   {ate:'2026-12-16',base:{k:6,p:0.5,g:0,c:2,f:[['À vontade','alface e tomate'],['À vontade','limão ou vinagre (sem azeite)']]}}],note:''},
+   {ate:'2026-12-15',base:{k:6,p:0.5,g:0,c:2,f:[['À vontade','alface e tomate'],['À vontade','limão ou vinagre (sem azeite)']]}}],note:''},
  {id:'m5',t:'17:45',n:'Pré-treino',slots:lancheSlots(),base:LANCHE_BASE2,baseAntes:LANCHE_ANTES,note:''},
  {id:'m6',t:'21:00',n:'Janta',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',180)),slot('prot','p','frango',120,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
 ];
 /* sábado: acorda por volta das 8h e treina por volta das 10h; um almoço só, maior.
    Desde 30/11/2026 o café (pré-treino), o pós-treino e o lanche ficam intactos; almoço e janta diminuíram na mesma proporção (cerca de 17%). */
 var SABADO=[
- {id:'s1',t:'08:00',n:'Café da manhã',slots:[slot('prot','p','ovo',100,PROT),slot('carb','c','tapioca',35,CARB)],base:CAFE_SAB_BASE,
+ {id:'s1',t:'08:00',n:'Café da manhã',slots:[slot('prot','p','ovo',100,PROT),slot('carb','c','tapioca',35,CARB),doceSlot('mel',15)],base:CAFE_SAB_BASE,
   fixoAntes:[{ate:'2026-12-15',k:473,p:21,g:17,c:65,f:CREPIOCA.concat([['100 g','banana'],['15 g','mel'],['À vontade','café preto']])}],
   note:'É o pré-treino do sábado: coma até umas 2 horas antes da academia.'},
- {id:'s2',t:'11:30',n:'Pós-treino',k:333,p:17,g:6,c:57,
-  f:[['300 ml','leite desnatado'],['100 g','banana'],['20 g','leite em pó'],['10 g','mel']],
+ {id:'s2',t:'11:30',n:'Pós-treino',slots:[doceSlot('mel',10)],
+  base:{k:302.1,p:17,g:6,c:48.6,f:[['300 ml','leite desnatado'],['100 g','banana'],['20 g','leite em pó']]},
   note:'Bata no liquidificador e tome logo depois do treino. Se usar whey, some em Alimentos extras.'},
- {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',71.2,CARB,null,[A30('macarrao',235),A14('macarrao',195),A16('macarrao',150)]),slot('prot','p','frango',150,PROT,null,A30('frango',180))],
-  base:null, /* sem salada desde 16/12/2026; o macarrão subiu de 150 para 185 g para manter as calorias */
+ {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',71.2,CARB,null,[A30('macarrao',235),A14('macarrao',195),A15('macarrao',150)]),slot('prot','p','frango',150,PROT,null,A30('frango',180))],
+  base:null, /* sem salada desde 15/12/2026; o macarrão subiu de 150 para 185 g para manter as calorias */
   baseAntes:[{ate:'2026-12-14',base:{k:90,p:0.5,g:9,c:2,f:[['À vontade','salada (alface e tomate)'],['10 ml','azeite (2 colheres de chá)']]}},
-   {ate:'2026-12-16',base:{k:50,p:0.5,g:4.5,c:2,az:5,f:[['À vontade','salada (alface e tomate)'],['5 ml','azeite (1 colher de chá)']]}}],
+   {ate:'2026-12-15',base:{k:50,p:0.5,g:4.5,c:2,az:5,f:[['À vontade','salada (alface e tomate)'],['5 ml','azeite (1 colher de chá)']]}}],
   note:'Almoço único do sábado, maior para cobrir o segundo almoço da semana.'},
  {id:'s4',t:'16:30',n:'Lanche da tarde',slots:lancheSlots(),base:LANCHE_BASE2,baseAntes:LANCHE_ANTES,note:''},
- {id:'s5',t:'20:00',n:'Janta',slots:[slot('carb','c','macarrao',46.2,CARB,null,[A30('macarrao',180),A14('macarrao',150),A16('macarrao',130)]),slot('prot','p','frango',125,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
+ {id:'s5',t:'20:00',n:'Janta',slots:[slot('carb','c','macarrao',46.2,CARB,null,[A30('macarrao',180),A14('macarrao',150),A15('macarrao',130)]),slot('prot','p','frango',125,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
 ];
 /* domingo (desde 06/12/2026): deixou de ser livre. Um café cheio, UMA refeição livre, lanche de proteína, um doce e a janta do plano.
    É um teto, não uma meta: cerca de 2.700 kcal, perto do dia de semana. Refeição livre e doce são estimativas. */
@@ -546,8 +551,8 @@ var DOMINGO2=[
  {id:'d6',t:'09:00',n:'Café da manhã',slots:[slot('prot','p','ovo',150,PROT),slot('carb','c','pao',50,CARB)],
   base:{k:234,p:12.6,g:5.5,c:36.4,f:[['20 g','queijo mussarela'],['100 g','banana'],['200 ml','café com leite desnatado']]},note:''},
  {id:'d7',t:'13:00',n:'Almoço',vars:null,note:'Escolha o prato. O lanche e a janta se ajustam a ele.'},
- {id:'d8',t:'16:30',n:'Lanche e doce',slots:[slot('prot','p','frango',70,PROT),slot('carb','c','pao',50,CARB)],
-  base:{k:162,p:2.2,g:9.1,c:17.9,f:[['1 doce','50 g de doce de leite, 30 g de chocolate, 1 bola pequena de sorvete ou 2 brigadeiros']]},note:''},
+ {id:'d8',t:'16:30',n:'Lanche e doce',slots:[slot('prot','p','frango',70,PROT),slot('carb','c','pao',50,CARB),doceSlot('chocolate',30,['docedeleite','sorvete','brigadeiro'])],
+  base:null,note:''},
  {id:'d9',t:'20:00',n:'Janta',vars:null,note:'Pizza ou lasanha na janta? O almoço já marcado fica como está; se ainda não almoçou, ele se ajusta.'}
 ];
 DOMINGO2[1].vars=(function(){var v=pratos([200,130],[200,300],2);return[v[1],v[2],v[3],v[0]]})(); /* almoço: churrasco primeiro */
@@ -631,7 +636,7 @@ function ajuste(key){
     var R={k:T.k-fixos.k,p:T.p-fixos.p,g:0,c:0},C=zero(),P=zero(),nc=0,np=0,q={},flag={a:false,b:false};
     /* ovo é contado em unidades: se houver frango, carne ou peixe para ajustar, os ovos ficam como estão */
     var ajUn=!abs.some(function(x){return x.sl.some(function(s){return s.key==='p'&&!FOODS[res.q[x.m.id][s.id].food].un})});
-    var trava=function(s,o){return s.key==='p'&&FOODS[o.food].un&&!ajUn};
+    var trava=function(s,o){return s.fixa||(s.key==='p'&&FOODS[o.food].un&&!ajUn)};
     abs.forEach(function(x){
       var b=baseMac(baseDe(x.m,key),semAz&&semAz[x.m.id]);R.k-=b.k;R.p-=b.p;
       x.sl.forEach(function(s){var o=res.q[x.m.id][s.id],mm=macOf(o.food,o.g);if(trava(s,o)){R.k-=mm.k;R.p-=mm.p}else if(s.key==='c'){soma(C,mm);nc++}else{soma(P,mm);np++}});
@@ -644,7 +649,7 @@ function ajuste(key){
     abs.forEach(function(x){var r=q[x.m.id]={};x.sl.forEach(function(s){var o=res.q[x.m.id][s.id];r[s.id]={food:o.food,g:trava(s,o)?o.g:rq(o.food,o.g*(s.key==='c'?a:bb))}})});
     var tot=function(){var t=soma(zero(),fixos);abs.forEach(function(x){soma(t,baseMac(baseDe(x.m,key),semAz&&semAz[x.m.id]));x.sl.forEach(function(s){var o=q[x.m.id][s.id];soma(t,macOf(o.food,o.g))})});return t};
     /* sobra do arredondamento: a proteína vai para a última proteína em gramas; as calorias, para o último carbo */
-    var ult=function(k,semUn){for(var i=abs.length-1;i>=0;i--)for(var j=abs[i].sl.length-1;j>=0;j--){var s=abs[i].sl[j],o=q[abs[i].m.id][s.id];if(s.key===k&&(!semUn||!FOODS[o.food].un))return o}return null};
+    var ult=function(k,semUn){for(var i=abs.length-1;i>=0;i--)for(var j=abs[i].sl.length-1;j>=0;j--){var s=abs[i].sl[j],o=q[abs[i].m.id][s.id];if(!s.fixa&&s.key===k&&(!semUn||!FOODS[o.food].un))return o}return null};
     var t=tot(),op=ult('p',true)||ult('p',false);
     if(op&&!flag.b&&Math.abs(T.p-t.p)>=2){var Fp=FOODS[op.food];op.g=rq(op.food,Math.max(Fp.un||5,op.g+(T.p-t.p)/(Fp.p/100)));t=tot()}
     var oc=ult('c',true)||ult('c',false);
@@ -693,6 +698,7 @@ function pesoNota(m,key){
   var sl=slotsDe(m,key);
   if(!sl)return m.note||'';
   var t=sl.map(function(s){var o=qtyOf(key,m,s);
+    if(o.food==='queijo')return 'Queijo com uma pitada de orégano.';if(s.fixa)return'';
     if(o.food==='macarrao')return 'Macarrão: pese já cozido e escorrido, '+(state.mac?'com o ajuste do seu macarrão.':'pelo padrão de macarrão bem cozido (ajuste o seu no fim da página).');
     if(o.food==='frango'&&m.base===LANCHE_BASE)return 'Frango desfiado: pese já cozido.';
     if(o.food==='frango')return 'Frango: pese já cozido, sem pele ('+o.g+' g cozidos são cerca de '+r5(o.g*1.33)+' g crus).';
@@ -945,7 +951,7 @@ function swpHTML(m,key){
     return'<button type="button" class="chip'+(on?' on':'')+'" data-m="'+m.id+'" data-s="_v" data-f="'+v.id+'">'+v.n+'</button>'}).join('')+'</div>':'';
   return pr+sl.map(function(s){
     var cur=qtyOf(key,m,s);
-    return'<div class="swr"><span class="swl">'+(!s.alts.length?'Quantidade':s.key==='c'?'Carbo':'Proteína')+'</span>'+opts(s).map(function(o){
+    return'<div class="swr"><span class="swl">'+(s.rot||(!s.alts.length?'Quantidade':s.key==='c'?'Carbo':'Proteína'))+'</span>'+opts(s).map(function(o){
       var on=o.food===cur.food;
       return'<button type="button" class="chip'+(on?' on':'')+'" data-m="'+m.id+'" data-s="'+s.id+'" data-f="'+o.food+'">'+chipTxt(on?cur:o)+'</button>';
     }).join('')+'</div>';
