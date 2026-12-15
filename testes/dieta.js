@@ -13,6 +13,7 @@
     7. pão do lanche, doces e complementos nunca mudam; trocadas só mudam se as não trocadas não bastarem
     8. refeição marcada ou travada ("Já preparei") não muda depois (novas trocas, extras)
    13. flexibilidade: trocando todas as refeições principais, o dia ainda fecha
+   14. toda troca que o painel OFERECE (botão visível) deixa o dia fechado — uma e duas seguidas, com e sem refeições marcadas
     9. marcar tudo dá o mesmo total que o previsto
    10. quantidades plausíveis (nada abaixo de 40% do plano nas que se ajustam, nada gigante)
    11. salvar e recarregar (norm) mantém as escolhas
@@ -21,7 +22,7 @@ const fs=require('fs'),path=require('path'),http=require('http');
 const {chromium}=require('playwright');
 const ROOT=path.resolve(__dirname,'..'),PAINEL=path.join(ROOT,'painel'),HIST=path.join(__dirname,'dieta-historico.json');
 const ANCORA="setView('hoje');\ninitDb();";
-const EXPOE="window.__D={travar:travar,travada:travada,trocou:trocou,ajuste:ajuste,previsto:previsto,targetFor:targetFor,planFor:planFor,getState:function(){return state},setState:function(x){state=x;AJ_CACHE={}},setTroca:setTroca,setMeal:setMeal,mealMac:mealMac,qtyOf:qtyOf,escolha:escolha,opts:opts,slotsDe:slotsDe,baseDe:baseDe,semAzDe:semAzDe,FOODS:FOODS,dayStats:dayStats,feito:feito,norm:norm,exMac:exMac};\n";
+const EXPOE="window.__D={oferecida:oferecida,travar:travar,travada:travada,trocou:trocou,ajuste:ajuste,previsto:previsto,targetFor:targetFor,planFor:planFor,getState:function(){return state},setState:function(x){state=x;AJ_CACHE={}},setTroca:setTroca,setMeal:setMeal,mealMac:mealMac,qtyOf:qtyOf,escolha:escolha,opts:opts,slotsDe:slotsDe,baseDe:baseDe,semAzDe:semAzDe,FOODS:FOODS,dayStats:dayStats,feito:feito,norm:norm,exMac:exMac};\n";
 
 function servidor(){return new Promise(res=>{const s=http.createServer((rq,rs)=>{let f=path.join(PAINEL,decodeURIComponent(rq.url.split('?')[0]));
   if(!f.startsWith(PAINEL)){rs.writeHead(403);return rs.end()}if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');
@@ -99,6 +100,17 @@ const BASES={
    /* o caso de 15/12/2026: extra lançado com marmitas trocadas (não podem mudar) */
    [20,60,120].forEach(ex=>trocas.forEach(l=>checa(l,l.map(x=>x.join('=')).join(' + '),ex)));
    pares.forEach(l=>checa(l,l.map(x=>x.join('=')).join(' + ')));
+   /* 14. o que é oferecido fecha o dia (simula o uso: só toca em botão visível) */
+   const LIM=F&&(tipo==='domingo'?35:25);const ocultas=new Set();
+   const fecha=(rot)=>{const T2=D.targetFor(key),t=D.previsto(key);conta('oferecidas');
+     ok(Math.abs(t.k-T2.k)<=25&&Math.abs(t.p-T2.p)<=5&&t.g<=T2.g+LIM,`${tipo} ${rot}: troca oferecida deixa o dia em ${fmt(t)} (meta ${fmt(T2)})`)};
+   for(const [A] of trocas){fresh();if(!D.oferecida(key,A[0],A[1],A[2])){ocultas.add(A.join('='));continue}D.setTroca(key,A[0],A[1],A[2]);fecha(A.join('='))}
+   for(const [A,B] of pares){fresh();if(!D.oferecida(key,A[0],A[1],A[2]))continue;D.setTroca(key,A[0],A[1],A[2]);
+     if(!D.oferecida(key,B[0],B[1],B[2]))continue;D.setTroca(key,B[0],B[1],B[2]);fecha(A.join('=')+' + '+B.join('='))}
+   /* com café e almoço marcados */
+   for(const [A,B] of pares.filter((_,i)=>i%3===0)){fresh();const com=plan.filter(m=>D.slotsDe(m,key));if(!D.oferecida(key,A[0],A[1],A[2]))continue;D.setTroca(key,A[0],A[1],A[2]);
+     D.setMeal(key,com[0].id,true);D.setMeal(key,com[1].id,true);if(!D.oferecida(key,B[0],B[1],B[2]))continue;D.setTroca(key,B[0],B[1],B[2]);fecha(A.join('=')+' + marcadas + '+B.join('='))}
+   avisos.push(tipo+': trocas escondidas no dia sem trocas: '+([...ocultas].join(', ')||'nenhuma'));
    /* 8b. travadas ("Já preparei") não mudam: trava as duas primeiras com trocas, lança extra e troca depois */
    for(const l of trocas.concat(pares).filter((_,i)=>i%5===0)){
      fresh();l.forEach(([mid,sid,f])=>D.setTroca(key,mid,sid,f));const com=plan.filter(m=>D.slotsDe(m,key));
@@ -138,11 +150,12 @@ const BASES={
   fresh();const atual={};for(let d=new Date(2026,10,1);d<new Date(2026,11,15);d.setDate(d.getDate()+1)){
     const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');const T=D.targetFor(k);atual[k]=[T.k,T.p,T.g,T.c]}
   if(hist){Object.keys(hist).forEach(k=>{conta('dias passados');ok(JSON.stringify(hist[k])===JSON.stringify(atual[k]),`dia passado ${k}: meta era ${hist[k]} e agora é ${atual[k]}`)})}
-  return{falhas,n,atual};
+  return{falhas,n,atual,avisos};
  },[BASES,hist]);
  await b.close();srv.close();
  if(!hist){fs.writeFileSync(HIST,JSON.stringify(R.atual,null,0).replace(/\],/g,'],\n'));console.log('Histórico gravado em testes/dieta-historico.json.')}
  errs.forEach(e=>R.falhas.push('erro de JavaScript na página: '+e));
+ R.avisos.forEach(a=>console.log(a));
  console.log('Conferido: '+Object.entries(R.n).map(([k,v])=>v+' '+k).join(', ')+'.');
  if(R.falhas.length){const u=[...new Set(R.falhas)];console.log('\nFALHOU ('+u.length+'):');u.slice(0,40).forEach(f=>console.log(' - '+f));process.exit(1)}
  console.log('Tudo certo: nenhuma falha.');

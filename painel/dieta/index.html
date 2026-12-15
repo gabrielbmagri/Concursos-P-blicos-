@@ -372,7 +372,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='13d26cfca874';
+var VERSAO='09338983efb3';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -979,11 +979,12 @@ function mealAjTxt(m,key){
 function swpHTML(m,key){
   var sl=slotsDe(m,key);if(!sl)return'';
   var pr=m.vars?'<div class="swr"><span class="swl">Prato</span>'+m.vars.map(function(v){var on=v===varDe(m,key);
+    if(!on&&!oferecida(key,m.id,'_v',v.id))return'';
     return'<button type="button" class="chip'+(on?' on':'')+'" data-m="'+m.id+'" data-s="_v" data-f="'+v.id+'">'+v.n+'</button>'}).join('')+'</div>':'';
   return pr+sl.map(function(s){
     var cur=qtyOf(key,m,s);
     return'<div class="swr"><span class="swl">'+(s.rot||(!s.alts.length?'Quantidade':s.key==='c'?'Carbo':'Proteína'))+'</span>'+opts(s).map(function(o){
-      var on=o.food===cur.food;
+      var on=o.food===cur.food;if(!on&&!oferecida(key,m.id,s.id,o.food))return'';
       return'<button type="button" class="chip'+(on?' on':'')+'" data-m="'+m.id+'" data-s="'+s.id+'" data-f="'+o.food+'">'+chipTxt(on?cur:o)+'</button>';
     }).join('')+'</div>';
   }).join('')+'<div class="swr"><span class="swl">Marmita</span>'+(travada(key,m)?
@@ -1060,7 +1061,7 @@ function buildToday(){
    '<section class="xtra"'+(fut?' hidden':'')+'><div class="h2">'+(dom?'Comeu fora do plano? Lance aqui':'Alimentos extras do dia')+'</div><ul class="xl" id="exList"></ul>'+
    '<div class="xf"><select id="exF" aria-label="Alimento">'+exOpts()+'</select><input id="exG" type="text" inputmode="decimal" placeholder="g" aria-label="Quantidade"><span class="xu" id="exU">g</span><button type="button" id="exAdd">Somar</button></div>'+
    '<p class="xp" id="exPrev">Escolha o alimento e a quantidade para ver quanto ele soma no dia.</p></section>'+
-   '<p class="fine">Valores estimados pela tabela TACO e por rótulos comuns. Confira o rótulo do que você comprar. Use os botões de carbo e proteína para trocar o alimento de uma refeição: a quantidade sugerida mantém o mesmo carboidrato ou a mesma proteína. O botão destacado é só o padrão do plano, não uma troca. As refeições ainda não marcadas se ajustam sozinhas para fechar as calorias e a proteína do dia: primeiro as que você não trocou; se não bastar, as trocadas também (com o alimento que você escolheu). Se a gordura passar da meta, elas ficam sem o azeite. Preparou a marmita? Toque em Já preparei: as quantidades travam e não mudam mais. Refeição marcada também não muda.</p>';
+   '<p class="fine">Valores estimados pela tabela TACO e por rótulos comuns. Confira o rótulo do que você comprar. Use os botões de carbo e proteína para trocar o alimento de uma refeição: a quantidade sugerida mantém o mesmo carboidrato ou a mesma proteína. O botão destacado é só o padrão do plano, não uma troca. Só aparecem as trocas que ainda deixam o dia fechar. As refeições ainda não marcadas se ajustam sozinhas para fechar as calorias e a proteína do dia: primeiro as que você não trocou; se não bastar, as trocadas também (com o alimento que você escolheu). Se a gordura passar da meta, elas ficam sem o azeite. Preparou a marmita? Toque em Já preparei: as quantidades travam e não mudam mais. Refeição marcada também não muda.</p>';
   kShown=0;ligaDnav();ligaAgua();ligaPesCard();
   var vf=$('#verFeitos');vf.checked=verFeitos;
   vf.addEventListener('change',function(){verFeitos=vf.checked;try{localStorage.setItem('dieta-verfeitas',verFeitos?'1':'')}catch(e){}updateToday()});
@@ -1137,7 +1138,8 @@ function updateToday(popId){
   $('#exList').innerHTML=ex.length?ex.map(function(e){var x=exMac(e);return'<li><span><b>'+e.g+' '+(FOODS[e.f].u||'g')+'</b> '+FOODS[e.f].n+'<small>'+Math.round(x.k)+' kcal · P '+Math.round(x.p)+' · G '+Math.round(x.g)+' · C '+Math.round(x.c)+'</small></span><button type="button" class="xrm" data-id="'+e.id+'" aria-label="Tirar">×</button></li>'}).join(''):'';
   Array.prototype.forEach.call(document.querySelectorAll('.xrm'),function(b){b.addEventListener('click',function(){rmExtra(curKey,+b.getAttribute('data-id'))})});
 }
-function setTroca(key,mid,sid,food){
+/* aplica a troca no estado (sem salvar nem redesenhar) */
+function aplicaTroca(key,mid,sid,food){
   var t=(state.tr=state.tr||{}),d=(t[key]=t[key]||{}),m=(d[mid]=d[mid]||{});
   var ml=mealOf(mid);
   if(sid==='_v'){Object.keys(m).forEach(function(k){delete m[k]});if(food!==ml.vars[0].id)m._v=food;
@@ -1146,8 +1148,25 @@ function setTroca(key,mid,sid,food){
   if(food===sl.food)delete m[sid];else m[sid]=food;}
   var cg=((state.q||{})[key]||{})[mid];if(sid!=='_v'&&cg&&cg[sid]){var o=escolha(key,ml,sl);cg[sid]={f:o.food,g:o.g}}
   if(!Object.keys(m).length)delete d[mid];if(!Object.keys(d).length)delete t[key];
+}
+function setTroca(key,mid,sid,food){
+  aplicaTroca(key,mid,sid,food);
   writeLocal();scheduleFlush();
   var y=window.scrollY;buildToday();updateToday();window.scrollTo(0,y);
+}
+/* só aparece a troca que não estraga o dia: depois dela, calorias e proteína ainda fecham (ou não pioram, se o dia já
+   não fechava) e a gordura não passa muito da meta. A opção escolhida sempre aparece. */
+var GORD_LIM=25,OF_CACHE={k:null,v:{}};
+function desvio(x,T){return Math.max(Math.abs(x.k-T.k)/25,Math.abs(x.p-T.p)/5)}
+function oferecida(key,mid,sid,food){
+  var ck=JSON.stringify([key,fatorMac(),(state.days||{})[key],(state.tr||{})[key],(state.q||{})[key],(state.ex||{})[key]]);
+  if(OF_CACHE.k!==ck)OF_CACHE={k:ck,v:{}};var id=mid+'|'+sid+'|'+food;if(id in OF_CACHE.v)return OF_CACHE.v[id];
+  var T=targetFor(key),agora=previsto(key),lim=T.g+GORD_LIM+(dateOf(key).getDay()===0?10:0);
+  var tr0=JSON.stringify(state.tr||{}),q0=JSON.stringify(state.q||{}),dep;
+  try{aplicaTroca(key,mid,sid,food);AJ_CACHE={};dep=previsto(key)}
+  finally{state.tr=JSON.parse(tr0);state.q=JSON.parse(q0);AJ_CACHE={}}
+  var ok=desvio(dep,T)<=Math.max(1,desvio(agora,T)+0.2)&&dep.g<=Math.max(lim,agora.g+2);
+  OF_CACHE.v[id]=ok;return ok;
 }
 function addExtra(key,f,g){var e=(state.ex=state.ex||{});(e[key]=e[key]||[]).push({f:f,g:Math.round(g*10)/10,id:Date.now()});writeLocal();scheduleFlush();
   showToast('Somado: '+g+' '+(FOODS[f].u||'g')+' de '+FOODS[f].n,function(){rmExtra(key,e[key][e[key].length-1].id);hideToast()});updateToday()}
