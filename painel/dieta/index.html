@@ -372,7 +372,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='52c97a5a2083';
+var VERSAO='9a35c10ca04d';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -476,7 +476,7 @@ var LANCHE_BASE2={k:98,p:1.3,g:0.1,c:26,f:[['100 g','banana']]};
 var LANCHE_ANTES={ate:'2026-12-15',base:{k:151.6,p:3.3,g:4.65,c:26.65,f:[['30 g','creme de ricota light (1 colher de sopa cheia)'],['100 g','banana']]}};
 var A15=function(food,g){return{ate:'2026-12-15',food:food,g:g}};
 function lancheSlot(){return slot('prot','p','ovofrito',150,PROT,null,{ate:'2026-11-28',food:'frango',g:60})}
-function lancheSlots(){return[lancheSlot(),slot('carb','c','pao',75,CARB,null,A15('pao',50)),doceSlot('mel',10)]}
+function lancheSlots(pre){var c=slot('carb','c','pao',75,CARB,null,A15('pao',50));if(pre)c.protege=true;return[lancheSlot(),c,doceSlot('mel',10)]}
 /* az = ml de azeite da base: é o que sai primeiro quando a gordura do dia passa da meta */
 var JANTA_BASE={k:40,p:0,g:4.5,c:0,az:5,f:[['5 ml','azeite (1 colher de chá)']]};
 var CAFE_BASE={k:0,p:0,g:0,c:0,f:[['À vontade','café preto']]}; /* o queijo virou troca (queijo ou doce de leite) */
@@ -502,7 +502,7 @@ var SEMANA=[
   base:null,
   baseAntes:[{ate:'2026-12-14',base:{k:50,p:0.5,g:4.5,c:2,f:[['À vontade','alface e tomate'],['5 ml','azeite (1 colher de chá)']]}},
    {ate:'2026-12-15',base:{k:6,p:0.5,g:0,c:2,f:[['À vontade','alface e tomate'],['À vontade','limão ou vinagre (sem azeite)']]}}],note:''},
- {id:'m5',t:'17:45',n:'Pré-treino',slots:lancheSlots(),base:LANCHE_BASE2,baseAntes:LANCHE_ANTES,note:''},
+ {id:'m5',t:'17:45',n:'Pré-treino',slots:lancheSlots(true),base:LANCHE_BASE2,baseAntes:LANCHE_ANTES,note:''},
  {id:'m6',t:'21:00',n:'Janta',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',180)),slot('prot','p','frango',120,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
 ];
 /* sábado: acorda por volta das 8h e treina por volta das 10h; um almoço só, maior.
@@ -632,11 +632,11 @@ function ajuste(key){
     abs=lista;fixos=soma(zero(),fixBase);
     livres.forEach(function(x){if(abs.indexOf(x)<0){soma(fixos,baseMac(baseDe(x.m,key),false));x.sl.forEach(function(s){var o=res.q[x.m.id][s.id];soma(fixos,macOf(o.food,o.g))})}});
   }
-  function resolve(semAz){
+  function resolve(semAz,guarda){
     var R={k:T.k-fixos.k,p:T.p-fixos.p,g:0,c:0},C=zero(),P=zero(),nc=0,np=0,q={},flag={a:false,b:false};
     /* ovo é contado em unidades: se houver frango, carne ou peixe para ajustar, os ovos ficam como estão */
     var ajUn=!abs.some(function(x){return x.sl.some(function(s){return s.key==='p'&&!FOODS[res.q[x.m.id][s.id].food].un})});
-    var trava=function(s,o){return s.fixa||(s.key==='p'&&FOODS[o.food].un&&!ajUn)};
+    var trava=function(s,o){return s.fixa||(guarda&&s.protege)||(s.key==='p'&&FOODS[o.food].un&&!ajUn)};
     abs.forEach(function(x){
       var b=baseMac(baseDe(x.m,key),semAz&&semAz[x.m.id]);R.k-=b.k;R.p-=b.p;
       x.sl.forEach(function(s){var o=res.q[x.m.id][s.id],mm=macOf(o.food,o.g);if(trava(s,o)){R.k-=mm.k;R.p-=mm.p}else if(s.key==='c'){soma(C,mm);nc++}else{soma(P,mm);np++}});
@@ -649,12 +649,12 @@ function ajuste(key){
     abs.forEach(function(x){var r=q[x.m.id]={};x.sl.forEach(function(s){var o=res.q[x.m.id][s.id];r[s.id]={food:o.food,g:trava(s,o)?o.g:rq(o.food,o.g*(s.key==='c'?a:bb))}})});
     var tot=function(){var t=soma(zero(),fixos);abs.forEach(function(x){soma(t,baseMac(baseDe(x.m,key),semAz&&semAz[x.m.id]));x.sl.forEach(function(s){var o=q[x.m.id][s.id];soma(t,macOf(o.food,o.g))})});return t};
     /* sobra do arredondamento: a proteína vai para a última proteína em gramas; as calorias, para o último carbo */
-    var ult=function(k,semUn){for(var i=abs.length-1;i>=0;i--)for(var j=abs[i].sl.length-1;j>=0;j--){var s=abs[i].sl[j],o=q[abs[i].m.id][s.id];if(!s.fixa&&s.key===k&&(!semUn||!FOODS[o.food].un))return o}return null};
+    var ult=function(k,semUn){for(var i=abs.length-1;i>=0;i--)for(var j=abs[i].sl.length-1;j>=0;j--){var s=abs[i].sl[j],o=q[abs[i].m.id][s.id];if(!s.fixa&&!(guarda&&s.protege)&&s.key===k&&(!semUn||!FOODS[o.food].un))return o}return null};
     var t=tot(),op=ult('p',true)||ult('p',false);
     if(op&&!flag.b&&Math.abs(T.p-t.p)>=2){var Fp=FOODS[op.food];op.g=rq(op.food,Math.max(Fp.un||5,op.g+(T.p-t.p)/(Fp.p/100)));t=tot()}
     var oc=ult('c',true)||ult('c',false);
     if(oc&&!flag.a&&Math.abs(T.k-t.k)>=10){var Fc=FOODS[oc.food];oc.g=rq(oc.food,Math.max(5,oc.g+(T.k-t.k)/(Fc.k/100)));t=tot()}
-    return{q:q,t:t,flag:flag};
+    return{q:q,t:t,flag:flag,a:a};
   }
   if(cand.length){
     var r,semAz=null;
@@ -663,6 +663,8 @@ function ajuste(key){
       if(r.t.g>T.g+5&&abs.some(function(x){var b=baseDe(x.m,key);return b&&b.az})){
         semAz={};abs.forEach(function(x){var b=baseDe(x.m,key);if(b&&b.az)semAz[x.m.id]=true});r=resolve(semAz);
       }
+      /* o carbo do pré-treino não diminui: se for preciso tirar carbo, sai das outras refeições */
+      if(r.a<1&&abs.some(function(x){return x.sl.some(function(s){return s.protege})})){var r2=resolve(semAz,true);if(!r2.flag.a&&!r2.flag.b)r=r2}
       if(!r.flag.a&&!r.flag.b)break;
     }
     res.semAz=semAz||{};abs.forEach(function(x){res.abs[x.m.id]=true});
