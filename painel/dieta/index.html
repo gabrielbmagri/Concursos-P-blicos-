@@ -108,6 +108,10 @@ button{font:inherit;color:inherit}
 .meal.pop .c{animation:pop .45s cubic-bezier(.2,.9,.3,1.4)}
 @keyframes pop{0%{transform:scale(.7)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
 .fine{margin:22px 0 0;font-size:12px;line-height:1.6;color:var(--mute)}
+.prev{margin:12px 0 0;font-size:12px;line-height:1.5;color:var(--mute)}
+.aj{display:block;margin-top:8px;font-size:12px;line-height:1.45;color:var(--fg);border-left:2px solid var(--fg);padding-left:8px}
+.aj[hidden]{display:none}
+.meal.done .aj{display:none}
 .foot{margin:10px 0 0;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 
 /* trocas e extras */
@@ -368,7 +372,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='e6daeaf64a3f';
+var VERSAO='08454cffa7ba';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -395,10 +399,15 @@ var FOODS={
  arroz:{n:'arroz branco cozido',k:128,p:2.5,g:0.2,c:28.1},
  batata:{n:'batata cozida',k:52,p:1.2,g:0,c:11.9},
  mandioca:{n:'mandioca cozida',k:125,p:0.6,g:0.3,c:30.1},
+ batatadoce:{n:'batata-doce cozida',k:77,p:0.6,g:0.1,c:18.4}, /* TACO */
+ cuscuz:{n:'cuscuz de milho cozido',k:113,p:2.2,g:0.7,c:25.3}, /* TACO */
+ tapioca:{n:'goma de tapioca hidratada',k:235,p:0,g:0,c:58}, /* rótulos comuns de goma pronta */
  frango:{n:'peito de frango grelhado',k:159,p:32,g:2.5,c:0}, /* TACO: peito sem pele, grelhado */
  carne:{n:'carne moída cozida',k:212,p:26.7,g:10.9,c:0},
- ovo:{n:'ovo cozido',k:146,p:13.3,g:9.5,c:0.6},
- ovofrito:{n:'ovo frito',k:240,p:15.6,g:18.6,c:1.2,un:50}, /* TACO: já conta o óleo que o ovo absorve na frigideira; 1 ovo ≈ 50 g */
+ ovo:{n:'ovo cozido',k:146,p:13.3,g:9.5,c:0.6,un:50,u1:'ovo',uN:'ovos'}, /* cozido, mexido sem óleo ou na crepioca; 1 ovo ≈ 50 g */
+ atum:{n:'atum em lata (em água, escorrido)',k:110,p:25,g:1,c:0}, /* rótulos comuns */
+ tilapia:{n:'filé de tilápia grelhado',k:128,p:26,g:2.7,c:0}, /* valores médios (USDA) */
+ ovofrito:{n:'ovo frito',k:240,p:15.6,g:18.6,c:1.2,un:50,u1:'ovo frito',uN:'ovos fritos'}, /* TACO: já conta o óleo que o ovo absorve na frigideira; 1 ovo ≈ 50 g */
  banana:{n:'banana',k:98,p:1.3,g:0.1,c:26},
  pao:{n:'pão de forma',k:253,p:9.4,g:2.7,c:49.9},
  queijo:{n:'queijo mussarela',k:330,p:22.6,g:25.2,c:3},
@@ -424,26 +433,35 @@ var FOODS={
 var MAC_CRU={k:371,p:10,g:1.3,c:77.9},FATOR_PADRAO=1300/500; /* 2,6: o macarrão do usuário, bem cozido */
 function fatorMac(){return FATOR_PADRAO}
 function atualizaMacarrao(){var f=fatorMac();FOODS.macarrao={n:'macarrão cozido',k:MAC_CRU.k/f,p:MAC_CRU.p/f,g:MAC_CRU.g/f,c:MAC_CRU.c/f}}
-var EXTRAS=['banana','ovo','ovofrito','pao','queijo','aveia','granola','mel','leite','leitepo','whey','feijao','arroz','macarrao','frango','carne','batata','mandioca','azeite','chocolate','sorvete','brigadeiro','pizza','hamburguer','batatafrita','refri','cerveja'];
-var CARB=['arroz','batata','mandioca'],PROT=['carne'];
-var CURTO={ovofrito:'ovo frito',macarrao:'macarrão',arroz:'arroz',batata:'batata',mandioca:'mandioca',frango:'frango',carne:'carne moída'};
+var EXTRAS=['banana','ovo','ovofrito','atum','tilapia','pao','tapioca','batatadoce','cuscuz','queijo','aveia','granola','mel','leite','leitepo','whey','feijao','arroz','macarrao','frango','carne','batata','mandioca','azeite','chocolate','sorvete','brigadeiro','pizza','hamburguer','batatafrita','refri','cerveja'];
+/* opções de troca: qualquer carbo troca por qualquer carbo, qualquer proteína por qualquer proteína */
+var CARB=['macarrao','arroz','batata','batatadoce','mandioca','cuscuz','tapioca','pao'],PROT=['frango','carne','ovo','ovofrito','atum','tilapia'];
+var CURTO={ovofrito:'ovo frito',ovo:'ovo',macarrao:'macarrão',arroz:'arroz',batata:'batata',batatadoce:'batata-doce',mandioca:'mandioca',cuscuz:'cuscuz',tapioca:'tapioca',pao:'pão',frango:'frango',carne:'carne moída',atum:'atum',tilapia:'tilápia'};
 var r5=function(n){return Math.max(5,Math.round(n/5)*5)};
+function rq(food,g){var F=FOODS[food];return F.un?Math.max(F.un,Math.round(g/F.un)*F.un):r5(g)}
 /* trocas equivalentes: carboidrato troca mantendo os carboidratos; proteína troca mantendo a proteína */
-function slot(id,key,food,g,alts,fixo,antes){return{id:id,key:key,food:food,g:g,alts:alts,fixo:fixo||{},antes:antes||null}}
-function opts(s){var g0=s.food==='macarrao'?r5(s.g*fatorMac()):s.g;return[{food:s.food,g:g0}].concat(s.alts.map(function(a){return{food:a,g:s.fixo[a]||r5(g0*FOODS[s.food][s.key]/FOODS[a][s.key])}}))}
+function slot(id,key,food,g,alts,fixo,antes){return{id:id,key:key,food:food,g:g,alts:alts.filter(function(a){return a!==food}),fixo:fixo||{},antes:antes||null}}
+/* ovo no lugar de carne ou frango: no máximo 4 ovos; a proteína que faltar vai para as próximas refeições (com menos gordura) */
+var MAX_OVOS=4;
+function opts(s){var g0=s.food==='macarrao'?r5(s.g*fatorMac()):s.g;return[{food:s.food,g:g0}].concat(s.alts.map(function(a){var F=FOODS[a],g=s.fixo[a]||rq(a,g0*FOODS[s.food][s.key]/F[s.key]);if(F.un&&!FOODS[s.food].un)g=Math.min(g,MAX_OVOS*F.un);return{food:a,g:g}}))}
 /* padrão do dia: dias antigos mantêm o padrão da época (ex.: frango no lanche antes de 28/11/2026) */
 /* antes/baseAntes: um marco ou uma lista de marcos em ordem de data; vale o primeiro cujo 'ate' ainda não chegou */
 function marco(a,key){if(!a)return null;a=[].concat(a);for(var i=0;i<a.length;i++)if(key<a[i].ate)return a[i];return null}
 function padraoDe(s,key){var o=opts(s),a=marco(s.antes,key);if(a)return{food:a.food,g:a.g};return o[0]}
 function baseDe(m,key){var a=marco(m.baseAntes,key);return a?a.base:m.base}
 /* texto de quantidade: ovo em unidades, o resto em gramas */
-function qtd(o){var F=FOODS[o.food];if(F.un){var u=Math.round(o.g/F.un*10)/10;return[String(u).replace('.',','),(u>1?'ovos fritos':'ovo frito')+' ('+o.g+' g)']}return[o.g+' g',F.n]}
-function chipTxt(o){var F=FOODS[o.food];if(F.un){var u=Math.round(o.g/F.un*10)/10;return String(u).replace('.',',')+' '+(u>1?'ovos fritos':'ovo frito')}return CURTO[o.food]+' '+o.g+' g'}
+function qtd(o){var F=FOODS[o.food];if(F.un){var u=Math.round(o.g/F.un*10)/10;return[String(u).replace('.',','),(u>1?F.uN:F.u1)+' ('+o.g+' g)']}return[o.g+' g',F.n]}
+function chipTxt(o){var F=FOODS[o.food];if(F.un){var u=Math.round(o.g/F.un*10)/10;return String(u).replace('.',',')+' '+(u>1?F.uN:F.u1)}return CURTO[o.food]+' '+o.g+' g'}
 var CREPIOCA=[['2','ovos na crepioca (100 g)'],['40 g','goma de tapioca hidratada'],['30 g','queijo mussarela ou minas'],['1 pitada','orégano']];
 /* lanche da tarde: 3 ovos fritos por padrão (desde 28/11/2026; o ovo da janta veio para cá), troca por frango com a mesma proteína. Base = pão, ricota, banana e mel */
-var LANCHE_BASE={k:309,p:8,g:6,c:60,f:[['2 fatias','pão (50 g)'],['30 g','creme de ricota light (1 colher de sopa cheia)'],['100 g','banana'],['10 g','mel']]};
-function lancheSlot(){return slot('prot','p','ovofrito',150,['frango'],null,{ate:'2026-11-28',food:'frango',g:60})}
-var JANTA_BASE={k:40,p:0,g:4.5,c:0,f:[['5 ml','azeite (1 colher de chá)']]};
+/* desde 15/12/2026 o pão é um slot de carbo (troca); a base ficou com o resto e a soma do lanche é a mesma (pão 50 g = 126,5 kcal) */
+var LANCHE_BASE={k:182.5,p:3.3,g:4.65,c:35.05,f:[['30 g','creme de ricota light (1 colher de sopa cheia)'],['100 g','banana'],['10 g','mel']]};
+function lancheSlot(){return slot('prot','p','ovofrito',150,PROT,null,{ate:'2026-11-28',food:'frango',g:60})}
+function lancheSlots(){return[lancheSlot(),slot('carb','c','pao',50,CARB)]}
+/* az = ml de azeite da base: é o que sai primeiro quando a gordura do dia passa da meta */
+var JANTA_BASE={k:40,p:0,g:4.5,c:0,az:5,f:[['5 ml','azeite (1 colher de chá)']]};
+var CAFE_BASE={k:99,p:6.8,g:7.6,c:0.9,f:[['30 g','queijo mussarela ou minas'],['1 pitada','orégano'],['À vontade','café preto']]};
+var CAFE_SAB_BASE={k:243.4,p:8.1,g:7.7,c:39.5,f:[['30 g','queijo mussarela ou minas'],['100 g','banana'],['15 g','mel'],['À vontade','café preto']]};
 /* até 27/11/2026 a janta tinha 1 ovo; o histórico desses dias continua contando com ele */
 var JANTA_ANTES={ate:'2026-11-28',base:{k:113,p:6.7,g:9.3,c:0.3,f:[['1','ovo'],['5 ml','azeite (1 colher de chá)']]}};
 /* plano enxuto desde 30/11/2026: macarrão 140 g e frango 120 g nos almoços e na janta, café sem a banana das 10h.
@@ -456,32 +474,32 @@ var SEMANA=[
  {id:'m1',t:'05:30',n:'Saída de casa',k:268,p:7,g:6,c:50,
   f:[['100 g','banana amassada'],['15 g','leite em pó'],['10 g','mel'],['15 g','granola']],
   note:'Monte na noite anterior, num potinho.'},
- {id:'m2',t:'07:30',n:'Café no trabalho',k:329,p:20,g:17,c:26,
-  f:CREPIOCA.concat([['À vontade','café preto']]),
-  antes:{ate:'2026-11-30',k:427,p:21,g:17,c:52,f:CREPIOCA.concat([['100 g','banana (guarde para as 10h)'],['À vontade','café preto']])},
-  note:'Versão doce: troque o queijo por canela e 10 g de mel. A conta fica quase igual.'},
+ {id:'m2',t:'07:30',n:'Café no trabalho',slots:[slot('prot','p','ovo',100,PROT),slot('carb','c','tapioca',35,CARB)],base:CAFE_BASE,
+  fixoAntes:[{ate:'2026-11-30',k:427,p:21,g:17,c:52,f:CREPIOCA.concat([['100 g','banana (guarde para as 10h)'],['À vontade','café preto']])},
+   {ate:'2026-12-15',k:329,p:20,g:17,c:26,f:CREPIOCA.concat([['À vontade','café preto']])}],
+  note:'Padrão: crepioca (ovos batidos com a goma). Trocou o carbo? Faça os ovos cozidos ou mexidos sem óleo. Versão doce: troque o queijo por canela e 10 g de mel.'},
  {id:'m3',t:'12:00',n:'Almoço no trabalho',slots:[slot('carb','c','macarrao',42.3,CARB,null,[A30('macarrao',145),A14('macarrao',140)]),slot('prot','p','frango',120,PROT)],base:null,note:''},
  {id:'m4',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','macarrao',42.3,CARB,null,[A30('macarrao',145),A14('macarrao',140)]),slot('prot','p','frango',120,PROT)],
   base:{k:6,p:0.5,g:0,c:2,f:[['À vontade','alface e tomate'],['À vontade','limão ou vinagre (sem azeite)']]},
   baseAntes:{ate:'2026-12-14',base:{k:50,p:0.5,g:4.5,c:2,f:[['À vontade','alface e tomate'],['5 ml','azeite (1 colher de chá)']]}},note:''},
- {id:'m5',t:'17:45',n:'Pré-treino',slots:[lancheSlot()],base:LANCHE_BASE,
+ {id:'m5',t:'17:45',n:'Pré-treino',slots:lancheSlots(),base:LANCHE_BASE,
   note:'Mais ricota: cada 10 g são cerca de 17 kcal. Confira o rótulo do pote.'},
  {id:'m6',t:'21:00',n:'Janta',slots:[slot('carb','c','macarrao',54,CARB,null,A30('macarrao',180)),slot('prot','p','frango',120,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
 ];
 /* sábado: acorda por volta das 8h e treina por volta das 10h; um almoço só, maior.
    Desde 30/11/2026 o café (pré-treino), o pós-treino e o lanche ficam intactos; almoço e janta diminuíram na mesma proporção (cerca de 17%). */
 var SABADO=[
- {id:'s1',t:'08:00',n:'Café da manhã',k:473,p:21,g:17,c:65,
-  f:CREPIOCA.concat([['100 g','banana'],['15 g','mel'],['À vontade','café preto']]),
+ {id:'s1',t:'08:00',n:'Café da manhã',slots:[slot('prot','p','ovo',100,PROT),slot('carb','c','tapioca',35,CARB)],base:CAFE_SAB_BASE,
+  fixoAntes:[{ate:'2026-12-15',k:473,p:21,g:17,c:65,f:CREPIOCA.concat([['100 g','banana'],['15 g','mel'],['À vontade','café preto']])}],
   note:'É o pré-treino do sábado: coma até umas 2 horas antes da academia.'},
  {id:'s2',t:'11:30',n:'Pós-treino',k:333,p:17,g:6,c:57,
   f:[['300 ml','leite desnatado'],['100 g','banana'],['20 g','leite em pó'],['10 g','mel']],
   note:'Bata no liquidificador e tome logo depois do treino. Se usar whey, some em Alimentos extras.'},
  {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',57.7,CARB,null,[A30('macarrao',235),A14('macarrao',195)]),slot('prot','p','frango',150,PROT,null,A30('frango',180))],
-  base:{k:50,p:0.5,g:4.5,c:2,f:[['À vontade','salada (alface e tomate)'],['5 ml','azeite (1 colher de chá)']]},
+  base:{k:50,p:0.5,g:4.5,c:2,az:5,f:[['À vontade','salada (alface e tomate)'],['5 ml','azeite (1 colher de chá)']]},
   baseAntes:{ate:'2026-12-14',base:{k:90,p:0.5,g:9,c:2,f:[['À vontade','salada (alface e tomate)'],['10 ml','azeite (2 colheres de chá)']]}},
   note:'Almoço único do sábado, maior para cobrir o segundo almoço da semana.'},
- {id:'s4',t:'16:30',n:'Lanche da tarde',slots:[lancheSlot()],base:LANCHE_BASE,note:''},
+ {id:'s4',t:'16:30',n:'Lanche da tarde',slots:lancheSlots(),base:LANCHE_BASE,note:''},
  {id:'s5',t:'20:00',n:'Janta',slots:[slot('carb','c','macarrao',50,CARB,null,[A30('macarrao',180),A14('macarrao',150)]),slot('prot','p','frango',125,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
 ];
 /* domingo (desde 06/12/2026): deixou de ser livre. Um café cheio, UMA refeição livre, lanche de proteína, um doce e a janta do plano.
@@ -531,33 +549,133 @@ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').mat
 var KEYRE=/^\d{4}-\d{2}-\d{2}$/;
 function planFor(key){if(ATIPICOS[key])return ATIPICOS[key].plan;var w=dateOf(key).getDay();return w===6?SABADO:w===0?DOMINGO:SEMANA}
 function domLivre(key){return dateOf(key).getDay()===0&&key<DOM_DESDE} /* domingos antes do plano continuam livres no histórico */
+/* ---------- quantidades do dia e ajuste automático ----------
+ A refeição em que você troca o alimento fica com a quantidade equivalente (mesmo carbo ou mesma proteína).
+ As refeições seguintes, ainda não marcadas, absorvem a diferença: a proteína delas fecha a proteína do dia
+ e o carbo fecha as calorias. Se a gordura prevista passar da meta, elas ficam sem o azeite.
+ Refeição marcada guarda as quantidades daquele momento (state.q) e não muda mais. */
+function slotsDe(m,key){return m.slots&&!marco(m.fixoAntes,key)?m.slots:null}
+function fixoDe(m,key){return m.slots?marco(m.fixoAntes,key):verDe(m,key)}
+/* troca escolhida, com a quantidade equivalente */
 function escolha(key,m,s){var t=((state.tr||{})[key]||{})[m.id]||{},o=opts(s);return o.filter(function(x){return x.food===t[s.id]})[0]||padraoDe(s,key)}
+function trocou(key,m){var t=((state.tr||{})[key]||{})[m.id];return!!(t&&Object.keys(t).length)}
+function feito(key,m){return!!(state.days[key]&&state.days[key][m.id])}
+function congelado(key,m){return((state.q||{})[key]||{})[m.id]||null}
+function macOf(food,g){var F=FOODS[food],q=g/100;return{k:F.k*q,p:F.p*q,g:F.g*q,c:F.c*q}}
+function soma(a,b){a.k+=b.k;a.p+=b.p;a.g+=b.g;a.c+=b.c;return a}
+function zero(){return{k:0,p:0,g:0,c:0}}
+var AZ_G=0.92; /* 1 ml de azeite ≈ 0,92 g */
+function baseMac(b,semAz){if(!b)return zero();var r={k:b.k,p:b.p,g:b.g,c:b.c};
+  if(semAz&&b.az){var a=macOf('azeite',b.az*AZ_G);r.k=Math.max(0,r.k-a.k);r.g=Math.max(0,r.g-a.g)}return r}
+function baseFoods(b,semAz){if(!b)return[];return semAz&&b.az?b.f.filter(function(x){return!/azeite/.test(x[1])}):b.f}
+var AJ_CACHE={};
+function ajuste(key){
+  var ck=key+'|'+fatorMac()+'|'+JSON.stringify([(state.days||{})[key],(state.tr||{})[key],(state.q||{})[key],(state.ex||{})[key]]);
+  if(AJ_CACHE.k===ck)return AJ_CACHE.v;
+  var plan=planFor(key),T=targetFor(key),res={q:{},semAz:{},abs:{},info:null};
+  var fixos=zero(),livres=[],ultimo=-1;
+  plan.forEach(function(m,i){if(feito(key,m))ultimo=i});
+  plan.forEach(function(m,i){
+    var sl=slotsDe(m,key);
+    if(feito(key,m)){soma(fixos,mealMac(m,key));return}
+    if(!sl){soma(fixos,mealMac(m,key,true));return}
+    livres.push({m:m,i:i,sl:sl});
+  });
+  ((state.ex||{})[key]||[]).forEach(function(e){soma(fixos,exMac(e))});
+  /* quem absorve: primeiro as refeições depois da última marcada que você não trocou; se não houver, as não trocadas;
+     se ainda faltar (o ajuste bateu no limite), todas as não marcadas, inclusive as trocadas */
+  var naoTroc=livres.filter(function(x){return!trocou(key,x.m)});
+  var cand=[naoTroc.filter(function(x){return x.i>ultimo}),naoTroc,livres].filter(function(a){return a.length});
+  livres.forEach(function(x){var r=res.q[x.m.id]={};x.sl.forEach(function(s){var o=escolha(key,x.m,s);r[s.id]={food:o.food,g:o.g}})});
+  var abs=[],fixBase=fixos;
+  function prepara(lista){
+    abs=lista;fixos=soma(zero(),fixBase);
+    livres.forEach(function(x){if(abs.indexOf(x)<0){soma(fixos,baseMac(baseDe(x.m,key),false));x.sl.forEach(function(s){var o=res.q[x.m.id][s.id];soma(fixos,macOf(o.food,o.g))})}});
+  }
+  function resolve(semAz){
+    var R={k:T.k-fixos.k,p:T.p-fixos.p,g:0,c:0},C=zero(),P=zero(),nc=0,np=0,q={},flag={a:false,b:false};
+    /* ovo é contado em unidades: se houver frango, carne ou peixe para ajustar, os ovos ficam como estão */
+    var ajUn=!abs.some(function(x){return x.sl.some(function(s){return s.key==='p'&&!FOODS[res.q[x.m.id][s.id].food].un})});
+    var trava=function(s,o){return s.key==='p'&&FOODS[o.food].un&&!ajUn};
+    abs.forEach(function(x){
+      var b=baseMac(baseDe(x.m,key),semAz&&semAz[x.m.id]);R.k-=b.k;R.p-=b.p;
+      x.sl.forEach(function(s){var o=res.q[x.m.id][s.id],mm=macOf(o.food,o.g);if(trava(s,o)){R.k-=mm.k;R.p-=mm.p}else if(s.key==='c'){soma(C,mm);nc++}else{soma(P,mm);np++}});
+    });
+    var a=1,bb=1,det=C.p*P.k-P.p*C.k;
+    if(nc&&np&&Math.abs(det)>1e-6){a=(R.p*P.k-P.p*R.k)/det;bb=(C.p*R.k-R.p*C.k)/det}
+    else if(np){bb=R.p/P.p}else if(nc){a=R.k/C.k}
+    if(a<0.25){a=0.25;flag.a=true}if(a>2.5){a=2.5;flag.a=true}
+    if(bb<0.4){bb=0.4;flag.b=true}if(bb>2.5){bb=2.5;flag.b=true}
+    abs.forEach(function(x){var r=q[x.m.id]={};x.sl.forEach(function(s){var o=res.q[x.m.id][s.id];r[s.id]={food:o.food,g:trava(s,o)?o.g:rq(o.food,o.g*(s.key==='c'?a:bb))}})});
+    var tot=function(){var t=soma(zero(),fixos);abs.forEach(function(x){soma(t,baseMac(baseDe(x.m,key),semAz&&semAz[x.m.id]));x.sl.forEach(function(s){var o=q[x.m.id][s.id];soma(t,macOf(o.food,o.g))})});return t};
+    /* sobra do arredondamento: a proteína vai para a última proteína em gramas; as calorias, para o último carbo */
+    var ult=function(k,semUn){for(var i=abs.length-1;i>=0;i--)for(var j=abs[i].sl.length-1;j>=0;j--){var s=abs[i].sl[j],o=q[abs[i].m.id][s.id];if(s.key===k&&(!semUn||!FOODS[o.food].un))return o}return null};
+    var t=tot(),op=ult('p',true)||ult('p',false);
+    if(op&&!flag.b&&Math.abs(T.p-t.p)>=2){var Fp=FOODS[op.food];op.g=rq(op.food,Math.max(Fp.un||5,op.g+(T.p-t.p)/(Fp.p/100)));t=tot()}
+    var oc=ult('c',false);
+    if(oc&&!flag.a&&Math.abs(T.k-t.k)>=10){var Fc=FOODS[oc.food];oc.g=rq(oc.food,Math.max(5,oc.g+(T.k-t.k)/(Fc.k/100)));t=tot()}
+    return{q:q,t:t,flag:flag};
+  }
+  if(cand.length){
+    var r,semAz=null;
+    for(var ci=0;ci<cand.length;ci++){
+      prepara(cand[ci]);r=resolve(null);semAz=null;
+      if(r.t.g>T.g+5&&abs.some(function(x){var b=baseDe(x.m,key);return b&&b.az})){
+        semAz={};abs.forEach(function(x){var b=baseDe(x.m,key);if(b&&b.az)semAz[x.m.id]=true});r=resolve(semAz);
+      }
+      if(!r.flag.a&&!r.flag.b)break;
+    }
+    res.semAz=semAz||{};abs.forEach(function(x){res.abs[x.m.id]=true});
+    var mudou=!!semAz;
+    abs.forEach(function(x){x.sl.forEach(function(s){var a=r.q[x.m.id][s.id],n=res.q[x.m.id][s.id];if(Math.abs(a.g-n.g)>=5)mudou=true;res.q[x.m.id][s.id]=a})});
+    res.info={t:r.t,mudou:mudou,flag:r.flag,semAz:!!semAz};
+  }
+  AJ_CACHE={k:ck,v:res};
+  return res;
+}
+/* quantidade de um slot no dia: congelada se a refeição foi marcada; senão, a do ajuste */
+function qtyOf(key,m,s){
+  var c=congelado(key,m);if(feito(key,m)){if(c&&c[s.id])return{food:c[s.id].f,g:c[s.id].g};return escolha(key,m,s)}
+  var a=ajuste(key).q[m.id];return a&&a[s.id]?a[s.id]:escolha(key,m,s);
+}
+function semAzDe(key,m){if(feito(key,m)){var c=congelado(key,m);return!!(c&&c._az)}return!!ajuste(key).semAz[m.id]}
 /* refeição fixa que mudou: dias antigos usam a versão da época */
 function verDe(m,key){return m.antes&&key<m.antes.ate?m.antes:m}
 function mealMac(m,key,padrao){
-  if(!m.slots){var v=verDe(m,key);return{k:v.k,p:v.p,g:v.g,c:v.c}}
-  var b=baseDe(m,key),r=b?{k:b.k,p:b.p,g:b.g,c:b.c}:{k:0,p:0,g:0,c:0};
-  m.slots.forEach(function(s){var o=padrao?padraoDe(s,key):escolha(key,m,s),F=FOODS[o.food],q=o.g/100;r.k+=F.k*q;r.p+=F.p*q;r.g+=F.g*q;r.c+=F.c*q});
+  var sl=slotsDe(m,key);
+  if(!sl){var v=fixoDe(m,key);return{k:v.k,p:v.p,g:v.g,c:v.c}}
+  var r=baseMac(baseDe(m,key),!padrao&&semAzDe(key,m));
+  sl.forEach(function(s){var o=padrao?padraoDe(s,key):qtyOf(key,m,s);soma(r,macOf(o.food,o.g))});
   return{k:Math.round(r.k),p:Math.round(r.p),g:Math.round(r.g),c:Math.round(r.c)};
 }
 function mealFoods(m,key){
-  if(!m.slots)return verDe(m,key).f;
-  return m.slots.map(function(s){return qtd(escolha(key,m,s))}).concat(baseDe(m,key)?baseDe(m,key).f:[]);
+  var sl=slotsDe(m,key);
+  if(!sl)return fixoDe(m,key).f;
+  return sl.map(function(s){return qtd(qtyOf(key,m,s))}).concat(baseFoods(baseDe(m,key),semAzDe(key,m)));
 }
 /* dicas de pesagem conforme o que foi escolhido na refeição */
 function pesoNota(m,key){
-  if(!m.slots)return m.note||'';
-  var t=m.slots.map(function(s){var o=escolha(key,m,s);
+  var sl=slotsDe(m,key);
+  if(!sl)return m.note||'';
+  var t=sl.map(function(s){var o=qtyOf(key,m,s);
     if(o.food==='macarrao')return 'Macarrão: pese já cozido e escorrido, '+(state.mac?'com o ajuste do seu macarrão.':'pelo padrão de macarrão bem cozido (ajuste o seu no fim da página).');
     if(o.food==='frango'&&m.base===LANCHE_BASE)return 'Frango desfiado: pese já cozido.';
     if(o.food==='frango')return 'Frango: pese já cozido, sem pele ('+o.g+' g cozidos são cerca de '+r5(o.g*1.33)+' g crus).';
-    if(o.food==='ovofrito')return 'Ovo frito: use só um fio de óleo ou azeite. A conta já inclui a gordura que ele pega na frigideira: são uns 9 g a mais que 2 ovos cozidos e 17 g a mais que o frango desfiado.';
+    if(o.food==='ovofrito')return 'Ovo frito: use só um fio de óleo ou azeite. A conta já inclui a gordura que ele pega na frigideira.';
+    if(o.food==='ovo')return 'Ovos: cozidos, mexidos sem óleo ou na crepioca. Conte 50 g por ovo.';
     if(o.food==='carne')return 'Carne moída: pese cozida e escorrida, sem o molho, para o peso ser só da carne.';
-    var n=FOODS[o.food].n;return n.charAt(0).toUpperCase()+n.slice(1)+': pese já cozido.';
+    if(o.food==='atum')return 'Atum: lata em água, escorrido.';
+    if(o.food==='pao')return 'Pão de forma: cada fatia tem cerca de 25 g.';
+    if(o.food==='tapioca')return 'Goma de tapioca: pese hidratada, antes de ir à frigideira.';
+    var n=FOODS[o.food].n;return n.charAt(0).toUpperCase()+n.slice(1)+': pese já pronto.';
   }).join(' ');
   return (m.note?m.note+' ':'')+t;
 }
-function targetFor(key){return planFor(key).reduce(function(a,m){var x=mealMac(m,key,true);return{k:a.k+x.k,p:a.p+x.p,g:a.g+x.g,c:a.c+x.c}},{k:0,p:0,g:0,c:0})}
+/* previsão do fim do dia: o que foi marcado + extras + o que falta, já ajustado */
+function previsto(key){var t=zero();planFor(key).forEach(function(m){soma(t,mealMac(m,key))});((state.ex||{})[key]||[]).forEach(function(e){soma(t,exMac(e))});return t}
+function targetFor(key){var t=zero();planFor(key).forEach(function(m){var sl=slotsDe(m,key);if(!sl){soma(t,fixoDe(m,key));return}
+  soma(t,baseMac(baseDe(m,key),false));sl.forEach(function(s){var o=padraoDe(s,key);soma(t,macOf(o.food,o.g))})});
+  return{k:Math.round(t.k),p:Math.round(t.p),g:Math.round(t.g),c:Math.round(t.c)}}
 function exMac(e){var F=FOODS[e.f],q=e.g/100;return{k:F.k*q,p:F.p*q,g:F.g*q,c:F.c*q}}
 function daysTo(target){var t=new Date();t=new Date(t.getFullYear(),t.getMonth(),t.getDate());return Math.round((target-t)/86400000)}
 
@@ -594,12 +712,20 @@ function norm(o){
     var r={t:+x.t||0};if(x.del)r.del=1;else{var pp=+x.p,cc=+x.c;if(pp>=30&&pp<=250)r.p=pp;if(cc>=40&&cc<=200)r.c=cc;if(!r.p&&!r.c)return}med[k]=r});
   var agua={};
   if(o&&o.agua&&typeof o.agua==='object')Object.keys(o.agua).forEach(function(k){var x=o.agua[k];if(!KEYRE.test(k)||!x||typeof x!=='object')return;var v=+x.v;if(v>=0&&v<=15000)agua[k]={v:v,t:+x.t||0}});
+  var q={}; /* quantidades congeladas das refeições marcadas: q[dia][refeição][slot]={f,g}; _az=1 quando foi sem azeite */
+  if(o&&o.q&&typeof o.q==='object')Object.keys(o.q).forEach(function(k){
+    if(!KEYRE.test(k)||!o.q[k]||typeof o.q[k]!=='object')return;var d={};
+    Object.keys(o.q[k]).forEach(function(mid){var src=o.q[k][mid];if(ALLIDS.indexOf(mid)<0||!src||typeof src!=='object')return;var x={};
+      Object.keys(src).forEach(function(sid){var v=src[sid];if(sid==='_az'){if(v)x._az=1;return}if(v&&FOODS[v.f]&&+v.g>0&&+v.g<3000)x[sid]={f:v.f,g:+v.g}});
+      if(Object.keys(x).length)d[mid]=x});
+    if(Object.keys(d).length)q[k]=d;
+  });
   var mac=null;if(o&&o.mac&&+o.mac.cru>0&&+o.mac.cozido>+o.mac.cru)mac={cru:+o.mac.cru,cozido:+o.mac.cozido};
-  var r={since:since,days:days,tr:tr,ex:ex,med:med,agua:agua};if(mac)r.mac=mac;return r;
+  var r={since:since,days:days,tr:tr,ex:ex,med:med,agua:agua,q:q};if(mac)r.mac=mac;return r;
 }
 function readLocal(){try{var r=localStorage.getItem(LS);if(r)return norm(JSON.parse(r))}catch(e){}return null}
 function writeLocal(){try{localStorage.setItem(LS,JSON.stringify(state))}catch(e){}}
-var state=readLocal()||{since:keyOf(new Date()),days:{},tr:{},ex:{},med:{},agua:{}};
+var state=readLocal()||{since:keyOf(new Date()),days:{},tr:{},ex:{},med:{},agua:{},q:{}};
 
 var syncState='local';
 function setSync(s){
@@ -629,7 +755,8 @@ function mergeState(remote,local){
       if(!out.days[k][m])out.days[k][m]=local.days[k][m];
     });
   });
-  out.tr=out.tr||{};out.ex=out.ex||{};if(!out.mac&&local.mac)out.mac=local.mac;
+  out.tr=out.tr||{};out.ex=out.ex||{};out.q=out.q||{};if(!out.mac&&local.mac)out.mac=local.mac;
+  Object.keys(local.q||{}).forEach(function(k){Object.keys(local.q[k]).forEach(function(mid){var o=(out.q[k]=out.q[k]||{});if(!o[mid])o[mid]=local.q[k][mid]})});
   Object.keys(local.tr||{}).forEach(function(k){Object.keys(local.tr[k]).forEach(function(mid){
     var o=(out.tr[k]=out.tr[k]||{}),x=(o[mid]=o[mid]||{});Object.keys(local.tr[k][mid]).forEach(function(sid){if(!x[sid])x[sid]=local.tr[k][mid][sid]})})});
   ['med','agua'].forEach(function(f){var o=(out[f]=out[f]||{});Object.keys(local[f]||{}).forEach(function(k){if(!o[k]||(local[f][k].t||0)>(o[k].t||0))o[k]=local[f][k]})});
@@ -718,6 +845,9 @@ function streakCount(){
 /* ---------- ações ---------- */
 var hojeKey=keyOf(new Date()),curKey=hojeKey,view='hoje',openDays={},lastUndo=null,toastTimer=0;
 function setMeal(key,id,on){
+  var m=mealOf(id),Q=(state.q=state.q||{});
+  if(on&&m&&slotsDe(m,key)){var c={};slotsDe(m,key).forEach(function(s){var o=qtyOf(key,m,s);c[s.id]={f:o.food,g:o.g}});if(semAzDe(key,m))c._az=1;(Q[key]=Q[key]||{})[id]=c}
+  if(!on&&Q[key]){delete Q[key][id];if(!Object.keys(Q[key]).length)delete Q[key]}
   var d=state.days[key]||(state.days[key]={});
   if(on)d[id]=Date.now();else delete d[id];
   if(!Object.keys(d).length)delete state.days[key];
@@ -761,24 +891,45 @@ function animateK(to){
   };
   raf=requestAnimationFrame(step);
 }
-function mealHTML(m){
-  var key=curKey,mac=mealMac(m,key);
-  var f=mealFoods(m,key).map(function(x){return'<li><b>'+x[0]+'</b> '+x[1]+'</li>'}).join('');
-  var swp='';
-  if(m.slots){
-    swp='<div class="swp" data-id="'+m.id+'">'+m.slots.map(function(sl){
-      var cur=escolha(key,m,sl);
-      return'<div class="swr"><span class="swl">'+(sl.key==='c'?'Carbo':'Proteína')+'</span>'+opts(sl).map(function(o){
-        return'<button type="button" class="chip'+(o.food===cur.food?' on':'')+'" data-m="'+m.id+'" data-s="'+sl.id+'" data-f="'+o.food+'">'+chipTxt(o)+'</button>';
-      }).join('')+'</div>';
+function mealFHTML(m,key){return mealFoods(m,key).map(function(x){return'<li><b>'+x[0]+'</b> '+x[1]+'</li>'}).join('')}
+function mealMTxt(m,key){var mac=mealMac(m,key);return mac.k+' kcal · P '+mac.p+' · G '+mac.g+' · C '+mac.c}
+/* aviso de ajuste na refeição: mostra o que era antes */
+function mealAjTxt(m,key){
+  var sl=slotsDe(m,key);if(!sl||feito(key,m))return'';
+  var aj=ajuste(key);if(!aj.abs[m.id]||!aj.info||!aj.info.mudou)return'';
+  var dif=sl.map(function(s){var a=qtyOf(key,m,s),n=escolha(key,m,s);return Math.abs(a.g-n.g)>=5?chipTxt(n)+' → '+chipTxt(a):''}).filter(Boolean);
+  if(aj.semAz[m.id])dif.push('sem azeite');
+  return dif.length?'Ajustada às trocas do dia: '+dif.join(' · '):'';
+}
+function swpHTML(m,key){
+  var sl=slotsDe(m,key);if(!sl)return'';
+  return sl.map(function(s){
+    var cur=qtyOf(key,m,s);
+    return'<div class="swr"><span class="swl">'+(s.key==='c'?'Carbo':'Proteína')+'</span>'+opts(s).map(function(o){
+      var on=o.food===cur.food;
+      return'<button type="button" class="chip'+(on?' on':'')+'" data-m="'+m.id+'" data-s="'+s.id+'" data-f="'+o.food+'">'+chipTxt(on?cur:o)+'</button>';
     }).join('')+'</div>';
-  }
-  return'<li><button type="button" class="meal" data-id="'+m.id+'" aria-pressed="false">'+
+  }).join('');
+}
+function mealHTML(m){
+  var key=curKey,sl=slotsDe(m,key),aj=mealAjTxt(m,key);
+  return'<li data-mid="'+m.id+'"><button type="button" class="meal" data-id="'+m.id+'" aria-pressed="false">'+
     '<span class="t">'+m.t+'</span>'+
     '<span><span class="n">'+m.n+'<span class="tag">Próxima</span></span>'+
-    '<ul class="f">'+f+'</ul>'+
-    '<span class="m" style="display:block">'+mac.k+' kcal · P '+mac.p+' · G '+mac.g+' · C '+mac.c+'</span>'+
-    '</span><span class="c">'+CHECK_SVG+'</span></button>'+swp+'</li>';
+    '<ul class="f">'+mealFHTML(m,key)+'</ul>'+
+    '<span class="aj"'+(aj?'':' hidden')+'>'+aj+'</span>'+
+    '<span class="m" style="display:block">'+mealMTxt(m,key)+'</span>'+
+    '</span><span class="c">'+CHECK_SVG+'</span></button>'+(sl?'<div class="swp" data-id="'+m.id+'">'+swpHTML(m,key)+'</div>':'')+'</li>';
+}
+/* atualiza quantidades, aviso de ajuste e trocas de todas as refeições (o ajuste muda quando uma refeição é marcada) */
+function updMeals(){
+  planFor(curKey).forEach(function(m){
+    var li=document.querySelector('li[data-mid="'+m.id+'"]');if(!li)return;
+    li.querySelector('.f').innerHTML=mealFHTML(m,curKey);
+    li.querySelector('.m').textContent=mealMTxt(m,curKey);
+    var aj=mealAjTxt(m,curKey),el=li.querySelector('.aj');el.textContent=aj;el.hidden=!aj;
+    var sw=li.querySelector('.swp');if(sw)sw.innerHTML=swpHTML(m,curKey);
+  });
 }
 var FREE='<h1 class="hero">Domingo<br>livre</h1>'+ /* domingos antes de 06/12/2026 */
  '<p class="lead">Sem pesar e sem contar. Coma o que quiser.</p>'+
@@ -821,6 +972,7 @@ function buildToday(){
    '<div class="krow"><div class="kv"><span id="kNow">0</span><span class="ku">/ '+fmtN(T.k)+' kcal'+(dom?' de teto':'')+'</span></div><div class="kp" id="kPct">0%</div></div>'+
    '<div class="steps" id="steps">'+steps+'</div>'+
    '<div class="mrows">'+mrows+'</div>'+
+   '<p class="prev" id="prevTxt"'+(dom?' hidden':'')+'></p>'+
    '<label class="vf" id="vfBox" hidden><input type="checkbox" id="verFeitos"><span id="vfTxt">Ver feitas</span></label></section>'+
    (fut?'':aguaHTML(curKey))+
    '<div class="win" id="win" hidden><strong id="winT">Meta batida</strong><span id="winTxt"></span></div>'+
@@ -829,16 +981,14 @@ function buildToday(){
    '<section class="xtra"'+(fut?' hidden':'')+'><div class="h2">'+(dom?'Comeu fora do plano? Lance aqui':'Alimentos extras do dia')+'</div><ul class="xl" id="exList"></ul>'+
    '<div class="xf"><select id="exF" aria-label="Alimento">'+exOpts()+'</select><input id="exG" type="text" inputmode="decimal" placeholder="g" aria-label="Quantidade"><span class="xu" id="exU">g</span><button type="button" id="exAdd">Somar</button></div>'+
    '<p class="xp" id="exPrev">Escolha o alimento e a quantidade para ver quanto ele soma no dia.</p></section>'+
-   '<p class="fine">Valores estimados pela tabela TACO e por rótulos comuns. Confira o rótulo do que você comprar. Use os botões de carbo e proteína para trocar o alimento de uma refeição: a quantidade sugerida mantém o mesmo carboidrato ou a mesma proteína.</p>';
+   '<p class="fine">Valores estimados pela tabela TACO e por rótulos comuns. Confira o rótulo do que você comprar. Use os botões de carbo e proteína para trocar o alimento de uma refeição: a quantidade sugerida mantém o mesmo carboidrato ou a mesma proteína. As refeições seguintes, ainda não marcadas, se ajustam sozinhas para fechar as calorias e a proteína do dia; se a gordura passar da meta, elas ficam sem o azeite. Refeição marcada guarda a quantidade do momento.</p>';
   kShown=0;ligaDnav();ligaAgua();ligaPesCard();
   var vf=$('#verFeitos');vf.checked=verFeitos;
   vf.addEventListener('change',function(){verFeitos=vf.checked;try{localStorage.setItem('dieta-verfeitas',verFeitos?'1':'')}catch(e){}updateToday()});
   Array.prototype.forEach.call(v.querySelectorAll('.meal'),function(b){
     b.addEventListener('click',function(){if(curKey>hojeKey)return;toggle(curKey,b.getAttribute('data-id'))});
   });
-  Array.prototype.forEach.call(v.querySelectorAll('.chip'),function(b){
-    b.addEventListener('click',function(){setTroca(curKey,b.getAttribute('data-m'),b.getAttribute('data-s'),b.getAttribute('data-f'))});
-  });
+  v.querySelector('.meals').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;setTroca(curKey,b.getAttribute('data-m'),b.getAttribute('data-s'),b.getAttribute('data-f'))});
   var exF=$('#exF'),exG=$('#exG');
   var prev=function(){var F=FOODS[exF.value],g=parseFloat(String(exG.value).replace(',','.'));$('#exU').textContent=F.u||'g';
     if(!(g>0)){$('#exPrev').textContent='Escolha o alimento e a quantidade para ver quanto ele soma no dia.';return}
@@ -861,7 +1011,14 @@ function updateToday(popId){
     row.querySelector('em').textContent=val;
     row.classList.toggle('full',val>=T[x[0]]);
   });
-  var win=s.p>=T.p&&s.g>=T.g&&s.c>=T.c;
+  var win=s.p>=T.p*0.97&&s.k>=T.k*0.97;
+  updMeals();
+  var pv=$('#prevTxt');if(pv&&!dom){var aj=ajuste(curKey),t=previsto(curKey),msg='Previsto no fim do dia: '+fmtN(t.k)+' kcal · P '+Math.round(t.p)+' · G '+Math.round(t.g)+' · C '+Math.round(t.c)+'.';
+    if(aj.info&&aj.info.mudou)msg+=' As próximas refeições foram ajustadas às suas trocas'+(aj.info.semAz?' (sem o azeite)':'')+'.';
+    if(aj.info&&(aj.info.flag.a||aj.info.flag.b))msg+=' As próximas refeições não bastaram para fechar o dia: confira os extras.';
+    else if(t.g>T.g+5)msg+=' Gordura '+Math.round(t.g-T.g)+' g acima da meta: prefira frango, atum ou tilápia nas próximas.';
+    if(!aj.info&&planFor(curKey).every(function(m){return feito(curKey,m)}))msg='';
+    pv.textContent=msg;pv.hidden=!msg}
   if(dom){
     /* domingo é teto: avisa quando passa, e comemora o dia fechado dentro dele */
     var passou=s.k>T.k,todas=plan.every(function(m){return done[m.id]});
@@ -901,6 +1058,7 @@ function setTroca(key,mid,sid,food){
   var t=(state.tr=state.tr||{}),d=(t[key]=t[key]||{}),m=(d[mid]=d[mid]||{});
   var ml=mealOf(mid),sl=ml.slots.filter(function(x){return x.id===sid})[0];
   if(food===sl.food)delete m[sid];else m[sid]=food;
+  var cg=((state.q||{})[key]||{})[mid];if(cg&&cg[sid]){var o=escolha(key,ml,sl);cg[sid]={f:o.food,g:o.g}}
   if(!Object.keys(m).length)delete d[mid];if(!Object.keys(d).length)delete t[key];
   writeLocal();scheduleFlush();
   var y=window.scrollY;buildToday();updateToday();window.scrollTo(0,y);
