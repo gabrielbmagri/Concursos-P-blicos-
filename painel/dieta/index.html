@@ -372,7 +372,7 @@ body{font-size:15px;padding-top:12px;padding-bottom:calc(84px + env(safe-area-in
 /* aviso de nova versão: compara a versão desta página com a que está no ar (igual ao Atlas) */
 (function(){
 'use strict';
-var VERSAO='90712dad3024';
+var VERSAO='30d0bb084cdd';
 var novo=false,bar=document.getElementById('updbar');
 function recarrega(){document.getElementById('updGo').textContent='Atualizando…';location.replace(location.pathname+'?v='+Date.now())}
 function confere(){
@@ -424,6 +424,7 @@ var FOODS={
  /* domingo: churrasco e pratos prontos (TACO quando há; senão, médias de rótulos e receitas caseiras) */
  carnemagra:{n:'alcatra ou maminha assada',k:190,p:30,g:7.5,c:0}, /* sem a capa de gordura */
  carneassada:{n:'carne assada (patinho ou lagarto, sem gordura aparente)',k:219,p:35.9,g:7.3,c:0}, /* TACO: patinho sem gordura, grelhado (desde 17/12/2026) */
+ almondega:{n:'almôndega ou hambúrguer caseiro na airfryer (patinho moído, pesado pronto)',k:196,p:29,g:8.8,c:0}, /* patinho moído assado sem óleo, só sal e temperos (desde 18/12/2026) */
  picanha:{n:'picanha assada',k:289,p:26.4,g:19.5,c:0}, /* TACO: com gordura, grelhada */
  linguica:{n:'linguiça de porco assada',k:296,p:23.2,g:21.3,c:0}, /* TACO: grelhada */
  coracao:{n:'coração de frango assado',k:207,p:22.4,g:12.1,c:0.6}, /* TACO: grelhado */
@@ -446,8 +447,8 @@ function fatorMac(){return FATOR_PADRAO}
 function atualizaMacarrao(){var f=fatorMac();FOODS.macarrao={n:'macarrão cozido',k:MAC_CRU.k/f,p:MAC_CRU.p/f,g:MAC_CRU.g/f,c:MAC_CRU.c/f}}
 var EXTRAS=['carnemagra','picanha','linguica','coracao','farofa','paodealho','lasanha','banana','ovo','ovofrito','atum','tilapia','pao','tapioca','batatadoce','cuscuz','queijo','aveia','granola','mel','docedeleite','leite','leitepo','whey','feijao','arroz','macarrao','frango','carne','batata','mandioca','azeite','chocolate','sorvete','brigadeiro','pizza','hamburguer','batatafrita','refri','cerveja'];
 /* opções de troca: qualquer carbo troca por qualquer carbo, qualquer proteína por qualquer proteína */
-var CARB=['macarrao','arroz','batata','batatadoce','mandioca','cuscuz','tapioca','pao'],PROT=['frango','carneassada','carne','ovo','ovofrito','atum','tilapia'];
-var CURTO={ovofrito:'ovo frito',ovo:'ovo',macarrao:'macarrão',arroz:'arroz',batata:'batata',batatadoce:'batata-doce',mandioca:'mandioca',cuscuz:'cuscuz',tapioca:'tapioca',pao:'pão',frango:'frango',carne:'carne moída',carneassada:'carne assada',atum:'atum',tilapia:'tilápia',carnemagra:'alcatra/maminha',picanha:'picanha',linguica:'linguiça',coracao:'coração',farofa:'farofa',paodealho:'pão de alho',lasanha:'lasanha',pizza:'pizza',mel:'mel',docedeleite:'doce de leite',nada:'sem',queijo:'queijo',chocolate:'chocolate',sorvete:'sorvete'};
+var CARB=['macarrao','arroz','batata','batatadoce','mandioca','cuscuz','tapioca','pao'],PROT=['frango','carneassada','almondega','carne','ovo','ovofrito','atum','tilapia'];
+var CURTO={ovofrito:'ovo frito',ovo:'ovo',macarrao:'macarrão',arroz:'arroz',batata:'batata',batatadoce:'batata-doce',mandioca:'mandioca',cuscuz:'cuscuz',tapioca:'tapioca',pao:'pão',frango:'frango',carne:'carne moída',carneassada:'carne assada',almondega:'almôndega/hambúrguer',atum:'atum',tilapia:'tilápia',carnemagra:'alcatra/maminha',picanha:'picanha',linguica:'linguiça',coracao:'coração',farofa:'farofa',paodealho:'pão de alho',lasanha:'lasanha',pizza:'pizza',mel:'mel',docedeleite:'doce de leite',nada:'sem',queijo:'queijo',chocolate:'chocolate',sorvete:'sorvete'};
 var r5=function(n){return Math.max(5,Math.round(n/5)*5)};
 function rq(food,g){var F=FOODS[food];return F.un?Math.max(F.un,Math.round(g/F.un)*F.un):r5(g)}
 /* piso do ajuste: 40% do planejado, arredondado para cima (nunca abaixo de 40%) */
@@ -732,6 +733,7 @@ function pesoNota(m,key){
     if(o.food==='atum')return 'Atum: lata em água, escorrido.';
     if(o.food==='pao')return 'Pão de forma: cada fatia tem cerca de 25 g.';
     if(o.food==='tapioca')return 'Goma de tapioca: pese hidratada, antes de ir à frigideira.';
+    if(o.food==='almondega')return 'Almôndega ou hambúrguer: pese depois de sair da airfryer. Conta patinho moído só com sal e temperos; com farinha, pão ou queijo na massa, lance a diferença em Alimentos extras. Se for carne moída comum (acém, mais gorda), escolha "carne moída".';
     if(o.food==='carneassada')return 'Carne assada: pese depois de pronta, já fatiada e sem a gordura de fora.';
     if(o.food==='pizza')return 'Pizza: conte fatias de pizza grande (8 pedaços). Borda recheada ou calabresa somam mais: lance a diferença em Alimentos extras.';
     if(o.food==='lasanha')return 'Lasanha: '+o.g+' g é um pedaço de uns '+(o.g>=450?'12 × 10':'10 × 10')+' cm, bem alto.';
