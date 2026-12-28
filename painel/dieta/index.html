@@ -718,8 +718,11 @@ function ajuste(key){
     var r,semAz=null;
     for(var ci=0;ci<cand.length;ci++){
       prepara(cand[ci]);r=resolve(null);semAz=null;
-      if(r.t.g>T.g+5&&abs.some(function(x){var b=baseDe(x.m,key);return b&&b.az})){
-        semAz={};abs.forEach(function(x){var b=baseDe(x.m,key);if(b&&b.az)semAz[x.m.id]=true});r=resolve(semAz);
+      /* sem azeite: quando a gordura passa da meta, ou quando as calorias passam e o carbo já não tem de onde sair */
+      var temAz=abs.some(function(x){var b=baseDe(x.m,key);return b&&b.az}),gordOver=r.t.g>T.g+5;
+      if(temAz&&(gordOver||(r.flag.a&&r.t.k>T.k+25))){
+        var sa={};abs.forEach(function(x){var b=baseDe(x.m,key);if(b&&b.az)sa[x.m.id]=true});var rs=resolve(sa);
+        if(gordOver||!rs.flag.a){r=rs;semAz=sa}
       }
       /* o carbo do pré-treino não diminui: se for preciso tirar carbo, sai das outras refeições */
       if(r.a<1&&abs.some(function(x){return x.sl.some(function(s){return s.protege})})){var r2=resolve(semAz,true);if(!r2.flag.a&&!r2.flag.b&&r2.a>=0.6)r=r2}
