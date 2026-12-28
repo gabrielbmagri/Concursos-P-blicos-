@@ -32,49 +32,19 @@
 "b": "CP, art. 121-A"
 },
 {
-"id": "ae3f1914",
-"n": 0,
-"e": "Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à pessoa ferida ao desamparo configura",
-"a": [
-"prevaricação.",
-"abandono de incapaz.",
-"omissão de socorro.",
-"lesão corporal culposa.",
-"maus-tratos."
-],
-"c": 2,
-"k": "Se houver risco pessoal, o dever passa a ser pedir o socorro da autoridade pública.",
-"b": "CP, art. 135"
-},
-{
 "id": "681abaec",
 "n": 0,
 "e": "A lesão corporal que resulta incapacidade para as ocupações habituais por mais de trinta dias é de natureza",
 "a": [
 "gravíssima.",
 "culposa.",
-"privilegiada.",
 "grave.",
+"privilegiada.",
 "leve."
 ],
-"c": 3,
+"c": 2,
 "k": "Está no § 1º, I. Cuidado com o par: incapacidade por mais de 30 dias é grave; incapacidade permanente para o trabalho é gravíssima.",
 "b": "CP, art. 129, § 1º, I"
-},
-{
-"id": "c53a7af9",
-"n": 0,
-"e": "Perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica ou restringindo-lhe a locomoção, configura o crime de",
-"a": [
-"ameaça.",
-"sequestro.",
-"constrangimento ilegal.",
-"violação de domicílio.",
-"perseguição."
-],
-"c": 4,
-"k": "É o \"stalking\" do art. 147-A. A palavra que decide é \"reiteradamente\": um ato isolado pode ser ameaça, mas não perseguição.",
-"b": "CP, art. 147-A"
 },
 {
 "id": "ed474526",
@@ -83,11 +53,11 @@
 "a": [
 "doze a trinta anos.",
 "quatro a doze anos.",
-"seis a vinte anos.",
 "vinte a quarenta anos.",
-"um a três anos."
+"um a três anos.",
+"seis a vinte anos."
 ],
-"c": 2,
+"c": 4,
 "k": "Qualificado: 12 a 30. Feminicídio e vicaricídio: 20 a 40. Culposo: detenção de 1 a 3.",
 "b": "CP, art. 121"
 },
@@ -98,11 +68,11 @@
 "a": [
 "simples.",
 "tentado.",
+"qualificado.",
 "culposo.",
-"privilegiado.",
-"qualificado."
+"privilegiado."
 ],
-"c": 4,
+"c": 2,
 "k": "É espécie de motivo torpe.",
 "b": "CP, art. 121, § 2º, I"
 },
@@ -111,13 +81,13 @@
 "n": 0,
 "e": "A pena do feminicídio, no Código Penal atual, é de reclusão de",
 "a": [
-"20 a 40 anos.",
 "10 a 25 anos.",
+"20 a 40 anos.",
 "20 a 30 anos.",
 "12 a 30 anos.",
 "6 a 20 anos."
 ],
-"c": 0,
+"c": 1,
 "k": "A Lei 14.994/2024 criou o art. 121-A com essa pena.",
 "b": "CP, art. 121-A"
 },
@@ -127,57 +97,27 @@
 "e": "A pena prevista para o vicaricídio é de reclusão de",
 "a": [
 "6 a 20 anos.",
-"20 a 40 anos.",
 "15 a 25 anos.",
+"20 a 40 anos.",
 "8 a 24 anos.",
 "12 a 30 anos."
 ],
-"c": 1,
+"c": 2,
 "k": "A mesma do feminicídio.",
 "b": "CP, art. 121-B"
-},
-{
-"id": "6f095421",
-"n": 0,
-"e": "Ofender a integridade corporal ou a saúde de outrem configura",
-"a": [
-"dano.",
-"omissão de socorro.",
-"perseguição.",
-"lesão corporal.",
-"ameaça."
-],
-"c": 3,
-"k": "Atinge o corpo ou a saúde, física ou mental. Dano recai sobre coisa.",
-"b": "CP, art. 129"
-},
-{
-"id": "fefba931",
-"n": 0,
-"e": "Dizer a alguém, com seriedade, que lhe causará mal injusto e grave configura o crime de",
-"a": [
-"desacato.",
-"ameaça.",
-"lesão corporal.",
-"omissão de socorro.",
-"dano."
-],
-"c": 1,
-"k": "O mal precisa ser injusto e grave. Dizer \"vou te processar\" não é ameaça.",
-"b": "CP, art. 147"
 },
 {
 "id": "a0f4f25c",
 "n": 0,
 "e": "Matar alguém por asfixia torna o homicídio",
 "a": [
+"qualificado, pelo meio empregado.",
 "culposo, pela ausência de arma.",
 "privilegiado, pela rapidez da morte.",
-"qualificado, pelo meio empregado.",
 "feminicídio, em qualquer caso.",
 "simples, por falta de previsão legal."
 ],
-"c": 2,
+"c": 0,
 "k": "Veneno, fogo, explosivo, asfixia, tortura ou outro meio insidioso ou cruel.",
 "b": "CP, art. 121, § 2º, III"
 },
@@ -189,10 +129,10 @@
 "deformidade permanente.",
 "aborto.",
 "enfermidade incurável.",
-"perigo de vida.",
-"incapacidade permanente para o trabalho."
+"incapacidade permanente para o trabalho.",
+"perigo de vida."
 ],
-"c": 3,
+"c": 4,
 "k": "As demais são do § 2º, chamadas de gravíssimas.",
 "b": "CP, art. 129, §§ 1º e 2º"
 },
@@ -204,27 +144,12 @@
 "reclusão de seis a vinte anos.",
 "detenção de três meses a um ano.",
 "multa, apenas.",
-"reclusão de um a cinco anos.",
-"detenção de um a três anos."
+"detenção de um a três anos.",
+"reclusão de um a cinco anos."
 ],
-"c": 4,
+"c": 3,
 "k": "Não se aplica à direção de veículo, que segue o CTB.",
 "b": "CP, art. 121, § 3º"
-},
-{
-"id": "ec4c263d",
-"n": 0,
-"e": "No crime de omissão de socorro, quem não puder prestar assistência sem risco pessoal deve",
-"a": [
-"pedir o socorro da autoridade pública.",
-"fotografar a cena do acidente.",
-"prestar ajuda de qualquer forma.",
-"afastar-se do local em silêncio.",
-"esperar a chegada da família."
-],
-"c": 0,
-"k": "\"Ou não pedir, nesses casos, o socorro da autoridade pública\" também é crime.",
-"b": "CP, art. 135"
 },
 {
 "id": "3c49bd6d",
@@ -233,11 +158,11 @@
 "a": [
 "pessoa ligada ao agente, por erro na execução, quando o alvo pretendido era uma mulher da família.",
 "autoridade pública, com o fim de intimidar os demais integrantes da instituição a que ela pertence.",
-"pessoa ligada à mulher, com o fim de causar a ela sofrimento, punição ou controle, no contexto de violência doméstica.",
 "qualquer mulher, por menosprezo à condição do sexo feminino, dentro ou fora do ambiente familiar.",
-"o cônjuge ou companheiro, com o fim de receber herança, seguro de vida ou outra vantagem econômica."
+"o cônjuge ou companheiro, com o fim de receber herança, seguro de vida ou outra vantagem econômica.",
+"pessoa ligada à mulher, com o fim de causar a ela sofrimento, punição ou controle, no contexto de violência doméstica."
 ],
-"c": 2,
+"c": 4,
 "k": "A vítima direta pode ser filho, pai, enteado, dependente ou pessoa da rede de apoio. O alvo do sofrimento é a mulher. A pena é de 20 a 40 anos. Tema cobrado pelo IDIB em Ipu (2026).",
 "b": "CP, art. 121-B; Lei 15.384/2026"
 },
@@ -247,12 +172,12 @@
 "e": "A pena do vicaricídio é aumentada de um terço até a metade quando o crime é praticado",
 "a": [
 "em local público de grande circulação.",
-"na presença da mulher a quem se quer causar sofrimento.",
 "durante o repouso noturno, em casa habitada.",
 "com emprego de arma branca.",
+"na presença da mulher a quem se quer causar sofrimento.",
 "por agente reincidente em crime doloso."
 ],
-"c": 1,
+"c": 3,
 "k": "As três causas de aumento são: presença da mulher visada; vítima criança, adolescente, idosa ou com deficiência; e descumprimento de medida protetiva.",
 "b": "CP, art. 121-B, parágrafo único"
 },
@@ -263,11 +188,11 @@
 "a": [
 "culposo, pela ausência de intenção de matar.",
 "simples, sem redução, pois a emoção não influi na pena.",
-"privilegiado, com isenção total de pena.",
 "privilegiado, podendo a pena ser reduzida de um sexto a um terço.",
+"privilegiado, com isenção total de pena.",
 "qualificado, pela motivação torpe do agente."
 ],
-"c": 3,
+"c": 2,
 "k": "O § 1º também abrange o motivo de relevante valor social ou moral. Exige domínio (não mera influência) da emoção e reação logo em seguida.",
 "b": "CP, art. 121, § 1º"
 },
@@ -291,75 +216,15 @@
 "n": 1,
 "e": "Se da agressão resulta aborto, a lesão corporal é",
 "a": [
-"gravíssima; se resulta aceleração de parto, é grave.",
 "leve, respondendo o agente também por aborto doloso.",
+"gravíssima; se resulta aceleração de parto, é grave.",
 "grave, assim como na aceleração de parto.",
 "grave; se resulta aceleração de parto, é gravíssima.",
 "gravíssima, assim como na aceleração de parto."
 ],
-"c": 0,
+"c": 1,
 "k": "Aceleração de parto: o bebê nasce antes e vive, lesão grave. Aborto: a gravidez se perde, lesão gravíssima.",
 "b": "CP, art. 129, §§ 1º, IV, e 2º, V"
-},
-{
-"id": "4a4b1878",
-"n": 1,
-"e": "Sobre o crime de ameaça do art. 147 do Código Penal, é correto afirmar que",
-"a": [
-"a ameaça pode ser feita por palavra, escrito, gesto ou outro meio simbólico.",
-"a ameaça abrange a promessa de mal justo, como processar alguém.",
-"a ameaça exige a presença física da vítima e de testemunhas.",
-"a ameaça só se consuma se o agente causar o mal prometido.",
-"a ameaça só pode ser praticada por escrito ou por meio eletrônico."
-],
-"c": 0,
-"k": "O mal prometido deve ser injusto e grave. O crime é formal: consuma-se quando a vítima toma conhecimento, sem precisar que o mal ocorra.",
-"b": "CP, art. 147"
-},
-{
-"id": "c4d28930",
-"n": 1,
-"e": "Quando a ameaça é cometida contra a mulher por razões da condição do sexo feminino,",
-"a": [
-"a pena é aumentada de um terço e a ação penal é privada.",
-"o fato passa a ser contravenção penal, julgada no Juizado Especial.",
-"a pena é aplicada em dobro e a ação penal não depende de representação.",
-"a pena é a mesma e a ação penal depende de representação.",
-"a pena é aplicada em dobro, mas a ação penal depende de representação."
-],
-"c": 2,
-"k": "Mudança da Lei 14.994/2024. Na ameaça comum, a ação continua dependendo de representação.",
-"b": "CP, art. 147, §§ 1º e 2º"
-},
-{
-"id": "bc641dd9",
-"n": 1,
-"e": "Causar dano emocional à mulher que lhe prejudique o pleno desenvolvimento, mediante humilhação, isolamento ou chantagem, configura",
-"a": [
-"injúria, crime contra a honra, com ação penal privada.",
-"violência psicológica contra a mulher, crime do art. 147-B do Código Penal.",
-"fato atípico, tratado somente por medidas protetivas de natureza civil.",
-"tortura, crime da Lei 9.455/1997, em qualquer situação.",
-"perseguição, crime do art. 147-A, ainda que haja um único ato."
-],
-"c": 1,
-"k": "O art. 147-B lista ainda ameaça, constrangimento, manipulação, ridicularização e limitação do direito de ir e vir. É crime autônomo, além de forma de violência na Lei Maria da Penha.",
-"b": "CP, art. 147-B"
-},
-{
-"id": "031c950c",
-"n": 1,
-"e": "A pena do crime de perseguição é aumentada de metade se o crime é cometido",
-"a": [
-"durante o dia, em local público.",
-"por meio da internet, em qualquer caso.",
-"por agente desempregado ou foragido.",
-"contra criança, adolescente ou idoso.",
-"contra vizinho ou colega de trabalho."
-],
-"c": 3,
-"k": "Também aumentam: contra mulher por razões da condição do sexo feminino e mediante concurso de duas ou mais pessoas ou com emprego de arma.",
-"b": "CP, art. 147-A, § 1º"
 },
 {
 "id": "c527d606",
@@ -369,10 +234,10 @@
 "tem a mesma pena da lesão corporal leve comum.",
 "exige que agressor e vítima morem na mesma casa.",
 "é absorvida pelo crime de maus-tratos.",
-"só se configura quando a vítima for mulher.",
-"é forma qualificada, que não exige vítima do sexo feminino."
+"é forma qualificada, que não exige vítima do sexo feminino.",
+"só se configura quando a vítima for mulher."
 ],
-"c": 4,
+"c": 3,
 "k": "O § 9º protege homens e mulheres no contexto doméstico. A lesão contra a mulher por razões da condição do sexo feminino tem regra própria, no § 13.",
 "b": "CP, art. 129, §§ 9º e 13"
 },
@@ -527,96 +392,6 @@
 "b": "CP, art. 129, § 9º"
 },
 {
-"id": "6bf839d1",
-"n": 1,
-"e": "A pena da omissão de socorro é aumentada de metade se da omissão resulta",
-"a": [
-"morte da vítima.",
-"lesão corporal leve.",
-"abandono do local.",
-"lesão corporal de natureza grave.",
-"prejuízo financeiro."
-],
-"c": 3,
-"k": "Com morte, a pena é triplicada.",
-"b": "CP, art. 135, parágrafo único"
-},
-{
-"id": "6eb1cd0e",
-"n": 1,
-"e": "O crime de perseguição, do art. 147-A do Código Penal,",
-"a": [
-"exige que a vítima seja mulher e que haja violência física.",
-"só pode ser praticado pela internet e por pessoa conhecida.",
-"exige condutas reiteradas e, em regra, representação da vítima.",
-"configura-se com um único ato e independe de representação.",
-"é infração administrativa, apurada pela guarda municipal."
-],
-"c": 2,
-"k": "\"Reiteradamente e por qualquer meio\". Pena de reclusão de 6 meses a 2 anos e multa.",
-"b": "CP, art. 147-A"
-},
-{
-"id": "9d50733f",
-"n": 1,
-"e": "A pena do crime de perseguição aumenta-se de metade se cometido",
-"a": [
-"por meio de rede social ou de aplicativo de mensagens.",
-"mediante concurso de duas ou mais pessoas ou emprego de arma.",
-"por agente que já tenha sido condenado por ameaça.",
-"durante a noite ou em lugar com pouca iluminação.",
-"contra servidor público, no exercício de sua função."
-],
-"c": 1,
-"k": "As outras duas hipóteses: contra criança, adolescente ou idoso e contra mulher por razões da condição do sexo feminino.",
-"b": "CP, art. 147-A, § 1º"
-},
-{
-"id": "00161735",
-"n": 1,
-"e": "Um homem usa inteligência artificial para criar imagem falsa da ex-namorada e humilhá-la, causando-lhe dano emocional. No crime de violência psicológica, essa circunstância",
-"a": [
-"não altera a pena prevista.",
-"afasta o crime, por ser imagem falsa.",
-"transforma o fato em dano qualificado.",
-"reduz a pena, por não haver contato.",
-"aumenta a pena de metade."
-],
-"c": 4,
-"k": "Vale para IA ou outro recurso tecnológico que altere imagem ou som da vítima.",
-"b": "CP, art. 147-B, parágrafo único"
-},
-{
-"id": "882ec4d2",
-"n": 1,
-"e": "A ameaça comum, do art. 147, caput, do Código Penal, procede-se mediante",
-"a": [
-"representação do ofendido.",
-"autorização da autoridade policial.",
-"queixa, em qualquer caso.",
-"ação pública incondicionada.",
-"requisição do Ministro da Justiça."
-],
-"c": 0,
-"k": "A exceção é a ameaça contra a mulher por razões da condição do sexo feminino.",
-"b": "CP, art. 147, § 2º"
-},
-{
-"id": "04b8e9d9",
-"n": 1,
-"e": "Fazer gesto de degola para alguém, com intenção de intimidar,",
-"a": [
-"configura perseguição, ainda que o ato seja único.",
-"configura apenas infração administrativa de conduta.",
-"pode configurar ameaça, que admite gesto ou meio simbólico.",
-"configura lesão corporal, por abalar a saúde da vítima.",
-"não configura ameaça, que exige palavras ditas ou escritas."
-],
-"c": 2,
-"k": "\"Por palavra, escrito ou gesto, ou qualquer outro meio simbólico\".",
-"b": "CP, art. 147"
-},
-{
 "id": "dcd11f31",
 "n": 1,
 "e": "Para vantagem de outro crime, ou para assegurar a sua ocultação, alguém mata. A qualificadora está ligada",
@@ -639,10 +414,10 @@
 "privilegiado.",
 "punido como lesão seguida de morte.",
 "sempre equiparado a terrorismo.",
-"qualificado.",
-"simples, com agravante."
+"simples, com agravante.",
+"qualificado."
 ],
-"c": 3,
+"c": 4,
 "k": "O inciso X do § 2º é novidade recente. Há ainda aumentos no § 2º-C, por exemplo, se o autor é professor ou funcionário.",
 "b": "CP, art. 121, § 2º, X"
 },
@@ -652,12 +427,12 @@
 "e": "Homicídio contra menor de quatorze anos cometido por padrasto da vítima tem a pena",
 "a": [
 "aumentada de um sexto.",
-"aumentada de dois terços.",
 "reduzida de um terço.",
 "mantida, sem aumento.",
+"aumentada de dois terços.",
 "aumentada até o dobro."
 ],
-"c": 1,
+"c": 3,
 "k": "Vale para quem tem autoridade sobre a vítima: ascendente, padrasto, madrasta, tio, irmão, tutor, empregador etc.",
 "b": "CP, art. 121, § 2º-B, II"
 },
@@ -668,41 +443,26 @@
 "a": [
 "quinze dias a seis meses.",
 "um a cinco anos.",
+"dois meses a um ano.",
 "três meses a três anos.",
-"seis meses a dois anos.",
-"dois meses a um ano."
+"seis meses a dois anos."
 ],
-"c": 4,
+"c": 2,
 "k": "A lesão dolosa simples (caput) tem detenção de três meses a um ano.",
 "b": "CP, art. 129, caput e § 6º"
-},
-{
-"id": "3c397d93",
-"n": 2,
-"e": "Um guarda de folga vê uma pessoa inconsciente na calçada. Poderia ligar para o socorro sem risco algum, mas segue seu caminho. A vítima morre por falta de atendimento. O guarda",
-"a": [
-"responde por omissão de socorro, com pena triplicada em razão da morte.",
-"responde por homicídio culposo, já que podia prever o resultado morte.",
-"responde por omissão de socorro, com pena aumentada de metade pela morte.",
-"responde somente se conhecia a vítima ou se causou o acidente.",
-"não responde, pois estava de folga e sem dever funcional de agir."
-],
-"c": 0,
-"k": "O dever do art. 135 é de qualquer pessoa. A pena aumenta de metade se resulta lesão grave e triplica se resulta morte.",
-"b": "CP, art. 135, parágrafo único"
 },
 {
 "id": "9e64a894",
 "n": 2,
 "e": "Considere as afirmativas sobre o feminicídio.\nI. Há razões da condição do sexo feminino quando o crime envolve violência doméstica e familiar.\nII. Há razões da condição do sexo feminino quando o crime envolve menosprezo ou discriminação à condição de mulher.\nIII. O crime só se configura quando existe relação íntima de afeto entre autor e vítima.\nEstá correto o que se afirma em",
 "a": [
+"I e II, apenas.",
 "III, apenas.",
 "I, II e III.",
 "II e III, apenas.",
-"I e III, apenas.",
-"I e II, apenas."
+"I e III, apenas."
 ],
-"c": 4,
+"c": 0,
 "k": "I e II são os dois casos do § 1º do art. 121-A. III é falsa: o menosprezo à condição de mulher pode vir de desconhecido.",
 "b": "CP, art. 121-A, § 1º"
 },
@@ -711,13 +471,13 @@
 "n": 2,
 "e": "Para garantir a impunidade de um roubo que cometeu dias antes, Bruno mata a única testemunha. O homicídio é",
 "a": [
-"privilegiado, pela ausência de crueldade na execução.",
 "qualificado, por ter sido praticado para assegurar a impunidade de outro crime.",
+"privilegiado, pela ausência de crueldade na execução.",
 "simples, com a agravante genérica da reincidência em crime doloso.",
 "absorvido pelo roubo, formando um só crime de latrocínio.",
 "qualificado, por motivo fútil, já que a vítima nada fez."
 ],
-"c": 1,
+"c": 0,
 "k": "É a qualificadora da conexão (§ 2º, V): execução, ocultação, impunidade ou vantagem de outro crime. Não há latrocínio, porque a morte não ocorreu no contexto da violência do roubo.",
 "b": "CP, art. 121, § 2º, V"
 },
@@ -727,12 +487,12 @@
 "e": "Durante uma briga, Hugo soca Igor apenas para feri-lo. Igor cai, bate a cabeça e morre, resultado previsível que Hugo não quis nem aceitou. Hugo responde por",
 "a": [
 "homicídio qualificado.",
-"lesão corporal leve, apenas.",
 "lesão corporal seguida de morte.",
+"lesão corporal leve, apenas.",
 "homicídio culposo.",
 "homicídio doloso simples."
 ],
-"c": 2,
+"c": 1,
 "k": "É o crime preterdoloso do § 3º: dolo na lesão e culpa na morte. No homicídio culposo não há dolo de ferir.",
 "b": "CP, art. 129, § 3º"
 },
@@ -756,13 +516,13 @@
 "n": 2,
 "e": "Após uma discussão de bar no dia anterior, Fábio planeja e mata o rival. A defesa alega homicídio privilegiado por violenta emoção. A tese",
 "a": [
-"não procede, pois a reação não foi logo em seguida à provocação.",
 "não procede, pois o privilégio só vale em crimes culposos.",
+"não procede, pois a reação não foi logo em seguida à provocação.",
 "procede, pois houve provocação anterior da vítima.",
 "procede, desde que o agente seja primário e confesse.",
 "não procede, pois a emoção exclui a imputabilidade."
 ],
-"c": 0,
+"c": 1,
 "k": "Falta a imediatidade exigida pelo § 1º. Emoção, aliás, não exclui a imputabilidade.",
 "b": "CP, art. 121, § 1º"
 },
@@ -772,12 +532,12 @@
 "e": "Analise as afirmativas.\nI. No feminicídio, comunicam-se ao coautor ou partícipe as circunstâncias pessoais elementares do crime.\nII. O vicaricídio cometido em descumprimento de medida protetiva tem a pena aumentada.\nIII. O feminicídio é qualificadora do homicídio, prevista no § 2º do art. 121.\nEstá correto o que se afirma em",
 "a": [
 "I, II e III.",
-"II e III, apenas.",
 "I e II, apenas.",
+"II e III, apenas.",
 "I e III, apenas.",
 "I, apenas."
 ],
-"c": 2,
+"c": 1,
 "k": "III era verdade até 2024. O inciso VI foi revogado, e o crime passou ao art. 121-A.",
 "b": "CP, arts. 121-A, § 3º, e 121-B"
 },
@@ -789,10 +549,10 @@
 "Incapacidade por mais de trinta dias: gravíssima.",
 "Aceleração de parto: gravíssima.",
 "Perigo de vida: gravíssima.",
-"Deformidade permanente: gravíssima.",
-"Enfermidade incurável: grave."
+"Enfermidade incurável: grave.",
+"Deformidade permanente: gravíssima."
 ],
-"c": 3,
+"c": 4,
 "k": "Macete da grave: PIDA (perigo de vida, incapacidade por mais de 30 dias, debilidade, aceleração).",
 "b": "CP, art. 129, §§ 1º e 2º"
 },
@@ -804,27 +564,12 @@
 "um terço, em valor fixo.",
 "até o triplo.",
 "um sexto a um terço.",
-"metade, em valor fixo.",
-"um terço a dois terços."
+"um terço a dois terços.",
+"metade, em valor fixo."
 ],
-"c": 4,
+"c": 3,
 "k": "A regra remete a agente descrito no art. 144 da CF e alcança parentes até o terceiro grau, em razão da função.",
 "b": "CP, art. 129, § 12, I"
-},
-{
-"id": "d39c686c",
-"n": 2,
-"e": "Quem ameaça de morte um comerciante, no contexto de atuação de organização criminosa ultraviolenta, nos termos do art. 147-C do Código Penal, está sujeito a",
-"a": [
-"detenção de um a seis meses.",
-"reclusão de um a três anos.",
-"reclusão de seis a doze anos.",
-"detenção de três meses a um ano.",
-"multa, apenas."
-],
-"c": 1,
-"k": "É a ameaça especial, incluída em 2026 pelo marco legal do combate ao crime organizado.",
-"b": "CP, art. 147-C"
 },
 {
 "id": "9b3f8969",
@@ -833,73 +578,28 @@
 "a": [
 "leve, porque o bebê sobreviveu.",
 "gravíssima, por aborto.",
-"seguida de morte tentada.",
 "grave, por aceleração de parto.",
+"seguida de morte tentada.",
 "culposa, por falta de intenção."
 ],
-"c": 3,
+"c": 2,
 "k": "Aceleração de parto: nasce antes, com vida (§ 1º). Aborto: morte do feto (§ 2º).",
 "b": "CP, art. 129, §§ 1º, IV, e 2º, V"
-},
-{
-"id": "e84ac851",
-"n": 2,
-"e": "Sobre a omissão de socorro, assinale a alternativa correta.",
-"a": [
-"O crime só pode ser praticado por agente público que esteja em serviço no local.",
-"O crime não se aplica a criança extraviada, assunto exclusivo do ECA.",
-"Quem tem dever legal de agir pode responder pelo próprio resultado, e não por esse crime.",
-"Quem corre risco pessoal responde pelo crime, mesmo que chame a autoridade.",
-"O crime exige que a vítima morra ou sofra lesão corporal de natureza grave."
-],
-"c": 2,
-"k": "Garante: art. 13, § 2º. Pessoa comum: art. 135. Por isso o guarda em serviço, com dever de agir, pode ter responsabilidade maior.",
-"b": "CP, arts. 13, § 2º, e 135"
-},
-{
-"id": "1d3351f6",
-"n": 2,
-"e": "Dois homens agridem a vítima com intenção de matá-la, mas ela sobrevive com lesão grave. O enquadramento correto é",
-"a": [
-"tentativa de homicídio.",
-"lesão corporal seguida de morte tentada.",
-"lesão corporal grave consumada.",
-"omissão de socorro qualificada.",
-"homicídio consumado."
-],
-"c": 0,
-"k": "O que define é a intenção: havia vontade de matar, e o resultado não veio por circunstância alheia.",
-"b": "CP, arts. 14, II, e 121"
 },
 {
 "id": "8e9e00d6",
 "n": 2,
 "e": "São causas que qualificam o homicídio, EXCETO",
 "a": [
+"ter o agente confessado o crime.",
 "o emprego de explosivo.",
 "o motivo torpe.",
 "a dissimulação do agente.",
-"a vítima ter menos de quatorze anos.",
-"ter o agente confessado o crime."
+"a vítima ter menos de quatorze anos."
 ],
-"c": 4,
+"c": 0,
 "k": "Confissão é atenuante genérica, favorável ao réu.",
 "b": "CP, art. 121, § 2º"
-},
-{
-"id": "bd8d7393",
-"n": 2,
-"e": "Um ex-namorado envia centenas de mensagens, segue a vítima ao trabalho e ronda sua casa por semanas, sem agredi-la nem ameaçá-la de morte. O fato",
-"a": [
-"é atípico, pois não houve ameaça nem agressão física à vítima.",
-"configura perseguição, por perturbar de forma reiterada a liberdade e a privacidade.",
-"configura lesão corporal, pelo abalo emocional causado à vítima.",
-"configura desobediência, pelo descumprimento da vontade da vítima.",
-"configura omissão de socorro, por colocar a vítima em perigo."
-],
-"c": 1,
-"k": "Basta, \"de qualquer forma\", invadir ou perturbar a esfera de liberdade ou privacidade, reiteradamente. Sendo mulher por razões da condição do sexo feminino, há aumento.",
-"b": "CP, art. 147-A"
 }
 ]
 }

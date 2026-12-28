@@ -1,0 +1,695 @@
+{
+"textos": {},
+"q": [
+{
+"id": "be82cf4e",
+"n": 0,
+"e": "São requisitos ou elementos do ato administrativo:",
+"a": [
+"competência, finalidade, forma, motivo e objeto.",
+"capacidade, finalidade, preço, motivo e objeto.",
+"autoexecutoriedade, imperatividade, tipicidade, forma e objeto.",
+"competência, eficiência, forma, motivo e prazo.",
+"legalidade, finalidade, publicidade, motivo e objeto."
+],
+"c": 0,
+"k": "Lembre da sigla Co-Fi-Fo-M-Ob. Autoexecutoriedade, imperatividade e tipicidade são atributos.",
+"b": "Lei 4.717/1965, art. 2º"
+},
+{
+"id": "9b50e44d",
+"n": 0,
+"e": "A revogação de um ato administrativo ocorre por motivo de",
+"a": [
+"desvio de finalidade.",
+"falsidade do motivo.",
+"ilegalidade.",
+"vício de competência.",
+"conveniência ou oportunidade."
+],
+"c": 4,
+"k": "Revoga-se ato válido, com efeitos daí em diante (ex nunc). Anula-se ato ilegal, com efeitos retroativos (ex tunc), em regra.",
+"b": "Súmula 473 do STF"
+},
+{
+"id": "4744b87f",
+"n": 0,
+"e": "O atributo pelo qual a Administração executa suas decisões diretamente, sem precisar de ordem judicial prévia, é a",
+"a": [
+"discricionariedade.",
+"imperatividade.",
+"presunção de legitimidade.",
+"autoexecutoriedade.",
+"tipicidade."
+],
+"c": 3,
+"k": "Existe quando a lei prevê ou em situação de urgência. A cobrança da multa não paga é exceção clássica: depende do Judiciário.",
+"b": "Atos administrativos, atributos"
+},
+{
+"id": "40e8777b",
+"n": 0,
+"e": "O elemento do ato administrativo que indica quem pode praticá-lo é",
+"a": [
+"a finalidade.",
+"o objeto.",
+"a competência.",
+"o motivo.",
+"a forma."
+],
+"c": 2,
+"k": "Elementos: competência, finalidade, forma, motivo e objeto (CoFiFoMoOb).",
+"b": "Atos administrativos, elementos"
+},
+{
+"id": "fe53fce8",
+"n": 0,
+"e": "A situação de fato e de direito que leva à prática do ato é",
+"a": [
+"o motivo.",
+"a publicidade.",
+"a competência.",
+"o objeto.",
+"a forma."
+],
+"c": 0,
+"k": "Exemplo: a infração cometida é o motivo da multa.",
+"b": "Atos administrativos, elementos"
+},
+{
+"id": "502938aa",
+"n": 0,
+"e": "O efeito imediato que o ato produz é",
+"a": [
+"a finalidade.",
+"a competência.",
+"a forma.",
+"o motivo.",
+"o objeto."
+],
+"c": 4,
+"k": "Na nomeação, o objeto é investir alguém no cargo.",
+"b": "Atos administrativos, elementos"
+},
+{
+"id": "8dc59ef0",
+"n": 0,
+"e": "A finalidade de todo ato administrativo é",
+"a": [
+"a promoção do governante.",
+"o interesse público.",
+"o lucro.",
+"a economia de tempo.",
+"a vontade do agente."
+],
+"c": 1,
+"k": "Fim diverso caracteriza desvio de finalidade.",
+"b": "Atos administrativos, elementos"
+},
+{
+"id": "94a22937",
+"n": 0,
+"e": "A retirada de um ato ilegal chama-se",
+"a": [
+"delegação.",
+"cassação.",
+"convalidação.",
+"anulação.",
+"revogação."
+],
+"c": 3,
+"k": "Ato ilegal se anula; ato legal, mas inconveniente, se revoga.",
+"b": "Lei 9.784/1999, art. 53"
+},
+{
+"id": "54c00233",
+"n": 0,
+"e": "A retirada de ato válido, que deixou de ser conveniente, chama-se",
+"a": [
+"anulação.",
+"contraposição.",
+"revogação.",
+"convalidação.",
+"prescrição."
+],
+"c": 2,
+"k": "Só a própria Administração revoga seus atos.",
+"b": "Lei 9.784/1999, art. 53"
+},
+{
+"id": "a99fdd50",
+"n": 0,
+"e": "O Poder Judiciário, quanto aos atos ilegais da Administração, pode",
+"a": [
+"anulá-los.",
+"delegá-los.",
+"avocá-los.",
+"revogá-los.",
+"editá-los."
+],
+"c": 0,
+"k": "O juiz controla a legalidade, não o mérito administrativo.",
+"b": "Atos administrativos, controle"
+},
+{
+"id": "e38d77d9",
+"n": 0,
+"e": "Os efeitos da anulação de um ato, em regra,",
+"a": [
+"dependem de lei nova.",
+"retroagem à data do ato.",
+"não existem.",
+"começam após um ano.",
+"valem só para o futuro."
+],
+"c": 1,
+"k": "Efeito ex tunc: ato ilegal não gera direitos, respeitados os terceiros de boa-fé.",
+"b": "Atos administrativos, anulação"
+},
+{
+"id": "0c2e4c95",
+"n": 0,
+"e": "Os efeitos da revogação de um ato",
+"a": [
+"apagam os efeitos passados.",
+"dependem do Judiciário.",
+"são suspensos por cinco anos.",
+"valem dali em diante.",
+"retroagem à data do ato."
+],
+"c": 3,
+"k": "Efeito ex nunc: o ato era legal, e o que produziu fica preservado.",
+"b": "Atos administrativos, revogação"
+},
+{
+"id": "2b1d0111",
+"n": 0,
+"e": "O atributo que torna o ato obrigatório para terceiros, mesmo sem concordância, é a",
+"a": [
+"publicidade.",
+"moralidade.",
+"continuidade.",
+"tipicidade.",
+"imperatividade."
+],
+"c": 4,
+"k": "Não existe em atos como a autorização, que o particular pede.",
+"b": "Atos administrativos, atributos"
+},
+{
+"id": "ebe70bce",
+"n": 1,
+"e": "A presunção de legitimidade dos atos administrativos é",
+"a": [
+"inexistente nos atos que impõem obrigação ao particular.",
+"relativa, pois admite prova em contrário a cargo de quem alega a ilegalidade.",
+"relativa, cabendo sempre à Administração provar a legalidade do ato.",
+"absoluta quanto aos fatos e relativa quanto ao direito aplicado.",
+"absoluta, pois o ato só pode ser desfeito pela própria Administração."
+],
+"c": 1,
+"k": "O ato produz efeitos desde logo, e quem alega o vício deve prová-lo. Por isso o auto de infração vale até prova em contrário.",
+"b": "Atos administrativos, atributos"
+},
+{
+"id": "96b407f4",
+"n": 1,
+"e": "Atos vinculados são aqueles em que",
+"a": [
+"o particular negocia as condições com o poder público.",
+"o administrador avalia a conveniência e a oportunidade dentro da lei.",
+"a lei fixa todos os requisitos, sem margem de escolha para o administrador.",
+"a autoridade pode decidir livremente, mesmo que contrarie a lei.",
+"dois ou mais órgãos manifestam vontades que formam um só ato."
+],
+"c": 2,
+"k": "Exemplo: a licença, devida a quem cumpre os requisitos. Autorização é exemplo de ato discricionário.",
+"b": "Atos administrativos, classificação"
+},
+{
+"id": "9197acea",
+"n": 1,
+"e": "Assinale a alternativa correta quanto à revogação e à anulação dos atos administrativos.",
+"a": [
+"O Judiciário revoga atos inconvenientes de outros Poderes, mas não os anula.",
+"A Administração não pode anular os próprios atos sem ordem judicial prévia.",
+"A anulação só produz efeitos para o futuro, em respeito ao direito adquirido.",
+"O Judiciário anula atos ilegais de outros Poderes, mas não os revoga por mérito.",
+"A Administração revoga atos ilegais, com efeitos retroativos à sua edição."
+],
+"c": 3,
+"k": "O mérito (conveniência e oportunidade) é da Administração. O Judiciário controla a legalidade quando provocado.",
+"b": "Súmula 473 do STF"
+},
+{
+"id": "8f634d25",
+"n": 1,
+"e": "A presunção de legitimidade dos atos administrativos tem como consequência que",
+"a": [
+"o ato vale mesmo depois de anulado.",
+"o ato só vale depois de confirmado por juiz.",
+"o ato não pode ser questionado na Justiça.",
+"a Administração nunca precisa motivar o ato.",
+"cabe a quem alega a ilegalidade demonstrá-la, em regra."
+],
+"c": 4,
+"k": "É presunção relativa: admite prova em contrário.",
+"b": "Atos administrativos, atributos"
+},
+{
+"id": "44827102",
+"n": 1,
+"e": "A licença para construir, concedida a quem cumpre todos os requisitos, é ato",
+"a": [
+"discricionário.",
+"vinculado.",
+"arbitrário.",
+"político.",
+"normativo."
+],
+"c": 1,
+"k": "Preenchidas as exigências, a Administração deve conceder.",
+"b": "Atos administrativos, espécies"
+},
+{
+"id": "faef4e89",
+"n": 1,
+"e": "A autorização para uma barraca em festa de rua, que depende de avaliação da prefeitura, é ato",
+"a": [
+"discricionário e precário.",
+"normativo e geral.",
+"judicial e definitivo.",
+"vinculado e definitivo.",
+"vinculado e irrevogável."
+],
+"c": 0,
+"k": "Pode ser revogada quando o interesse público exigir.",
+"b": "Atos administrativos, espécies"
+},
+{
+"id": "a78a7ee8",
+"n": 1,
+"e": "A diferença entre licença e autorização é que a licença",
+"a": [
+"é verbal, e a autorização é sempre escrita.",
+"só vale para servidores, e a autorização, para particulares.",
+"é vinculada, e a autorização é discricionária.",
+"é discricionária, e a autorização é vinculada.",
+"é dada pelo Judiciário, e a autorização, pelo Executivo."
+],
+"c": 2,
+"k": "Memorize: licença com \"i\" de direito já existente; autorização depende de escolha.",
+"b": "Atos administrativos, espécies"
+},
+{
+"id": "1d35cab0",
+"n": 1,
+"e": "O ato que depende da vontade de um único órgão é",
+"a": [
+"normativo.",
+"composto.",
+"complexo.",
+"simples.",
+"bilateral."
+],
+"c": 3,
+"k": "Mesmo órgão colegiado, como uma comissão, pratica ato simples.",
+"b": "Atos administrativos, classificação"
+},
+{
+"id": "d668d185",
+"n": 1,
+"e": "O ato formado pela soma das vontades de dois ou mais órgãos, para um único ato, é",
+"a": [
+"precário.",
+"complexo.",
+"geral.",
+"simples.",
+"composto."
+],
+"c": 1,
+"k": "No composto, há um ato principal e outro que apenas o aprova.",
+"b": "Atos administrativos, classificação"
+},
+{
+"id": "49974597",
+"n": 1,
+"e": "O ato que tem uma vontade principal e depende da aprovação de outra autoridade para produzir efeitos é",
+"a": [
+"vinculado.",
+"complexo.",
+"individual.",
+"simples.",
+"composto."
+],
+"c": 4,
+"k": "São dois atos: o principal e o acessório (visto, homologação).",
+"b": "Atos administrativos, classificação"
+},
+{
+"id": "ddcd3e29",
+"n": 1,
+"e": "O regulamento que se dirige a todos, sem indicar destinatário, é ato",
+"a": [
+"geral.",
+"precário.",
+"pessoal.",
+"individual.",
+"complexo."
+],
+"c": 0,
+"k": "A nomeação de uma pessoa é ato individual.",
+"b": "Atos administrativos, classificação"
+},
+{
+"id": "d29bbd33",
+"n": 1,
+"e": "Corrigir um ato com vício sanável, mantendo seus efeitos, é",
+"a": [
+"avocar.",
+"revogar.",
+"convalidar.",
+"anular.",
+"cassar."
+],
+"c": 2,
+"k": "Cabe em vício de competência não exclusiva ou de forma não essencial, sem prejuízo a terceiros.",
+"b": "Lei 9.784/1999, art. 55"
+},
+{
+"id": "acb7b278",
+"n": 1,
+"e": "A retirada do ato porque o beneficiário deixou de cumprir as condições chama-se",
+"a": [
+"convalidação.",
+"revogação.",
+"caducidade.",
+"cassação.",
+"renúncia."
+],
+"c": 3,
+"k": "Exemplo: cassar alvará de quem mudou a atividade. Caducidade vem de lei nova incompatível.",
+"b": "Atos administrativos, extinção"
+},
+{
+"id": "9ce34340",
+"n": 1,
+"e": "A Administração Federal tem prazo para anular atos favoráveis ao destinatário de boa-fé, que é de",
+"a": [
+"trinta dias.",
+"dez anos.",
+"um ano.",
+"dois anos.",
+"cinco anos."
+],
+"c": 4,
+"k": "É prazo decadencial, salvo comprovada má-fé.",
+"b": "Lei 9.784/1999, art. 54"
+},
+{
+"id": "f7b01639",
+"n": 1,
+"e": "O poder de a Administração anular ou revogar os próprios atos corresponde ao princípio da",
+"a": [
+"hierarquia.",
+"isonomia.",
+"autotutela.",
+"continuidade.",
+"publicidade."
+],
+"c": 2,
+"k": "Súmulas 346 e 473 do STF.",
+"b": "STF, Súmula 473"
+},
+{
+"id": "a4a96d55",
+"n": 1,
+"e": "Os elementos do ato em que pode haver discricionariedade são",
+"a": [
+"motivo e objeto.",
+"forma e finalidade.",
+"finalidade e competência.",
+"competência e forma.",
+"todos os cinco."
+],
+"c": 0,
+"k": "Eles formam o mérito administrativo. Os outros são sempre vinculados.",
+"b": "Atos administrativos, mérito"
+},
+{
+"id": "fd1a6ccc",
+"n": 1,
+"e": "O Judiciário, em regra, NÃO pode examinar",
+"a": [
+"a competência de quem praticou o ato.",
+"a conveniência e a oportunidade do ato.",
+"a existência do motivo declarado.",
+"a forma exigida em lei.",
+"o desvio de finalidade."
+],
+"c": 1,
+"k": "É o mérito. Todo o resto é controle de legalidade.",
+"b": "Atos administrativos, controle judicial"
+},
+{
+"id": "930515d9",
+"n": 1,
+"e": "Ato perfeito é aquele que",
+"a": [
+"não pode ser anulado em nenhuma hipótese.",
+"já produziu todos os seus efeitos.",
+"foi elogiado pela autoridade superior.",
+"completou todas as fases de formação.",
+"está de acordo com a lei em todos os pontos."
+],
+"c": 3,
+"k": "Perfeito é \"pronto\". Válido é conforme a lei. Eficaz é apto a produzir efeitos.",
+"b": "Atos administrativos, perfeição e validade"
+},
+{
+"id": "747a2831",
+"n": 1,
+"e": "A publicação do ato no órgão oficial é, em regra, condição de",
+"a": [
+"motivação.",
+"finalidade.",
+"competência.",
+"revogação.",
+"eficácia."
+],
+"c": 4,
+"k": "Sem publicidade, o ato não produz efeitos perante terceiros.",
+"b": "Atos administrativos; CF, art. 37"
+},
+{
+"id": "dc1cc3eb",
+"n": 1,
+"e": "A multa de trânsito aplicada por quem não tem atribuição legal tem vício de",
+"a": [
+"finalidade.",
+"motivo.",
+"competência.",
+"publicidade.",
+"objeto."
+],
+"c": 2,
+"k": "O agente não podia praticar aquele ato.",
+"b": "Atos administrativos, vícios"
+},
+{
+"id": "7c271618",
+"n": 1,
+"e": "Um servidor é punido por falta que não ocorreu. O vício está no",
+"a": [
+"prazo.",
+"destinatário.",
+"arquivo.",
+"motivo.",
+"sujeito."
+],
+"c": 3,
+"k": "O fato que serviu de base não existe.",
+"b": "Atos administrativos, vícios"
+},
+{
+"id": "5f3c2325",
+"n": 2,
+"e": "NÃO pode ser revogado o ato administrativo que",
+"a": [
+"já tenha exaurido os seus efeitos.",
+"se mostre inconveniente ao interesse público.",
+"tenha sido praticado há menos de um ano.",
+"tenha sido praticado pela mesma autoridade.",
+"seja discricionário e ainda produza efeitos."
+],
+"c": 0,
+"k": "Também não se revogam atos vinculados, os que geraram direito adquirido e os que integram procedimento já superado por nova etapa.",
+"b": "Atos administrativos, extinção"
+},
+{
+"id": "2077837c",
+"n": 2,
+"e": "O motivo declarado para exonerar servidor de cargo em comissão foi falta de verba, mas ficou provado que havia verba. Pela teoria dos motivos determinantes, o ato é",
+"a": [
+"inválido apenas se o servidor provar que houve perseguição política.",
+"válido, desde que a autoridade apresente outro motivo no curso da ação.",
+"inválido, pois o motivo declarado vincula o ato, ainda que a motivação fosse dispensável.",
+"válido, pois o Judiciário não examina os motivos de ato discricionário.",
+"válido, pois a exoneração de cargo em comissão nunca precisa de motivação."
+],
+"c": 2,
+"k": "A exoneração \"ad nutum\" dispensa motivação. Mas, se a autoridade declara o motivo, ele precisa ser verdadeiro.",
+"b": "Teoria dos motivos determinantes"
+},
+{
+"id": "1564d925",
+"n": 2,
+"e": "A nomeação de um dirigente depende da indicação de um órgão e da aprovação de outro, unindo vontades de órgãos distintos em um único ato. Trata-se de ato",
+"a": [
+"simples.",
+"complexo.",
+"composto.",
+"enunciativo.",
+"coletivo privado."
+],
+"c": 1,
+"k": "No complexo, duas ou mais vontades formam um só ato. No composto, há um ato principal e outro acessório, que o aprova ou ratifica. O simples nasce de um só órgão, ainda que colegiado.",
+"b": "Atos administrativos, classificação"
+},
+{
+"id": "388989d5",
+"n": 2,
+"e": "Uma guarnição fecha imediatamente um estabelecimento com risco iminente de desabamento, sem ordem judicial. À luz dos atributos dos atos administrativos, a medida é",
+"a": [
+"possível, afastado de forma definitiva o controle da medida pelo Poder Judiciário.",
+"possível apenas com o consentimento do proprietário, colhido por escrito no local.",
+"impossível, pois toda restrição à atividade econômica depende de decisão judicial.",
+"impossível, pois o contraditório deve ser sempre anterior a qualquer medida administrativa.",
+"possível, pela autoexecutoriedade em situação de urgência, com defesa posterior do interessado."
+],
+"c": 4,
+"k": "Em caso de risco iminente, a Administração pode adotar providência acauteladora e garantir a defesa depois. O controle judicial nunca é excluído.",
+"b": "Atos administrativos, autoexecutoriedade"
+},
+{
+"id": "34ae6acf",
+"n": 2,
+"e": "Motivo e motivação diferem porque a motivação é",
+"a": [
+"o resultado prático do ato.",
+"a exposição por escrito das razões do ato.",
+"a intenção pessoal do agente.",
+"o fato que deu causa ao ato.",
+"a competência para praticar o ato."
+],
+"c": 1,
+"k": "O motivo é o fato e o direito; a motivação é a explicação.",
+"b": "Lei 9.784/1999, art. 50"
+},
+{
+"id": "739a23ff",
+"n": 2,
+"e": "Segundo a teoria dos motivos determinantes, se o motivo declarado for falso, o ato",
+"a": [
+"é inválido, mesmo que pudesse ser praticado sem motivação.",
+"é válido, desde que o agente seja competente.",
+"é inválido, somente se causar prejuízo financeiro.",
+"é válido, pois a motivação é mera formalidade.",
+"é válido, se o ato for discricionário."
+],
+"c": 0,
+"k": "Declarado o motivo, a Administração se prende a ele.",
+"b": "Atos administrativos, motivos determinantes"
+},
+{
+"id": "eee40d20",
+"n": 2,
+"e": "A autoexecutoriedade, como atributo do ato administrativo, existe quando",
+"a": [
+"o juiz a autoriza previamente.",
+"o agente considera conveniente.",
+"a lei a prevê ou a urgência a exige.",
+"se trata de cobrança de multa.",
+"o particular concorda com a medida."
+],
+"c": 2,
+"k": "Não está em todos os atos.",
+"b": "Atos administrativos, atributos"
+},
+{
+"id": "aa1c4050",
+"n": 2,
+"e": "Analise as afirmativas.\nI. O Judiciário pode revogar ato inconveniente do Executivo.\nII. A anulação pode ser feita pela Administração ou pelo Judiciário.\nIII. Ato vinculado não se revoga.\nEstá correto o que se afirma em",
+"a": [
+"I, II e III.",
+"I e II, apenas.",
+"II, apenas.",
+"II e III, apenas.",
+"I e III, apenas."
+],
+"c": 3,
+"k": "Revogar é exame de mérito, próprio da Administração que praticou o ato.",
+"b": "Atos administrativos, extinção"
+},
+{
+"id": "f90ea6cd",
+"n": 2,
+"e": "NÃO admite convalidação o ato com vício de",
+"a": [
+"assinatura de substituto.",
+"finalidade.",
+"forma não essencial.",
+"numeração do documento.",
+"competência delegável."
+],
+"c": 1,
+"k": "Desvio de finalidade é insanável, assim como o motivo falso.",
+"b": "Lei 9.784/1999, art. 55"
+},
+{
+"id": "3b1da2a9",
+"n": 2,
+"e": "Certidões e atestados são atos",
+"a": [
+"punitivos.",
+"normativos.",
+"negociais.",
+"ordinatórios.",
+"enunciativos."
+],
+"c": 4,
+"k": "Apenas declaram um fato. Normativo: decreto. Ordinatório: ordem de serviço. Negocial: licença. Punitivo: multa.",
+"b": "Atos administrativos, espécies"
+},
+{
+"id": "c2e2e3c9",
+"n": 2,
+"e": "A ordem de serviço do comandante, que organiza o trabalho interno da equipe, é ato",
+"a": [
+"ordinatório.",
+"negocial.",
+"punitivo.",
+"enunciativo.",
+"normativo."
+],
+"c": 0,
+"k": "Circulares, instruções e portarias internas também são ordinatórios.",
+"b": "Atos administrativos, espécies"
+},
+{
+"id": "f13999a4",
+"n": 2,
+"e": "Um alvará concedido regularmente se torna incompatível com lei posterior, que proíbe a atividade. O ato se extingue por",
+"a": [
+"convalidação.",
+"anulação.",
+"cassação.",
+"renúncia.",
+"caducidade."
+],
+"c": 4,
+"k": "A causa é a lei nova, não falta do particular (cassação) nem ilegalidade de origem (anulação).",
+"b": "Atos administrativos, extinção"
+}
+]
+}

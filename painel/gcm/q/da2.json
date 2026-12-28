@@ -32,49 +32,154 @@
 "b": "Poderes administrativos"
 },
 {
-"id": "be82cf4e",
+"id": "abad1516",
 "n": 0,
-"e": "São requisitos ou elementos do ato administrativo:",
+"e": "O poder que permite à Administração punir internamente as infrações de seus servidores é o",
 "a": [
-"capacidade, finalidade, preço, motivo e objeto.",
-"autoexecutoriedade, imperatividade, tipicidade, forma e objeto.",
-"competência, eficiência, forma, motivo e prazo.",
-"competência, finalidade, forma, motivo e objeto.",
-"legalidade, finalidade, publicidade, motivo e objeto."
-],
-"c": 3,
-"k": "Lembre da sigla Co-Fi-Fo-M-Ob. Autoexecutoriedade, imperatividade e tipicidade são atributos.",
-"b": "Lei 4.717/1965, art. 2º"
-},
-{
-"id": "4744b87f",
-"n": 0,
-"e": "O atributo pelo qual a Administração executa suas decisões diretamente, sem precisar de ordem judicial prévia, é a",
-"a": [
-"discricionariedade.",
-"imperatividade.",
-"autoexecutoriedade.",
-"presunção de legitimidade.",
-"tipicidade."
+"regulamentar.",
+"hierárquico.",
+"disciplinar.",
+"vinculado.",
+"de polícia."
 ],
 "c": 2,
-"k": "Existe quando a lei prevê ou em situação de urgência. A cobrança da multa não paga é exceção clássica: depende do Judiciário.",
-"b": "Atos administrativos, atributos"
+"k": "Alcança também particulares com vínculo especial, como empresas contratadas.",
+"b": "Poderes administrativos"
 },
 {
-"id": "9b50e44d",
+"id": "75783f99",
 "n": 0,
-"e": "A revogação de um ato administrativo ocorre por motivo de",
+"e": "O poder de editar decretos para a fiel execução das leis é o",
 "a": [
-"conveniência ou oportunidade.",
-"desvio de finalidade.",
-"falsidade do motivo.",
-"ilegalidade.",
-"vício de competência."
+"de polícia.",
+"judicial.",
+"disciplinar.",
+"regulamentar.",
+"hierárquico."
+],
+"c": 3,
+"k": "O decreto detalha a lei, mas não cria obrigação nova.",
+"b": "Poderes administrativos; CF, art. 84, IV"
+},
+{
+"id": "aeb3665d",
+"n": 0,
+"e": "Quando a lei fixa todos os requisitos e não deixa margem de escolha, o poder é",
+"a": [
+"regulamentar.",
+"vinculado.",
+"hierárquico.",
+"disciplinar.",
+"discricionário."
+],
+"c": 1,
+"k": "Exemplo: conceder licença a quem cumpre todas as exigências.",
+"b": "Poderes administrativos"
+},
+{
+"id": "0ae608fa",
+"n": 0,
+"e": "Quando a lei deixa ao administrador avaliar conveniência e oportunidade, o poder é",
+"a": [
+"discricionário.",
+"arbitrário.",
+"judicial.",
+"vinculado.",
+"legislativo."
 ],
 "c": 0,
-"k": "Revoga-se ato válido, com efeitos daí em diante (ex nunc). Anula-se ato ilegal, com efeitos retroativos (ex tunc), em regra.",
-"b": "Súmula 473 do STF"
+"k": "Discricionário não é arbitrário: há limites na lei.",
+"b": "Poderes administrativos"
+},
+{
+"id": "e142f1f3",
+"n": 0,
+"e": "A relação de subordinação entre chefe e servidor decorre do poder",
+"a": [
+"judicial.",
+"de polícia.",
+"vinculado.",
+"regulamentar.",
+"hierárquico."
+],
+"c": 4,
+"k": "Permite dar ordens, fiscalizar, delegar e avocar.",
+"b": "Poderes administrativos"
+},
+{
+"id": "8ae98f92",
+"n": 0,
+"e": "A interdição de um bar por falta de higiene é exemplo de poder",
+"a": [
+"disciplinar.",
+"regulamentar.",
+"de polícia.",
+"familiar.",
+"hierárquico."
+],
+"c": 2,
+"k": "Limita a atividade do particular em nome da saúde coletiva.",
+"b": "CTN, art. 78"
+},
+{
+"id": "f3ce3f74",
+"n": 0,
+"e": "O conceito legal de poder de polícia está no",
+"a": [
+"Código de Processo Penal.",
+"Código Tributário Nacional.",
+"Código Penal.",
+"Código Civil.",
+"Código de Trânsito."
+],
+"c": 1,
+"k": "Está no CTN porque a taxa de polícia tem esse poder como fato gerador.",
+"b": "CTN, art. 78"
+},
+{
+"id": "e8ddac94",
+"n": 0,
+"e": "O abuso de poder é gênero que tem como espécies",
+"a": [
+"anulação e revogação.",
+"dolo e culpa.",
+"delegação e avocação.",
+"licença e autorização.",
+"excesso de poder e desvio de finalidade."
+],
+"c": 4,
+"k": "No excesso, passa do limite da competência; no desvio, busca fim diferente do legal.",
+"b": "Abuso de poder"
+},
+{
+"id": "6444a2be",
+"n": 0,
+"e": "O atributo do poder de polícia que permite impor a medida mesmo contra a vontade do particular é",
+"a": [
+"coercibilidade.",
+"moralidade.",
+"eficiência.",
+"continuidade.",
+"publicidade."
+],
+"c": 0,
+"k": "A medida é obrigatória e pode ser imposta com uso proporcional da força.",
+"b": "Poder de polícia, atributos"
+},
+{
+"id": "d9e35eef",
+"n": 0,
+"e": "O atributo que permite à Administração executar suas decisões sem ir antes ao Judiciário é",
+"a": [
+"impessoalidade.",
+"tipicidade.",
+"hierarquia.",
+"autoexecutoriedade.",
+"discricionariedade."
+],
+"c": 3,
+"k": "Exemplo: remover veículo que bloqueia uma saída de emergência.",
+"b": "Poder de polícia, atributos"
 },
 {
 "id": "b5efda1d",
@@ -99,10 +204,10 @@
 "age de acordo com ordem superior legal.",
 "deixa de publicar o ato no prazo legal.",
 "persegue interesse pessoal, dentro da competência.",
-"pratica ato sem motivação escrita.",
-"ultrapassa os limites de sua competência."
+"ultrapassa os limites de sua competência.",
+"pratica ato sem motivação escrita."
 ],
-"c": 4,
+"c": 3,
 "k": "Excesso é vício de competência; desvio é vício de finalidade.",
 "b": "Direito Administrativo, abuso de poder"
 },
@@ -111,13 +216,13 @@
 "n": 1,
 "e": "São atributos do poder de polícia:",
 "a": [
+"discricionariedade, autoexecutoriedade e coercibilidade.",
 "vinculação, gratuidade e transitoriedade.",
 "competência, finalidade e forma.",
 "publicidade, moralidade e eficiência.",
-"discricionariedade, autoexecutoriedade e coercibilidade.",
 "hierarquia, disciplina e obediência."
 ],
-"c": 3,
+"c": 0,
 "k": "É a lista do edital. A discricionariedade é a regra, mas há atos de polícia vinculados, como a licença para construir.",
 "b": "Poder de polícia, atributos"
 },
@@ -127,12 +232,12 @@
 "e": "O ciclo de polícia compreende, em ordem,",
 "a": [
 "ordem de polícia, investigação, denúncia e sentença.",
-"ordem de polícia, consentimento, fiscalização e sanção.",
 "planejamento, licitação, sanção e arquivamento.",
 "consentimento, julgamento, sanção e recurso.",
-"fiscalização, licitação, contrato e pagamento."
+"fiscalização, licitação, contrato e pagamento.",
+"ordem de polícia, consentimento, fiscalização e sanção."
 ],
-"c": 1,
+"c": 4,
 "k": "Nem todo ciclo tem consentimento ou sanção. O STJ e o STF usam essas fases para discutir o que pode ser delegado a entidades privadas.",
 "b": "Poder de polícia, ciclo"
 },
@@ -141,13 +246,13 @@
 "n": 1,
 "e": "O prefeito edita decreto detalhando a execução de uma lei municipal. Exerceu o poder",
 "a": [
-"regulamentar, que não pode contrariar nem ampliar a lei.",
 "hierárquico, que autoriza inovar na ordem jurídica por decreto.",
 "disciplinar, que alcança todos os munícipes de forma igual.",
+"regulamentar, que não pode contrariar nem ampliar a lei.",
 "legislativo, próprio do Executivo em matérias de interesse local.",
 "de polícia, que depende de aprovação prévia da Câmara Municipal."
 ],
-"c": 0,
+"c": 2,
 "k": "O decreto de execução dá fiel cumprimento à lei. Criar obrigação nova sem base legal extrapola o poder regulamentar.",
 "b": "CF, art. 84, IV (por simetria)"
 },
@@ -156,90 +261,285 @@
 "n": 1,
 "e": "Ordenar, coordenar, fiscalizar, delegar e avocar atribuições são manifestações do poder",
 "a": [
-"disciplinar.",
 "hierárquico.",
+"disciplinar.",
 "de polícia.",
 "regulamentar.",
 "vinculado."
 ],
-"c": 1,
+"c": 0,
 "k": "A hierarquia existe dentro da mesma pessoa jurídica. Não há hierarquia entre Município e autarquia, nem entre os Poderes.",
 "b": "Poderes administrativos"
 },
 {
-"id": "ebe70bce",
+"id": "9d2899ae",
 "n": 1,
-"e": "A presunção de legitimidade dos atos administrativos é",
+"e": "Delegar é",
 "a": [
-"inexistente nos atos que impõem obrigação ao particular.",
-"relativa, cabendo sempre à Administração provar a legalidade do ato.",
-"relativa, pois admite prova em contrário a cargo de quem alega a ilegalidade.",
-"absoluta quanto aos fatos e relativa quanto ao direito aplicado.",
-"absoluta, pois o ato só pode ser desfeito pela própria Administração."
-],
-"c": 2,
-"k": "O ato produz efeitos desde logo, e quem alega o vício deve prová-lo. Por isso o auto de infração vale até prova em contrário.",
-"b": "Atos administrativos, atributos"
-},
-{
-"id": "96b407f4",
-"n": 1,
-"e": "Atos vinculados são aqueles em que",
-"a": [
-"a lei fixa todos os requisitos, sem margem de escolha para o administrador.",
-"o particular negocia as condições com o poder público.",
-"o administrador avalia a conveniência e a oportunidade dentro da lei.",
-"a autoridade pode decidir livremente, mesmo que contrarie a lei.",
-"dois ou mais órgãos manifestam vontades que formam um só ato."
+"transferir a outro agente o exercício de parte da competência.",
+"chamar para si a competência de um subordinado.",
+"criar uma nova pessoa jurídica por lei.",
+"anular o ato praticado pelo subordinado.",
+"punir o servidor que descumpre ordem."
 ],
 "c": 0,
-"k": "Exemplo: a licença, devida a quem cumpre os requisitos. Autorização é exemplo de ato discricionário.",
-"b": "Atos administrativos, classificação"
+"k": "Chamar para si é avocar. A delegação não exige subordinação.",
+"b": "Lei 9.784/1999, arts. 12 a 15"
 },
 {
-"id": "9197acea",
+"id": "31201538",
 "n": 1,
-"e": "Assinale a alternativa correta quanto à revogação e à anulação dos atos administrativos.",
+"e": "Avocar é",
 "a": [
-"O Judiciário revoga atos inconvenientes de outros Poderes, mas não os anula.",
-"A Administração não pode anular os próprios atos sem ordem judicial prévia.",
-"A anulação só produz efeitos para o futuro, em respeito ao direito adquirido.",
-"A Administração revoga atos ilegais, com efeitos retroativos à sua edição.",
-"O Judiciário anula atos ilegais de outros Poderes, mas não os revoga por mérito."
+"delegar a edição de atos normativos.",
+"revogar a lei que criou a competência.",
+"chamar para si, temporariamente, competência de órgão inferior.",
+"renunciar à competência em favor do particular.",
+"transferir a competência a órgão de outro Município."
 ],
-"c": 4,
-"k": "O mérito (conveniência e oportunidade) é da Administração. O Judiciário controla a legalidade quando provocado.",
-"b": "Súmula 473 do STF"
+"c": 2,
+"k": "É medida excepcional, justificada por motivos relevantes.",
+"b": "Lei 9.784/1999, art. 15"
 },
 {
-"id": "5f3c2325",
-"n": 2,
-"e": "NÃO pode ser revogado o ato administrativo que",
+"id": "64afb903",
+"n": 1,
+"e": "NÃO pode ser objeto de delegação, segundo a Lei nº 9.784/1999,",
 "a": [
-"se mostre inconveniente ao interesse público.",
-"tenha sido praticado há menos de um ano.",
-"tenha sido praticado pela mesma autoridade.",
-"já tenha exaurido os seus efeitos.",
-"seja discricionário e ainda produza efeitos."
+"a assinatura de ofícios de rotina.",
+"a edição de atos de caráter normativo.",
+"o controle da escala de serviço.",
+"o atendimento ao público.",
+"a conferência de material."
+],
+"c": 1,
+"k": "Também não se delegam a decisão de recursos e matérias de competência exclusiva.",
+"b": "Lei 9.784/1999, art. 13"
+},
+{
+"id": "8f557a4e",
+"n": 1,
+"e": "A primeira fase do ciclo de polícia, em que a norma fixa limites à atividade do particular, é",
+"a": [
+"a sanção de polícia.",
+"a revisão de polícia.",
+"o consentimento de polícia.",
+"a ordem de polícia.",
+"a fiscalização de polícia."
 ],
 "c": 3,
-"k": "Também não se revogam atos vinculados, os que geraram direito adquirido e os que integram procedimento já superado por nova etapa.",
-"b": "Atos administrativos, extinção"
+"k": "Sem norma não há poder de polícia válido.",
+"b": "Ciclo de polícia"
 },
 {
-"id": "2077837c",
-"n": 2,
-"e": "O motivo declarado para exonerar servidor de cargo em comissão foi falta de verba, mas ficou provado que havia verba. Pela teoria dos motivos determinantes, o ato é",
+"id": "3077cd9e",
+"n": 1,
+"e": "A emissão de alvará para uma feira corresponde, no ciclo de polícia, à fase de",
 "a": [
-"inválido apenas se o servidor provar que houve perseguição política.",
-"válido, desde que a autoridade apresente outro motivo no curso da ação.",
-"válido, pois o Judiciário não examina os motivos de ato discricionário.",
-"válido, pois a exoneração de cargo em comissão nunca precisa de motivação.",
-"inválido, pois o motivo declarado vincula o ato, ainda que a motivação fosse dispensável."
+"ordem.",
+"fiscalização.",
+"sanção.",
+"apuração criminal.",
+"consentimento."
 ],
 "c": 4,
-"k": "A exoneração \"ad nutum\" dispensa motivação. Mas, se a autoridade declara o motivo, ele precisa ser verdadeiro.",
-"b": "Teoria dos motivos determinantes"
+"k": "Licença e autorização são formas de consentimento.",
+"b": "Ciclo de polícia"
+},
+{
+"id": "1d210521",
+"n": 1,
+"e": "Agentes conferem se os feirantes têm alvará e respeitam os limites. É a fase de",
+"a": [
+"ordem.",
+"sanção.",
+"legislação.",
+"consentimento.",
+"fiscalização."
+],
+"c": 4,
+"k": "Verifica o cumprimento da ordem e das condições do consentimento.",
+"b": "Ciclo de polícia"
+},
+{
+"id": "b60705bf",
+"n": 1,
+"e": "A multa aplicada ao comerciante que descumpriu a regra corresponde à fase de",
+"a": [
+"sanção.",
+"consentimento.",
+"fiscalização.",
+"ordem.",
+"delegação."
+],
+"c": 0,
+"k": "É a última fase do ciclo.",
+"b": "Ciclo de polícia"
+},
+{
+"id": "8b96f002",
+"n": 1,
+"e": "As fases do ciclo de polícia que existem sempre são",
+"a": [
+"a ordem e a sanção.",
+"o consentimento e a sanção.",
+"o consentimento e a fiscalização.",
+"a ordem e a fiscalização.",
+"todas as quatro, em qualquer caso."
+],
+"c": 3,
+"k": "Nem toda atividade precisa de alvará, e nem sempre há infração a punir.",
+"b": "Ciclo de polícia"
+},
+{
+"id": "46e2e13d",
+"n": 1,
+"e": "A multa de poder de polícia, quando não paga, em regra",
+"a": [
+"permite a prisão administrativa do devedor.",
+"é convertida em trabalho para o Município.",
+"depende de cobrança judicial para ser executada.",
+"é extinta depois de trinta dias.",
+"autoriza o agente a tomar o dinheiro do infrator."
+],
+"c": 2,
+"k": "A multa é exigível, mas não autoexecutória: é a exceção clássica.",
+"b": "Poder de polícia, autoexecutoriedade"
+},
+{
+"id": "1bbae8d1",
+"n": 1,
+"e": "O poder de polícia administrativa incide sobre",
+"a": [
+"pessoas, para puni-las por crimes.",
+"bens, direitos e atividades.",
+"somente contratos administrativos.",
+"somente imóveis públicos.",
+"somente servidores públicos."
+],
+"c": 1,
+"k": "A polícia judiciária é que se volta às pessoas, na apuração de crimes.",
+"b": "Polícia administrativa"
+},
+{
+"id": "efdb9ab5",
+"n": 1,
+"e": "A polícia administrativa é, em regra,",
+"a": [
+"preventiva, embora também possa reprimir infrações.",
+"repressiva, e voltada só à apuração de crimes.",
+"exercida só pelo Poder Judiciário.",
+"exclusiva das polícias civil e federal.",
+"proibida aos Municípios."
+],
+"c": 0,
+"k": "Prevenir é a marca, mas multa e interdição também são dela.",
+"b": "Polícia administrativa"
+},
+{
+"id": "c70eed61",
+"n": 1,
+"e": "O Município pode exercer poder de polícia sobre",
+"a": [
+"o registro de partidos políticos.",
+"as fronteiras nacionais.",
+"a emissão de passaportes.",
+"o comércio, as posturas e as construções locais.",
+"o espaço aéreo."
+],
+"c": 3,
+"k": "Decorre da competência para assuntos de interesse local.",
+"b": "CF, art. 30, I; CTN, art. 78"
+},
+{
+"id": "8d5f9784",
+"n": 1,
+"e": "O Supremo Tribunal Federal decidiu que as guardas municipais",
+"a": [
+"só podem orientar o trânsito, sem lavrar autos.",
+"podem multar apenas em rodovias federais.",
+"não podem multar, pois isso cabe só à Polícia Militar.",
+"podem multar apenas pedestres.",
+"podem exercer poder de polícia de trânsito, inclusive multar."
+],
+"c": 4,
+"k": "Tese do Tema 472: o poder de polícia de trânsito não é exclusivo da polícia.",
+"b": "STF, RE 658.570 (Tema 472)"
+},
+{
+"id": "853c30fc",
+"n": 1,
+"e": "Um chefe pune o servidor com suspensão, embora a lei só lhe permita aplicar advertência. Houve",
+"a": [
+"uso regular do poder disciplinar.",
+"excesso de poder.",
+"exercício do poder de polícia.",
+"delegação de competência.",
+"desvio de finalidade."
+],
+"c": 1,
+"k": "Ele tinha competência, mas foi além dela.",
+"b": "Abuso de poder"
+},
+{
+"id": "0afa07f8",
+"n": 1,
+"e": "Um prefeito desapropria o terreno de um adversário apenas para prejudicá-lo. Houve",
+"a": [
+"omissão.",
+"uso regular do poder.",
+"desvio de finalidade.",
+"excesso de poder.",
+"poder regulamentar."
+],
+"c": 2,
+"k": "O ato parece legal, mas o fim é pessoal.",
+"b": "Abuso de poder"
+},
+{
+"id": "0361d524",
+"n": 1,
+"e": "O decreto que cria obrigação não prevista em lei",
+"a": [
+"é válido, pois o prefeito foi eleito.",
+"é ilegal, por exceder o poder regulamentar.",
+"é válido por até noventa dias.",
+"é ilegal, apenas se houver multa.",
+"é válido, se publicado no Boletim Oficial."
+],
+"c": 1,
+"k": "O regulamento explica a lei, não a substitui.",
+"b": "CF, arts. 5º, II, e 84, IV"
+},
+{
+"id": "5bdc1375",
+"n": 1,
+"e": "O poder disciplinar NÃO alcança",
+"a": [
+"o particular comum, sem vínculo especial com a Administração.",
+"o ocupante de cargo em comissão.",
+"o servidor em estágio probatório.",
+"a empresa contratada pela prefeitura.",
+"o servidor estável da prefeitura."
+],
+"c": 0,
+"k": "O particular comum se sujeita ao poder de polícia.",
+"b": "Poder disciplinar"
+},
+{
+"id": "cefa5eae",
+"n": 1,
+"e": "Proporcionalidade, no poder de polícia, significa que a medida deve ser",
+"a": [
+"escolhida pela vontade pessoal do agente.",
+"a mais severa, para servir de exemplo a todos.",
+"igual em todos os casos, sem exceção.",
+"aplicada só depois de decisão judicial.",
+"adequada e não mais gravosa que o necessário."
+],
+"c": 4,
+"k": "Fechar um comércio por falha leve e sanável, por exemplo, pode ser desproporcional.",
+"b": "Poder de polícia, limites"
 },
 {
 "id": "a2d8320b",
@@ -261,45 +561,105 @@
 "n": 2,
 "e": "Assinale a alternativa que diferencia corretamente a polícia administrativa da polícia judiciária.",
 "a": [
-"A administrativa incide sobre bens, direitos e atividades; a judiciária, sobre pessoas, na apuração de ilícitos penais.",
 "A administrativa depende de ordem do juiz; a judiciária dispensa ordem judicial para qualquer uma das suas medidas.",
 "A administrativa é privativa da Polícia Militar; a judiciária é exercida por todos os órgãos da Administração.",
 "A administrativa apura crimes e contravenções; a judiciária fiscaliza posturas, trânsito, obras e vigilância sanitária.",
+"A administrativa incide sobre bens, direitos e atividades; a judiciária, sobre pessoas, na apuração de ilícitos penais.",
 "A administrativa atua somente depois do ilícito; a judiciária atua somente antes do ilícito, em caráter preventivo."
 ],
-"c": 0,
+"c": 3,
 "k": "A polícia administrativa é predominantemente preventiva e se espalha por vários órgãos; a judiciária é exercida pelas Polícias Civil e Federal.",
 "b": "Poder de polícia"
 },
 {
-"id": "1564d925",
+"id": "4b2102c4",
 "n": 2,
-"e": "A nomeação de um dirigente depende da indicação de um órgão e da aprovação de outro, unindo vontades de órgãos distintos em um único ato. Trata-se de ato",
+"e": "A omissão do agente que tinha o dever de agir",
 "a": [
-"simples.",
-"composto.",
-"complexo.",
-"enunciativo.",
-"coletivo privado."
-],
-"c": 2,
-"k": "No complexo, duas ou mais vontades formam um só ato. No composto, há um ato principal e outro acessório, que o aprova ou ratifica. O simples nasce de um só órgão, ainda que colegiado.",
-"b": "Atos administrativos, classificação"
-},
-{
-"id": "388989d5",
-"n": 2,
-"e": "Uma guarnição fecha imediatamente um estabelecimento com risco iminente de desabamento, sem ordem judicial. À luz dos atributos dos atos administrativos, a medida é",
-"a": [
-"possível, afastado de forma definitiva o controle da medida pelo Poder Judiciário.",
-"possível apenas com o consentimento do proprietário, colhido por escrito no local.",
-"impossível, pois toda restrição à atividade econômica depende de decisão judicial.",
-"possível, pela autoexecutoriedade em situação de urgência, com defesa posterior do interessado.",
-"impossível, pois o contraditório deve ser sempre anterior a qualquer medida administrativa."
+"é sempre crime inafiançável.",
+"só configura abuso se houver dano ao erário.",
+"é ato discricionário do agente.",
+"também pode configurar abuso de poder.",
+"nunca configura abuso, que exige ação."
 ],
 "c": 3,
-"k": "Em caso de risco iminente, a Administração pode adotar providência acauteladora e garantir a defesa depois. O controle judicial nunca é excluído.",
-"b": "Atos administrativos, autoexecutoriedade"
+"k": "O poder administrativo é também dever de agir.",
+"b": "Abuso de poder"
+},
+{
+"id": "45766d81",
+"n": 2,
+"e": "O poder de polícia, segundo o STF, pode ser delegado por lei a pessoa jurídica de direito privado",
+"a": [
+"de qualquer natureza, desde que vença licitação e cobre preço menor que o do Município.",
+"integrante da Administração indireta, desde que atue em regime de concorrência.",
+"integrante da Administração indireta, de capital majoritariamente público e sem concorrência.",
+"estrangeira, desde que tenha sede no Município e autorização do Congresso.",
+"formada por servidores aposentados, desde que não receba recursos públicos."
+],
+"c": 2,
+"k": "É a tese do Tema 532, que tratou da BHTrans. A fase de ordem não se delega.",
+"b": "STF, RE 633.782 (Tema 532)"
+},
+{
+"id": "6bc0955a",
+"n": 2,
+"e": "Relacione.\n1. Poder disciplinar\n2. Poder hierárquico\n3. Poder de polícia\n( ) apreensão de mercadoria vencida em mercado\n( ) ordem de serviço do inspetor à equipe\n( ) suspensão de servidor após processo\nA sequência correta é",
+"a": [
+"2, 1, 3.",
+"2, 3, 1.",
+"1, 2, 3.",
+"3, 2, 1.",
+"3, 1, 2."
+],
+"c": 3,
+"k": "Mercado é particular: polícia. Ordem: hierarquia. Suspensão: disciplina.",
+"b": "Poderes administrativos"
+},
+{
+"id": "ea01c975",
+"n": 2,
+"e": "Analise as afirmativas.\nI. Discricionariedade autoriza o agente a agir contra a lei, se houver interesse público.\nII. Entre órgãos de Municípios diferentes não há hierarquia.\nIII. O servidor deve cumprir ordem superior, salvo se manifestamente ilegal.\nEstá correto o que se afirma em",
+"a": [
+"III, apenas.",
+"II e III, apenas.",
+"I, II e III.",
+"I e III, apenas.",
+"I e II, apenas."
+],
+"c": 1,
+"k": "Discricionariedade é escolha dentro da lei.",
+"b": "Poderes administrativos"
+},
+{
+"id": "23616c47",
+"n": 2,
+"e": "A guarda apreende mercadoria de ambulante sem licença, mas não lavra auto nem informa como recuperá-la. O exercício do poder de polícia foi",
+"a": [
+"irregular, por não observar o processo legal.",
+"regular, pois ambulante não tem direitos.",
+"regular, se o ambulante for reincidente.",
+"irregular, pois só o juiz pode apreender.",
+"regular, pois a apreensão é autoexecutória."
+],
+"c": 0,
+"k": "O art. 78, parágrafo único, exige processo legal. O auto permite defesa e devolução.",
+"b": "CTN, art. 78, parágrafo único"
+},
+{
+"id": "d0fbff10",
+"n": 2,
+"e": "O prazo para a Administração Federal punir no exercício do poder de polícia, segundo a Lei nº 9.873/1999, é de",
+"a": [
+"três anos.",
+"dois anos.",
+"um ano.",
+"dez anos.",
+"cinco anos."
+],
+"c": 4,
+"k": "Contado da infração ou, se permanente, do dia em que cessar. Lei federal, citada como referência de prescrição.",
+"b": "Lei 9.873/1999, art. 1º"
 }
 ]
 }

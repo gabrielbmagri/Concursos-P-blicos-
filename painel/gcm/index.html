@@ -139,6 +139,15 @@ const hojeDe=(id,d=dia())=>{let n=(S.d[d]||{})[id]||0;if(d===dia()){let k=0;for(
 const matDia=(m,d)=>m.topicos.reduce((s,t)=>s+hojeDe(t[0],d),0);
 const matsFeitas=d=>ED.materias.filter(m=>matDia(m,d)>=ED.meta).length;
 
+// questões que mudaram de tópico levam o progresso junto (ED.mv: id -> tópico novo)
+function muda(){
+  const mv=ED&&ED.mv||{};
+  for(const v of Object.keys(S.t))for(const [id,r] of Object.entries(S.t[v].q)){
+    const n=mv[id];if(!n||n===v)continue;
+    const t=T(n);if(!t.q[id]||r[2]>t.q[id][2])t.q[id]=r;if(S.t[v].z>t.z)t.z=S.t[v].z;
+    delete S.t[v].q[id];sujo.add("t_"+v);sujo.add("t_"+n)}
+}
+
 /* ---------- sincronização ---------- */
 let base=null,remoto={},pronto=false,sujo=new Set(),timer=0,gravando=false;
 const corpoDoc=k=>k==="dias"?{d:S.d}:k==="cfg"?{c:S.c,m:S.m}:S.t[k.slice(2)];
@@ -167,7 +176,8 @@ async function liga(){
     base.onSnapshot(s=>{
       const vistos=new Set();
       s.docs.forEach(d=>{vistos.add(d.id);if(d.metadata.hasPendingWrites)return;if(junta(d.id,d.data())&&!s.metadata.fromCache)sujo.add(d.id)});
-      if(!s.metadata.fromCache){if(!pronto){for(const t in S.t)if(!vistos.has("t_"+t)&&Object.keys(S.t[t].q).length)sujo.add("t_"+t);if(!vistos.has("dias")&&Object.keys(S.d).length)sujo.add("dias")}pronto=true;if(sujo.size){clearTimeout(timer);timer=setTimeout(grava,900)}}
+      if(!s.metadata.fromCache){if(!pronto){for(const t in S.t)if(!vistos.has("t_"+t)&&Object.keys(S.t[t].q).length)sujo.add("t_"+t);if(!vistos.has("dias")&&Object.keys(S.d).length)sujo.add("dias")}pronto=true;muda();if(sujo.size){clearTimeout(timer);timer=setTimeout(grava,900)}}
+      else muda();
       local();vis();if(!ses)inicio();
     },e=>{console.warn("sync",e.code);base=null});
   }catch(e){console.warn("sync",e)}
@@ -327,7 +337,7 @@ vis();
   try{ED=await fetch("edital.json").then(r=>{if(!r.ok)throw r.status;return r.json()})}
   catch(e){$("#home").innerHTML='<p class="sub">Não consegui carregar o edital. Confira a internet e abra de novo.</p>';return}
   for(const m of ED.materias){MAT[m.id]=m;for(const t of m.topicos){TOP[t[0]]=t;t.mat=m.id}}
-  addEventListener("hashchange",rota);rota();liga();
+  muda();local();addEventListener("hashchange",rota);rota();liga();
 })();
 }
 </script>

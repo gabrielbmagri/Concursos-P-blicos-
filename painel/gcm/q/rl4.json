@@ -1,0 +1,740 @@
+{
+"textos": {},
+"q": [
+{
+"id": "3c9177e0",
+"n": 0,
+"e": "Um agente tem 4 camisas e 3 calças de uniforme. O número de combinações com uma camisa e uma calça é",
+"a": [
+"64.",
+"12.",
+"7.",
+"1.",
+"24."
+],
+"c": 1,
+"k": "Princípio fundamental da contagem: 4 × 3.",
+"b": "Contagem"
+},
+{
+"id": "935575cb",
+"n": 0,
+"e": "No lançamento de um dado comum, a probabilidade de sair número maior que 4 é",
+"a": [
+"1/3.",
+"1/4.",
+"2/3.",
+"1/2.",
+"1/6."
+],
+"c": 0,
+"k": "Casos favoráveis: 5 e 6. 2/6 = 1/3.",
+"b": "Probabilidade"
+},
+{
+"id": "60695c24",
+"n": 0,
+"e": "No lançamento de uma moeda comum, a probabilidade de sair cara é",
+"a": [
+"1.",
+"2/3.",
+"1/4.",
+"1/3.",
+"1/2."
+],
+"c": 4,
+"k": "Um caso favorável em dois possíveis.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "cc21cbb7",
+"n": 0,
+"e": "No lançamento de um dado comum, a probabilidade de sair número par é",
+"a": [
+"1/6.",
+"1/3.",
+"2/3.",
+"1/2.",
+"1/4."
+],
+"c": 3,
+"k": "2, 4 e 6: três em seis.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "d385a20a",
+"n": 0,
+"e": "Um guarda tem 5 camisas e 2 bonés. As combinações com uma camisa e um boné são",
+"a": [
+"10.",
+"12.",
+"5.",
+"20.",
+"7."
+],
+"c": 0,
+"k": "Princípio multiplicativo: 5 × 2.",
+"b": "Matemática, contagem"
+},
+{
+"id": "5dd9bf6b",
+"n": 0,
+"e": "O valor de 5! é",
+"a": [
+"15.",
+"120.",
+"20.",
+"60.",
+"25."
+],
+"c": 1,
+"k": "5 × 4 × 3 × 2 × 1.",
+"b": "Matemática, fatorial"
+},
+{
+"id": "c123fda6",
+"n": 0,
+"e": "De quantas maneiras 4 pessoas podem formar uma fila?",
+"a": [
+"4.",
+"12.",
+"16.",
+"8.",
+"24."
+],
+"c": 4,
+"k": "4! = 24.",
+"b": "Matemática, permutação"
+},
+{
+"id": "9dfdd32c",
+"n": 0,
+"e": "A probabilidade de um evento impossível é",
+"a": [
+"1.",
+"1/2.",
+"0.",
+"-1.",
+"100%."
+],
+"c": 2,
+"k": "A do evento certo é 1.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "b70a2fe0",
+"n": 0,
+"e": "A probabilidade de chover é 30%. A de não chover é",
+"a": [
+"100%.",
+"70%.",
+"50%.",
+"60%.",
+"30%."
+],
+"c": 1,
+"k": "Eventos complementares somam 100%.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "3dd1193e",
+"n": 0,
+"e": "Entre 1 e 10, sorteia-se um número inteiro (incluindo 1 e 10). A probabilidade de ser múltiplo de 5 é",
+"a": [
+"1/5.",
+"3/10.",
+"1/2.",
+"1/10.",
+"2/5."
+],
+"c": 0,
+"k": "5 e 10: dois em dez.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "fe722e20",
+"n": 0,
+"e": "Para ir da base ao centro há 3 caminhos, e do centro à praia, 4. O total de trajetos da base à praia, passando pelo centro, é",
+"a": [
+"7.",
+"1.",
+"12.",
+"24.",
+"9."
+],
+"c": 2,
+"k": "3 × 4.",
+"b": "Matemática, contagem"
+},
+{
+"id": "d271bd9a",
+"n": 0,
+"e": "Em uma turma com 12 homens e 18 mulheres, a probabilidade de sortear um homem é",
+"a": [
+"2/3.",
+"1/12.",
+"1/2.",
+"2/5.",
+"3/5."
+],
+"c": 3,
+"k": "12/30 = 2/5. A fração 12/18 compara com as mulheres, não com o total.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "20715ee5",
+"n": 0,
+"e": "Quantos números de 2 algarismos podem ser formados com 1, 2 e 3, podendo repetir?",
+"a": [
+"6.",
+"12.",
+"8.",
+"3.",
+"9."
+],
+"c": 4,
+"k": "3 × 3.",
+"b": "Matemática, contagem"
+},
+{
+"id": "dc2fe592",
+"n": 0,
+"e": "Quantos números de 2 algarismos distintos podem ser formados com 1, 2 e 3?",
+"a": [
+"12.",
+"8.",
+"9.",
+"3.",
+"6."
+],
+"c": 4,
+"k": "3 × 2.",
+"b": "Matemática, contagem"
+},
+{
+"id": "b00d805d",
+"n": 1,
+"e": "O número de duplas diferentes que podem ser formadas com 8 agentes é",
+"a": [
+"16.",
+"64.",
+"56.",
+"36.",
+"28."
+],
+"c": 4,
+"k": "A ordem não importa: C(8,2) = 8 × 7 ÷ 2 = 28. O 56 é o arranjo.",
+"b": "Combinação"
+},
+{
+"id": "ad2ba13b",
+"n": 1,
+"e": "Entre 6 candidatos serão escolhidos um comandante e um subcomandante. O número de escolhas possíveis é",
+"a": [
+"11.",
+"12.",
+"30.",
+"36.",
+"15."
+],
+"c": 2,
+"k": "Os cargos são diferentes, então a ordem importa: 6 × 5 = 30.",
+"b": "Arranjo"
+},
+{
+"id": "88dec4e5",
+"n": 1,
+"e": "Uma urna tem 5 bolas azuis, 3 verdes e 2 brancas. Retirada uma bola ao acaso, a probabilidade de NÃO ser azul é",
+"a": [
+"30%.",
+"25%.",
+"60%.",
+"50%.",
+"20%."
+],
+"c": 3,
+"k": "3 + 2 = 5 em 10. Outro caminho: 1 − 5/10.",
+"b": "Probabilidade"
+},
+{
+"id": "2a0cef7f",
+"n": 1,
+"e": "O número de anagramas da palavra GUARDA que se pode formar com suas 6 letras, sabendo que há duas letras A, é",
+"a": [
+"720.",
+"360.",
+"180.",
+"30.",
+"120."
+],
+"c": 1,
+"k": "6! ÷ 2! = 720 ÷ 2.",
+"b": "Contagem com repetição"
+},
+{
+"id": "ea60c496",
+"n": 1,
+"e": "Quantas comissões de 3 pessoas podem ser formadas com 6 agentes?",
+"a": [
+"30.",
+"15.",
+"20.",
+"120.",
+"18."
+],
+"c": 2,
+"k": "C(6,3) = 6×5×4 ÷ 6. A ordem não importa.",
+"b": "Matemática, combinação"
+},
+{
+"id": "8e21ec34",
+"n": 1,
+"e": "Em uma corrida com 5 atletas, os pódios possíveis (1º, 2º e 3º) são",
+"a": [
+"60.",
+"15.",
+"10.",
+"125.",
+"20."
+],
+"c": 0,
+"k": "5 × 4 × 3. A ordem importa.",
+"b": "Matemática, arranjo"
+},
+{
+"id": "17536a2f",
+"n": 1,
+"e": "O que diferencia arranjo de combinação é que, na combinação,",
+"a": [
+"há apenas dois elementos.",
+"a ordem dos elementos não importa.",
+"os elementos podem se repetir sempre.",
+"o resultado é sempre maior.",
+"todos os elementos são usados."
+],
+"c": 1,
+"k": "Comissão é combinação; pódio e senha são arranjo.",
+"b": "Matemática, contagem"
+},
+{
+"id": "ac7f2fa2",
+"n": 1,
+"e": "Quantos anagramas tem a palavra MURO?",
+"a": [
+"12.",
+"20.",
+"16.",
+"24.",
+"8."
+],
+"c": 3,
+"k": "4 letras diferentes: 4!",
+"b": "Matemática, permutação"
+},
+{
+"id": "3dbac43c",
+"n": 1,
+"e": "Quantos anagramas tem a palavra CASA?",
+"a": [
+"6.",
+"16.",
+"8.",
+"24.",
+"12."
+],
+"c": 4,
+"k": "4! ÷ 2!, porque o A se repete.",
+"b": "Matemática, permutação com repetição"
+},
+{
+"id": "ee1d623d",
+"n": 1,
+"e": "Em uma reunião, 10 pessoas se cumprimentaram, cada uma com todas as outras, uma vez. O total de apertos de mão foi",
+"a": [
+"20.",
+"90.",
+"45.",
+"50.",
+"100."
+],
+"c": 2,
+"k": "C(10,2) = 10 × 9 ÷ 2.",
+"b": "Matemática, combinação"
+},
+{
+"id": "efa4e164",
+"n": 1,
+"e": "No lançamento de duas moedas, a probabilidade de sair duas caras é",
+"a": [
+"1/3.",
+"1/8.",
+"1/2.",
+"1/4.",
+"3/4."
+],
+"c": 3,
+"k": "1/2 × 1/2.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "d3d33ffe",
+"n": 1,
+"e": "No lançamento de duas moedas, a probabilidade de sair ao menos uma cara é",
+"a": [
+"1/3.",
+"3/4.",
+"2/3.",
+"1/4.",
+"1/2."
+],
+"c": 1,
+"k": "1 menos a chance de nenhuma cara (1/4).",
+"b": "Matemática, probabilidade complementar"
+},
+{
+"id": "c48f3d62",
+"n": 1,
+"e": "No lançamento de dois dados comuns, a probabilidade de a soma ser 7 é",
+"a": [
+"1/6.",
+"1/7.",
+"1/12.",
+"5/36.",
+"7/36."
+],
+"c": 0,
+"k": "Há 6 pares em 36: (1,6), (2,5), (3,4) e os inversos.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "387a1c22",
+"n": 1,
+"e": "Uma caixa tem 4 canetas azuis e 6 pretas. Retiram-se duas, com reposição. A probabilidade de ambas serem azuis é",
+"a": [
+"2/15.",
+"2/5.",
+"4/25.",
+"8/25.",
+"4/10."
+],
+"c": 2,
+"k": "4/10 × 4/10 = 16/100.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "4a0bc269",
+"n": 1,
+"e": "Uma caixa tem 4 canetas azuis e 6 pretas. Retiram-se duas, sem reposição. A probabilidade de ambas serem azuis é",
+"a": [
+"2/15.",
+"4/25.",
+"2/5.",
+"1/3.",
+"1/5."
+],
+"c": 0,
+"k": "4/10 × 3/9 = 12/90.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "ee9e5cc6",
+"n": 1,
+"e": "Sorteia-se um número de 1 a 20. A probabilidade de ser par ou múltiplo de 5 é",
+"a": [
+"1/2.",
+"3/5.",
+"7/10.",
+"4/5.",
+"2/5."
+],
+"c": 1,
+"k": "10 pares + 4 múltiplos de 5 − 2 (10 e 20) = 12 em 20.",
+"b": "Matemática, união de eventos"
+},
+{
+"id": "839cf042",
+"n": 1,
+"e": "Uma senha tem 2 letras (26 opções) seguidas de 1 algarismo (10 opções), com repetição permitida. O total de senhas é",
+"a": [
+"62.",
+"520.",
+"6.500.",
+"2.600.",
+"6.760."
+],
+"c": 4,
+"k": "26 × 26 × 10.",
+"b": "Matemática, contagem"
+},
+{
+"id": "cba46550",
+"n": 1,
+"e": "Quantos números pares de 3 algarismos podem ser formados com 1, 2, 3, 4 e 5, com repetição?",
+"a": [
+"48.",
+"60.",
+"24.",
+"50.",
+"125."
+],
+"c": 3,
+"k": "Último: 2 ou 4. 5 × 5 × 2 = 50.",
+"b": "Matemática, contagem"
+},
+{
+"id": "8d815d50",
+"n": 1,
+"e": "De um grupo de 7 agentes, um deles, o líder, deve estar na equipe de 3. O número de equipes possíveis é",
+"a": [
+"30.",
+"20.",
+"21.",
+"15.",
+"35."
+],
+"c": 3,
+"k": "Fixado o líder, escolhem-se 2 entre 6: C(6,2) = 15.",
+"b": "Matemática, combinação"
+},
+{
+"id": "02d10c64",
+"n": 1,
+"e": "Dois sistemas de alarme funcionam de modo independente, com chances de 90% e 80%. A probabilidade de os dois funcionarem é",
+"a": [
+"90%.",
+"70%.",
+"72%.",
+"98%.",
+"85%."
+],
+"c": 2,
+"k": "0,9 × 0,8.",
+"b": "Matemática, eventos independentes"
+},
+{
+"id": "b44fd6ba",
+"n": 1,
+"e": "Uma urna tem 3 fichas brancas e 7 pretas. A probabilidade de NÃO sair branca em uma retirada é",
+"a": [
+"3/10.",
+"7/10.",
+"3/7.",
+"1/2.",
+"4/10."
+],
+"c": 1,
+"k": "São 7 pretas em 10.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "e4d82171",
+"n": 1,
+"e": "Em um baralho de 52 cartas, a probabilidade de tirar um rei é",
+"a": [
+"1/52.",
+"1/4.",
+"1/12.",
+"4/13.",
+"1/13."
+],
+"c": 4,
+"k": "4 reis em 52.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "2bd07343",
+"n": 1,
+"e": "De 5 rotas, um supervisor escolhe 2 para patrulhar no mesmo turno, sem importar a ordem. O número de escolhas é",
+"a": [
+"10.",
+"5.",
+"7.",
+"25.",
+"20."
+],
+"c": 0,
+"k": "C(5,2) = 5 × 4 ÷ 2.",
+"b": "Matemática, combinação"
+},
+{
+"id": "4d78e5be",
+"n": 2,
+"e": "Uma equipe de 3 pessoas será formada a partir de 5 homens e 4 mulheres, com exatamente 2 mulheres. O número de equipes possíveis é",
+"a": [
+"40.",
+"20.",
+"60.",
+"30.",
+"84."
+],
+"c": 3,
+"k": "C(4,2) × C(5,1) = 6 × 5 = 30.",
+"b": "Combinação"
+},
+{
+"id": "1f3c005d",
+"n": 2,
+"e": "Dois agentes são sorteados, sem reposição, de um grupo com 4 homens e 6 mulheres. A probabilidade de serem duas mulheres é",
+"a": [
+"1/3.",
+"9/25.",
+"3/5.",
+"1/6.",
+"2/5."
+],
+"c": 0,
+"k": "6/10 × 5/9 = 30/90 = 1/3. Com reposição daria 9/25.",
+"b": "Probabilidade"
+},
+{
+"id": "e648d989",
+"n": 2,
+"e": "Quantas senhas de 3 algarismos distintos podem ser formadas com os algarismos de 0 a 9, podendo começar por zero?",
+"a": [
+"120.",
+"1.000.",
+"720.",
+"504.",
+"648."
+],
+"c": 2,
+"k": "10 × 9 × 8 = 720. Se fosse um número de três algarismos, não começaria por zero, e seriam 648.",
+"b": "Arranjo"
+},
+{
+"id": "ce8845a6",
+"n": 2,
+"e": "Dois alarmes independentes funcionam com chances de 90% e 80%. A probabilidade de ao menos um funcionar é",
+"a": [
+"85%.",
+"98%.",
+"95%.",
+"72%.",
+"100%."
+],
+"c": 1,
+"k": "1 − 0,1 × 0,2 = 0,98.",
+"b": "Matemática, probabilidade complementar"
+},
+{
+"id": "5c666086",
+"n": 2,
+"e": "De quantas maneiras 5 pessoas podem formar uma fila com duas delas, Ana e Bia, sempre juntas?",
+"a": [
+"48.",
+"120.",
+"24.",
+"12.",
+"60."
+],
+"c": 0,
+"k": "Ana e Bia viram um bloco: 4! × 2!",
+"b": "Matemática, permutação"
+},
+{
+"id": "0e1bd65b",
+"n": 2,
+"e": "De um grupo de 6 homens e 4 mulheres, formam-se equipes de 3 com pelo menos uma mulher. O número de equipes é",
+"a": [
+"120.",
+"60.",
+"80.",
+"96.",
+"100."
+],
+"c": 4,
+"k": "C(10,3) − C(6,3) = 120 − 20.",
+"b": "Matemática, combinação"
+},
+{
+"id": "153ddf47",
+"n": 2,
+"e": "Quantos números ímpares de 3 algarismos distintos podem ser formados com 1, 2, 3, 4 e 5?",
+"a": [
+"24.",
+"60.",
+"36.",
+"30.",
+"48."
+],
+"c": 2,
+"k": "Último: 1, 3 ou 5 (3 opções); depois 4 × 3.",
+"b": "Matemática, contagem"
+},
+{
+"id": "1e41e41f",
+"n": 2,
+"e": "No lançamento de três moedas, a probabilidade de sair exatamente duas caras é",
+"a": [
+"2/3.",
+"1/8.",
+"1/2.",
+"3/8.",
+"1/4."
+],
+"c": 3,
+"k": "3 casos (CCK, CKC, KCC) em 8.",
+"b": "Matemática, probabilidade"
+},
+{
+"id": "4220a02d",
+"n": 2,
+"e": "De 40 agentes, 25 dirigem carro, 20 pilotam moto e 10 fazem ambos. Sorteado um que dirige carro, a probabilidade de também pilotar moto é",
+"a": [
+"2/3.",
+"1/2.",
+"5/8.",
+"2/5.",
+"1/4."
+],
+"c": 3,
+"k": "Condicional: 10 entre 25.",
+"b": "Matemática, probabilidade condicional"
+},
+{
+"id": "fa839417",
+"n": 2,
+"e": "Uma equipe de 4 será formada com 2 entre 5 homens e 2 entre 4 mulheres. O número de equipes é",
+"a": [
+"126.",
+"16.",
+"120.",
+"40.",
+"60."
+],
+"c": 4,
+"k": "C(5,2) × C(4,2) = 10 × 6.",
+"b": "Matemática, combinação"
+},
+{
+"id": "f8d2ab17",
+"n": 2,
+"e": "Quantos anagramas da palavra PRAIA começam por consoante?",
+"a": [
+"60.",
+"24.",
+"20.",
+"48.",
+"12."
+],
+"c": 1,
+"k": "PRAIA tem 5 letras, com dois A. Consoantes: P e R. Fixada uma, restam 4 letras com dois A: 4! ÷ 2! = 12. Total 2 × 12.",
+"b": "Matemática, permutação com repetição"
+},
+{
+"id": "3a1080cb",
+"n": 2,
+"e": "Retiram-se duas bolas, sem reposição, de uma urna com 5 vermelhas e 3 verdes. A probabilidade de serem de cores diferentes é",
+"a": [
+"1/2.",
+"15/64.",
+"15/28.",
+"15/56.",
+"13/28."
+],
+"c": 2,
+"k": "5/8 × 3/7 + 3/8 × 5/7 = 30/56.",
+"b": "Matemática, probabilidade"
+}
+]
+}

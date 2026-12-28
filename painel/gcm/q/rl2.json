@@ -32,49 +32,214 @@
 "b": "Regra de três simples"
 },
 {
-"id": "3c9177e0",
-"n": 0,
-"e": "Um agente tem 4 camisas e 3 calças de uniforme. O número de combinações com uma camisa e uma calça é",
-"a": [
-"12.",
-"64.",
-"7.",
-"1.",
-"24."
-],
-"c": 0,
-"k": "Princípio fundamental da contagem: 4 × 3.",
-"b": "Contagem"
-},
-{
-"id": "935575cb",
-"n": 0,
-"e": "No lançamento de um dado comum, a probabilidade de sair número maior que 4 é",
-"a": [
-"1/4.",
-"2/3.",
-"1/2.",
-"1/3.",
-"1/6."
-],
-"c": 3,
-"k": "Casos favoráveis: 5 e 6. 2/6 = 1/3.",
-"b": "Probabilidade"
-},
-{
 "id": "786aa8da",
 "n": 0,
 "e": "A razão entre homens e mulheres em uma turma é 3 para 2. Se há 30 homens, o número de mulheres é",
 "a": [
+"20.",
 "12.",
 "15.",
 "25.",
-"45.",
-"20."
+"45."
 ],
-"c": 4,
+"c": 0,
 "k": "30/M = 3/2, logo M = 20.",
 "b": "Razão e proporção"
+},
+{
+"id": "1853cec9",
+"n": 0,
+"e": "20% de 350 é igual a",
+"a": [
+"75.",
+"170.",
+"60.",
+"35.",
+"70."
+],
+"c": 4,
+"k": "10% é 35; o dobro é 70.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "b4c0b324",
+"n": 0,
+"e": "A fração 3/4 corresponde a",
+"a": [
+"75%.",
+"80%.",
+"70%.",
+"34%.",
+"43%."
+],
+"c": 0,
+"k": "3 ÷ 4 = 0,75.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "86a224eb",
+"n": 0,
+"e": "Um agente percorre 12 km em 3 horas. No mesmo ritmo, em 5 horas percorre",
+"a": [
+"24 km.",
+"20 km.",
+"18 km.",
+"15 km.",
+"16 km."
+],
+"c": 1,
+"k": "São 4 km por hora.",
+"b": "Matemática, regra de três"
+},
+{
+"id": "b75fc110",
+"n": 0,
+"e": "De 200 multas, 50 foram canceladas. A porcentagem de canceladas é",
+"a": [
+"40%.",
+"50%.",
+"25%.",
+"20%.",
+"15%."
+],
+"c": 2,
+"k": "50 ÷ 200 = 0,25.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "bdd56062",
+"n": 0,
+"e": "A razão entre 15 e 45, simplificada, é",
+"a": [
+"2/3.",
+"3.",
+"1/5.",
+"15/4.",
+"1/3."
+],
+"c": 4,
+"k": "Divide os dois por 15.",
+"b": "Matemática, razão"
+},
+{
+"id": "9ce21a97",
+"n": 0,
+"e": "Na proporção 4/6 = 10/x, o valor de x é",
+"a": [
+"15.",
+"14.",
+"16.",
+"20.",
+"12."
+],
+"c": 0,
+"k": "4x = 60, logo x = 15.",
+"b": "Matemática, proporção"
+},
+{
+"id": "b2a27846",
+"n": 0,
+"e": "Um uniforme de R$ 250,00 com 10% de desconto custa",
+"a": [
+"R$ 240,00.",
+"R$ 220,00.",
+"R$ 230,00.",
+"R$ 225,00.",
+"R$ 275,00."
+],
+"c": 3,
+"k": "10% de 250 é 25.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "2695564e",
+"n": 0,
+"e": "Se 3 rádios custam R$ 540,00, 7 rádios iguais custam",
+"a": [
+"R$ 1.080,00.",
+"R$ 1.260,00.",
+"R$ 1.620,00.",
+"R$ 1.180,00.",
+"R$ 1.240,00."
+],
+"c": 1,
+"k": "Cada um custa 180. 180 × 7 = 1.260.",
+"b": "Matemática, regra de três"
+},
+{
+"id": "5f651499",
+"n": 0,
+"e": "Em 2 h 30 min há quantos minutos?",
+"a": [
+"120.",
+"230.",
+"150.",
+"180.",
+"130."
+],
+"c": 2,
+"k": "2 × 60 + 30.",
+"b": "Matemática, medidas"
+},
+{
+"id": "77d61f2c",
+"n": 0,
+"e": "O número 0,08 em porcentagem é",
+"a": [
+"0,08%.",
+"18%.",
+"80%.",
+"0,8%.",
+"8%."
+],
+"c": 4,
+"k": "Multiplica por 100.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "dedf17ba",
+"n": 0,
+"e": "A razão entre viaturas e agentes é de 1 para 4. Com 9 viaturas, há",
+"a": [
+"13 agentes.",
+"27 agentes.",
+"36 agentes.",
+"45 agentes.",
+"32 agentes."
+],
+"c": 2,
+"k": "9 × 4.",
+"b": "Matemática, razão"
+},
+{
+"id": "ccb5515d",
+"n": 0,
+"e": "Grandezas em que uma dobra quando a outra dobra são",
+"a": [
+"diretamente proporcionais.",
+"inversamente proporcionais.",
+"constantes.",
+"independentes.",
+"iguais."
+],
+"c": 0,
+"k": "Exemplo: quantidade e preço.",
+"b": "Matemática, grandezas"
+},
+{
+"id": "dee19376",
+"n": 0,
+"e": "Velocidade e tempo, para a mesma distância, são grandezas",
+"a": [
+"iguais.",
+"inversamente proporcionais.",
+"sem relação.",
+"diretamente proporcionais.",
+"somadas."
+],
+"c": 1,
+"k": "Dobrou a velocidade, o tempo cai à metade.",
+"b": "Matemática, grandezas"
 },
 {
 "id": "672a3a58",
@@ -82,12 +247,12 @@
 "e": "Para montar uma barreira, 6 agentes levam 4 horas. No mesmo ritmo, 8 agentes levarão",
 "a": [
 "2 horas e 40 minutos.",
-"3 horas.",
 "5 horas e 20 minutos.",
 "3 horas e 30 minutos.",
+"3 horas.",
 "2 horas."
 ],
-"c": 1,
+"c": 3,
 "k": "Grandezas inversas: 6 × 4 = 24; 24 ÷ 8 = 3.",
 "b": "Regra de três inversa"
 },
@@ -98,58 +263,13 @@
 "a": [
 "R$ 815,00.",
 "R$ 680,00.",
-"R$ 920,00.",
 "R$ 950,00.",
-"R$ 900,00."
-],
-"c": 2,
-"k": "800 × 1,15 = 920.",
-"b": "Porcentagem"
-},
-{
-"id": "b00d805d",
-"n": 1,
-"e": "O número de duplas diferentes que podem ser formadas com 8 agentes é",
-"a": [
-"16.",
-"64.",
-"56.",
-"36.",
-"28."
+"R$ 900,00.",
+"R$ 920,00."
 ],
 "c": 4,
-"k": "A ordem não importa: C(8,2) = 8 × 7 ÷ 2 = 28. O 56 é o arranjo.",
-"b": "Combinação"
-},
-{
-"id": "ad2ba13b",
-"n": 1,
-"e": "Entre 6 candidatos serão escolhidos um comandante e um subcomandante. O número de escolhas possíveis é",
-"a": [
-"30.",
-"11.",
-"12.",
-"36.",
-"15."
-],
-"c": 0,
-"k": "Os cargos são diferentes, então a ordem importa: 6 × 5 = 30.",
-"b": "Arranjo"
-},
-{
-"id": "88dec4e5",
-"n": 1,
-"e": "Uma urna tem 5 bolas azuis, 3 verdes e 2 brancas. Retirada uma bola ao acaso, a probabilidade de NÃO ser azul é",
-"a": [
-"30%.",
-"25%.",
-"60%.",
-"50%.",
-"20%."
-],
-"c": 3,
-"k": "3 + 2 = 5 em 10. Outro caminho: 1 − 5/10.",
-"b": "Probabilidade"
+"k": "800 × 1,15 = 920.",
+"b": "Porcentagem"
 },
 {
 "id": "dd582151",
@@ -182,47 +302,302 @@
 "b": "Divisão proporcional"
 },
 {
-"id": "2a0cef7f",
-"n": 1,
-"e": "O número de anagramas da palavra GUARDA que se pode formar com suas 6 letras, sabendo que há duas letras A, é",
-"a": [
-"360.",
-"720.",
-"180.",
-"30.",
-"120."
-],
-"c": 0,
-"k": "6! ÷ 2! = 720 ÷ 2.",
-"b": "Contagem com repetição"
-},
-{
 "id": "e669f60b",
 "n": 1,
 "e": "Em um mapa na escala 1 : 50.000, dois pontos estão a 6 cm. A distância real é",
 "a": [
 "30 km.",
 "300 m.",
-"5 km.",
 "3 km.",
+"5 km.",
 "12 km."
 ],
-"c": 3,
+"c": 2,
 "k": "6 × 50.000 = 300.000 cm = 3.000 m = 3 km.",
 "b": "Razão e escala"
+},
+{
+"id": "745b07d3",
+"n": 1,
+"e": "Um salário de R$ 3.200,00 recebeu aumento de 7,5%. O novo salário é",
+"a": [
+"R$ 3.240,00.",
+"R$ 3.560,00.",
+"R$ 3.275,00.",
+"R$ 3.440,00.",
+"R$ 3.420,00."
+],
+"c": 3,
+"k": "7,5% de 3.200 = 240.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "d0841fc0",
+"n": 1,
+"e": "Um preço passou de R$ 80,00 para R$ 100,00. O aumento percentual foi de",
+"a": [
+"15%.",
+"20%.",
+"30%.",
+"25%.",
+"80%."
+],
+"c": 3,
+"k": "Aumento de 20 sobre 80. Dividir por 100 daria 20%, que é o erro comum.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "c23075ef",
+"n": 1,
+"e": "Um preço passou de R$ 100,00 para R$ 80,00. A redução percentual foi de",
+"a": [
+"25%.",
+"80%.",
+"20%.",
+"18%.",
+"15%."
+],
+"c": 2,
+"k": "20 sobre 100: a base agora é 100.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "8beaf1ca",
+"n": 1,
+"e": "Uma torneira enche um tanque em 6 horas. Com 3 torneiras iguais, o tanque enche em",
+"a": [
+"3 horas.",
+"18 horas.",
+"1 hora e meia.",
+"4 horas.",
+"2 horas."
+],
+"c": 4,
+"k": "Inversa: 6 ÷ 3.",
+"b": "Matemática, regra de três inversa"
+},
+{
+"id": "8c73de00",
+"n": 1,
+"e": "Com velocidade média de 60 km/h, uma viagem leva 4 horas. A 80 km/h, leva",
+"a": [
+"3 horas.",
+"3 horas e 30 minutos.",
+"2 horas e 30 minutos.",
+"3 horas e 20 minutos.",
+"5 horas e 20 minutos."
+],
+"c": 0,
+"k": "Distância: 240 km. 240 ÷ 80 = 3.",
+"b": "Matemática, regra de três inversa"
+},
+{
+"id": "0aa6b459",
+"n": 1,
+"e": "Uma reserva de água dura 12 dias para 20 pessoas. Para 30 pessoas, dura",
+"a": [
+"18 dias.",
+"8 dias.",
+"9 dias.",
+"10 dias.",
+"6 dias."
+],
+"c": 1,
+"k": "20 × 12 = 240; 240 ÷ 30 = 8.",
+"b": "Matemática, regra de três inversa"
+},
+{
+"id": "d493d02f",
+"n": 1,
+"e": "R$ 600,00 foram divididos entre dois irmãos na razão 2 para 3. O maior valor foi",
+"a": [
+"R$ 240,00.",
+"R$ 400,00.",
+"R$ 360,00.",
+"R$ 300,00.",
+"R$ 350,00."
+],
+"c": 2,
+"k": "600 ÷ 5 = 120. 3 × 120 = 360.",
+"b": "Matemática, divisão proporcional"
+},
+{
+"id": "ee5110e9",
+"n": 1,
+"e": "Em uma operação, 18 de 24 abordagens não tiveram ocorrência. A porcentagem com ocorrência é",
+"a": [
+"30%.",
+"25%.",
+"20%.",
+"75%.",
+"18%."
+],
+"c": 1,
+"k": "6 em 24 é 1/4.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "66547833",
+"n": 1,
+"e": "Um combustível de R$ 5,00 o litro subiu 10% e, depois, mais 10%. O preço final é",
+"a": [
+"R$ 6,05.",
+"R$ 6,10.",
+"R$ 6,50.",
+"R$ 6,00.",
+"R$ 5,95."
+],
+"c": 0,
+"k": "5 × 1,1 × 1,1 = 6,05. O aumento total é 21%, não 20%.",
+"b": "Matemática, aumentos sucessivos"
+},
+{
+"id": "09708fb1",
+"n": 1,
+"e": "Dois descontos sucessivos de 10% e 20% equivalem a um desconto único de",
+"a": [
+"27%.",
+"32%.",
+"25%.",
+"30%.",
+"28%."
+],
+"c": 4,
+"k": "0,9 × 0,8 = 0,72.",
+"b": "Matemática, descontos sucessivos"
+},
+{
+"id": "e024e7d0",
+"n": 1,
+"e": "30% de um número é 48. O número é",
+"a": [
+"14,4.",
+"144.",
+"180.",
+"160.",
+"150."
+],
+"c": 3,
+"k": "48 ÷ 0,3 = 160.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "d9b16e3d",
+"n": 1,
+"e": "40% de 25% corresponde a",
+"a": [
+"10%.",
+"65%.",
+"15%.",
+"1%.",
+"20%."
+],
+"c": 0,
+"k": "0,4 × 0,25 = 0,10.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "151183b8",
+"n": 1,
+"e": "Um terreno de 30 m por 20 m é representado na escala 1:200. O maior lado, no desenho, mede",
+"a": [
+"30 cm.",
+"15 cm.",
+"6 cm.",
+"10 cm.",
+"1,5 cm."
+],
+"c": 1,
+"k": "3.000 cm ÷ 200 = 15 cm.",
+"b": "Matemática, escala"
+},
+{
+"id": "d930e36a",
+"n": 1,
+"e": "Uma impressora faz 90 páginas em 6 minutos. Para 240 páginas, leva",
+"a": [
+"18 minutos.",
+"15 minutos.",
+"14 minutos.",
+"24 minutos.",
+"16 minutos."
+],
+"c": 4,
+"k": "São 15 páginas por minuto. 240 ÷ 15 = 16.",
+"b": "Matemática, regra de três"
+},
+{
+"id": "2274229d",
+"n": 1,
+"e": "Três sócios investiram R$ 2.000, R$ 3.000 e R$ 5.000. O lucro de R$ 4.000 foi dividido na proporção do investido. Quem investiu R$ 3.000 recebeu",
+"a": [
+"R$ 1.500,00.",
+"R$ 1.333,00.",
+"R$ 1.200,00.",
+"R$ 1.000,00.",
+"R$ 800,00."
+],
+"c": 2,
+"k": "3 em 10 partes: 0,3 × 4.000.",
+"b": "Matemática, divisão proporcional"
+},
+{
+"id": "934a3e7b",
+"n": 1,
+"e": "Em um bairro, a razão entre casas e prédios é 7 para 2. Se há 180 construções desses dois tipos, o número de prédios é",
+"a": [
+"140.",
+"20.",
+"45.",
+"40.",
+"90."
+],
+"c": 3,
+"k": "180 ÷ 9 = 20; 2 × 20 = 40.",
+"b": "Matemática, razão"
+},
+{
+"id": "1b497f9a",
+"n": 1,
+"e": "Uma multa de R$ 195,23 paga com 20% de desconto fica em, aproximadamente,",
+"a": [
+"R$ 175,23.",
+"R$ 165,95.",
+"R$ 146,42.",
+"R$ 159,20.",
+"R$ 156,18."
+],
+"c": 4,
+"k": "195,23 × 0,8 = 156,184.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "ca9ca026",
+"n": 1,
+"e": "Uma viatura consome 1 litro a cada 9 km. Para rodar 450 km por dia durante 4 dias, precisa de",
+"a": [
+"50 litros.",
+"200 litros.",
+"150 litros.",
+"250 litros.",
+"180 litros."
+],
+"c": 1,
+"k": "1.800 ÷ 9 = 200.",
+"b": "Matemática, razão"
 },
 {
 "id": "92be4951",
 "n": 2,
 "e": "Se 5 agentes vistoriam 60 veículos em 4 horas, 8 agentes, no mesmo ritmo, em 6 horas, vistoriam",
 "a": [
+"144 veículos.",
 "96 veículos.",
 "108 veículos.",
-"144 veículos.",
 "160 veículos.",
 "120 veículos."
 ],
-"c": 2,
+"c": 0,
 "k": "60 ÷ (5 × 4) = 3 veículos por agente por hora. 3 × 8 × 6 = 144.",
 "b": "Regra de três composta"
 },
@@ -234,57 +609,12 @@
 "igual.",
 "4% maior.",
 "20% menor.",
-"2% menor.",
-"4% menor."
+"4% menor.",
+"2% menor."
 ],
-"c": 4,
+"c": 3,
 "k": "1,20 × 0,80 = 0,96. O desconto incide sobre um valor maior.",
 "b": "Porcentagens sucessivas"
-},
-{
-"id": "4d78e5be",
-"n": 2,
-"e": "Uma equipe de 3 pessoas será formada a partir de 5 homens e 4 mulheres, com exatamente 2 mulheres. O número de equipes possíveis é",
-"a": [
-"40.",
-"20.",
-"30.",
-"60.",
-"84."
-],
-"c": 2,
-"k": "C(4,2) × C(5,1) = 6 × 5 = 30.",
-"b": "Combinação"
-},
-{
-"id": "1f3c005d",
-"n": 2,
-"e": "Dois agentes são sorteados, sem reposição, de um grupo com 4 homens e 6 mulheres. A probabilidade de serem duas mulheres é",
-"a": [
-"1/3.",
-"9/25.",
-"3/5.",
-"1/6.",
-"2/5."
-],
-"c": 0,
-"k": "6/10 × 5/9 = 30/90 = 1/3. Com reposição daria 9/25.",
-"b": "Probabilidade"
-},
-{
-"id": "e648d989",
-"n": 2,
-"e": "Quantas senhas de 3 algarismos distintos podem ser formadas com os algarismos de 0 a 9, podendo começar por zero?",
-"a": [
-"120.",
-"720.",
-"1.000.",
-"504.",
-"648."
-],
-"c": 1,
-"k": "10 × 9 × 8 = 720. Se fosse um número de três algarismos, não começaria por zero, e seriam 648.",
-"b": "Arranjo"
 },
 {
 "id": "d5b45fb4",
@@ -300,6 +630,141 @@
 "c": 3,
 "k": "0,6 × 0,4 = 0,24. 120 ÷ 0,24 = 500.",
 "b": "Porcentagem de porcentagem"
+},
+{
+"id": "e7f89586",
+"n": 2,
+"e": "Se 4 pedreiros constroem um muro de 30 m em 5 dias, 6 pedreiros constroem 72 m, no mesmo ritmo, em",
+"a": [
+"8 dias.",
+"12 dias.",
+"6 dias.",
+"9 dias.",
+"10 dias."
+],
+"c": 0,
+"k": "Cada pedreiro faz 1,5 m por dia. Seis fazem 9 m por dia. 72 ÷ 9 = 8.",
+"b": "Matemática, regra de três composta"
+},
+{
+"id": "70f50ebb",
+"n": 2,
+"e": "Se 10 agentes, trabalhando 6 horas por dia, concluem uma tarefa em 12 dias, 9 agentes, 8 horas por dia, concluem em",
+"a": [
+"11 dias.",
+"12 dias.",
+"10 dias.",
+"15 dias.",
+"9 dias."
+],
+"c": 2,
+"k": "10 × 6 × 12 = 720. 720 ÷ (9 × 8) = 10.",
+"b": "Matemática, regra de três composta"
+},
+{
+"id": "9d1996c9",
+"n": 2,
+"e": "Dividindo 390 em partes inversamente proporcionais a 2, 3 e 4, a maior parte é",
+"a": [
+"130.",
+"173.",
+"120.",
+"180.",
+"90."
+],
+"c": 3,
+"k": "Usa 1/2, 1/3 e 1/4, ou 6, 4 e 3. Soma 13; 390 ÷ 13 = 30; 6 × 30 = 180.",
+"b": "Matemática, divisão inversamente proporcional"
+},
+{
+"id": "c3ec8fea",
+"n": 2,
+"e": "Para voltar ao preço original depois de um desconto de 20%, é preciso aumentar o preço em",
+"a": [
+"25%.",
+"30%.",
+"22%.",
+"80%.",
+"20%."
+],
+"c": 0,
+"k": "De 100 para 80; voltar exige 20 sobre 80 = 25%.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "d0f94ac6",
+"n": 2,
+"e": "Uma mistura de 50 litros tem 20% de álcool. Acrescentando 10 litros de álcool puro, a porcentagem de álcool passa a",
+"a": [
+"40%, exatamente.",
+"25%, exatamente.",
+"36,7%, aproximadamente.",
+"33,3%, aproximadamente.",
+"30%, exatamente."
+],
+"c": 3,
+"k": "Havia 10 litros de álcool. Agora 20 em 60 litros, um terço.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "0af43061",
+"n": 2,
+"e": "Em um concurso, 60% dos inscritos são homens. Faltaram 10% dos homens e 20% das mulheres. A porcentagem de ausentes entre os inscritos é",
+"a": [
+"12%.",
+"14%.",
+"30%.",
+"18%.",
+"15%."
+],
+"c": 1,
+"k": "10% de 60 = 6; 20% de 40 = 8; total 14 em 100.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "aae741d7",
+"n": 2,
+"e": "Um trabalho é feito por A em 6 horas e por B em 3 horas. Juntos, levam",
+"a": [
+"3 horas.",
+"4 horas e 30 minutos.",
+"2 horas.",
+"1 hora e 30 minutos.",
+"2 horas e 30 minutos."
+],
+"c": 2,
+"k": "Em 1 hora: 1/6 + 1/3 = 1/2 do trabalho.",
+"b": "Matemática, trabalho conjunto"
+},
+{
+"id": "dca8d35c",
+"n": 2,
+"e": "O preço com 15% de acréscimo é R$ 276,00. O preço sem acréscimo é",
+"a": [
+"R$ 235,00.",
+"R$ 234,60.",
+"R$ 245,00.",
+"R$ 261,00.",
+"R$ 240,00."
+],
+"c": 4,
+"k": "276 ÷ 1,15 = 240. Tirar 15% de 276 é o erro comum.",
+"b": "Matemática, porcentagem"
+},
+{
+"id": "7b4bae61",
+"n": 2,
+"e": "A razão entre as idades de dois agentes é 5/7, e a soma é 72 anos. A diferença entre as idades é",
+"a": [
+"6 anos.",
+"12 anos.",
+"18 anos.",
+"14 anos.",
+"10 anos."
+],
+"c": 1,
+"k": "72 ÷ 12 = 6. Idades 30 e 42.",
+"b": "Matemática, razão"
 }
 ]
 }

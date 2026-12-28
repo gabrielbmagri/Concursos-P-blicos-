@@ -47,51 +47,6 @@
 "b": "CP, art. 18, I"
 },
 {
-"id": "844cf0b8",
-"n": 0,
-"e": "São causas de exclusão da ilicitude previstas no art. 23 do Código Penal:",
-"a": [
-"menoridade penal, embriaguez voluntária, emoção intensa, paixão e doença mental.",
-"arrependimento eficaz, desistência voluntária e arrependimento posterior.",
-"estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito.",
-"legítima defesa, coação moral irresistível, erro de tipo e menoridade.",
-"estado de necessidade, obediência hierárquica, prescrição e perdão."
-],
-"c": 2,
-"k": "Coação moral irresistível, obediência hierárquica e menoridade atuam na culpabilidade, não na ilicitude.",
-"b": "CP, art. 23"
-},
-{
-"id": "a101b951",
-"n": 0,
-"e": "São penalmente inimputáveis, ficando sujeitos às normas da legislação especial, os menores de",
-"a": [
-"14 anos.",
-"16 anos.",
-"12 anos.",
-"18 anos.",
-"21 anos."
-],
-"c": 3,
-"k": "O art. 27 repete a regra do art. 228 da Constituição. O critério é puramente biológico: basta a idade na data do fato.",
-"b": "CP, art. 27"
-},
-{
-"id": "9be71997",
-"n": 0,
-"e": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas,",
-"a": [
-"na medida de sua culpabilidade.",
-"pela metade, se não for o executor.",
-"somente se praticar o verbo do tipo.",
-"desde que haja ajuste prévio e escrito.",
-"sempre em partes iguais."
-],
-"c": 0,
-"k": "É a regra do concurso de pessoas. Não se exige acordo prévio: basta aderir à vontade do outro.",
-"b": "CP, art. 29"
-},
-{
 "id": "e95907e5",
 "n": 0,
 "e": "\"Não há pena sem prévia cominação legal.\" A frase expressa o princípio da",
@@ -111,13 +66,13 @@
 "n": 0,
 "e": "O crime é consumado quando",
 "a": [
+"nele se reúnem todos os elementos de sua definição legal.",
 "o juiz profere a sentença condenatória.",
 "o agente inicia a execução e desiste antes do resultado.",
-"nele se reúnem todos os elementos de sua definição legal.",
 "a vítima registra a ocorrência na delegacia.",
 "o agente confessa o fato perante a autoridade."
 ],
-"c": 2,
+"c": 0,
 "k": "Consumação não depende de prisão nem de processo: basta que o tipo se complete.",
 "b": "CP, art. 14, I"
 },
@@ -129,87 +84,27 @@
 "motivo fútil, torpe ou cruel.",
 "ordem de superior hierárquico.",
 "emoção, paixão ou embriaguez.",
-"imprudência, negligência ou imperícia.",
-"vontade livre e consciente."
+"vontade livre e consciente.",
+"imprudência, negligência ou imperícia."
 ],
-"c": 3,
+"c": 4,
 "k": "Imprudência é agir sem cautela; negligência, deixar de tomar cautela; imperícia, falta de aptidão técnica.",
 "b": "CP, art. 18, II"
-},
-{
-"id": "389abc68",
-"n": 0,
-"e": "Quem usa moderadamente dos meios necessários para repelir injusta agressão, atual ou iminente, a direito seu ou de outrem age em",
-"a": [
-"legítima defesa.",
-"exercício regular de direito.",
-"estado de necessidade.",
-"estrito cumprimento de dever legal.",
-"erro de proibição."
-],
-"c": 0,
-"k": "Legítima defesa responde a uma agressão humana injusta; estado de necessidade, a um perigo.",
-"b": "CP, art. 25"
-},
-{
-"id": "20ee9007",
-"n": 0,
-"e": "Quem, para fugir de um incêndio que não provocou, quebra a porta do vizinho por não ter outra saída age em",
-"a": [
-"legítima defesa.",
-"estrito cumprimento de dever legal.",
-"crime impossível.",
-"arrependimento eficaz.",
-"estado de necessidade."
-],
-"c": 4,
-"k": "Há perigo atual, não provocado e inevitável de outro modo, com sacrifício razoável.",
-"b": "CP, art. 24"
-},
-{
-"id": "2deda6d7",
-"n": 0,
-"e": "Assinale a alternativa que NÃO exclui a imputabilidade penal.",
-"a": [
-"O desenvolvimento mental incompleto que suprime a compreensão do fato.",
-"A doença mental que retira toda a capacidade de entendimento.",
-"A embriaguez completa decorrente de força maior.",
-"A menoridade.",
-"A emoção."
-],
-"c": 4,
-"k": "Emoção e paixão não excluem a imputabilidade, mas podem reduzir a pena em alguns crimes, como o homicídio privilegiado.",
-"b": "CP, art. 28, I"
 },
 {
 "id": "38c234d7",
 "n": 0,
 "e": "O agente que quer matar e efetua o disparo, mas é impedido de prosseguir pela chegada da guarda, responde por",
 "a": [
-"tentativa.",
 "desistência voluntária.",
 "crime consumado.",
+"tentativa.",
 "arrependimento posterior.",
 "crime impossível."
 ],
-"c": 0,
+"c": 2,
 "k": "A interrupção veio de fora, por circunstância alheia à vontade dele.",
 "b": "CP, art. 14, II"
-},
-{
-"id": "86e7b361",
-"n": 0,
-"e": "Quem se embriaga voluntariamente e comete um crime",
-"a": [
-"é tratado como menor de dezoito anos.",
-"só responde se for reincidente.",
-"é isento de pena, por falta de consciência.",
-"é imputável e responde pelo fato.",
-"tem a pena sempre reduzida de um a dois terços."
-],
-"c": 3,
-"k": "A embriaguez voluntária ou culposa não exclui a imputabilidade. Só a completa e acidental isenta.",
-"b": "CP, art. 28, II"
 },
 {
 "id": "7b0f812d",
@@ -218,28 +113,13 @@
 "a": [
 "retroage se o crime for hediondo.",
 "retroage se houver clamor público.",
-"só se aplica a fatos posteriores à sua entrada em vigor.",
 "alcança todos os fatos ainda não julgados.",
+"só se aplica a fatos posteriores à sua entrada em vigor.",
 "alcança fatos ocorridos até um ano antes."
 ],
-"c": 2,
+"c": 3,
 "k": "A irretroatividade só cede em favor do agente.",
 "b": "CP, arts. 1º e 2º; CF, art. 5º, XL"
-},
-{
-"id": "3e8b36c4",
-"n": 0,
-"e": "O policial que cumpre mandado de prisão e, para isso, restringe a liberdade do procurado age em",
-"a": [
-"estado de necessidade.",
-"estrito cumprimento de dever legal.",
-"arrependimento eficaz.",
-"legítima defesa de terceiro.",
-"crime de constrangimento ilegal."
-],
-"c": 1,
-"k": "É o dever imposto por lei ao agente público que afasta a ilicitude. O excesso continua punível.",
-"b": "CP, art. 23, III"
 },
 {
 "id": "7d0141b0",
@@ -249,10 +129,10 @@
 "cessam os efeitos penais e também a obrigação de reparar o dano.",
 "cessa a execução, mas João continua reincidente.",
 "a pena continua, pois a sentença já transitou em julgado.",
-"a pena é reduzida de um a dois terços, conforme o caso.",
-"cessam a execução e os efeitos penais da sentença condenatória."
+"cessam a execução e os efeitos penais da sentença condenatória.",
+"a pena é reduzida de um a dois terços, conforme o caso."
 ],
-"c": 4,
+"c": 3,
 "k": "É a abolitio criminis. Ela apaga os efeitos penais, inclusive a reincidência, mas não os civis: o dever de indenizar permanece.",
 "b": "CP, art. 2º, caput"
 },
@@ -262,12 +142,12 @@
 "e": "A lei posterior que, de qualquer modo, favorecer o agente",
 "a": [
 "aplica-se aos fatos anteriores somente se a vítima concordar.",
-"aplica-se aos fatos anteriores, ainda que decididos por sentença transitada em julgado.",
 "aplica-se aos fatos anteriores, desde que não haja sentença definitiva.",
+"aplica-se aos fatos anteriores, ainda que decididos por sentença transitada em julgado.",
 "aplica-se apenas aos fatos praticados depois de sua entrada em vigor.",
 "não se aplica se o condenado já tiver iniciado o cumprimento da pena."
 ],
-"c": 1,
+"c": 2,
 "k": "A retroatividade benéfica alcança até a coisa julgada. O erro mais cobrado é condicioná-la à ausência de trânsito em julgado.",
 "b": "CP, art. 2º, parágrafo único"
 },
@@ -277,12 +157,12 @@
 "e": "Ricardo atira contra o desafeto com intenção de matar, erra o primeiro disparo e, embora tenha mais munição, decide parar e ir embora. A vítima não é atingida. Ricardo",
 "a": [
 "responde por crime impossível, com isenção de pena.",
-"responde por homicídio culposo, na forma tentada.",
 "responde só pelos atos já praticados, por desistência voluntária.",
+"responde por homicídio culposo, na forma tentada.",
 "tem a pena reduzida pelo arrependimento posterior.",
 "responde por tentativa de homicídio, com pena reduzida."
 ],
-"c": 2,
+"c": 1,
 "k": "Ele podia prosseguir e não quis: desistência voluntária, art. 15. Regra prática: \"posso, mas não quero\" é desistência; \"quero, mas não posso\" é tentativa.",
 "b": "CP, art. 15"
 },
@@ -293,11 +173,11 @@
 "a": [
 "até o recebimento da denúncia, em crime praticado com grave ameaça.",
 "até a sentença de primeiro grau, em qualquer crime contra o patrimônio.",
-"até o trânsito em julgado, em crime sem violência ou grave ameaça à pessoa.",
 "até o recebimento da denúncia ou da queixa, em crime sem violência ou grave ameaça à pessoa.",
+"até o trânsito em julgado, em crime sem violência ou grave ameaça à pessoa.",
 "até o oferecimento da denúncia, em crime cometido com ou sem violência."
 ],
-"c": 3,
+"c": 2,
 "k": "São dois filtros: crime sem violência ou grave ameaça e reparação até o recebimento (não o oferecimento) da denúncia ou queixa. No roubo, portanto, não cabe.",
 "b": "CP, art. 16"
 },
@@ -309,10 +189,10 @@
 "desistência voluntária, por falta de resultado.",
 "homicídio tentado, pois houve intenção de matar.",
 "crime impossível, por ineficácia absoluta do meio.",
-"crime impossível, por absoluta impropriedade do objeto.",
-"homicídio consumado, pois a vítima está morta."
+"homicídio consumado, pois a vítima está morta.",
+"crime impossível, por absoluta impropriedade do objeto."
 ],
-"c": 3,
+"c": 4,
 "k": "A arma (meio) era eficaz; o problema é o objeto: não há vida a tirar. Seria ineficácia do meio se a arma não tivesse condição alguma de disparar.",
 "b": "CP, art. 17"
 },
@@ -323,58 +203,13 @@
 "a": [
 "tenha interesse econômico na evitação do dano.",
 "presenciou o fato por acaso, ainda que sem vínculo algum.",
-"tenha por lei obrigação de cuidado, proteção ou vigilância.",
 "tenha parentesco com o autor do crime, em qualquer grau.",
+"tenha por lei obrigação de cuidado, proteção ou vigilância.",
 "soube do fato depois de consumado o resultado."
 ],
-"c": 2,
+"c": 3,
 "k": "O art. 13, § 2º, prevê três garantidores: dever legal, quem assumiu a responsabilidade de impedir o resultado e quem criou o risco. Quem apenas presencia pode responder por omissão de socorro.",
 "b": "CP, art. 13, § 2º"
-},
-{
-"id": "0347d02c",
-"n": 1,
-"e": "Um guarda municipal usa moderadamente os meios necessários para repelir agressão injusta e iminente contra terceiro. Sua conduta está amparada pela",
-"a": [
-"legítima defesa, que alcança direito próprio ou alheio.",
-"legítima defesa, desde que a agressão já tenha começado.",
-"inexigibilidade de conduta diversa, que afasta a culpabilidade.",
-"obediência hierárquica, em razão do cargo que ocupa.",
-"excludente do estado de necessidade, por haver perigo atual."
-],
-"c": 0,
-"k": "A legítima defesa cabe contra agressão atual ou iminente e protege direito seu ou de outra pessoa. O estado de necessidade pressupõe perigo, não agressão injusta.",
-"b": "CP, art. 25"
-},
-{
-"id": "32783517",
-"n": 1,
-"e": "Conforme o parágrafo único do art. 25 do Código Penal, considera-se também em legítima defesa o agente de segurança pública que",
-"a": [
-"dispara contra pessoa em fuga, desde que tenha ordenado a parada por três vezes.",
-"repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
-"emprega força para obter informação urgente sobre crime em andamento.",
-"dispara contra veículo que desobedece a ordem de parada em bloqueio viário.",
-"reage a ofensa verbal feita durante o exercício da função pública."
-],
-"c": 1,
-"k": "A regra veio com o Pacote Anticrime e exige os requisitos do caput: meios necessários, moderação, agressão injusta. Não é licença geral para atirar.",
-"b": "CP, art. 25, parágrafo único"
-},
-{
-"id": "46a62f64",
-"n": 1,
-"e": "Não pode alegar estado de necessidade quem",
-"a": [
-"sacrificou bem de valor menor que o protegido.",
-"não provocou o perigo por sua vontade.",
-"agiu diante de perigo atual e inevitável.",
-"agiu para salvar direito alheio.",
-"tinha o dever legal de enfrentar o perigo."
-],
-"c": 4,
-"k": "É o art. 24, § 1º. Bombeiro e policial, por exemplo, não podem fugir do risco próprio da função sacrificando direito de terceiro.",
-"b": "CP, art. 24, § 1º"
 },
 {
 "id": "0ea9fe2f",
@@ -384,10 +219,10 @@
 "tentativa de homicídio, com a pena reduzida de um a dois terços.",
 "crime impossível, porque o veneno não produziu o resultado.",
 "arrependimento posterior, com redução da pena de um a dois terços.",
-"arrependimento eficaz, e ele responde só pelos atos já praticados.",
-"desistência voluntária, porque ele não terminou a execução."
+"desistência voluntária, porque ele não terminou a execução.",
+"arrependimento eficaz, e ele responde só pelos atos já praticados."
 ],
-"c": 3,
+"c": 4,
 "k": "A execução terminou e ele impediu o resultado: arrependimento eficaz. Na desistência, o agente para no meio.",
 "b": "CP, art. 15"
 },
@@ -397,29 +232,14 @@
 "e": "Salvo disposição em contrário, a tentativa é punida com a pena do crime consumado",
 "a": [
 "substituída por multa.",
-"diminuída de um sexto a um terço.",
 "diminuída de um a dois terços.",
+"diminuída de um sexto a um terço.",
 "diminuída da metade.",
 "sem diminuição."
 ],
-"c": 2,
+"c": 1,
 "k": "Quanto mais perto da consumação, menor a redução.",
 "b": "CP, art. 14, parágrafo único"
-},
-{
-"id": "5d9d014b",
-"n": 1,
-"e": "Na participação de menor importância, a pena",
-"a": [
-"é sempre substituída por prestação de serviços.",
-"pode ser diminuída de um sexto a um terço.",
-"é igual à do autor, sem redução possível.",
-"deve ser diminuída de um a dois terços.",
-"fica extinta se o partícipe confessar."
-],
-"c": 1,
-"k": "Não confunda com quem quis participar de crime menos grave, que recebe a pena desse crime.",
-"b": "CP, art. 29, § 1º"
 },
 {
 "id": "bcf18564",
@@ -443,11 +263,11 @@
 "a": [
 "apropriação indébita.",
 "furto.",
+"roubo.",
 "receptação.",
-"dano simples.",
-"roubo."
+"dano simples."
 ],
-"c": 4,
+"c": 2,
 "k": "O art. 16 exige crime sem violência ou grave ameaça à pessoa.",
 "b": "CP, art. 16"
 },
@@ -557,184 +377,19 @@
 "b": "CP, art. 17"
 },
 {
-"id": "8e094dd6",
-"n": 1,
-"e": "Quanto à legítima defesa, assinale a alternativa correta.",
-"a": [
-"Protege direito próprio ou de terceiro.",
-"Só protege a vida e a integridade física.",
-"Exige que a agressão já tenha terminado.",
-"Dispensa a moderação no uso dos meios.",
-"Pode ser alegada contra agressão justa."
-],
-"c": 0,
-"k": "Agressão atual ou iminente, injusta, com meios necessários e uso moderado. Qualquer direito pode ser defendido.",
-"b": "CP, art. 25"
-},
-{
-"id": "2951cb03",
-"n": 1,
-"e": "Caio agride Beto. Horas depois, já em casa, Beto volta e atira em Caio, que dormia. Quanto a Beto,",
-"a": [
-"há estado de necessidade, por perigo futuro.",
-"há exercício regular do direito de resposta.",
-"não há legítima defesa, pois a agressão já havia cessado.",
-"há legítima defesa, pois Caio agrediu primeiro.",
-"há legítima defesa, com excesso apenas culposo."
-],
-"c": 2,
-"k": "Defesa contra agressão passada é vingança. A lei exige agressão atual ou iminente.",
-"b": "CP, art. 25"
-},
-{
-"id": "3a79cb0e",
-"n": 1,
-"e": "O estado de necessidade NÃO pode ser alegado por quem",
-"a": [
-"enfrenta perigo atual.",
-"não tinha outro meio de evitar o perigo.",
-"salva direito de terceiro.",
-"age para salvar um bem próprio.",
-"provocou o perigo por sua vontade."
-],
-"c": 4,
-"k": "O art. 24 exige perigo atual \"que não provocou por sua vontade\". Também não pode quem tem o dever legal de enfrentá-lo.",
-"b": "CP, art. 24"
-},
-{
-"id": "97b6cf86",
-"n": 1,
-"e": "Quando era razoável exigir-se o sacrifício do direito ameaçado, a pena de quem agiu alegando estado de necessidade",
-"a": [
-"será excluída em qualquer caso.",
-"será substituída por medida de segurança.",
-"poderá ser reduzida de um a dois terços.",
-"não poderá sofrer alteração.",
-"será aumentada de um terço."
-],
-"c": 2,
-"k": "Não há exclusão do crime, mas a pena pode ser reduzida.",
-"b": "CP, art. 24, § 2º"
-},
-{
-"id": "244344eb",
-"n": 1,
-"e": "Com 17 anos e 11 meses, um jovem comete ato definido como crime. Ele",
-"a": [
-"responde como adulto, se o crime for hediondo.",
-"responde ao completar 18 anos, pelo Código Penal.",
-"responde como adulto, por estar perto da maioridade.",
-"não sofre consequência alguma.",
-"fica sujeito à legislação especial, e não ao Código Penal."
-],
-"c": 4,
-"k": "Vale a idade na data do fato. Aplica-se o ECA.",
-"b": "CP, art. 27; ECA, art. 104"
-},
-{
-"id": "9ed9e059",
-"n": 1,
-"e": "Por perturbação da saúde mental, o agente não era inteiramente capaz de entender o caráter ilícito do fato. A consequência é",
-"a": [
-"possível redução da pena de um a dois terços.",
-"nenhuma alteração na pena.",
-"aumento da pena pela periculosidade.",
-"isenção de pena em qualquer hipótese.",
-"extinção do processo sem julgamento."
-],
-"c": 0,
-"k": "\"Não era inteiramente capaz\": semi-imputável, pena reduzida. \"Era inteiramente incapaz\": inimputável, isento.",
-"b": "CP, art. 26, parágrafo único"
-},
-{
-"id": "adebc926",
-"n": 1,
-"e": "Um guarda imobiliza corretamente o suspeito e, com ele já dominado, continua a agredi-lo. O guarda",
-"a": [
-"não responde, se o suspeito for culpado.",
-"está amparado pelo dever legal.",
-"responde apenas na esfera disciplinar.",
-"responde pelo excesso doloso.",
-"está amparado pela legítima defesa."
-],
-"c": 3,
-"k": "A justificativa cobre só o necessário. Cessada a resistência, o que excede é crime.",
-"b": "CP, art. 23, parágrafo único"
-},
-{
-"id": "44ae36af",
-"n": 1,
-"e": "Dois amigos combinam um furto; um vigia a rua e o outro subtrai os bens. Quem vigiou",
-"a": [
-"responde só como testemunha.",
-"responde pelo furto, na medida de sua culpabilidade.",
-"não responde, pois nada subtraiu.",
-"responde por receptação.",
-"responde por omissão de socorro."
-],
-"c": 1,
-"k": "\"Quem, de qualquer modo, concorre para o crime\" incide nas penas dele.",
-"b": "CP, art. 29"
-},
-{
 "id": "4aa1b1d2",
 "n": 2,
 "e": "Um motorista em alta velocidade percebe que pode atropelar alguém, mas acredita sinceramente que sua habilidade evitará o acidente. Ele atropela e mata um pedestre. O elemento subjetivo é",
 "a": [
+"culpa consciente, pois previu o resultado e confiou que não ocorreria.",
 "dolo direto, pois dirigia voluntariamente em alta velocidade.",
 "dolo eventual, pois previu o resultado e aceitou sua ocorrência.",
 "culpa inconsciente, pois não previu o resultado que era previsível.",
-"caso fortuito, pois o resultado foi involuntário.",
-"culpa consciente, pois previu o resultado e confiou que não ocorreria."
-],
-"c": 4,
-"k": "A previsão existe tanto na culpa consciente quanto no dolo eventual. O que separa é a atitude: confiar que não ocorrerá (culpa) ou aceitar que ocorra (dolo).",
-"b": "CP, art. 18"
-},
-{
-"id": "983b8aca",
-"n": 2,
-"e": "Quanto ao excesso nas causas de exclusão da ilicitude, o Código Penal estabelece que o agente",
-"a": [
-"não responderá, pois a ação inicial era lícita.",
-"responderá pelo excesso doloso ou culposo.",
-"responderá apenas se causar a morte do agressor.",
-"terá a pena reduzida pela metade em qualquer caso.",
-"responderá apenas pelo excesso doloso."
-],
-"c": 1,
-"k": "O parágrafo único do art. 23 vale para todas as excludentes. A conduta começa lícita e passa a ser punível no ponto em que ultrapassa o necessário.",
-"b": "CP, art. 23, parágrafo único"
-},
-{
-"id": "a0662d4d",
-"n": 2,
-"e": "No concurso de pessoas, se algum dos concorrentes quis participar de crime menos grave,",
-"a": [
-"será aplicada a pena deste, aumentada até a metade se era previsível o resultado mais grave.",
-"será aplicada a pena deste, aumentada de dois terços em qualquer hipótese.",
-"ficará isento de pena, por não ter desejado o resultado mais grave.",
-"será aplicada a pena do crime mais grave, sem qualquer redução.",
-"será aplicada a pena do crime mais grave, reduzida de um sexto a um terço."
+"caso fortuito, pois o resultado foi involuntário."
 ],
 "c": 0,
-"k": "É a cooperação dolosamente distinta (art. 29, § 2º). A redução de 1/6 a 1/3 pertence à participação de menor importância (§ 1º).",
-"b": "CP, art. 29, §§ 1º e 2º"
-},
-{
-"id": "e625ade3",
-"n": 2,
-"e": "Assinale a alternativa correta sobre a imputabilidade penal.",
-"a": [
-"A embriaguez voluntária completa isenta de pena, por ausência de consciência no momento do fato.",
-"O menor emancipado pelo casamento passa a ser imputável a partir dos dezesseis anos.",
-"A embriaguez completa por caso fortuito, que retira toda a capacidade de entendimento, isenta de pena.",
-"A emoção e a paixão excluem a imputabilidade quando forem intensas e comprovadas por laudo.",
-"A doença mental isenta de pena, ainda que o agente entenda o caráter ilícito do fato."
-],
-"c": 2,
-"k": "O art. 28 diz que emoção, paixão e embriaguez voluntária ou culposa não excluem a imputabilidade. A doença mental só isenta se o agente era inteiramente incapaz de entender ou de se determinar. Emancipação civil não muda a idade penal.",
-"b": "CP, arts. 26 a 28"
+"k": "A previsão existe tanto na culpa consciente quanto no dolo eventual. O que separa é a atitude: confiar que não ocorrerá (culpa) ou aceitar que ocorra (dolo).",
+"b": "CP, art. 18"
 },
 {
 "id": "e5d1eaef",
@@ -752,32 +407,17 @@
 "b": "CP, arts. 13 e 14"
 },
 {
-"id": "fbaea01f",
-"n": 2,
-"e": "Rui aceita ajudar em um furto em casa vazia. O comparsa, sem avisar, encontra o morador e o mata. Se o resultado mais grave era previsível para Rui, ele",
-"a": [
-"responde por homicídio culposo.",
-"responde pelo furto, sem qualquer aumento.",
-"fica isento de pena, por não estar no local.",
-"responde pelo latrocínio, com a mesma pena do comparsa.",
-"recebe a pena do crime menos grave, aumentada até a metade."
-],
-"c": 4,
-"k": "É a cooperação dolosamente distinta. Se o resultado não fosse previsível, não haveria o aumento.",
-"b": "CP, art. 29, § 2º"
-},
-{
 "id": "ebc7e306",
 "n": 2,
 "e": "Analise as afirmativas.\nI. A abolitio criminis faz cessar os efeitos penais da sentença condenatória.\nII. A lei mais favorável se aplica mesmo após o trânsito em julgado.\nIII. A abolitio criminis apaga também a obrigação civil de reparar o dano.\nEstá correto o que se afirma em",
 "a": [
-"II, apenas.",
 "I e II, apenas.",
+"II, apenas.",
 "I, II e III.",
 "II e III, apenas.",
 "I e III, apenas."
 ],
-"c": 1,
+"c": 0,
 "k": "O art. 2º fala em efeitos \"penais\". Os civis, como indenizar, permanecem.",
 "b": "CP, art. 2º"
 },
@@ -788,11 +428,11 @@
 "a": [
 "Na desistência, a execução nem começa; na tentativa, a execução já foi encerrada.",
 "Na desistência, o resultado ocorre por acidente; na tentativa, por vontade do agente.",
-"Na desistência, o agente pode prosseguir, mas não quer; na tentativa, quer, mas não pode.",
 "Na desistência, o agente quer prosseguir, mas não pode; na tentativa, pode, mas não quer.",
-"Na desistência, há pena reduzida de dois terços; na tentativa, há isenção completa de pena."
+"Na desistência, há pena reduzida de dois terços; na tentativa, há isenção completa de pena.",
+"Na desistência, o agente pode prosseguir, mas não quer; na tentativa, quer, mas não pode."
 ],
-"c": 2,
+"c": 4,
 "k": "É a fórmula de Frank. Na desistência, ele responde só pelos atos já praticados.",
 "b": "CP, arts. 14 e 15"
 },
@@ -803,11 +443,11 @@
 "a": [
 "negligência, por deixar de agir.",
 "culpa gravíssima, equiparada ao dolo.",
-"culpa consciente, por aceitar o resultado.",
 "imperícia.",
+"culpa consciente, por aceitar o resultado.",
 "imprudência, por omissão de cautela."
 ],
-"c": 3,
+"c": 2,
 "k": "Imperícia: falta de aptidão técnica. Dirigir em alta velocidade seria imprudência; não revisar os freios, negligência.",
 "b": "CP, art. 18, II"
 },
@@ -816,90 +456,15 @@
 "n": 2,
 "e": "O parágrafo único do art. 18 do Código Penal estabelece que, salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime senão quando o pratica dolosamente. Disso decorre que",
 "a": [
-"não há crime culposo sem previsão legal expressa.",
 "todo crime admite a forma culposa.",
+"não há crime culposo sem previsão legal expressa.",
 "o dano culposo é punido com pena reduzida.",
 "a culpa se presume em crimes de trânsito.",
 "o crime culposo é punido como o doloso."
 ],
-"c": 0,
+"c": 1,
 "k": "Por isso, quebrar sem querer a janela do vizinho não é crime de dano, só ilícito civil.",
 "b": "CP, art. 18, parágrafo único"
-},
-{
-"id": "56a51180",
-"n": 2,
-"e": "Dopado por terceiro sem saber, e inteiramente incapaz de entender o que fazia, Davi agride um colega. Davi",
-"a": [
-"tem a pena reduzida, por embriaguez culposa.",
-"é isento de pena, por embriaguez completa e acidental.",
-"responde normalmente, por embriaguez voluntária.",
-"responde por lesão culposa, por falta de cuidado.",
-"responde em dobro, por embriaguez preordenada."
-],
-"c": 1,
-"k": "Embriaguez completa por caso fortuito ou força maior e incapacidade total: isenção. Se a incapacidade fosse parcial, redução.",
-"b": "CP, art. 28, §§ 1º e 2º"
-},
-{
-"id": "0ea53665",
-"n": 2,
-"e": "Um guarda, com a vítima mantida refém sob a mira de arma, repele o risco de agressão com os meios necessários e moderados. Sobre a legítima defesa do agente de segurança, é correto afirmar que ela",
-"a": [
-"só vale para policiais militares.",
-"impede qualquer apuração do fato.",
-"dispensa a moderação no uso dos meios.",
-"autoriza atirar depois da rendição.",
-"depende dos requisitos do caput do art. 25."
-],
-"c": 4,
-"k": "O parágrafo único começa com \"observados os requisitos previstos no caput\": necessidade e moderação continuam exigidas.",
-"b": "CP, art. 25, parágrafo único"
-},
-{
-"id": "f0f468d7",
-"n": 2,
-"e": "Para salvar a vida de um pedestre, um motorista desvia e destrói um muro, sem alternativa. No plano penal, o motorista",
-"a": [
-"não comete crime, pois agiu em legítima defesa.",
-"comete dano qualificado por motivo egoístico.",
-"não comete crime, pois agiu em estado de necessidade.",
-"comete dano, com a pena reduzida de um terço.",
-"comete dano culposo, por imprudência."
-],
-"c": 2,
-"k": "Perigo atual, sacrifício de bem de menor valor para salvar a vida. Não há agressão humana a repelir.",
-"b": "CP, art. 24"
-},
-{
-"id": "55b82f6b",
-"n": 2,
-"e": "Durante uma perseguição, o agente dispara contra o suspeito desarmado que foge de costas, sem risco a ninguém, e alega estrito cumprimento do dever legal. A alegação é",
-"a": [
-"improcedente, pois a lei não impõe nem autoriza esse disparo.",
-"procedente, se o suspeito tiver antecedentes.",
-"improcedente, pois só o juiz pode cumprir dever legal.",
-"procedente, se houver ordem do comandante.",
-"procedente, pois a fuga caracteriza agressão atual."
-],
-"c": 0,
-"k": "A Lei 13.060 considera ilegítimo o uso de arma contra pessoa em fuga desarmada que não represente risco.",
-"b": "CP, art. 23, III; Lei 13.060/2014, art. 2º, parágrafo único"
-},
-{
-"id": "db2e4fc0",
-"n": 2,
-"e": "Assinale a alternativa INCORRETA sobre a parte geral do Código Penal.",
-"a": [
-"A lei mais benéfica pode retroagir.",
-"A omissão pode ser penalmente relevante.",
-"A tentativa admite redução da pena.",
-"A paixão exclui a imputabilidade penal.",
-"O excesso culposo na legítima defesa é punível."
-],
-"c": 3,
-"k": "Emoção e paixão não excluem a imputabilidade (art. 28, I).",
-"b": "CP, arts. 2º, 13, 14, 23 e 28"
 }
 ]
 }

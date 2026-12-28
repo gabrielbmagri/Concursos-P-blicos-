@@ -1,0 +1,695 @@
+{
+"textos": {},
+"q": [
+{
+"id": "5518ba82",
+"n": 0,
+"e": "No Windows, o atalho de teclado para copiar um item selecionado é",
+"a": [
+"Ctrl + X.",
+"Ctrl + V.",
+"Ctrl + P.",
+"Ctrl + C.",
+"Ctrl + Z."
+],
+"c": 3,
+"k": "V cola, X recorta, Z desfaz, P imprime.",
+"b": "Windows"
+},
+{
+"id": "1a78da92",
+"n": 0,
+"e": "O atalho do Windows para colar um item copiado é",
+"a": [
+"Ctrl + C.",
+"Ctrl + V.",
+"Ctrl + P.",
+"Ctrl + Z.",
+"Ctrl + X."
+],
+"c": 1,
+"k": "C copia, X recorta, V cola, Z desfaz, P imprime.",
+"b": "Windows, atalhos"
+},
+{
+"id": "2303029e",
+"n": 0,
+"e": "O atalho do Windows para recortar um item é",
+"a": [
+"Ctrl + A.",
+"Ctrl + V.",
+"Ctrl + S.",
+"Ctrl + X.",
+"Ctrl + Y."
+],
+"c": 3,
+"k": "Recortar e colar move; copiar e colar duplica.",
+"b": "Windows, atalhos"
+},
+{
+"id": "e451aa33",
+"n": 0,
+"e": "No Windows, o atalho que desfaz a última ação é",
+"a": [
+"Ctrl + Y.",
+"Alt + F4.",
+"Ctrl + F.",
+"Ctrl + D.",
+"Ctrl + Z."
+],
+"c": 4,
+"k": "Ctrl + Y refaz o que foi desfeito.",
+"b": "Windows, atalhos"
+},
+{
+"id": "5e917cc6",
+"n": 0,
+"e": "Para alternar entre as janelas abertas no Windows, usa-se",
+"a": [
+"Shift + Tab.",
+"Alt + F4.",
+"Alt + Tab.",
+"Windows + L.",
+"Ctrl + Esc."
+],
+"c": 2,
+"k": "Windows + Tab abre a Visão de Tarefas.",
+"b": "Windows, atalhos"
+},
+{
+"id": "7e319f55",
+"n": 0,
+"e": "O atalho Alt + F4, no Windows, serve para",
+"a": [
+"fechar a janela ou o programa ativo.",
+"abrir o Explorador de Arquivos.",
+"renomear um arquivo.",
+"minimizar todas as janelas.",
+"copiar a tela."
+],
+"c": 0,
+"k": "Na área de trabalho, sem janela ativa, abre a opção de desligar.",
+"b": "Windows, atalhos"
+},
+{
+"id": "08b17f68",
+"n": 0,
+"e": "O atalho Windows + E abre",
+"a": [
+"as Configurações.",
+"o Explorador de Arquivos.",
+"a Central de Ações.",
+"a caixa Executar.",
+"o navegador padrão."
+],
+"c": 1,
+"k": "E de Explorer. Windows + I abre Configurações; Windows + R, Executar.",
+"b": "Windows, atalhos"
+},
+{
+"id": "5db58612",
+"n": 0,
+"e": "O atalho Windows + D serve para",
+"a": [
+"abrir a Lixeira.",
+"duplicar a tela.",
+"desligar o computador.",
+"excluir o arquivo selecionado.",
+"mostrar a área de trabalho."
+],
+"c": 4,
+"k": "D de desktop. Repetido, restaura as janelas.",
+"b": "Windows, atalhos"
+},
+{
+"id": "3a96fb8d",
+"n": 0,
+"e": "O atalho Windows + I abre",
+"a": [
+"a tela de bloqueio.",
+"a internet.",
+"as Configurações.",
+"o Explorador de Arquivos.",
+"a Lixeira."
+],
+"c": 2,
+"k": "É o caminho mais rápido para ajustar rede, contas e personalização.",
+"b": "Windows, atalhos"
+},
+{
+"id": "5cff35c4",
+"n": 0,
+"e": "A tecla que renomeia o arquivo selecionado no Explorador de Arquivos é",
+"a": [
+"F1.",
+"F5.",
+"F10.",
+"F2.",
+"F12."
+],
+"c": 3,
+"k": "F5 atualiza a janela; F1 abre a ajuda.",
+"b": "Windows, atalhos"
+},
+{
+"id": "be02e06e",
+"n": 0,
+"e": "O gerenciador que organiza arquivos e pastas no Windows chama-se",
+"a": [
+"Prompt de Comando.",
+"Bloco de Notas.",
+"Gerenciador de Tarefas.",
+"Painel de Som.",
+"Explorador de Arquivos."
+],
+"c": 4,
+"k": "O Gerenciador de Tarefas trata de programas e processos em execução.",
+"b": "Windows, Explorador de Arquivos"
+},
+{
+"id": "d70fbcc1",
+"n": 0,
+"e": "Os arquivos excluídos do disco local do Windows, em regra, vão para",
+"a": [
+"a Lixeira.",
+"a pasta Documentos.",
+"o Painel de Controle.",
+"a pasta Downloads.",
+"a Área de Transferência."
+],
+"c": 0,
+"k": "De lá é possível restaurar para o local original.",
+"b": "Windows, Lixeira"
+},
+{
+"id": "f18255cf",
+"n": 0,
+"e": "A barra que mostra os programas abertos e fixados, normalmente na parte inferior da tela do Windows, é a barra de",
+"a": [
+"status do teclado.",
+"endereços.",
+"título.",
+"tarefas.",
+"rolagem."
+],
+"c": 3,
+"k": "A barra de título fica no alto de cada janela.",
+"b": "Windows, interface"
+},
+{
+"id": "8b20885e",
+"n": 0,
+"e": "A extensão que identifica um arquivo executável no Windows é",
+"a": [
+".jpg.",
+".exe.",
+".docx.",
+".txt.",
+".pdf."
+],
+"c": 1,
+"k": "Arquivos .exe recebidos de desconhecidos são risco de malware.",
+"b": "Windows, arquivos"
+},
+{
+"id": "2559d2e6",
+"n": 0,
+"e": "A extensão .zip indica um arquivo",
+"a": [
+"de planilha.",
+"de texto puro.",
+"compactado.",
+"de áudio.",
+"de vídeo."
+],
+"c": 2,
+"k": "Compactar reúne e reduz arquivos. O Windows abre .zip sem programa extra.",
+"b": "Windows, arquivos"
+},
+{
+"id": "4f13948e",
+"n": 0,
+"e": "O editor de texto simples, sem formatação avançada, que acompanha o Windows é",
+"a": [
+"o Excel.",
+"o PowerPoint.",
+"o Bloco de Notas.",
+"o Word.",
+"o Paint."
+],
+"c": 2,
+"k": "Ele salva em .txt. O Paint é editor de imagens.",
+"b": "Windows, acessórios"
+},
+{
+"id": "c61410b3",
+"n": 1,
+"e": "No Windows 10 e 11, com a configuração padrão, um arquivo do disco local excluído com a tecla Delete",
+"a": [
+"é movido para a pasta Documentos.",
+"vai para a Lixeira e pode ser restaurado.",
+"é apagado de forma definitiva e imediata.",
+"fica oculto na área de trabalho.",
+"é enviado automaticamente por e-mail ao usuário."
+],
+"c": 1,
+"k": "Com Shift + Delete, o arquivo não passa pela Lixeira.",
+"b": "Windows"
+},
+{
+"id": "21644a44",
+"n": 1,
+"e": "No Windows, um atalho na área de trabalho é",
+"a": [
+"um backup automático do programa, atualizado todos os dias.",
+"um tipo de vírus que substitui o arquivo original.",
+"uma pasta protegida por senha do administrador.",
+"uma cópia completa do arquivo, que ocupa o mesmo espaço em disco.",
+"um ícone que aponta para o arquivo ou programa, sem ser o próprio item."
+],
+"c": 4,
+"k": "Apagar o atalho não apaga o original. A setinha no ícone ajuda a reconhecê-lo.",
+"b": "Windows"
+},
+{
+"id": "fc8ffd22",
+"n": 1,
+"e": "No Explorador de Arquivos do Windows, para selecionar arquivos que NÃO estão em sequência, deve-se clicar neles mantendo pressionada a tecla",
+"a": [
+"Ctrl.",
+"Esc.",
+"Alt.",
+"Shift.",
+"Tab."
+],
+"c": 0,
+"k": "Shift seleciona um intervalo contínuo; Ctrl + A seleciona tudo.",
+"b": "Windows"
+},
+{
+"id": "51afc9c7",
+"n": 1,
+"e": "O atalho do Windows que bloqueia rapidamente a tela do computador é",
+"a": [
+"Windows + D.",
+"Ctrl + Esc.",
+"Windows + L.",
+"Alt + Tab.",
+"Windows + E."
+],
+"c": 2,
+"k": "E abre o Explorador; D mostra a área de trabalho; Alt + Tab alterna janelas; Ctrl + Esc abre o menu Iniciar.",
+"b": "Windows; segurança"
+},
+{
+"id": "13f279eb",
+"n": 1,
+"e": "Para selecionar vários arquivos em sequência no Explorador de Arquivos, clica-se no primeiro e, no último, com a tecla",
+"a": [
+"Tab pressionada.",
+"Ctrl pressionada.",
+"Esc pressionada.",
+"Alt pressionada.",
+"Shift pressionada."
+],
+"c": 4,
+"k": "Shift: intervalo contínuo. Ctrl: itens alternados.",
+"b": "Windows, seleção"
+},
+{
+"id": "40389846",
+"n": 1,
+"e": "Para excluir um arquivo sem enviá-lo à Lixeira, usa-se",
+"a": [
+"Ctrl + Delete.",
+"Delete, somente.",
+"Tab + Delete.",
+"Shift + Delete.",
+"Alt + Delete."
+],
+"c": 3,
+"k": "A exclusão é definitiva para fins de Lixeira, por isso o Windows pede confirmação.",
+"b": "Windows, Lixeira"
+},
+{
+"id": "99c3954f",
+"n": 1,
+"e": "O atalho Ctrl + Shift + Esc abre diretamente",
+"a": [
+"o Gerenciador de Tarefas.",
+"a Lixeira.",
+"o menu Iniciar.",
+"o Windows Update.",
+"a Ferramenta de Captura."
+],
+"c": 0,
+"k": "É usado para encerrar programa travado e ver uso de CPU e memória.",
+"b": "Windows, atalhos"
+},
+{
+"id": "33109206",
+"n": 1,
+"e": "Um programa travou e não responde. A ferramenta adequada para encerrá-lo é",
+"a": [
+"a Restauração do Sistema.",
+"o Gerenciador de Tarefas.",
+"a Limpeza de Disco.",
+"o Explorador de Arquivos.",
+"o Bloco de Notas."
+],
+"c": 1,
+"k": "Seleciona-se o programa e escolhe-se \"Finalizar tarefa\".",
+"b": "Windows, Gerenciador de Tarefas"
+},
+{
+"id": "342684b7",
+"n": 1,
+"e": "O atalho Windows + Shift + S permite",
+"a": [
+"salvar todos os arquivos.",
+"silenciar o som.",
+"capturar parte da tela.",
+"desligar o computador.",
+"abrir a pesquisa."
+],
+"c": 2,
+"k": "Abre a Ferramenta de Captura, e a imagem vai para a Área de Transferência.",
+"b": "Windows, atalhos"
+},
+{
+"id": "358896c4",
+"n": 1,
+"e": "O atalho Windows + V abre",
+"a": [
+"o Visualizador de Fotos.",
+"o histórico da Área de Transferência.",
+"a visão de tarefas.",
+"as configurações de vídeo.",
+"o volume do sistema."
+],
+"c": 1,
+"k": "Ele permite colar itens copiados antes do último, se o histórico estiver ativado.",
+"b": "Windows, atalhos"
+},
+{
+"id": "2b71422f",
+"n": 1,
+"e": "A Área de Transferência é",
+"a": [
+"um serviço de armazenamento em nuvem da Microsoft.",
+"o local onde ficam os arquivos excluídos do computador.",
+"uma pasta que guarda os arquivos baixados da internet.",
+"um espaço temporário para itens copiados ou recortados.",
+"uma barra que mostra os programas abertos."
+],
+"c": 3,
+"k": "Ao desligar, o conteúdo comum se perde.",
+"b": "Windows, Área de Transferência"
+},
+{
+"id": "523d0afe",
+"n": 1,
+"e": "Ao arrastar um arquivo de uma pasta para outra no mesmo disco, o Windows, por padrão,",
+"a": [
+"copia o arquivo.",
+"compacta o arquivo.",
+"cria um atalho.",
+"exclui o arquivo.",
+"move o arquivo."
+],
+"c": 4,
+"k": "Entre discos diferentes, o padrão é copiar. É pegadinha clássica.",
+"b": "Windows, Explorador de Arquivos"
+},
+{
+"id": "3f5a16ef",
+"n": 1,
+"e": "Ao arrastar um arquivo do disco C: para um pen drive, o Windows, por padrão,",
+"a": [
+"copia o arquivo.",
+"exclui o original.",
+"compacta o arquivo.",
+"cria um atalho.",
+"move o arquivo."
+],
+"c": 0,
+"k": "Unidades diferentes: cópia. Com Shift pressionado, move.",
+"b": "Windows, Explorador de Arquivos"
+},
+{
+"id": "b6d87b88",
+"n": 1,
+"e": "Arquivo excluído diretamente de um pen drive, em regra,",
+"a": [
+"vai para a Lixeira e pode ser restaurado.",
+"permanece oculto no pen drive por 30 dias.",
+"não vai para a Lixeira do computador.",
+"é enviado ao OneDrive.",
+"fica guardado na pasta Downloads."
+],
+"c": 2,
+"k": "A Lixeira padrão serve às unidades internas. Em mídia removível, a exclusão é direta.",
+"b": "Windows, Lixeira"
+},
+{
+"id": "2cdb38d3",
+"n": 1,
+"e": "NÃO pode ser usado em nome de arquivo no Windows o caractere",
+"a": [
+"ç",
+"(",
+"-",
+"?",
+"_"
+],
+"c": 3,
+"k": "São proibidos: \\ / : * ? \" < > e a barra vertical. Hífen, sublinhado, parênteses e cedilha são aceitos.",
+"b": "Windows, nomes de arquivos"
+},
+{
+"id": "6b4f829e",
+"n": 1,
+"e": "O caminho C:\\Escala\\Janeiro\\plantao.xlsx indica que o arquivo está na pasta",
+"a": [
+"plantao, que fica dentro da pasta Janeiro.",
+"Escala, fora do disco C:.",
+"Escala, que fica dentro da pasta Janeiro.",
+"Janeiro, na raiz de um pen drive.",
+"Janeiro, que fica dentro da pasta Escala."
+],
+"c": 4,
+"k": "Lê-se da esquerda para a direita: disco, pasta, subpasta, arquivo.",
+"b": "Windows, caminhos"
+},
+{
+"id": "3f3c3dba",
+"n": 1,
+"e": "Excluir o atalho de um programa na área de trabalho",
+"a": [
+"desinstala o programa.",
+"não desinstala o programa.",
+"impede o uso do programa.",
+"move o programa para a Lixeira.",
+"apaga os documentos do programa."
+],
+"c": 1,
+"k": "O atalho só aponta para o original. Para desinstalar, use Configurações, Aplicativos.",
+"b": "Windows, atalhos de arquivo"
+},
+{
+"id": "6b9ae762",
+"n": 1,
+"e": "Para desinstalar corretamente um programa no Windows 11, o caminho é",
+"a": [
+"Configurações, Aplicativos, Aplicativos instalados.",
+"Área de trabalho, excluir o atalho do programa.",
+"Lixeira, Esvaziar, Confirmar exclusão.",
+"Configurações, Personalização, Temas.",
+"Explorador de Arquivos, excluir a pasta do programa."
+],
+"c": 0,
+"k": "Apagar a pasta ou o atalho deixa registros e pode causar erros.",
+"b": "Windows, Configurações"
+},
+{
+"id": "cf5ea3f5",
+"n": 1,
+"e": "A opção Suspender, no Windows,",
+"a": [
+"apaga os arquivos temporários e a Lixeira.",
+"desliga o computador por completo, sem consumir energia.",
+"encerra todos os programas e reinicia o sistema.",
+"mantém a sessão na memória e reduz o consumo de energia.",
+"encerra a conta do usuário e fecha os arquivos."
+],
+"c": 3,
+"k": "Hibernar salva a sessão no disco e desliga. Reiniciar fecha tudo e liga de novo.",
+"b": "Windows, energia"
+},
+{
+"id": "a03a21a1",
+"n": 1,
+"e": "O recurso do Windows que mantém o sistema atualizado com correções de segurança é o",
+"a": [
+"Cortana.",
+"OneDrive.",
+"Windows Update.",
+"Paint.",
+"Windows Hello."
+],
+"c": 2,
+"k": "O Windows Hello trata de entrada por PIN, rosto ou digital.",
+"b": "Windows, atualização"
+},
+{
+"id": "01f9ac6b",
+"n": 1,
+"e": "O antivírus nativo do Windows 10 e 11 é o",
+"a": [
+"Windows Hello.",
+"Microsoft Defender.",
+"Microsoft Edge.",
+"BitLocker.",
+"Bloco de Notas."
+],
+"c": 1,
+"k": "O BitLocker criptografa o disco.",
+"b": "Windows, segurança"
+},
+{
+"id": "c8c7b411",
+"n": 2,
+"e": "Um usuário precisa liberar espaço no disco de um computador com Windows 11. A ação adequada é",
+"a": [
+"usar o Sensor de Armazenamento, em Configurações, para remover arquivos temporários.",
+"trocar o papel de parede por uma cor sólida, na opção Personalização.",
+"reduzir o brilho da tela e fechar a área de notificação, em Configurações.",
+"aumentar a quantidade de memória RAM instalada na placa-mãe do computador.",
+"excluir os atalhos da área de trabalho, que ocupam o espaço dos programas."
+],
+"c": 0,
+"k": "Fica em Sistema > Armazenamento. RAM não é espaço em disco, e atalhos ocupam quase nada.",
+"b": "Windows, configurações"
+},
+{
+"id": "80b114f3",
+"n": 2,
+"e": "Analise as afirmativas sobre o Windows.\nI. Duas pastas na mesma pasta podem ter nomes idênticos.\nII. Um arquivo pode ser restaurado da Lixeira para o local de origem.\nIII. Uma pasta pode conter outras pastas.\nEstá correto o que se afirma em",
+"a": [
+"II e III, apenas.",
+"I e III, apenas.",
+"III, apenas.",
+"I, II e III.",
+"I e II, apenas."
+],
+"c": 0,
+"k": "I é falsa: no mesmo local não pode haver duas pastas com o mesmo nome.",
+"b": "Windows, arquivos e pastas"
+},
+{
+"id": "7e9d76c7",
+"n": 2,
+"e": "Um arquivo \"relatorio.pdf\" foi renomeado para \"relatorio.docx\". O efeito é que",
+"a": [
+"o Windows impede sempre a troca de extensão de arquivos.",
+"o conteúdo é convertido de forma automática para o formato do Word.",
+"o arquivo passa a ocupar metade do espaço em disco.",
+"o arquivo é excluído, por incompatibilidade de formatos.",
+"o conteúdo continua em PDF, e o Word pode não abri-lo corretamente."
+],
+"c": 4,
+"k": "Mudar a extensão não converte. É preciso exportar ou salvar no outro formato.",
+"b": "Windows, extensões"
+},
+{
+"id": "7ad2e0f3",
+"n": 2,
+"e": "Na pesquisa do Explorador de Arquivos, para localizar todos os arquivos com extensão .xlsx, digita-se",
+"a": [
+"\"xlsx*\"",
+"@xlsx",
+"*.xlsx",
+"#.xlsx",
+"xlsx?"
+],
+"c": 2,
+"k": "O asterisco substitui qualquer sequência de caracteres; o ponto de interrogação, um só.",
+"b": "Windows, pesquisa"
+},
+{
+"id": "583a93d4",
+"n": 2,
+"e": "O usuário quer que apenas pessoas com sua senha usem sua conta e deixa a mesa por minutos, com programas abertos. A melhor ação é",
+"a": [
+"desligar o monitor no botão.",
+"minimizar as janelas com Windows + D.",
+"fechar o navegador com Alt + F4.",
+"esvaziar a Lixeira.",
+"bloquear a tela com Windows + L."
+],
+"c": 4,
+"k": "O bloqueio mantém os programas abertos e exige senha para voltar.",
+"b": "Windows, segurança"
+},
+{
+"id": "78fb4545",
+"n": 2,
+"e": "Sobre contas de usuário no Windows, é correto afirmar que a conta padrão",
+"a": [
+"só pode ser usada em computadores sem senha.",
+"não faz alterações que afetem todo o sistema sem senha de administrador.",
+"é apagada sempre que o computador é reiniciado.",
+"tem exatamente os mesmos poderes de uma conta de administrador.",
+"não permite salvar arquivos nem navegar na internet."
+],
+"c": 1,
+"k": "Usar conta padrão no dia a dia reduz o estrago de um malware.",
+"b": "Windows, contas"
+},
+{
+"id": "a748c690",
+"n": 2,
+"e": "Um arquivo com atributo \"Somente leitura\" pode ser",
+"a": [
+"aberto, mas as alterações não são salvas sobre o original sem mudar o atributo.",
+"impresso, mas não pode ser copiado para outra pasta.",
+"aberto apenas por administradores, que não podem copiá-lo.",
+"alterado livremente, mas não pode ser aberto por outros usuários.",
+"apenas excluído, sem possibilidade de abertura."
+],
+"c": 0,
+"k": "O programa pede para salvar com outro nome.",
+"b": "Windows, atributos"
+},
+{
+"id": "78e57c10",
+"n": 2,
+"e": "Assinale a alternativa que associa corretamente o atalho e a função.",
+"a": [
+"Windows + R: reiniciar o computador.",
+"Windows + E: encerrar o programa.",
+"Windows + L: listar os arquivos.",
+"Windows + P: escolher como projetar a tela.",
+"Windows + M: abrir a música."
+],
+"c": 3,
+"k": "L bloqueia, R abre Executar, M minimiza as janelas, E abre o Explorador.",
+"b": "Windows, atalhos"
+},
+{
+"id": "804577e1",
+"n": 2,
+"e": "Um usuário criou o arquivo \"escala\" e não vê se é .docx ou .xlsx. Para exibir as extensões no Explorador do Windows 11, usa-se o menu",
+"a": [
+"Classificar, Data, Mais recentes primeiro.",
+"Novo, Atalho, Procurar no computador.",
+"Visualizar, Mostrar, Extensões de nomes de arquivos.",
+"Início, Lixeira, Propriedades da Lixeira.",
+"Ferramentas, Imprimir, Formato de saída."
+],
+"c": 2,
+"k": "Ver a extensão ajuda a identificar golpe do tipo \"foto.jpg.exe\".",
+"b": "Windows, Explorador de Arquivos"
+}
+]
+}

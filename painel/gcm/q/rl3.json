@@ -1,0 +1,740 @@
+{
+"textos": {},
+"q": [
+{
+"id": "289e1295",
+"n": 0,
+"e": "O próximo termo da sequência 3, 6, 12, 24, ... é",
+"a": [
+"48.",
+"30.",
+"42.",
+"36.",
+"27."
+],
+"c": 0,
+"k": "Cada termo é o dobro do anterior.",
+"b": "Sequências"
+},
+{
+"id": "c96b80c0",
+"n": 0,
+"e": "O próximo termo da sequência 5, 9, 13, 17, ... é",
+"a": [
+"23.",
+"19.",
+"21.",
+"22.",
+"20."
+],
+"c": 2,
+"k": "Soma 4 a cada passo.",
+"b": "Lógica, sequências"
+},
+{
+"id": "9eb1be74",
+"n": 0,
+"e": "O próximo termo da sequência 80, 40, 20, 10, ... é",
+"a": [
+"2.",
+"4.",
+"5.",
+"8.",
+"0."
+],
+"c": 2,
+"k": "Divide por 2.",
+"b": "Lógica, sequências"
+},
+{
+"id": "71fe4c15",
+"n": 0,
+"e": "O próximo termo da sequência 1, 4, 9, 16, 25, ... é",
+"a": [
+"36.",
+"34.",
+"30.",
+"49.",
+"35."
+],
+"c": 0,
+"k": "São os quadrados: 1², 2², 3², 4², 5², 6².",
+"b": "Lógica, sequências"
+},
+{
+"id": "6b64bedd",
+"n": 0,
+"e": "O próximo termo da sequência B, D, F, H, ... é",
+"a": [
+"I.",
+"L.",
+"G.",
+"J.",
+"K."
+],
+"c": 3,
+"k": "Pula uma letra de cada vez.",
+"b": "Lógica, sequências"
+},
+{
+"id": "656b8d27",
+"n": 0,
+"e": "O próximo termo da sequência 100, 93, 86, 79, ... é",
+"a": [
+"69.",
+"73.",
+"70.",
+"71.",
+"72."
+],
+"c": 4,
+"k": "Subtrai 7.",
+"b": "Lógica, sequências"
+},
+{
+"id": "b548851c",
+"n": 0,
+"e": "Todo guarda é servidor. Paulo é guarda. Logo,",
+"a": [
+"todo servidor é guarda.",
+"Paulo é servidor.",
+"Paulo é o único guarda.",
+"Paulo não é servidor.",
+"nenhum servidor é guarda."
+],
+"c": 1,
+"k": "Se o conjunto dos guardas está dentro do de servidores, Paulo também está.",
+"b": "Lógica, argumentos"
+},
+{
+"id": "2a3091d0",
+"n": 0,
+"e": "\"Se chove, a rua alaga. Choveu. Logo, a rua alagou.\" O argumento é",
+"a": [
+"inválido, porque falta uma premissa.",
+"uma sentença aberta.",
+"inválido, porque a conclusão é falsa.",
+"válido.",
+"uma contradição."
+],
+"c": 3,
+"k": "Afirmou-se a condição, então vale a consequência (modus ponens).",
+"b": "Lógica, argumentos"
+},
+{
+"id": "9a645f21",
+"n": 0,
+"e": "Em uma fila, Rui está à frente de Sara, e Sara está à frente de Téo. Então,",
+"a": [
+"Téo está à frente de Sara.",
+"Téo está à frente de Rui.",
+"Rui é o último da fila.",
+"Sara é a primeira da fila.",
+"Rui está à frente de Téo."
+],
+"c": 4,
+"k": "A ordem é Rui, Sara, Téo.",
+"b": "Lógica, ordenação"
+},
+{
+"id": "bb99446f",
+"n": 0,
+"e": "No diagrama, \"Nenhum A é B\" é representado por",
+"a": [
+"dois círculos sem ponto em comum.",
+"dois círculos que se cruzam.",
+"um único círculo.",
+"um círculo dentro do outro.",
+"dois círculos iguais e sobrepostos."
+],
+"c": 0,
+"k": "Sem elemento em comum: conjuntos disjuntos.",
+"b": "Lógica, diagramas"
+},
+{
+"id": "2b9d1666",
+"n": 0,
+"e": "\"Todo A é B\", em diagrama, é representado por",
+"a": [
+"um círculo B vazio.",
+"o círculo A dentro do círculo B.",
+"dois círculos que só se tocam.",
+"o círculo B dentro do círculo A.",
+"dois círculos separados."
+],
+"c": 1,
+"k": "Todos os elementos de A estão em B, mas B pode ter outros.",
+"b": "Lógica, diagramas"
+},
+{
+"id": "ead83193",
+"n": 0,
+"e": "Hoje é terça-feira. Daqui a 10 dias será",
+"a": [
+"sábado.",
+"quinta-feira.",
+"sexta-feira.",
+"domingo.",
+"quarta-feira."
+],
+"c": 2,
+"k": "10 = 7 + 3. Terça mais 3 dias é sexta.",
+"b": "Lógica, calendário"
+},
+{
+"id": "7cdc7646",
+"n": 1,
+"e": "Sabe-se que: \"Se Ana está de plantão, Bruno está de folga\" e \"Bruno não está de folga\". Conclui-se que",
+"a": [
+"nada se pode afirmar sobre Ana.",
+"Bruno está de férias.",
+"Ana não está de plantão.",
+"Ana e Bruno estão de folga.",
+"Ana está de plantão."
+],
+"c": 2,
+"k": "Modus tollens: se a consequência é falsa, a condição também é.",
+"b": "Validade de argumentos"
+},
+{
+"id": "db2adb6a",
+"n": 1,
+"e": "Todo agente do grupo A fala inglês. Nenhum agente que fala inglês trabalha no turno da noite. Logo,",
+"a": [
+"nenhum agente do turno do dia fala inglês.",
+"todo agente do turno da noite é do grupo A.",
+"algum agente do grupo A trabalha no turno da noite.",
+"todo agente que fala inglês é do grupo A.",
+"nenhum agente do grupo A trabalha no turno da noite."
+],
+"c": 4,
+"k": "O conjunto A está dentro de \"fala inglês\", que não toca \"turno da noite\".",
+"b": "Diagramas lógicos"
+},
+{
+"id": "5f4ad789",
+"n": 1,
+"e": "O próximo termo da sequência 2, 3, 5, 8, 12, 17, ... é",
+"a": [
+"22.",
+"23.",
+"25.",
+"21.",
+"24."
+],
+"c": 1,
+"k": "As diferenças são 1, 2, 3, 4, 5; a próxima é 6.",
+"b": "Sequências"
+},
+{
+"id": "e195a494",
+"n": 1,
+"e": "A próxima letra da sequência A, C, F, J, ... (alfabeto de 26 letras) é",
+"a": [
+"M.",
+"P.",
+"N.",
+"O.",
+"L."
+],
+"c": 3,
+"k": "Avança 2, 3, 4 e depois 5 posições: J (10ª) + 5 = O (15ª).",
+"b": "Sequências de letras"
+},
+{
+"id": "672049dc",
+"n": 1,
+"e": "O próximo termo da sequência 1, 1, 2, 3, 5, 8, 13, ... é",
+"a": [
+"21.",
+"18.",
+"16.",
+"20.",
+"26."
+],
+"c": 0,
+"k": "Cada termo é a soma dos dois anteriores (Fibonacci).",
+"b": "Lógica, sequências"
+},
+{
+"id": "ab3cc31d",
+"n": 1,
+"e": "O próximo termo da sequência 2, 6, 12, 20, 30, ... é",
+"a": [
+"40.",
+"36.",
+"44.",
+"42.",
+"50."
+],
+"c": 3,
+"k": "As diferenças são 4, 6, 8, 10 e 12. Também 1×2, 2×3, 3×4...",
+"b": "Lógica, sequências"
+},
+{
+"id": "bd36b565",
+"n": 1,
+"e": "O próximo termo da sequência 3, 5, 9, 17, 33, ... é",
+"a": [
+"63.",
+"66.",
+"65.",
+"57.",
+"49."
+],
+"c": 2,
+"k": "Dobra e subtrai 1.",
+"b": "Lógica, sequências"
+},
+{
+"id": "99d9cdbd",
+"n": 1,
+"e": "O próximo termo da sequência 7, 10, 8, 11, 9, 12, ... é",
+"a": [
+"13.",
+"14.",
+"15.",
+"11.",
+"10."
+],
+"c": 4,
+"k": "Alterna +3 e -2.",
+"b": "Lógica, sequências"
+},
+{
+"id": "d148eb6f",
+"n": 1,
+"e": "O próximo termo da sequência Z, X, V, T, ... é",
+"a": [
+"U.",
+"R.",
+"S.",
+"Q.",
+"P."
+],
+"c": 1,
+"k": "Anda duas letras para trás.",
+"b": "Lógica, sequências"
+},
+{
+"id": "4449b909",
+"n": 1,
+"e": "O próximo par da sequência A1, C4, E9, G16, ... é",
+"a": [
+"H25.",
+"I25.",
+"I36.",
+"I20.",
+"J25."
+],
+"c": 1,
+"k": "As letras pulam de duas em duas; os números são quadrados.",
+"b": "Lógica, sequências"
+},
+{
+"id": "9e4004da",
+"n": 1,
+"e": "A palavra GUARDA é escrita repetidamente: GUARDAGUARDA... A 100ª letra é",
+"a": [
+"R.",
+"D.",
+"G.",
+"A.",
+"U."
+],
+"c": 0,
+"k": "O ciclo tem 6 letras. 100 = 6 × 16 + 4. A 4ª letra de GUARDA é R.",
+"b": "Lógica, ciclos"
+},
+{
+"id": "dc7f8898",
+"n": 1,
+"e": "\"Se estudo, passo. Não passei. Logo, não estudei.\" O argumento é",
+"a": [
+"válido, apenas se eu tiver estudado.",
+"inválido, pois a conclusão repete a premissa.",
+"inválido, pois nega a condição.",
+"inválido, pois não há conclusão.",
+"válido, pois nega a consequência."
+],
+"c": 4,
+"k": "É o modus tollens.",
+"b": "Lógica, argumentos"
+},
+{
+"id": "3007b912",
+"n": 1,
+"e": "\"Se é carioca, é brasileiro. Lucas é brasileiro. Logo, Lucas é carioca.\" O argumento é",
+"a": [
+"inválido, pois nenhum carioca é brasileiro.",
+"válido, pois todo carioca é brasileiro.",
+"inválido, pois afirma a consequência.",
+"válido, pois as premissas são verdadeiras.",
+"válido, apenas se Lucas for carioca."
+],
+"c": 2,
+"k": "Lucas pode ser mineiro, por exemplo.",
+"b": "Lógica, falácias"
+},
+{
+"id": "97e76db8",
+"n": 1,
+"e": "\"Se chove, uso capa. Não chove. Logo, não uso capa.\" O argumento é",
+"a": [
+"válido, pois as premissas são verdadeiras.",
+"inválido, pois está chovendo.",
+"válido, pois a capa serve só para chuva.",
+"inválido, pois se pode usar capa sem chuva.",
+"válido, pois a condição foi negada."
+],
+"c": 3,
+"k": "Negar a condição não permite negar a consequência.",
+"b": "Lógica, falácias"
+},
+{
+"id": "e9d628aa",
+"n": 1,
+"e": "Todo atleta é disciplinado. Algum guarda é atleta. Logo,",
+"a": [
+"todo guarda é disciplinado.",
+"algum guarda não é disciplinado.",
+"todo disciplinado é guarda.",
+"algum guarda é disciplinado.",
+"nenhum guarda é disciplinado."
+],
+"c": 3,
+"k": "O guarda que é atleta também é disciplinado.",
+"b": "Lógica, silogismo"
+},
+{
+"id": "60f84a3a",
+"n": 1,
+"e": "Nenhum professor é militar. Todo sargento é militar. Logo,",
+"a": [
+"algum sargento é professor.",
+"nenhum sargento é professor.",
+"todo militar é sargento.",
+"todo professor é sargento.",
+"algum professor é sargento."
+],
+"c": 1,
+"k": "Sargentos estão dentro de militares, separados dos professores.",
+"b": "Lógica, silogismo"
+},
+{
+"id": "f8ffb881",
+"n": 1,
+"e": "São verdadeiras: \"Ou vou ao treino, ou vou ao cinema, mas não ambos\" e \"Não fui ao cinema\". Conclui-se que",
+"a": [
+"não fui ao treino.",
+"fui aos dois lugares.",
+"fui ao treino.",
+"não fui a lugar nenhum.",
+"fui ao cinema ontem."
+],
+"c": 2,
+"k": "Eliminada uma opção, resta a outra.",
+"b": "Lógica, silogismo disjuntivo"
+},
+{
+"id": "b324fb2c",
+"n": 1,
+"e": "São verdadeiras: \"Se Ana viaja, Beto fica\" e \"Se Beto fica, Caio trabalha\". Se Ana viajou, então",
+"a": [
+"Caio trabalha.",
+"Caio não trabalha.",
+"Beto trabalha.",
+"Beto não fica.",
+"Ana não trabalha."
+],
+"c": 0,
+"k": "Encadeamento: Ana viaja, Beto fica, Caio trabalha.",
+"b": "Lógica, encadeamento"
+},
+{
+"id": "1526d102",
+"n": 1,
+"e": "São verdadeiras: \"Se Ana viaja, Beto fica\" e \"Se Beto fica, Caio trabalha\". Se Caio não trabalhou, então",
+"a": [
+"Caio viajou.",
+"Beto trabalhou.",
+"Beto ficou.",
+"Ana viajou.",
+"Ana não viajou."
+],
+"c": 4,
+"k": "Volta negando: Caio não trabalha, Beto não fica, Ana não viaja.",
+"b": "Lógica, encadeamento"
+},
+{
+"id": "ac7740cc",
+"n": 1,
+"e": "Em uma corrida, Edu chegou antes de Fábio, Gil chegou depois de Fábio, e Hugo chegou antes de Edu. O segundo colocado foi",
+"a": [
+"Hugo.",
+"Fábio.",
+"impossível de definir.",
+"Gil.",
+"Edu."
+],
+"c": 4,
+"k": "Ordem: Hugo, Edu, Fábio, Gil.",
+"b": "Lógica, ordenação"
+},
+{
+"id": "f2b84ef8",
+"n": 1,
+"e": "Um mês de 31 dias começou em uma segunda-feira. O último dia do mês é",
+"a": [
+"quarta-feira.",
+"segunda-feira.",
+"quinta-feira.",
+"terça-feira.",
+"domingo."
+],
+"c": 0,
+"k": "O dia 29 volta a ser segunda; 30, terça; 31, quarta.",
+"b": "Lógica, calendário"
+},
+{
+"id": "e7482e71",
+"n": 1,
+"e": "Em um grupo de 50 pessoas, 30 falam inglês, 25 falam espanhol e 12 falam as duas línguas. O número de pessoas que não falam nenhuma das duas é",
+"a": [
+"17.",
+"12.",
+"7.",
+"5.",
+"8."
+],
+"c": 2,
+"k": "30 + 25 − 12 = 43 falam ao menos uma. 50 − 43 = 7.",
+"b": "Lógica, conjuntos"
+},
+{
+"id": "6b6e049e",
+"n": 1,
+"e": "De 80 motoristas, 45 têm moto, 50 têm carro e todos têm ao menos um dos dois. Quantos têm os dois?",
+"a": [
+"25.",
+"35.",
+"10.",
+"15.",
+"20."
+],
+"c": 3,
+"k": "45 + 50 − 80 = 15.",
+"b": "Lógica, conjuntos"
+},
+{
+"id": "1c7a85d4",
+"n": 1,
+"e": "De 60 guardas, 35 fizeram o curso A, 28 fizeram o curso B e 10 fizeram ambos. Quantos fizeram apenas o curso A?",
+"a": [
+"35.",
+"25.",
+"18.",
+"28.",
+"15."
+],
+"c": 1,
+"k": "35 − 10.",
+"b": "Lógica, conjuntos"
+},
+{
+"id": "9c4cd587",
+"n": 2,
+"e": "São verdadeiras: \"Se Caio mente, então Duda diz a verdade\"; \"Se Duda diz a verdade, então Eva mente\"; \"Eva não mente\". Logo,",
+"a": [
+"Caio mente e Duda diz a verdade.",
+"Caio não mente e Duda não diz a verdade.",
+"não é possível concluir nada sobre Caio.",
+"Caio não mente e Duda diz a verdade.",
+"Caio mente e Duda não diz a verdade."
+],
+"c": 1,
+"k": "De trás para frente: Eva não mente, logo Duda não diz a verdade, logo Caio não mente.",
+"b": "Encadeamento de condicionais"
+},
+{
+"id": "5526a8f8",
+"n": 2,
+"e": "Os amigos Léo, Max e Nei são guarda, médico e professor, não necessariamente nessa ordem. Léo não é guarda nem médico. Max não é guarda. Então,",
+"a": [
+"Léo é médico.",
+"Max é guarda.",
+"Nei é médico.",
+"Nei é guarda.",
+"Max é professor."
+],
+"c": 3,
+"k": "Léo é professor; Max, que não é guarda, é médico; sobra guarda para Nei.",
+"b": "Associação lógica"
+},
+{
+"id": "8a825f74",
+"n": 2,
+"e": "A sequência AZUL, AZUL, VERDE, BRANCO repete-se sempre nessa ordem. A 50ª cor é",
+"a": [
+"azul.",
+"verde.",
+"branco.",
+"preto.",
+"impossível de determinar."
+],
+"c": 0,
+"k": "O ciclo tem 4 elementos: 50 ÷ 4 dá resto 2, e o 2º elemento é azul.",
+"b": "Sequências de figuras"
+},
+{
+"id": "e89b06d0",
+"n": 2,
+"e": "\"Alguns motoristas são guardas\" e \"Todos os guardas são concursados\". Conclui-se necessariamente que",
+"a": [
+"alguns motoristas não são concursados.",
+"todos os concursados são guardas.",
+"nenhum motorista é concursado.",
+"todos os motoristas são concursados.",
+"alguns motoristas são concursados."
+],
+"c": 4,
+"k": "Os motoristas que são guardas estão no conjunto dos concursados. \"Alguns não são\" é possível, mas não é certo.",
+"b": "Quantificadores e argumentos"
+},
+{
+"id": "947b4b83",
+"n": 2,
+"e": "O próximo termo da sequência 1, 2, 6, 24, 120, ... é",
+"a": [
+"600.",
+"720.",
+"240.",
+"480.",
+"840."
+],
+"c": 1,
+"k": "Multiplica por 2, 3, 4, 5 e 6 (fatoriais).",
+"b": "Lógica, sequências"
+},
+{
+"id": "33e61993",
+"n": 2,
+"e": "O próximo termo da sequência 4, 7, 15, 28, 46, ... é",
+"a": [
+"69.",
+"64.",
+"70.",
+"66.",
+"74."
+],
+"c": 0,
+"k": "Diferenças: 3, 8, 13, 18 e 23. Somam 5 a cada passo.",
+"b": "Lógica, sequências"
+},
+{
+"id": "79f315a4",
+"n": 2,
+"e": "Na sequência de figuras feitas com palitos, a 1ª tem 4 palitos, a 2ª tem 7, a 3ª tem 10. A 20ª figura tem",
+"a": [
+"57 palitos.",
+"80 palitos.",
+"64 palitos.",
+"60 palitos.",
+"61 palitos."
+],
+"c": 4,
+"k": "Progressão aritmética: 4 + 19 × 3 = 61.",
+"b": "Lógica, sequências"
+},
+{
+"id": "360f0453",
+"n": 2,
+"e": "São verdadeiras: \"Se Rui é culpado, Sofia é inocente\"; \"Tina é culpada ou Sofia é culpada\"; \"Tina não é culpada\". Conclui-se que",
+"a": [
+"Tina e Rui são culpados.",
+"Sofia é inocente e Rui é culpado.",
+"Rui e Sofia são culpados.",
+"Sofia é culpada e Rui não é culpado.",
+"Rui e Sofia são inocentes."
+],
+"c": 3,
+"k": "Tina não é, logo Sofia é culpada. Então Sofia não é inocente, e Rui não é culpado.",
+"b": "Lógica, encadeamento"
+},
+{
+"id": "e1bb9841",
+"n": 2,
+"e": "Três caixas têm rótulos trocados, todos errados: \"canetas\", \"lápis\" e \"misto\". Retira-se um item da caixa \"misto\" e sai um lápis. A caixa com o rótulo \"canetas\" contém",
+"a": [
+"apenas canetas.",
+"apenas lápis.",
+"itens mistos.",
+"nenhum item.",
+"impossível saber."
+],
+"c": 2,
+"k": "A \"misto\" não é mista, então só tem lápis. Sobram a de canetas e a mista. Como o rótulo \"canetas\" está errado, ela não tem só canetas: é a mista.",
+"b": "Lógica, dedução"
+},
+{
+"id": "ae208fe6",
+"n": 2,
+"e": "Alice, Bia e Célia têm 25, 30 e 35 anos, não nessa ordem. Alice não é a mais nova. Bia é mais velha que Alice. As idades de Alice, Bia e Célia são",
+"a": [
+"25, 30 e 35.",
+"25, 35 e 30.",
+"35, 30 e 25.",
+"30, 35 e 25.",
+"30, 25 e 35."
+],
+"c": 3,
+"k": "Alice não tem 25 e não pode ter 35, pois Bia é mais velha. Logo tem 30, e Bia, 35.",
+"b": "Lógica, associação"
+},
+{
+"id": "d72dc8ba",
+"n": 2,
+"e": "De um grupo, sabe-se que \"algum A é B\" e \"algum B é C\". A respeito de A e C, pode-se concluir que",
+"a": [
+"algum A é C.",
+"nenhum A é C.",
+"todo A é C.",
+"algum C não é A.",
+"nada se conclui com certeza."
+],
+"c": 4,
+"k": "Os elementos de B ligados a A podem ser diferentes dos ligados a C.",
+"b": "Lógica, silogismo"
+},
+{
+"id": "5b9c465f",
+"n": 2,
+"e": "Apenas um dos três fala a verdade. Ivo: \"Eu não peguei a chave\". Jair: \"Ivo pegou a chave\". Karl: \"Eu não peguei a chave\". Só um deles pegou a chave. Quem pegou?",
+"a": [
+"Ivo ou Jair.",
+"Ivo.",
+"Karl.",
+"Não é possível saber.",
+"Jair."
+],
+"c": 2,
+"k": "Se foi Ivo: Jair e Karl dizem a verdade (duas). Se foi Jair: Ivo e Karl (duas). Se foi Karl: só Ivo diz a verdade.",
+"b": "Lógica, verdade e mentira"
+},
+{
+"id": "9cfb643a",
+"n": 2,
+"e": "Em uma pesquisa com 100 pessoas, 50 leem o jornal A, 40 leem o B, 30 leem o C, 15 leem A e B, 10 leem A e C, 12 leem B e C e 5 leem os três. Quantas não leem nenhum?",
+"a": [
+"12.",
+"15.",
+"7.",
+"10.",
+"17."
+],
+"c": 0,
+"k": "50 + 40 + 30 − 15 − 10 − 12 + 5 = 88. 100 − 88 = 12.",
+"b": "Lógica, conjuntos"
+}
+]
+}

@@ -3,16 +3,23 @@
   "meta": 20,
   "materias": [
     {"id":"dh","nome":"Direitos Humanos","bloco":"Conhecimentos Específicos","topicos":[
-      ["dh1","Teoria geral, Declaração Universal e Pacto de São José"],
-      ["dh2","Tortura, Regras de Bangkok e Código de Conduta da ONU"],
-      ["dh3","Racismo, Maria da Penha e população em situação de rua"]]},
+      ["dh1","Teoria geral e Declaração Universal"],
+      ["dh5","Pacto de São José da Costa Rica"],
+      ["dh2","Lei de Tortura"],
+      ["dh4","Regras de Bangkok e Código de Conduta da ONU"],
+      ["dh3","Racismo e população em situação de rua"],
+      ["dh6","Lei Maria da Penha"]]},
     {"id":"dp","nome":"Direito Penal","bloco":"Conhecimentos Específicos","topicos":[
-      ["dp1","Parte geral"],
-      ["dp2","Crimes contra a pessoa"],
+      ["dp1","Lei penal e teoria do crime"],
+      ["dp5","Ilicitude, imputabilidade e concurso de pessoas"],
+      ["dp2","Homicídio, feminicídio e lesão corporal"],
+      ["dp6","Omissão de socorro, ameaça, perseguição e violência psicológica"],
       ["dp3","Crimes contra o patrimônio"],
       ["dp4","Crimes contra a Administração Pública"]]},
     {"id":"pp","nome":"Direito Processual Penal","bloco":"Conhecimentos Específicos","topicos":[
-      ["pp1","Inquérito, cadeia de custódia, busca, prisão e algemas"]]},
+      ["pp1","Inquérito policial e cadeia de custódia"],
+      ["pp2","Busca pessoal, busca domiciliar e algemas"],
+      ["pp3","Prisão em flagrante e audiência de custódia"]]},
     {"id":"le","nome":"Legislação Extravagante","bloco":"Conhecimentos Específicos","topicos":[
       ["le1","Estatuto Geral das Guardas Municipais"],
       ["le2","Guarda Civil Municipal de Angra dos Reis"],
@@ -25,24 +32,35 @@
       ["le9","Crimes ambientais"]]},
     {"id":"da","nome":"Direito Administrativo","bloco":"Administrativo e Constitucional","topicos":[
       ["da1","Administração Pública e princípios"],
-      ["da2","Poderes e atos administrativos"],
-      ["da3","Agentes públicos"],
-      ["da4","Responsabilidade civil e bens públicos"],
+      ["da2","Poderes administrativos e poder de polícia"],
+      ["da6","Atos administrativos"],
+      ["da3","Agentes públicos e Regime Jurídico de Angra"],
+      ["da4","Responsabilidade civil do Estado"],
+      ["da8","Bens públicos"],
       ["da5","Improbidade administrativa"]]},
     {"id":"dc","nome":"Direito Constitucional","bloco":"Administrativo e Constitucional","topicos":[
-      ["dc1","Princípios fundamentais e direitos individuais"],
-      ["dc2","Municípios e segurança pública"],
-      ["dc3","Meio ambiente, patrimônio cultural e setor nuclear"],
+      ["dc1","Princípios fundamentais e liberdades individuais"],
+      ["dc6","Garantias penais, direitos do preso e remédios constitucionais"],
+      ["dc2","O Município na Constituição"],
+      ["dc7","Segurança pública na Constituição"],
+      ["dc3","Meio ambiente e patrimônio cultural"],
+      ["dc8","Setor nuclear"],
       ["dc4","Livro Azul das Guardas Municipais"],
       ["dc5","Sistema Único de Segurança Pública (Susp)"]]},
     {"id":"pt","nome":"Língua Portuguesa","bloco":"Língua Portuguesa","topicos":[
       ["pt1","Conteúdo completo, embaralhado","mist"]]},
     {"id":"rl","nome":"Raciocínio Lógico-Matemático","bloco":"Raciocínio Lógico-Matemático","topicos":[
-      ["rl1","Lógica"],
-      ["rl2","Matemática"]]},
+      ["rl1","Proposições, negações e equivalências"],
+      ["rl3","Argumentos, diagramas e sequências"],
+      ["rl2","Razão, proporção, regra de três e porcentagem"],
+      ["rl4","Contagem e probabilidade"]]},
     {"id":"in","nome":"Noções de Informática","bloco":"Noções de Informática","topicos":[
-      ["in1","Computador, Windows e Microsoft 365"],
-      ["in2","Internet, segurança e proteção de dados"]]}
+      ["in1","Hardware e software"],
+      ["in3","Windows"],
+      ["in4","Word"],
+      ["in5","Excel"],
+      ["in2","Internet, e-mail e nuvem"],
+      ["in6","Segurança e proteção de dados"]]}
   ],
   "blocos": [
     ["Conhecimentos Específicos","20 questões · peso 2 · 40 pontos"],

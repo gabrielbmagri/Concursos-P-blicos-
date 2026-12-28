@@ -1,0 +1,635 @@
+{
+"textos": {},
+"q": [
+{
+"id": "17578961",
+"n": 0,
+"e": "No Word, o atalho Ctrl + N, na versão em português do Brasil, aplica",
+"a": [
+"um novo documento.",
+"negrito.",
+"itálico.",
+"alinhamento centralizado.",
+"sublinhado."
+],
+"c": 1,
+"k": "Itálico é Ctrl + I e sublinhado, Ctrl + S. Novo documento é Ctrl + O. Em inglês, muda.",
+"b": "Word"
+},
+{
+"id": "17308414",
+"n": 0,
+"e": "No Word em português do Brasil, o atalho para aplicar itálico é",
+"a": [
+"Ctrl + T.",
+"Ctrl + L.",
+"Ctrl + I.",
+"Ctrl + N.",
+"Ctrl + S."
+],
+"c": 2,
+"k": "N é negrito, I é itálico e S é sublinhado.",
+"b": "Word, atalhos"
+},
+{
+"id": "03afba0e",
+"n": 0,
+"e": "No Word em português do Brasil, o atalho Ctrl + S aplica",
+"a": [
+"salvar.",
+"negrito.",
+"selecionar tudo.",
+"sublinhado.",
+"substituir."
+],
+"c": 3,
+"k": "Para salvar, usa-se Ctrl + B. É a pegadinha preferida, porque em outros programas Ctrl + S salva.",
+"b": "Word, atalhos"
+},
+{
+"id": "299fafd4",
+"n": 0,
+"e": "No Word em português do Brasil, o atalho para salvar o documento é",
+"a": [
+"Ctrl + D.",
+"Ctrl + S.",
+"Ctrl + P.",
+"Ctrl + B.",
+"Ctrl + G."
+],
+"c": 3,
+"k": "No Word em inglês é Ctrl + S. F12 abre Salvar como.",
+"b": "Word, atalhos"
+},
+{
+"id": "1ce7f0c0",
+"n": 0,
+"e": "No Word em português do Brasil, para selecionar todo o texto usa-se",
+"a": [
+"Ctrl + T.",
+"Ctrl + E.",
+"Ctrl + A.",
+"Ctrl + Q.",
+"Ctrl + F."
+],
+"c": 0,
+"k": "T de tudo. No Explorador e nos navegadores, é Ctrl + A.",
+"b": "Word, atalhos"
+},
+{
+"id": "c66ef9c0",
+"n": 0,
+"e": "O atalho para imprimir um documento no Word é",
+"a": [
+"Ctrl + J.",
+"Ctrl + P.",
+"Ctrl + M.",
+"Ctrl + I.",
+"Ctrl + K."
+],
+"c": 1,
+"k": "P de print. Também funciona nos navegadores e no Excel.",
+"b": "Word, atalhos"
+},
+{
+"id": "25dc5b36",
+"n": 0,
+"e": "A extensão padrão dos documentos do Word atual é",
+"a": [
+".pdf.",
+".xlsx.",
+".txt.",
+".pptx.",
+".docx."
+],
+"c": 4,
+"k": "xlsx é Excel; pptx, PowerPoint.",
+"b": "Word, arquivos"
+},
+{
+"id": "27708d41",
+"n": 0,
+"e": "No Word, o alinhamento que distribui o texto entre as margens esquerda e direita chama-se",
+"a": [
+"à direita.",
+"à esquerda.",
+"justificado.",
+"recuado.",
+"centralizado."
+],
+"c": 2,
+"k": "O atalho é Ctrl + J.",
+"b": "Word, parágrafo"
+},
+{
+"id": "7fbb5281",
+"n": 0,
+"e": "A guia do Word em que ficam as opções de fonte, tamanho e cor do texto é a",
+"a": [
+"Página Inicial.",
+"Inserir.",
+"Layout.",
+"Exibir.",
+"Revisão."
+],
+"c": 0,
+"k": "É a guia usada para a formatação básica de fonte e parágrafo.",
+"b": "Word, guias"
+},
+{
+"id": "a0f31063",
+"n": 0,
+"e": "Para colocar uma tabela em um documento do Word, usa-se a guia",
+"a": [
+"Layout.",
+"Inserir.",
+"Revisão.",
+"Correspondências.",
+"Página Inicial."
+],
+"c": 1,
+"k": "Inserir reúne tabelas, imagens, formas, cabeçalho, rodapé e número de página.",
+"b": "Word, guias"
+},
+{
+"id": "fa4c460a",
+"n": 0,
+"e": "A mudança da orientação da página de retrato para paisagem é feita, no Word, na guia",
+"a": [
+"Revisão.",
+"Exibir.",
+"Referências.",
+"Inserir.",
+"Layout."
+],
+"c": 4,
+"k": "Layout traz margens, orientação, tamanho e colunas.",
+"b": "Word, guias"
+},
+{
+"id": "7d3ff56c",
+"n": 0,
+"e": "O texto que se repete no alto de todas as páginas do documento fica no",
+"a": [
+"comentário.",
+"sumário.",
+"parágrafo.",
+"cabeçalho.",
+"rodapé."
+],
+"c": 3,
+"k": "O rodapé fica embaixo. Os dois estão na guia Inserir.",
+"b": "Word, cabeçalho e rodapé"
+},
+{
+"id": "d030b89a",
+"n": 0,
+"e": "A linha vermelha ondulada sob uma palavra, no Word, indica possível erro de",
+"a": [
+"alinhamento.",
+"margem.",
+"ortografia.",
+"impressão.",
+"tamanho da fonte."
+],
+"c": 2,
+"k": "Pode ser também um nome próprio que não está no dicionário.",
+"b": "Word, revisão"
+},
+{
+"id": "f62c923c",
+"n": 0,
+"e": "A tecla que inicia a verificação ortográfica e gramatical no Word é",
+"a": [
+"F12.",
+"F5.",
+"F7.",
+"F2.",
+"F1."
+],
+"c": 2,
+"k": "F12 abre Salvar como; F1, a ajuda.",
+"b": "Word, revisão"
+},
+{
+"id": "9b3d4d43",
+"n": 0,
+"e": "Para centralizar um parágrafo no Word em português, o atalho é",
+"a": [
+"Ctrl + E.",
+"Ctrl + C.",
+"Ctrl + G.",
+"Ctrl + Q.",
+"Ctrl + J."
+],
+"c": 0,
+"k": "J justifica, Q alinha à esquerda, G alinha à direita.",
+"b": "Word, atalhos"
+},
+{
+"id": "eb21f9b9",
+"n": 0,
+"e": "O recurso que copia a formatação de um trecho e a aplica em outro é o",
+"a": [
+"Localizar.",
+"Pincel de Formatação.",
+"Zoom.",
+"WordArt.",
+"Sumário."
+],
+"c": 1,
+"k": "Ele copia só a aparência, não o texto. Dois cliques mantêm o pincel ativo.",
+"b": "Word, formatação"
+},
+{
+"id": "c899ac83",
+"n": 1,
+"e": "No Word, o recurso adequado para substituir todas as ocorrências de uma palavra por outra é",
+"a": [
+"Localizar e Substituir.",
+"Pincel de Formatação.",
+"Controle de Zoom.",
+"Quebra de Página.",
+"Mala Direta."
+],
+"c": 0,
+"k": "O atalho em português é Ctrl + U. O pincel copia a formatação.",
+"b": "Word"
+},
+{
+"id": "c49e2e8f",
+"n": 1,
+"e": "No Word, um clique duplo sobre uma palavra seleciona",
+"a": [
+"a página.",
+"a linha.",
+"o parágrafo.",
+"a palavra.",
+"todo o documento."
+],
+"c": 3,
+"k": "Clique triplo seleciona o parágrafo.",
+"b": "Word, seleção"
+},
+{
+"id": "41f00914",
+"n": 1,
+"e": "No Word, um clique triplo dentro de um parágrafo seleciona",
+"a": [
+"todo o documento.",
+"a frase seguinte.",
+"a palavra.",
+"a linha.",
+"o parágrafo inteiro."
+],
+"c": 4,
+"k": "Na margem esquerda, um clique seleciona a linha e três, o documento.",
+"b": "Word, seleção"
+},
+{
+"id": "cf67992c",
+"n": 1,
+"e": "Para iniciar um capítulo em nova página sem usar vários Enter, o recurso adequado é",
+"a": [
+"o recuo de parágrafo.",
+"o espaçamento duplo.",
+"a letra maior.",
+"a quebra de página.",
+"a caixa de texto."
+],
+"c": 3,
+"k": "O atalho é Ctrl + Enter. A quebra não se desloca quando o texto muda.",
+"b": "Word, quebras"
+},
+{
+"id": "8d8fd865",
+"n": 1,
+"e": "O espaço entre as linhas de um parágrafo, no Word, é definido em",
+"a": [
+"margens da página.",
+"espaçamento entre linhas.",
+"tabulação do parágrafo.",
+"recuo da primeira linha.",
+"colunas do texto."
+],
+"c": 1,
+"k": "Fica no grupo Parágrafo da Página Inicial.",
+"b": "Word, parágrafo"
+},
+{
+"id": "b091dbf7",
+"n": 1,
+"e": "O recuo da primeira linha de um parágrafo no Word pode ser ajustado",
+"a": [
+"pela régua ou pela caixa Parágrafo.",
+"pelo controle de zoom.",
+"pela guia Revisão.",
+"pelo Pincel de Formatação, somente.",
+"pela verificação ortográfica."
+],
+"c": 0,
+"k": "Usar espaços repetidos é má prática, porque desalinha o texto.",
+"b": "Word, parágrafo"
+},
+{
+"id": "8ffc0ea6",
+"n": 1,
+"e": "Para que outra pessoa veja o que foi alterado em um texto, com opção de aceitar ou rejeitar, usa-se",
+"a": [
+"Localizar e Substituir.",
+"Quebra de Página.",
+"Pincel de Formatação.",
+"Marca-d'água.",
+"Controlar Alterações."
+],
+"c": 4,
+"k": "Fica na guia Revisão.",
+"b": "Word, revisão"
+},
+{
+"id": "5916f82d",
+"n": 1,
+"e": "Para comentar um trecho sem mudar o texto do documento, usa-se",
+"a": [
+"Controlar Alterações.",
+"Marca-d'água.",
+"Novo Comentário.",
+"Hiperlink.",
+"Nota de rodapé, sempre."
+],
+"c": 2,
+"k": "O comentário aparece na margem. Ele pode ser respondido e resolvido.",
+"b": "Word, revisão"
+},
+{
+"id": "22137a3a",
+"n": 1,
+"e": "O sumário automático do Word é montado a partir dos",
+"a": [
+"negritos aplicados às palavras.",
+"estilos de título aplicados ao texto.",
+"comentários inseridos na margem.",
+"números de página do rodapé.",
+"parágrafos justificados."
+],
+"c": 1,
+"k": "Sem estilos de título, o Word não identifica as seções. Fica na guia Referências.",
+"b": "Word, sumário"
+},
+{
+"id": "d8b3784e",
+"n": 1,
+"e": "Para enviar a versão final de um documento que não deve ser alterada facilmente, o mais adequado é salvá-lo como",
+"a": [
+"DOTX.",
+"TXT.",
+"DOCX.",
+"RTF.",
+"PDF."
+],
+"c": 4,
+"k": "O PDF preserva a aparência em qualquer aparelho. DOTX é modelo do Word.",
+"b": "Word, exportação"
+},
+{
+"id": "6a58c8aa",
+"n": 1,
+"e": "No Word, o botão que mostra marcas de parágrafo e espaços ajuda a",
+"a": [
+"contar as palavras do documento.",
+"aumentar o tamanho da fonte.",
+"ver caracteres que não são impressos.",
+"corrigir a ortografia automaticamente.",
+"traduzir o texto para outro idioma."
+],
+"c": 2,
+"k": "O símbolo é ¶. Útil para achar espaços duplos e quebras.",
+"b": "Word, exibição"
+},
+{
+"id": "2174095b",
+"n": 1,
+"e": "No Word em português do Brasil, o atalho Ctrl + L abre",
+"a": [
+"o cabeçalho.",
+"a caixa de impressão.",
+"a lista de fontes.",
+"a pesquisa (Localizar).",
+"um novo documento."
+],
+"c": 3,
+"k": "Ctrl + U abre Substituir; Ctrl + O abre documento novo.",
+"b": "Word, atalhos"
+},
+{
+"id": "8c376b10",
+"n": 1,
+"e": "A quantidade de palavras de um documento do Word aparece, em regra,",
+"a": [
+"na barra de status.",
+"na régua.",
+"no cabeçalho.",
+"na barra de título.",
+"na lixeira."
+],
+"c": 0,
+"k": "Também está em Revisão, Contagem de Palavras.",
+"b": "Word, exibição"
+},
+{
+"id": "1f54c6ac",
+"n": 1,
+"e": "Aplicar subscrito no Word é o recurso adequado para escrever",
+"a": [
+"uma palavra riscada ao meio.",
+"10 m², com o número acima da linha.",
+"H₂O, com o número abaixo da linha.",
+"uma palavra em outra cor.",
+"um título em letras maiúsculas."
+],
+"c": 2,
+"k": "O expoente de m² usa sobrescrito.",
+"b": "Word, fonte"
+},
+{
+"id": "827d4132",
+"n": 1,
+"e": "Para numerar automaticamente as páginas de um documento do Word, usa-se",
+"a": [
+"Página Inicial, Numeração de lista.",
+"Exibir, Zoom.",
+"Layout, Colunas.",
+"Inserir, Número de Página.",
+"Revisão, Comentário."
+],
+"c": 3,
+"k": "Numeração de lista numera parágrafos, não páginas.",
+"b": "Word, número de página"
+},
+{
+"id": "6b726599",
+"n": 1,
+"e": "A Mala Direta do Word serve para",
+"a": [
+"juntar várias pastas de arquivos em uma só.",
+"gerar o mesmo documento personalizado para vários destinatários.",
+"enviar o computador para manutenção pelos correios.",
+"proteger o documento com senha de abertura.",
+"traduzir o documento para vários idiomas."
+],
+"c": 1,
+"k": "Fica na guia Correspondências e usa uma lista, como uma planilha do Excel.",
+"b": "Word, correspondências"
+},
+{
+"id": "826a1664",
+"n": 1,
+"e": "Um relatório precisa ter o texto dividido em duas colunas, como em um jornal. O recurso está na guia",
+"a": [
+"Layout.",
+"Correspondências.",
+"Exibir.",
+"Revisão.",
+"Inserir."
+],
+"c": 0,
+"k": "Layout, Colunas.",
+"b": "Word, colunas"
+},
+{
+"id": "d550077c",
+"n": 2,
+"e": "Sobre o Microsoft 365, é correto afirmar que a coautoria permite",
+"a": [
+"apenas a leitura dos arquivos guardados na nuvem, sem edição.",
+"editar arquivos da nuvem apenas com o computador desligado.",
+"que o arquivo seja editado por só uma pessoa, bloqueando as demais.",
+"enviar o arquivo somente por mensagem de texto do celular.",
+"que várias pessoas editem o mesmo arquivo na nuvem ao mesmo tempo."
+],
+"c": 4,
+"k": "O arquivo precisa estar no OneDrive ou no SharePoint. O histórico de versões permite voltar atrás.",
+"b": "Microsoft 365"
+},
+{
+"id": "593c9549",
+"n": 2,
+"e": "Analise as afirmativas sobre o Word.\nI. É possível salvar um documento em PDF.\nII. O recurso Controlar Alterações registra inclusões e exclusões.\nIII. Ctrl + S salva o documento na versão em português do Brasil.\nEstá correto o que se afirma em",
+"a": [
+"I, apenas.",
+"I, II e III.",
+"II e III, apenas.",
+"I e III, apenas.",
+"I e II, apenas."
+],
+"c": 4,
+"k": "Na versão em português, Ctrl + S sublinha e Ctrl + B salva.",
+"b": "Word, recursos"
+},
+{
+"id": "3064a236",
+"n": 2,
+"e": "Um boletim precisa ter a primeira página sem cabeçalho e as demais com ele. No Word, a solução é marcar",
+"a": [
+"Repetir Linhas de Cabeçalho.",
+"Páginas Pares e Ímpares, com texto igual.",
+"Vincular ao Anterior, em todas as seções.",
+"Ocultar espaço em branco.",
+"Primeira Página Diferente."
+],
+"c": 4,
+"k": "A opção aparece ao editar o cabeçalho. Repetir Linhas de Cabeçalho é para tabelas.",
+"b": "Word, cabeçalho"
+},
+{
+"id": "0cd8d1e7",
+"n": 2,
+"e": "Para que só uma parte do documento fique em paisagem, é necessário usar",
+"a": [
+"quebras de seção.",
+"recuos especiais.",
+"marcas de tabulação.",
+"quebras de linha.",
+"caixas de comentário."
+],
+"c": 0,
+"k": "Cada seção pode ter orientação, margens e cabeçalhos próprios.",
+"b": "Word, seções"
+},
+{
+"id": "217d0467",
+"n": 2,
+"e": "Uma tabela longa do Word ocupa várias páginas, e o título das colunas deve aparecer em todas. O recurso é",
+"a": [
+"Converter em Texto.",
+"Mesclar Células.",
+"Dividir Tabela.",
+"Repetir Linhas de Cabeçalho.",
+"AutoAjuste à Janela."
+],
+"c": 3,
+"k": "Seleciona-se a primeira linha e, em Layout da Tabela, ativa-se a repetição.",
+"b": "Word, tabelas"
+},
+{
+"id": "b13ce514",
+"n": 2,
+"e": "Ao colar no Word um texto copiado de um site, a opção que descarta cores e fontes de origem é",
+"a": [
+"Colar Especial, HTML.",
+"Manter Somente Texto.",
+"Colar como Imagem.",
+"Manter Formatação Original.",
+"Colar Hiperlink."
+],
+"c": 1,
+"k": "O texto assume a formatação do ponto em que foi colado.",
+"b": "Word, colagem"
+},
+{
+"id": "c9f6bf23",
+"n": 2,
+"e": "Dois agentes editam o mesmo relatório do Word guardado no OneDrive. É correto afirmar que",
+"a": [
+"cada um passa a ter uma cópia, sem ligação com a do outro.",
+"apenas quem criou o arquivo consegue salvar alterações.",
+"podem trabalhar ao mesmo tempo, com as mudanças de ambos no arquivo.",
+"o arquivo é bloqueado de forma definitiva por segurança.",
+"o segundo só pode abrir depois que o primeiro fechar o arquivo."
+],
+"c": 2,
+"k": "É a coautoria, que depende de o arquivo estar na nuvem e compartilhado com permissão de edição.",
+"b": "Word, Microsoft 365"
+},
+{
+"id": "af7f26db",
+"n": 2,
+"e": "Um texto alinhado com vários toques na barra de espaço ficou torto após a troca da fonte. A forma correta de alinhar é usar",
+"a": [
+"zoom de 100% na tela.",
+"letras maiúsculas em todo o texto.",
+"mais espaços, até compensar.",
+"quebra de página em cada linha.",
+"tabulação, recuos ou tabela."
+],
+"c": 4,
+"k": "A largura do espaço varia conforme a fonte.",
+"b": "Word, parágrafo"
+},
+{
+"id": "7ebb797f",
+"n": 2,
+"e": "Assinale a alternativa que associa corretamente a tarefa e a guia do Word.",
+"a": [
+"Inserir imagem: Exibir.",
+"Inserir comentário: Revisão.",
+"Aplicar negrito: Layout.",
+"Criar sumário: Correspondências.",
+"Mudar a margem: Revisão."
+],
+"c": 1,
+"k": "Margem: Layout. Negrito: Página Inicial. Imagem: Inserir. Sumário: Referências.",
+"b": "Word, guias"
+}
+]
+}

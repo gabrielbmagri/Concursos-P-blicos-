@@ -32,62 +32,152 @@
 "b": "CF, art. 37, § 6º"
 },
 {
-"id": "b865dfcd",
+"id": "58dd0e43",
 "n": 0,
-"e": "Rios, mares, estradas, ruas e praças são bens públicos",
+"e": "Para que o Estado responda por ação de seu agente, a vítima precisa provar",
 "a": [
-"de uso especial.",
-"de uso comum do povo.",
-"dominicais.",
-"particulares.",
-"de uso exclusivo do Município."
-],
-"c": 1,
-"k": "É o rol exemplificativo do art. 99, I. O uso pode ser gratuito ou retribuído, conforme a lei.",
-"b": "Código Civil, art. 99, I"
-},
-{
-"id": "9fece980",
-"n": 0,
-"e": "O edifício onde funciona a sede da Guarda Municipal é bem público",
-"a": [
-"de uso comum do povo.",
-"sem dono.",
-"de uso especial.",
-"particular afetado.",
-"dominical."
+"a falta de recursos do Município.",
+"o dolo do chefe do agente público.",
+"o dano e o nexo com a conduta do agente.",
+"a condenação criminal do agente.",
+"a culpa pessoal do agente público."
 ],
 "c": 2,
-"k": "Uso especial: edifícios ou terrenos destinados a serviço ou estabelecimento da Administração. Viaturas também entram aqui.",
-"b": "Código Civil, art. 99, II"
+"k": "Na responsabilidade objetiva não se discute culpa.",
+"b": "CF, art. 37, § 6º"
 },
 {
-"id": "21890108",
+"id": "1a3dd5db",
 "n": 0,
-"e": "Os bens públicos, qualquer que seja a sua classificação,",
+"e": "A responsabilidade do agente público perante o Estado, na ação de regresso, é",
 "a": [
-"não estão sujeitos a usucapião.",
-"podem ser penhorados.",
-"podem ser usucapidos após vinte anos.",
-"são sempre inalienáveis.",
-"não podem ser usados por particulares."
+"objetiva.",
+"integral.",
+"inexistente.",
+"subjetiva.",
+"presumida."
+],
+"c": 3,
+"k": "Depende de dolo ou culpa do agente.",
+"b": "CF, art. 37, § 6º"
+},
+{
+"id": "9ea74206",
+"n": 0,
+"e": "A responsabilidade objetiva do Estado significa que ela independe de",
+"a": [
+"nexo causal.",
+"culpa.",
+"conduta do agente.",
+"dano.",
+"vítima."
+],
+"c": 1,
+"k": "Sem dano ou sem nexo, porém, não há dever de indenizar.",
+"b": "CF, art. 37, § 6º"
+},
+{
+"id": "7f1e8aa6",
+"n": 0,
+"e": "A regra da Constituição sobre a responsabilidade do Estado alcança danos causados a",
+"a": [
+"apenas empresas.",
+"apenas servidores.",
+"apenas eleitores.",
+"apenas contribuintes em dia.",
+"terceiros."
+],
+"c": 4,
+"k": "Terceiro é quem não integra a relação interna entre Estado e agente.",
+"b": "CF, art. 37, § 6º"
+},
+{
+"id": "d2211838",
+"n": 0,
+"e": "O dano causado por ato lícito do Estado, que atinge de modo especial uma pessoa,",
+"a": [
+"gera só pedido de desculpas.",
+"nunca gera indenização.",
+"gera prisão do agente.",
+"só é indenizado se houver crime.",
+"pode gerar dever de indenizar."
+],
+"c": 4,
+"k": "Exemplo: obra regular que inviabiliza o acesso a uma loja por meses.",
+"b": "Responsabilidade civil do Estado"
+},
+{
+"id": "583604b1",
+"n": 0,
+"e": "São causas que excluem a responsabilidade do Estado",
+"a": [
+"culpa exclusiva da vítima e força maior.",
+"boa-fé do agente e cumprimento de ordem.",
+"dívida da vítima e atraso de tributo.",
+"ausência de testemunhas e de filmagem.",
+"culpa leve do agente e falta de verba."
 ],
 "c": 0,
-"k": "A imprescritibilidade vale até para os dominicais. Já a inalienabilidade não é absoluta: os dominicais podem ser alienados, nos termos da lei.",
-"b": "Código Civil, arts. 100 a 102"
+"k": "Elas rompem o nexo entre a conduta e o dano.",
+"b": "Responsabilidade civil, excludentes"
+},
+{
+"id": "8acbba55",
+"n": 0,
+"e": "A palavra \"nexo causal\" indica",
+"a": [
+"a intenção do agente.",
+"o prazo para processar.",
+"o valor da indenização.",
+"a ligação entre a conduta e o dano.",
+"a gravidade da lesão."
+],
+"c": 3,
+"k": "Sem essa ligação, o Estado não responde.",
+"b": "Responsabilidade civil, elementos"
+},
+{
+"id": "22e25b4b",
+"n": 0,
+"e": "A ação que o Estado move contra o servidor causador do dano, para recuperar o que pagou, é a ação",
+"a": [
+"de despejo.",
+"popular.",
+"regressiva.",
+"direta de inconstitucionalidade.",
+"penal."
+],
+"c": 2,
+"k": "Pressupõe dolo ou culpa do servidor.",
+"b": "CF, art. 37, § 6º"
+},
+{
+"id": "70def3fe",
+"n": 0,
+"e": "Um concessionário de ônibus, prestador de serviço público, atropela um pedestre. A responsabilidade da empresa é",
+"a": [
+"subjetiva, por ser empresa privada.",
+"objetiva.",
+"exclusiva do motorista.",
+"exclusiva do Município.",
+"inexistente, por ser empresa privada."
+],
+"c": 1,
+"k": "A Constituição inclui as pessoas privadas prestadoras de serviço público.",
+"b": "CF, art. 37, § 6º"
 },
 {
 "id": "de426966",
 "n": 1,
 "e": "Uma viatura da Guarda, em serviço, colide com carro particular corretamente estacionado. Quanto à reparação,",
 "a": [
-"o Município responde somente se o proprietário provar a culpa do guarda.",
 "o Município responde objetivamente e pode cobrar do guarda que agiu com dolo ou culpa.",
+"o Município responde somente se o proprietário provar a culpa do guarda.",
 "o Município e o guarda respondem objetivamente e de forma solidária.",
 "o Município não responde, porque a viatura estava em serviço.",
 "o guarda responde sozinho, pois foi ele quem causou diretamente o dano."
 ],
-"c": 1,
+"c": 0,
 "k": "Pela tese da dupla garantia (STF, Tema 940), a vítima aciona a pessoa jurídica, e não o agente, que responde depois em regresso.",
 "b": "CF, art. 37, § 6º; STF, Tema 940"
 },
@@ -96,13 +186,13 @@
 "n": 1,
 "e": "A teoria adotada como regra pela Constituição para a responsabilidade do Estado é a do risco",
 "a": [
-"administrativo, que admite excludentes.",
 "proveito, restrita à atividade econômica.",
+"administrativo, que admite excludentes.",
 "integral, restrita aos atos omissivos.",
 "integral, que não admite excludentes.",
 "administrativo, que não admite excludentes."
 ],
-"c": 0,
+"c": 1,
 "k": "São excludentes a culpa exclusiva da vítima, o caso fortuito ou de força maior e o fato exclusivo de terceiro. A culpa concorrente apenas atenua.",
 "b": "Teoria do risco administrativo"
 },
@@ -113,11 +203,11 @@
 "a": [
 "transfere a responsabilidade ao agente público.",
 "transforma a responsabilidade do Estado em penal.",
-"exclui por completo a responsabilidade do Estado.",
 "reduz o valor da indenização, sem excluir a responsabilidade do Estado.",
+"exclui por completo a responsabilidade do Estado.",
 "não interfere no valor da indenização, que será integral."
 ],
-"c": 3,
+"c": 2,
 "k": "Só a culpa exclusiva da vítima rompe o nexo causal.",
 "b": "Código Civil, art. 945"
 },
@@ -128,101 +218,221 @@
 "a": [
 "de forma subjetiva em relação a usuários e objetiva aos demais.",
 "de forma subjetiva, por não integrarem a Administração Pública.",
+"de forma objetiva, inclusive em relação a não usuários do serviço.",
 "somente se o Município não tiver recursos para indenizar.",
-"de forma objetiva, apenas em relação aos usuários do serviço.",
-"de forma objetiva, inclusive em relação a não usuários do serviço."
-],
-"c": 4,
-"k": "O STF firmou que o ciclista atropelado por ônibus de concessionária, embora não usuário, também é protegido (Tema 130).",
-"b": "CF, art. 37, § 6º; STF, Tema 130"
-},
-{
-"id": "9295b9f4",
-"n": 1,
-"e": "Para que um imóvel de uso especial possa ser vendido pelo Município, é necessário, antes,",
-"a": [
-"penhorá-lo, por ordem judicial.",
-"registrá-lo como bem particular.",
-"desafetá-lo, tornando-o dominical.",
-"usucapi-lo, em nome do comprador.",
-"transformá-lo em bem de uso comum."
+"de forma objetiva, apenas em relação aos usuários do serviço."
 ],
 "c": 2,
-"k": "Bens de uso comum e de uso especial são inalienáveis enquanto conservarem a qualificação. Desafetar é retirar a destinação pública. Depois, seguem-se as exigências legais, como a licitação.",
-"b": "Código Civil, arts. 100 e 101"
-},
-{
-"id": "d12e9be5",
-"n": 1,
-"e": "O ato unilateral, discricionário e precário pelo qual a Administração consente no uso de bem público por particular, no interesse predominante deste e por curto período, é a",
-"a": [
-"concessão de uso.",
-"desapropriação.",
-"permuta de uso.",
-"concessão de direito real.",
-"autorização de uso."
-],
-"c": 4,
-"k": "Exemplo: fechar a rua para uma festa. Na permissão, também precária, há interesse coletivo mais evidente (banca de jornal).",
-"b": "Uso de bem público por particular"
-},
-{
-"id": "25447a51",
-"n": 1,
-"e": "A concessão de uso de bem público diferencia-se da permissão e da autorização porque é",
-"a": [
-"ato unilateral e precário, que pode ser desfeito a qualquer tempo sem indenização.",
-"forma de transferência definitiva da propriedade do bem público ao particular.",
-"ajuste verbal, admitido apenas para eventos de curta duração em área pública.",
-"contrato administrativo, em regra precedido de licitação e com prazo determinado.",
-"modalidade exclusiva para o uso de bens dominicais por outros entes públicos."
-],
-"c": 3,
-"k": "Por ser contrato, dá mais segurança a quem investe, como na exploração de restaurante em prédio público.",
-"b": "Uso de bem público por particular"
+"k": "O STF firmou que o ciclista atropelado por ônibus de concessionária, embora não usuário, também é protegido (Tema 130).",
+"b": "CF, art. 37, § 6º; STF, Tema 130"
 },
 {
 "id": "7f193bb7",
 "n": 1,
 "e": "Um preso é morto por outro detento dentro de unidade prisional. Segundo o STF, o Estado",
 "a": [
+"responde, pela inobservância do dever específico de proteção previsto na Constituição.",
 "não responde, por se tratar de fato exclusivo de terceiro, que rompe o nexo.",
 "responde somente se provado o dolo do agente penitenciário de plantão.",
-"responde, pela inobservância do dever específico de proteção previsto na Constituição.",
 "não responde, porque a omissão estatal nunca gera o dever de indenizar.",
 "responde somente se a família provar que houve pedido prévio de transferência."
 ],
-"c": 2,
+"c": 0,
 "k": "É o Tema 592, ligado ao art. 5º, XLIX. O Estado se exime se provar que a morte não podia ser evitada.",
 "b": "STF, Tema 592"
 },
 {
-"id": "e018d3f1",
+"id": "c681f007",
 "n": 1,
-"e": "São bens públicos dominicais",
+"e": "O Supremo decidiu que a concessionária de serviço público responde objetivamente por danos",
 "a": [
-"os que foram doados ao Município com a obrigação de uso perpétuo para um serviço público.",
-"os que constituem patrimônio da pessoa jurídica de direito público, sem destinação pública específica.",
-"os que servem a estabelecimento da Administração, como escolas, hospitais e quartéis.",
-"os que se destinam ao uso de toda a população, como praias, praças, ruas e estradas.",
-"os que pertencem a particulares, mas estão sob a guarda provisória do poder público."
+"a usuários e a não usuários do serviço.",
+"somente se houver culpa grave do motorista.",
+"somente a seus próprios empregados.",
+"somente se o Município também for condenado.",
+"somente a usuários com bilhete válido."
+],
+"c": 0,
+"k": "A Constituição fala em \"terceiros\", sem distinguir.",
+"b": "STF, RE 591.874 (Tema 130)"
+},
+{
+"id": "6e03d5fe",
+"n": 1,
+"e": "Uma pessoa se atira de propósito na frente de viatura que trafegava corretamente. O Município",
+"a": [
+"responde integralmente, pela teoria do risco.",
+"responde pela metade do valor do dano.",
+"responde só se o motorista for estável.",
+"responde, pois toda colisão gera indenização.",
+"não responde, por culpa exclusiva da vítima."
+],
+"c": 4,
+"k": "A conduta da própria vítima rompeu o nexo causal.",
+"b": "Responsabilidade civil, excludentes"
+},
+{
+"id": "bca29ded",
+"n": 1,
+"e": "O risco administrativo se diferencia do risco integral porque",
+"a": [
+"só vale para empresas privadas.",
+"admite causas que excluem a responsabilidade.",
+"exige prova de culpa do agente público.",
+"dispensa a prova do dano sofrido.",
+"só vale para danos ambientais e nucleares."
 ],
 "c": 1,
-"k": "Terreno baldio do Município é o exemplo típico. Podem ser alienados, observadas as exigências da lei.",
-"b": "Código Civil, arts. 99, III, e 101"
+"k": "No risco integral, em regra, nem a culpa da vítima afasta o dever de indenizar.",
+"b": "Responsabilidade civil, teorias"
+},
+{
+"id": "50014136",
+"n": 1,
+"e": "Segundo o STF, a ação de indenização por dano causado por agente público deve ser proposta contra",
+"a": [
+"o agente público, que depois cobra do Estado.",
+"o agente e o chefe imediato, em conjunto.",
+"o prefeito, como representante do Município.",
+"o Estado, ou a pessoa jurídica prestadora do serviço.",
+"a chefia da corregedoria do órgão."
+],
+"c": 3,
+"k": "É a tese da dupla garantia: o agente só responde perante o Estado, em regresso.",
+"b": "STF, RE 1.027.633 (Tema 940)"
+},
+{
+"id": "44ea7af3",
+"n": 1,
+"e": "O prazo para o particular cobrar indenização da Fazenda Pública é, em regra, de",
+"a": [
+"um ano.",
+"dez anos.",
+"cinco anos.",
+"dois anos.",
+"vinte anos."
+],
+"c": 2,
+"k": "É o prazo do Decreto 20.910/1932, confirmado pelo STJ.",
+"b": "Decreto 20.910/1932, art. 1º"
+},
+{
+"id": "491b34a7",
+"n": 1,
+"e": "Um guarda em serviço dispara por imprudência e atinge um pedestre. Quanto à responsabilidade,",
+"a": [
+"só o guarda responde, pois agiu com imprudência.",
+"o Município só responde se o guarda for condenado.",
+"ninguém responde, pois o disparo não foi intencional.",
+"só o Município responde, e não pode cobrar do guarda.",
+"o Município responde de forma objetiva, e o guarda, em regresso, por culpa."
+],
+"c": 4,
+"k": "A culpa do agente importa para o regresso, não para a vítima.",
+"b": "CF, art. 37, § 6º"
+},
+{
+"id": "eaf70a3c",
+"n": 1,
+"e": "A omissão específica do Estado ocorre quando ele",
+"a": [
+"deixa de editar lei sobre assunto de interesse geral.",
+"não consegue impedir todos os crimes da cidade.",
+"tinha o dever concreto de evitar aquele dano e não agiu.",
+"não contrata servidores em número suficiente.",
+"demora a responder a pedido de informação."
+],
+"c": 2,
+"k": "Exemplo: aluno ferido dentro da escola, sob guarda do poder público. A responsabilidade tende a ser objetiva.",
+"b": "Responsabilidade civil por omissão"
+},
+{
+"id": "49b2b720",
+"n": 1,
+"e": "Uma pessoa é assaltada em rua comum, sem falha específica do serviço. Em regra, o Estado",
+"a": [
+"não responde, por se tratar de dever geral de segurança.",
+"responde sempre, pela teoria do risco integral.",
+"responde pela metade do prejuízo.",
+"responde, se o crime ocorrer à noite.",
+"responde só se a vítima for turista."
+],
+"c": 0,
+"k": "O Estado não é segurador universal. Exige-se falha concreta no serviço.",
+"b": "Responsabilidade civil por omissão"
+},
+{
+"id": "1406081f",
+"n": 1,
+"e": "A responsabilidade do Estado por morte de detento, segundo o STF, decorre",
+"a": [
+"da condenação criminal do preso.",
+"da vontade da família do preso.",
+"da natureza privada do presídio.",
+"da inobservância do dever específico de proteção do preso.",
+"da falta de contrato de seguro."
+],
+"c": 3,
+"k": "É o Tema 592. O Estado pode provar que a morte não podia ser evitada.",
+"b": "STF, RE 841.526 (Tema 592)"
+},
+{
+"id": "67ae12ab",
+"n": 1,
+"e": "O dano moral causado por agente público em serviço",
+"a": [
+"não é indenizável, só o material.",
+"pode ser indenizado pelo Estado.",
+"exige condenação penal prévia.",
+"é pago com férias do agente.",
+"é pago só pelo agente."
+],
+"c": 1,
+"k": "A Constituição fala em \"danos\", sem restringir.",
+"b": "CF, arts. 5º, X, e 37, § 6º"
+},
+{
+"id": "58ee303c",
+"n": 1,
+"e": "Se o servidor for absolvido no processo criminal por falta de provas, a responsabilidade civil",
+"a": [
+"fica automaticamente afastada, em qualquer hipótese.",
+"transfere-se para o chefe do servidor absolvido.",
+"depende de autorização do juiz criminal.",
+"só pode ser discutida depois de cinco anos.",
+"pode ser reconhecida, pois as instâncias são independentes."
+],
+"c": 4,
+"k": "Vinculam a esfera civil a absolvição por inexistência do fato ou por negativa de autoria.",
+"b": "Lei 8.112/1990, art. 126, como referência; Código Civil, art. 935"
+},
+{
+"id": "61e81bbb",
+"n": 1,
+"e": "O Município pagou indenização por acidente causado por servidor que dirigia embriagado. O Município",
+"a": [
+"pode descontar do salário sem ouvir o servidor.",
+"deve pedir o valor à União.",
+"não pode cobrar, pois já assumiu o prejuízo.",
+"deve buscar o ressarcimento em ação regressiva.",
+"pode cobrar da vítima parte do valor."
+],
+"c": 3,
+"k": "Há culpa evidente. O regresso é dever, por se tratar de dinheiro público.",
+"b": "CF, art. 37, § 6º"
 },
 {
 "id": "951790eb",
 "n": 2,
 "e": "A respeito da responsabilidade do Estado por omissão genérica, a posição tradicional exige que a vítima comprove",
 "a": [
-"a falta do serviço: que ele não funcionou, funcionou mal ou funcionou tarde.",
 "o dolo do chefe do Poder Executivo na falta de prestação do serviço.",
 "apenas o dano sofrido, sendo dispensável o nexo com a omissão alegada.",
 "a condenação penal do agente que deixou de agir na ocasião do fato.",
+"a falta do serviço: que ele não funcionou, funcionou mal ou funcionou tarde.",
 "a existência de contrato entre ela e o poder público para o serviço."
 ],
-"c": 0,
+"c": 3,
 "k": "É a culpa do serviço (\"faute du service\"), de natureza subjetiva. Na omissão específica, quando havia dever concreto de agir, a responsabilidade tende a ser objetiva.",
 "b": "Responsabilidade por omissão"
 },
@@ -232,57 +442,27 @@
 "e": "O Estado indenizou a vítima de ato doloso de um servidor, sem que o fato configure improbidade. Quanto à ação regressiva,",
 "a": [
 "só pode ser proposta enquanto o servidor permanecer no cargo em que praticou o ato.",
+"exige prova de dolo ou culpa do servidor e pode atingir os herdeiros, até o limite da herança.",
 "é facultativa, pois o administrador pode dispensar o ressarcimento por conveniência.",
 "depende de condenação criminal anterior do servidor, transitada em julgado, pelo mesmo fato.",
-"dispensa a prova de dolo ou culpa, pois a responsabilidade do servidor também é objetiva.",
-"exige prova de dolo ou culpa do servidor e pode atingir os herdeiros, até o limite da herança."
+"dispensa a prova de dolo ou culpa, pois a responsabilidade do servidor também é objetiva."
 ],
-"c": 4,
+"c": 1,
 "k": "O regresso é dever, pela indisponibilidade do interesse público. A obrigação de reparar passa aos sucessores no limite do patrimônio transferido (CF, art. 5º, XLV).",
 "b": "CF, arts. 5º, XLV, e 37, § 6º"
-},
-{
-"id": "0e569f40",
-"n": 2,
-"e": "Analise as afirmativas sobre os bens públicos.\nI. O uso comum dos bens públicos pode ser gratuito ou retribuído.\nII. Os bens dominicais podem ser adquiridos por usucapião, por não terem destinação pública.\nIII. São públicos os bens pertencentes às pessoas jurídicas de direito público interno.\nEstá correto o que se afirma em",
-"a": [
-"I e II, apenas.",
-"I, II e III.",
-"II e III, apenas.",
-"I e III, apenas.",
-"III, apenas."
-],
-"c": 3,
-"k": "II é falsa (art. 102 e Súmula 340 do STF). I é o art. 103 e III, o art. 98.",
-"b": "Código Civil, arts. 98, 102 e 103"
-},
-{
-"id": "efa1b8f2",
-"n": 2,
-"e": "O art. 4º, parágrafo único, da Lei nº 13.022/2014, em correlação com o Código Civil, dispõe que a proteção das guardas municipais alcança os bens",
-"a": [
-"dominiais, apenas, por integrarem o patrimônio disponível.",
-"de uso especial, apenas, por abrigarem serviços.",
-"de uso comum, de uso especial e dominiais.",
-"de uso comum e de uso especial, excluídos os dominiais.",
-"particulares de uso coletivo, como shoppings e estádios privados."
-],
-"c": 2,
-"k": "A correlação está expressa no edital. Dominiais e dominicais são tratados como sinônimos.",
-"b": "Lei 13.022/2014, art. 4º, parágrafo único"
 },
 {
 "id": "783828b2",
 "n": 2,
 "e": "Um guarda de folga, sem uniforme e sem invocar a função, agride um vizinho em discussão de condomínio. A responsabilidade do Município",
 "a": [
-"não se configura, pois o agente não agiu na qualidade de agente público.",
 "é objetiva, desde que a vítima soubesse que o agressor era guarda.",
 "é integral, por se tratar de profissional treinado para o uso da força.",
 "é objetiva, pois todo ato de servidor vincula a Administração Pública.",
-"é subsidiária, caso o guarda não tenha bens para pagar a indenização."
+"é subsidiária, caso o guarda não tenha bens para pagar a indenização.",
+"não se configura, pois o agente não agiu na qualidade de agente público."
 ],
-"c": 0,
+"c": 4,
 "k": "A expressão que decide é \"nessa qualidade\". Se ele tivesse usado a arma da corporação ou se apresentado como guarda, a conclusão poderia mudar.",
 "b": "CF, art. 37, § 6º"
 },
@@ -291,15 +471,105 @@
 "n": 2,
 "e": "Por danos nucleares, a responsabilidade civil, nos termos da Constituição,",
 "a": [
-"limita-se aos trabalhadores da usina.",
 "independe da existência de culpa.",
+"limita-se aos trabalhadores da usina.",
 "depende de prova de culpa grave.",
 "é afastada se a usina for estatal.",
 "depende de condenação penal prévia."
 ],
-"c": 1,
+"c": 0,
 "k": "É o art. 21, XXIII, \"d\", tema sensível em Angra dos Reis. Parte da doutrina aponta aqui o risco integral.",
 "b": "CF, art. 21, XXIII, d"
+},
+{
+"id": "49db5633",
+"n": 2,
+"e": "Durante perseguição, a viatura colide com carro parado. O Município alega que o guarda agia em legítimo cumprimento do dever. Quanto ao dono do carro,",
+"a": [
+"não há dever de indenizar, pois houve força maior.",
+"não há dever de indenizar, pois a conduta foi lícita.",
+"há dever de indenizar, pois ele não deu causa ao dano.",
+"há dever de indenizar, mas só pelo guarda.",
+"há dever de indenizar, se provada a culpa do guarda."
+],
+"c": 2,
+"k": "Conduta lícita também gera indenização ao terceiro inocente.",
+"b": "CF, art. 37, § 6º"
+},
+{
+"id": "05fb91a1",
+"n": 2,
+"e": "Analise as afirmativas.\nI. A culpa concorrente da vítima exclui por completo o dever de indenizar.\nII. A força maior pode romper o nexo causal.\nIII. O regresso contra o agente exige dolo ou culpa.\nEstá correto o que se afirma em",
+"a": [
+"II e III, apenas.",
+"I e III, apenas.",
+"III, apenas.",
+"I, II e III.",
+"I e II, apenas."
+],
+"c": 0,
+"k": "Culpa concorrente só reduz o valor. A exclusiva é que afasta.",
+"b": "Responsabilidade civil do Estado"
+},
+{
+"id": "30e8cd33",
+"n": 2,
+"e": "Um guarda de folga usa a arma da corporação e se identifica como agente para intervir em briga, causando dano a terceiro. O Município",
+"a": [
+"responde, apenas se ele estivesse de uniforme.",
+"pode responder, pois ele agiu na qualidade de agente público.",
+"responde, apenas se o comandante tiver ordenado.",
+"não responde, pois ele estava de folga.",
+"não responde, pois a arma não pertence ao guarda."
+],
+"c": 1,
+"k": "O que importa é ter agido invocando a função ou se valendo dela.",
+"b": "CF, art. 37, § 6º"
+},
+{
+"id": "501b82c1",
+"n": 2,
+"e": "Um preso foge e, meses depois, comete roubo em outra cidade. Segundo o STF, a responsabilidade do Estado",
+"a": [
+"existe sempre, por falha na custódia do preso.",
+"depende de nexo causal direto entre a fuga e o crime.",
+"não existe, pois o Estado não responde por omissão.",
+"existe, se o roubo for cometido em até um ano.",
+"existe sempre, se a fuga foi por negligência."
+],
+"c": 1,
+"k": "Tema 362: sem ligação direta entre o momento da fuga e o crime, não há dever de indenizar.",
+"b": "STF, RE 608.880 (Tema 362)"
+},
+{
+"id": "79063088",
+"n": 2,
+"e": "Profissional da imprensa é ferido por agentes durante a cobertura de manifestação com tumulto. Segundo o STF, o Estado",
+"a": [
+"não responde, pois a manifestação com tumulto é caso de força maior em qualquer hipótese.",
+"responde só se o veículo de imprensa tiver avisado a polícia por escrito.",
+"responde só se o jornalista provar a intenção do agente que fez o disparo.",
+"responde de forma objetiva, salvo se o jornalista descumprir advertência clara sobre acesso à área de risco.",
+"não responde, pois quem cobre tumulto assume o risco e deve contratar seguro por conta própria."
+],
+"c": 3,
+"k": "É o Tema 1.055, que admite a excludente apenas nessa situação.",
+"b": "STF, RE 1.209.429 (Tema 1.055)"
+},
+{
+"id": "959f6a74",
+"n": 2,
+"e": "A morte de vítima por bala perdida em operação policial, com perícia inconclusiva sobre a origem do tiro, segundo o STF,",
+"a": [
+"não afasta, por si só, a responsabilidade do Estado.",
+"torna a responsabilidade subjetiva do perito.",
+"transfere a responsabilidade à família da vítima.",
+"exige a identificação do policial que atirou.",
+"afasta sempre a responsabilidade do Estado."
+],
+"c": 0,
+"k": "Tema 1.237: cabe ao Estado demonstrar causa que exclua o nexo.",
+"b": "STF, ARE 1.385.315 (Tema 1.237)"
 }
 ]
 }

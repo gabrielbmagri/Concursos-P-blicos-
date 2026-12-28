@@ -1,0 +1,710 @@
+{
+"textos": {},
+"q": [
+{
+"id": "4d8f2923",
+"n": 0,
+"e": "No Excel, toda fórmula começa com o sinal de",
+"a": [
+"arroba (@).",
+"cifrão ($).",
+"porcentagem (%).",
+"cerquilha (#).",
+"igual (=)."
+],
+"c": 4,
+"k": "O cifrão serve para fixar linha ou coluna na referência absoluta.",
+"b": "Excel"
+},
+{
+"id": "5b40d349",
+"n": 0,
+"e": "No Excel, o encontro de uma linha com uma coluna chama-se",
+"a": [
+"guia.",
+"faixa.",
+"pasta.",
+"gráfico.",
+"célula."
+],
+"c": 4,
+"k": "O endereço junta coluna e linha: B3 é coluna B, linha 3.",
+"b": "Excel, conceitos"
+},
+{
+"id": "b307be92",
+"n": 0,
+"e": "No Excel, as colunas são identificadas, por padrão, por",
+"a": [
+"números.",
+"nomes próprios.",
+"cores.",
+"letras.",
+"símbolos."
+],
+"c": 3,
+"k": "E as linhas, por números.",
+"b": "Excel, conceitos"
+},
+{
+"id": "c485c676",
+"n": 0,
+"e": "A célula na coluna C e linha 5 tem o endereço",
+"a": [
+"C:5.",
+"5C.",
+"C5.",
+"L5C.",
+"$5C."
+],
+"c": 2,
+"k": "Primeiro a coluna, depois a linha.",
+"b": "Excel, endereços"
+},
+{
+"id": "1d66db22",
+"n": 0,
+"e": "A função que retorna o maior valor de um intervalo no Excel é",
+"a": [
+"TOPO.",
+"MÁXIMO.",
+"MÉDIA.",
+"SOMA.",
+"MAIOR."
+],
+"c": 1,
+"k": "=MÁXIMO(A1:A10). A função MAIOR existe, mas pede também a posição desejada.",
+"b": "Excel, funções"
+},
+{
+"id": "2f623d1c",
+"n": 0,
+"e": "A função que retorna o menor valor de um intervalo no Excel é",
+"a": [
+"SOMASE.",
+"CONT.NÚM.",
+"MENOS.",
+"MÍNIMO.",
+"BASE."
+],
+"c": 3,
+"k": "=MÍNIMO(A1:A10).",
+"b": "Excel, funções"
+},
+{
+"id": "859775f9",
+"n": 0,
+"e": "A extensão padrão das pastas de trabalho do Excel atual é",
+"a": [
+".docx.",
+".txt.",
+".exe.",
+".pptx.",
+".xlsx."
+],
+"c": 4,
+"k": ".xlsm é a versão com macros.",
+"b": "Excel, arquivos"
+},
+{
+"id": "effb8c60",
+"n": 0,
+"e": "O operador de multiplicação no Excel é",
+"a": [
+"*",
+"^",
+"x",
+"&",
+"/"
+],
+"c": 0,
+"k": "/ divide, ^ eleva à potência e & junta textos.",
+"b": "Excel, operadores"
+},
+{
+"id": "917f11bf",
+"n": 0,
+"e": "O operador de divisão no Excel é",
+"a": [
+"÷",
+"%",
+"/",
+"\\\\",
+":"
+],
+"c": 2,
+"k": "Os dois-pontos indicam intervalo (A1:A5).",
+"b": "Excel, operadores"
+},
+{
+"id": "46e54442",
+"n": 0,
+"e": "No Excel, a fórmula =2^3 resulta em",
+"a": [
+"23.",
+"5.",
+"9.",
+"6.",
+"8."
+],
+"c": 4,
+"k": "O ^ é potência: 2 × 2 × 2.",
+"b": "Excel, operadores"
+},
+{
+"id": "c1a72597",
+"n": 0,
+"e": "No intervalo A1:B3 do Excel há",
+"a": [
+"6 células.",
+"5 células.",
+"2 células.",
+"3 células.",
+"9 células."
+],
+"c": 0,
+"k": "Duas colunas por três linhas.",
+"b": "Excel, intervalos"
+},
+{
+"id": "32fedeae",
+"n": 0,
+"e": "Na fórmula =SOMA(A1;A5), são somadas",
+"a": [
+"todas as células de A1 até A5.",
+"somente as células A1 e A5.",
+"as colunas A inteiras.",
+"cinco vezes a célula A1.",
+"somente as células entre A1 e A5."
+],
+"c": 1,
+"k": "Ponto e vírgula é \"e\"; dois-pontos é \"até\".",
+"b": "Excel, intervalos"
+},
+{
+"id": "fd9bf191",
+"n": 0,
+"e": "O recurso do Excel que representa dados em colunas, linhas ou pizza é o",
+"a": [
+"filtro.",
+"formato.",
+"comentário.",
+"gráfico.",
+"cabeçalho."
+],
+"c": 3,
+"k": "Fica na guia Inserir.",
+"b": "Excel, gráficos"
+},
+{
+"id": "7b38eba9",
+"n": 0,
+"e": "A opção que une várias células do Excel em uma só é",
+"a": [
+"Classificar.",
+"Congelar Painéis.",
+"Mesclar e Centralizar.",
+"Filtrar.",
+"Quebrar Texto."
+],
+"c": 2,
+"k": "Ao mesclar, só o conteúdo da primeira célula é mantido.",
+"b": "Excel, formatação"
+},
+{
+"id": "e95f0bf1",
+"n": 0,
+"e": "Para exibir o número 0,25 como 25%, aplica-se no Excel o formato",
+"a": [
+"data.",
+"porcentagem.",
+"moeda.",
+"científico.",
+"texto."
+],
+"c": 1,
+"k": "O valor continua 0,25: muda só a exibição.",
+"b": "Excel, formatação"
+},
+{
+"id": "22ab8aac",
+"n": 0,
+"e": "A função que calcula a média aritmética no Excel é",
+"a": [
+"MODO.",
+"SOMA.",
+"DIVIDIR.",
+"CONT.SE.",
+"MÉDIA."
+],
+"c": 4,
+"k": "=MÉDIA(B2:B10) ignora células vazias.",
+"b": "Excel, funções"
+},
+{
+"id": "d220d960",
+"n": 1,
+"e": "No Excel, a fórmula que soma os valores das células A1 até A5 é",
+"a": [
+"SOMA(A1:A5)",
+"=SOMA(A1-A5)",
+"=ADICIONAR(A1:A5)",
+"=SOMA(A1:A5)",
+"=SOMA(A1;A5)"
+],
+"c": 3,
+"k": "Dois-pontos indicam intervalo (\"até\"); ponto e vírgula indicam \"e\", somando só A1 e A5. Sem o \"=\", vira texto.",
+"b": "Excel"
+},
+{
+"id": "301e19e7",
+"n": 1,
+"e": "No Excel, com A1 = 10, A2 = 20 e A3 = 30, a fórmula =MÉDIA(A1:A3) resulta em",
+"a": [
+"15.",
+"20.",
+"10.",
+"60.",
+"30."
+],
+"c": 1,
+"k": "(10 + 20 + 30) ÷ 3 = 20.",
+"b": "Excel"
+},
+{
+"id": "e3cfd2af",
+"n": 1,
+"e": "No Excel, com A1 = 5, A2 = 10 e A3 vazia, =MÉDIA(A1:A3) resulta em",
+"a": [
+"7.",
+"#DIV/0!",
+"15.",
+"7,5.",
+"5."
+],
+"c": 3,
+"k": "A célula vazia é ignorada: 15 ÷ 2. Se tivesse zero, daria 5.",
+"b": "Excel, funções"
+},
+{
+"id": "7d970367",
+"n": 1,
+"e": "No Excel, a função que conta as células que contêm números é",
+"a": [
+"CONT.NÚM.",
+"CONT.VALORES.",
+"CONTAR.TUDO.",
+"NÚM.CARACT.",
+"SOMA."
+],
+"c": 0,
+"k": "CONT.VALORES conta todas as não vazias, inclusive textos.",
+"b": "Excel, funções"
+},
+{
+"id": "57671ab9",
+"n": 1,
+"e": "No Excel, a função que conta quantas células atendem a uma condição é",
+"a": [
+"MÁXIMO.",
+"SE.",
+"CONT.SE.",
+"CONT.NÚM.",
+"SOMASE."
+],
+"c": 2,
+"k": "=CONT.SE(B2:B20;\"Presente\"). A SOMASE soma, em vez de contar.",
+"b": "Excel, funções"
+},
+{
+"id": "c89e257f",
+"n": 1,
+"e": "A fórmula do Excel que soma os valores de C2:C10 apenas das linhas em que A2:A10 é \"Centro\" é",
+"a": [
+"=SOMASE(A2:A10;\"Centro\";C2:C10)",
+"=SOMA(A2:A10;\"Centro\";C2:C10)",
+"=SE(A2:A10;\"Centro\";C2:C10)",
+"=SOMASE(C2:C10;\"Centro\";A2:A10)",
+"=CONT.SE(A2:A10;\"Centro\";C2:C10)"
+],
+"c": 0,
+"k": "Ordem: onde procurar, o critério e o que somar.",
+"b": "Excel, funções"
+},
+{
+"id": "0d5396bc",
+"n": 1,
+"e": "No Excel, com A1 = 4 e A2 = 6, =(A1+A2)/2 resulta em",
+"a": [
+"8.",
+"3.",
+"7.",
+"5.",
+"10."
+],
+"c": 3,
+"k": "Os parênteses vêm primeiro: 10 ÷ 2. Sem eles, seria 4 + 3 = 7.",
+"b": "Excel, precedência"
+},
+{
+"id": "96cd3175",
+"n": 1,
+"e": "No Excel, =10-2*3 resulta em",
+"a": [
+"24.",
+"8.",
+"6.",
+"16.",
+"4."
+],
+"c": 4,
+"k": "A multiplicação vem antes da subtração.",
+"b": "Excel, precedência"
+},
+{
+"id": "f875eb17",
+"n": 1,
+"e": "No Excel, =A1&\" \"&B1, com A1 = \"Guarda\" e B1 = \"Civil\", mostra",
+"a": [
+"Guarda & Civil",
+"GuardaCivil",
+"Guarda Civil",
+"A1 B1",
+"#VALOR!"
+],
+"c": 2,
+"k": "O & junta textos, e as aspas acrescentam o espaço.",
+"b": "Excel, operadores"
+},
+{
+"id": "5c8293c4",
+"n": 1,
+"e": "Na referência $B$2 do Excel, ao copiar a fórmula para outra célula,",
+"a": [
+"só a linha fica fixa.",
+"coluna e linha ficam fixas.",
+"só a coluna fica fixa.",
+"a referência vira texto.",
+"coluna e linha mudam."
+],
+"c": 1,
+"k": "$B2 fixa a coluna; B$2 fixa a linha.",
+"b": "Excel, referências"
+},
+{
+"id": "95b16049",
+"n": 1,
+"e": "No Excel, a célula C1 contém =A1+B1. Ao copiar C1 para C4, a fórmula será",
+"a": [
+"=A1+B1",
+"=A3+B3",
+"=D4+E4",
+"=A4+B4",
+"=D1+E1"
+],
+"c": 3,
+"k": "Desceu três linhas na mesma coluna: as linhas somam três.",
+"b": "Excel, referências"
+},
+{
+"id": "396a1b02",
+"n": 1,
+"e": "No Excel, a célula B2 contém =A$1*2. Ao copiar B2 para C3, a fórmula será",
+"a": [
+"=B1*3",
+"=B$1*2",
+"=A$1*2",
+"=A$2*2",
+"=B$2*2"
+],
+"c": 1,
+"k": "A linha está fixa; a coluna A anda uma posição e vira B.",
+"b": "Excel, referências"
+},
+{
+"id": "ea81458e",
+"n": 1,
+"e": "O recurso do Excel que mostra apenas as linhas que atendem a um critério, sem apagar as demais, é",
+"a": [
+"o Filtro.",
+"a Classificação.",
+"o Subtotal.",
+"a Validação.",
+"a Mesclagem."
+],
+"c": 0,
+"k": "As outras linhas ficam ocultas. Classificar só muda a ordem.",
+"b": "Excel, dados"
+},
+{
+"id": "51816edd",
+"n": 1,
+"e": "Para manter o título das colunas visível ao rolar uma planilha longa do Excel, usa-se",
+"a": [
+"Área de Impressão.",
+"Mesclar e Centralizar.",
+"Congelar Painéis.",
+"Quebrar Texto.",
+"Proteger Planilha."
+],
+"c": 2,
+"k": "Fica na guia Exibir.",
+"b": "Excel, exibição"
+},
+{
+"id": "bbe3bb97",
+"n": 1,
+"e": "A alça de preenchimento do Excel, arrastada a partir da célula com \"segunda-feira\", gera",
+"a": [
+"uma soma das células.",
+"os números de 1 a 7.",
+"várias cópias de segunda-feira, sempre.",
+"uma mensagem de erro.",
+"os dias seguintes da semana."
+],
+"c": 4,
+"k": "O Excel reconhece séries de dias, meses, datas e números.",
+"b": "Excel, preenchimento"
+},
+{
+"id": "4ac0d489",
+"n": 1,
+"e": "Na célula do Excel aparece #####. Isso indica, em regra, que",
+"a": [
+"o nome da função está errado.",
+"a célula está protegida por senha.",
+"a fórmula divide por zero.",
+"o arquivo tem vírus.",
+"a coluna é estreita para exibir o valor."
+],
+"c": 4,
+"k": "Basta alargar a coluna.",
+"b": "Excel, erros"
+},
+{
+"id": "d98cbd1e",
+"n": 1,
+"e": "O erro #NOME? no Excel costuma indicar",
+"a": [
+"valor não encontrado em uma pesquisa.",
+"divisão por zero ou por célula vazia.",
+"referência a uma célula que foi excluída.",
+"nome de função ou intervalo não reconhecido.",
+"coluna estreita demais para o número."
+],
+"c": 3,
+"k": "Exemplo: =SOMMA(A1:A3). Célula excluída gera #REF!.",
+"b": "Excel, erros"
+},
+{
+"id": "28a49cd7",
+"n": 1,
+"e": "O erro #REF! no Excel aparece quando a fórmula",
+"a": [
+"divide um número por zero.",
+"tem o nome da função errado.",
+"usa célula que foi excluída.",
+"soma números com casas decimais.",
+"está em coluna estreita."
+],
+"c": 2,
+"k": "A referência deixou de existir.",
+"b": "Excel, erros"
+},
+{
+"id": "aacabefe",
+"n": 1,
+"e": "A formatação condicional do Excel permite",
+"a": [
+"mudar a aparência das células conforme o valor.",
+"somar valores que atendam a uma condição.",
+"salvar a planilha em intervalos regulares.",
+"ocultar a planilha de outros usuários.",
+"impedir a digitação de valores inválidos."
+],
+"c": 0,
+"k": "Exemplo: pintar de vermelho os prazos vencidos.",
+"b": "Excel, formatação"
+},
+{
+"id": "ebb3271f",
+"n": 1,
+"e": "Um arquivo do Excel pode conter várias planilhas, acessadas pelas",
+"a": [
+"células mescladas.",
+"guias na parte inferior.",
+"colunas finais.",
+"linhas da coluna A.",
+"fórmulas da barra."
+],
+"c": 1,
+"k": "O arquivo é a pasta de trabalho; cada guia, uma planilha.",
+"b": "Excel, conceitos"
+},
+{
+"id": "a512f254",
+"n": 1,
+"e": "A fórmula que retorna \"Aprovado\" se B2 for maior ou igual a 7 e \"Reprovado\" em caso contrário é",
+"a": [
+"=CONT.SE(B2>=7;\"Aprovado\";\"Reprovado\")",
+"=SE(B2>=7;\"Reprovado\";\"Aprovado\")",
+"=SE(\"Aprovado\";\"Reprovado\";B2>=7)",
+"=SE(B2>7;\"Aprovado\";\"Reprovado\")",
+"=SE(B2>=7;\"Aprovado\";\"Reprovado\")"
+],
+"c": 4,
+"k": "A ordem é teste; valor se verdadeiro; valor se falso. O sinal > excluiria a nota 7.",
+"b": "Excel, função SE"
+},
+{
+"id": "f8dde9db",
+"n": 2,
+"e": "No Excel, a célula B1 contém =A1*$D$1. Ao copiar B1 para B2, a fórmula obtida será",
+"a": [
+"=B2*$D$1",
+"=A2*$D$2",
+"=A2*$D$1",
+"=A1*$D$2",
+"=A1*$D$1"
+],
+"c": 2,
+"k": "A referência relativa A1 vira A2; os cifrões travam coluna e linha de D1.",
+"b": "Excel, referências"
+},
+{
+"id": "ede3b7aa",
+"n": 2,
+"e": "No Excel, com A1 = 7, a fórmula =SE(A1>=6;\"Apto\";\"Inapto\") exibirá",
+"a": [
+"Apto",
+"VERDADEIRO",
+"Inapto",
+"#VALOR!",
+"7"
+],
+"c": 0,
+"k": "SE(teste; valor se verdadeiro; valor se falso). 7 é maior que 6.",
+"b": "Excel, função SE"
+},
+{
+"id": "db1d72ad",
+"n": 2,
+"e": "No Excel, com A1 = 2, A2 = 3 e A3 = 4, o resultado de =A1+A2*A3 é",
+"a": [
+"14.",
+"10.",
+"20.",
+"9.",
+"24."
+],
+"c": 0,
+"k": "Multiplicação vem antes da soma: 3 × 4 = 12, mais 2. Para somar antes, use parênteses.",
+"b": "Excel, precedência"
+},
+{
+"id": "b33e4701",
+"n": 2,
+"e": "No Excel, o erro #DIV/0! indica que",
+"a": [
+"o nome da função foi digitado errado.",
+"houve divisão por zero ou por célula vazia.",
+"a fórmula faz referência a uma célula excluída.",
+"o arquivo foi aberto sem conexão com a internet.",
+"a coluna está estreita demais para o número."
+],
+"c": 1,
+"k": "Coluna estreita mostra",
+"b": "###; nome errado, #NOME?; célula excluída, #REF!. ## Excel, erros"
+},
+{
+"id": "841645e9",
+"n": 2,
+"e": "No Excel, com A1 = 8, a fórmula =SE(A1>9;\"A\";SE(A1>7;\"B\";\"C\")) mostra",
+"a": [
+"C",
+"B",
+"A",
+"#VALOR!",
+"VERDADEIRO"
+],
+"c": 1,
+"k": "Falhou o primeiro teste; no segundo, 8 é maior que 7.",
+"b": "Excel, função SE"
+},
+{
+"id": "23dce602",
+"n": 2,
+"e": "No Excel, A1 = 10, A2 = 20 e A3 = \"30\" digitado como texto. A fórmula =SOMA(A1:A3) resulta em",
+"a": [
+"30.",
+"0.",
+"60.",
+"50.",
+"#VALOR!"
+],
+"c": 0,
+"k": "A SOMA de um intervalo ignora textos.",
+"b": "Excel, funções"
+},
+{
+"id": "813663eb",
+"n": 2,
+"e": "Um valor de R$ 200,00 está em A1. A fórmula do Excel que calcula o valor com aumento de 15% é",
+"a": [
+"=A1*15%",
+"=A1/1,15",
+"=A1^1,15",
+"=A1*1,15",
+"=A1+15%"
+],
+"c": 3,
+"k": "=A1+15% somaria só 0,15. Também vale =A1+A1*15%.",
+"b": "Excel, porcentagem"
+},
+{
+"id": "31663d0a",
+"n": 2,
+"e": "No Excel, a função PROCV procura um valor",
+"a": [
+"na primeira linha da tabela e retorna dado da mesma coluna.",
+"em qualquer célula da planilha e retorna o seu endereço.",
+"na primeira coluna da tabela e retorna dado da mesma linha.",
+"na última coluna da tabela e retorna dado da linha acima.",
+"somente em outra pasta de trabalho que esteja aberta."
+],
+"c": 2,
+"k": "O V é de vertical. A PROCH busca na primeira linha.",
+"b": "Excel, PROCV"
+},
+{
+"id": "a6c39d19",
+"n": 2,
+"e": "Analise as afirmativas sobre o Excel.\nI. Toda fórmula começa com o sinal de igual.\nII. =SOMA(A1:A3) e =A1+A2+A3 dão o mesmo resultado se as três células tiverem números.\nIII. $A1 fixa a linha 1.\nEstá correto o que se afirma em",
+"a": [
+"II e III, apenas.",
+"I e II, apenas.",
+"I, II e III.",
+"I, apenas.",
+"I e III, apenas."
+],
+"c": 1,
+"k": "III é falsa: o cifrão antes da letra fixa a coluna.",
+"b": "Excel, fórmulas"
+},
+{
+"id": "b72aeabf",
+"n": 2,
+"e": "Em uma planilha, B2:B31 traz as horas de cada plantão. Para saber quantos plantões passaram de 12 horas, usa-se",
+"a": [
+"=CONT.NÚM(B2:B31>12)",
+"=SOMASE(B2:B31;\">12\")",
+"=SE(B2:B31>12;1)",
+"=CONT.SE(B2:B31;\">12\")",
+"=MÁXIMO(B2:B31;12)"
+],
+"c": 3,
+"k": "O critério com operador vai entre aspas. A SOMASE daria o total de horas, não de plantões.",
+"b": "Excel, funções"
+}
+]
+}

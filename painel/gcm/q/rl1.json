@@ -62,32 +62,227 @@
 "b": "Quantificadores"
 },
 {
-"id": "289e1295",
+"id": "ab1a007f",
 "n": 0,
-"e": "O próximo termo da sequência 3, 6, 12, 24, ... é",
+"e": "NÃO é uma proposição lógica a frase",
 "a": [
-"48.",
-"30.",
-"42.",
-"36.",
-"27."
+"Angra dos Reis fica no Rio de Janeiro.",
+"O número 7 é par.",
+"Que horas começa o plantão?",
+"Todo guarda usa uniforme.",
+"Dois mais dois é igual a cinco."
+],
+"c": 2,
+"k": "Pergunta não pode ser classificada em verdadeira ou falsa. Frase falsa, como \"7 é par\", continua sendo proposição.",
+"b": "Lógica, proposições"
+},
+{
+"id": "d1f2732d",
+"n": 0,
+"e": "A frase \"Feche o portão!\" não é proposição porque",
+"a": [
+"está escrita na forma negativa.",
+"é uma ordem, sem valor verdadeiro ou falso.",
+"tem somente duas palavras de sentido próprio.",
+"trata de um objeto que não existe.",
+"é falsa em qualquer situação possível."
+],
+"c": 1,
+"k": "Ordens, perguntas, exclamações e frases com variável livre ficam de fora.",
+"b": "Lógica, proposições"
+},
+{
+"id": "505d9f79",
+"n": 0,
+"e": "A sentença \"x + 3 = 10\" é aberta porque",
+"a": [
+"seu valor lógico depende do valor de x.",
+"ela é sempre verdadeira.",
+"ela usa o sinal de igual.",
+"ela contém números.",
+"ela é sempre falsa."
 ],
 "c": 0,
-"k": "Cada termo é o dobro do anterior.",
-"b": "Sequências"
+"k": "Para x = 7 é verdadeira; para outros valores, falsa. Sentença aberta não é proposição.",
+"b": "Lógica, sentenças abertas"
+},
+{
+"id": "26f3852d",
+"n": 0,
+"e": "O conectivo da proposição \"João é guarda e Maria é médica\" é a",
+"a": [
+"negação.",
+"condicional.",
+"disjunção.",
+"conjunção.",
+"bicondicional."
+],
+"c": 3,
+"k": "\"E\" é conjunção, representada por ∧.",
+"b": "Lógica, conectivos"
+},
+{
+"id": "b74bc7b0",
+"n": 0,
+"e": "O conectivo da proposição \"Vou de carro ou vou de ônibus\" é a",
+"a": [
+"condicional.",
+"negação.",
+"disjunção.",
+"bicondicional.",
+"conjunção."
+],
+"c": 2,
+"k": "\"Ou\" é disjunção, representada por ∨.",
+"b": "Lógica, conectivos"
+},
+{
+"id": "1ba1f813",
+"n": 0,
+"e": "O conectivo de \"Se estudo, então passo\" é a",
+"a": [
+"conjunção.",
+"bicondicional.",
+"negação.",
+"condicional.",
+"disjunção."
+],
+"c": 3,
+"k": "\"Se..., então...\" é representado por →.",
+"b": "Lógica, conectivos"
+},
+{
+"id": "0287812e",
+"n": 0,
+"e": "A conjunção \"p e q\" só é verdadeira quando",
+"a": [
+"p e q são verdadeiras.",
+"as duas são falsas.",
+"p é verdadeira e q é falsa.",
+"ao menos uma é verdadeira.",
+"p é falsa e q é verdadeira."
+],
+"c": 0,
+"k": "No \"e\", uma falsa já derruba tudo.",
+"b": "Lógica, tabela-verdade"
+},
+{
+"id": "6ae04eba",
+"n": 0,
+"e": "A disjunção \"p ou q\" só é falsa quando",
+"a": [
+"p e q têm valores diferentes.",
+"só p é falsa.",
+"p e q são verdadeiras.",
+"só q é falsa.",
+"p e q são falsas."
+],
+"c": 4,
+"k": "No \"ou\" comum, basta uma verdadeira.",
+"b": "Lógica, tabela-verdade"
+},
+{
+"id": "9768430d",
+"n": 0,
+"e": "A condicional \"se p, então q\" só é falsa quando",
+"a": [
+"p e q são falsas.",
+"p é verdadeira e q é falsa.",
+"p e q são verdadeiras.",
+"p é falsa, qualquer que seja q.",
+"p é falsa e q é verdadeira."
+],
+"c": 1,
+"k": "É a \"Vera Fischer é falsa\": V → F = F.",
+"b": "Lógica, tabela-verdade"
+},
+{
+"id": "4454d426",
+"n": 0,
+"e": "A negação de \"A viatura é nova\" é",
+"a": [
+"Nenhuma viatura é velha.",
+"Toda viatura é nova.",
+"A viatura não é nova.",
+"A viatura será nova.",
+"A viatura é velha e feia."
+],
+"c": 2,
+"k": "Nega-se com \"não\". Trocar por \"velha\" pode mudar o sentido.",
+"b": "Lógica, negação"
+},
+{
+"id": "72858d30",
+"n": 0,
+"e": "Uma proposição p é falsa. Então, a sua negação ~p é",
+"a": [
+"uma contradição.",
+"verdadeira.",
+"uma pergunta.",
+"falsa.",
+"indeterminada."
+],
+"c": 1,
+"k": "A negação sempre inverte o valor lógico.",
+"b": "Lógica, negação"
+},
+{
+"id": "074de0ff",
+"n": 0,
+"e": "A dupla negação de p, isto é, ~(~p), equivale a",
+"a": [
+"~p.",
+"uma contradição.",
+"p ou ~p.",
+"p.",
+"p e ~p."
+],
+"c": 3,
+"k": "Negar duas vezes devolve a proposição original.",
+"b": "Lógica, equivalências"
+},
+{
+"id": "480ffd0d",
+"n": 0,
+"e": "Uma proposição composta sempre falsa chama-se",
+"a": [
+"contradição.",
+"equivalência.",
+"tautologia.",
+"contingência.",
+"conjunção."
+],
+"c": 0,
+"k": "Exemplo: p e não p. Tautologia é sempre verdadeira; contingência varia.",
+"b": "Lógica, tautologia e contradição"
+},
+{
+"id": "6b213f16",
+"n": 0,
+"e": "O número de linhas da tabela-verdade de uma proposição com 3 proposições simples distintas é",
+"a": [
+"6.",
+"9.",
+"3.",
+"16.",
+"8."
+],
+"c": 4,
+"k": "2 elevado a 3.",
+"b": "Lógica, tabela-verdade"
 },
 {
 "id": "89ace934",
 "n": 1,
 "e": "A proposição \"Se chove, então a pista fica molhada\" é equivalente a",
 "a": [
-"Chove ou a pista fica molhada.",
 "Se a pista não fica molhada, então não chove.",
+"Chove ou a pista fica molhada.",
 "Chove e a pista não fica molhada.",
 "Se não chove, então a pista não fica molhada.",
 "Se a pista fica molhada, então chove."
 ],
-"c": 1,
+"c": 0,
 "k": "É a contrapositiva: inverte e nega. Outra equivalente: \"Não chove ou a pista fica molhada\".",
 "b": "Equivalências"
 },
@@ -98,11 +293,11 @@
 "a": [
 "O alarme não toca ou a equipe sai.",
 "Se o alarme não toca, a equipe não sai.",
-"O alarme toca e a equipe não sai.",
 "Se a equipe sai, o alarme toca.",
-"O alarme não toca e a equipe sai."
+"O alarme não toca e a equipe sai.",
+"O alarme toca e a equipe não sai."
 ],
-"c": 2,
+"c": 4,
 "k": "Mantém a primeira E nega a segunda. Negação de condicional nunca é outra condicional.",
 "b": "Negação da condicional"
 },
@@ -111,13 +306,13 @@
 "n": 1,
 "e": "A tabela-verdade de uma proposição composta por 4 proposições simples distintas tem",
 "a": [
-"16 linhas.",
 "8 linhas.",
+"16 linhas.",
 "32 linhas.",
 "4 linhas.",
 "12 linhas."
 ],
-"c": 0,
+"c": 1,
 "k": "O número de linhas é 2 elevado ao número de proposições: 2⁴ = 16.",
 "b": "Tabelas-verdade"
 },
@@ -129,102 +324,297 @@
 "p e não p.",
 "se p, então q.",
 "p se, e somente se, não p.",
-"p ou q.",
-"p ou não p."
-],
-"c": 4,
-"k": "É verdadeira em todos os casos. \"p e não p\" é sempre falsa: contradição.",
-"b": "Tautologia e contradição"
-},
-{
-"id": "7cdc7646",
-"n": 1,
-"e": "Sabe-se que: \"Se Ana está de plantão, Bruno está de folga\" e \"Bruno não está de folga\". Conclui-se que",
-"a": [
-"nada se pode afirmar sobre Ana.",
-"Bruno está de férias.",
-"Ana e Bruno estão de folga.",
-"Ana não está de plantão.",
-"Ana está de plantão."
+"p ou não p.",
+"p ou q."
 ],
 "c": 3,
-"k": "Modus tollens: se a consequência é falsa, a condição também é.",
-"b": "Validade de argumentos"
-},
-{
-"id": "db2adb6a",
-"n": 1,
-"e": "Todo agente do grupo A fala inglês. Nenhum agente que fala inglês trabalha no turno da noite. Logo,",
-"a": [
-"nenhum agente do grupo A trabalha no turno da noite.",
-"nenhum agente do turno do dia fala inglês.",
-"todo agente do turno da noite é do grupo A.",
-"algum agente do grupo A trabalha no turno da noite.",
-"todo agente que fala inglês é do grupo A."
-],
-"c": 0,
-"k": "O conjunto A está dentro de \"fala inglês\", que não toca \"turno da noite\".",
-"b": "Diagramas lógicos"
-},
-{
-"id": "5f4ad789",
-"n": 1,
-"e": "O próximo termo da sequência 2, 3, 5, 8, 12, 17, ... é",
-"a": [
-"22.",
-"23.",
-"25.",
-"21.",
-"24."
-],
-"c": 1,
-"k": "As diferenças são 1, 2, 3, 4, 5; a próxima é 6.",
-"b": "Sequências"
-},
-{
-"id": "e195a494",
-"n": 1,
-"e": "A próxima letra da sequência A, C, F, J, ... (alfabeto de 26 letras) é",
-"a": [
-"M.",
-"P.",
-"N.",
-"L.",
-"O."
-],
-"c": 4,
-"k": "Avança 2, 3, 4 e depois 5 posições: J (10ª) + 5 = O (15ª).",
-"b": "Sequências de letras"
+"k": "É verdadeira em todos os casos. \"p e não p\" é sempre falsa: contradição.",
+"b": "Tautologia e contradição"
 },
 {
 "id": "a0bf2b9b",
 "n": 1,
 "e": "A negação de \"Paulo dirige ou Rita pilota\" é",
 "a": [
+"Paulo não dirige e Rita não pilota.",
 "Se Paulo dirige, Rita não pilota.",
 "Paulo não dirige ou Rita não pilota.",
-"Paulo não dirige e Rita não pilota.",
 "Paulo dirige e Rita não pilota.",
 "Paulo não dirige e Rita pilota."
 ],
-"c": 2,
+"c": 0,
 "k": "De Morgan: nega ambas e troca \"ou\" por \"e\".",
 "b": "Leis de Morgan"
 },
 {
-"id": "9c4cd587",
-"n": 2,
-"e": "São verdadeiras: \"Se Caio mente, então Duda diz a verdade\"; \"Se Duda diz a verdade, então Eva mente\"; \"Eva não mente\". Logo,",
+"id": "54eae77f",
+"n": 1,
+"e": "A negação de \"Nenhum guarda faltou\" é",
 "a": [
-"Caio mente e Duda diz a verdade.",
-"não é possível concluir nada sobre Caio.",
-"Caio não mente e Duda diz a verdade.",
-"Caio não mente e Duda não diz a verdade.",
-"Caio mente e Duda não diz a verdade."
+"Todos os guardas faltaram.",
+"Nenhum guarda compareceu.",
+"Algum guarda não faltou.",
+"Algum guarda faltou.",
+"Todos os guardas compareceram."
 ],
 "c": 3,
-"k": "De trás para frente: Eva não mente, logo Duda não diz a verdade, logo Caio não mente.",
-"b": "Encadeamento de condicionais"
+"k": "Para derrubar \"nenhum\", basta um caso.",
+"b": "Lógica, negação de quantificadores"
+},
+{
+"id": "bca5b871",
+"n": 1,
+"e": "A negação de \"Algum morador reclamou\" é",
+"a": [
+"Um só morador reclamou.",
+"Nenhum morador reclamou.",
+"Nem todo morador reclamou.",
+"Todos os moradores reclamaram.",
+"Algum morador não reclamou."
+],
+"c": 1,
+"k": "Negar \"algum é\" exige \"nenhum é\".",
+"b": "Lógica, negação de quantificadores"
+},
+{
+"id": "a2de9c90",
+"n": 1,
+"e": "A negação de \"Todas as câmeras funcionam\" é",
+"a": [
+"Todas as câmeras não funcionam.",
+"Nenhuma câmera funciona.",
+"Somente uma câmera não funciona.",
+"Pelo menos uma câmera funciona.",
+"Pelo menos uma câmera não funciona."
+],
+"c": 4,
+"k": "Trocar por \"nenhuma\" é o erro mais comum. \"Somente uma\" também exagera.",
+"b": "Lógica, negação de quantificadores"
+},
+{
+"id": "94fbc4ec",
+"n": 1,
+"e": "A negação de \"O agente é pontual e educado\" é",
+"a": [
+"O agente não é pontual ou não é educado.",
+"O agente é pontual ou é educado.",
+"Se o agente é pontual, então é educado.",
+"O agente não é pontual e não é educado.",
+"O agente não é pontual, mas é educado."
+],
+"c": 0,
+"k": "De Morgan: nega as duas partes e troca \"e\" por \"ou\".",
+"b": "Lógica, leis de De Morgan"
+},
+{
+"id": "b05921b7",
+"n": 1,
+"e": "A negação de \"Ana corre ou nada\" é",
+"a": [
+"Se Ana corre, então não nada.",
+"Ana não corre ou não nada.",
+"Ana não corre e não nada.",
+"Ana corre e nada.",
+"Ana corre, mas não nada."
+],
+"c": 2,
+"k": "De Morgan: troca \"ou\" por \"e\", negando tudo.",
+"b": "Lógica, leis de De Morgan"
+},
+{
+"id": "d1f1fbf4",
+"n": 1,
+"e": "A negação de \"Se Lia estuda, então Lia passa\" é",
+"a": [
+"Se Lia não estuda, então não passa.",
+"Lia não estuda e não passa.",
+"Lia não estuda ou passa.",
+"Lia estuda e não passa.",
+"Se Lia passa, então estuda."
+],
+"c": 3,
+"k": "Mantém a primeira, troca por \"e\" e nega a segunda.",
+"b": "Lógica, negação da condicional"
+},
+{
+"id": "ca9aebba",
+"n": 1,
+"e": "A contrapositiva de \"Se é guarda, então fez curso\" é",
+"a": [
+"Se não é guarda, então não fez curso.",
+"Se não fez curso, então não é guarda.",
+"Se é guarda, então não fez curso.",
+"É guarda e não fez curso.",
+"Se fez curso, então é guarda."
+],
+"c": 1,
+"k": "Inverte e nega as duas partes. Ela equivale à original; as outras não.",
+"b": "Lógica, contrapositiva"
+},
+{
+"id": "07532747",
+"n": 1,
+"e": "\"Se durmo pouco, então fico cansado\" equivale a",
+"a": [
+"Não durmo pouco ou fico cansado.",
+"Durmo pouco e não fico cansado.",
+"Se fico cansado, então durmo pouco.",
+"Durmo pouco ou fico cansado.",
+"Não durmo pouco e fico cansado."
+],
+"c": 0,
+"k": "p → q equivale a ~p ∨ q: nega a primeira, põe \"ou\", mantém a segunda.",
+"b": "Lógica, equivalências"
+},
+{
+"id": "28c5d023",
+"n": 1,
+"e": "Na proposição \"Se há fogo, então há fumaça\", haver fogo é condição",
+"a": [
+"necessária e suficiente para haver fumaça.",
+"necessária para haver fumaça.",
+"suficiente para haver fumaça.",
+"contrária à existência de fumaça.",
+"indiferente à existência de fumaça."
+],
+"c": 2,
+"k": "Quem vem antes da seta é suficiente; quem vem depois é necessário.",
+"b": "Lógica, condição suficiente e necessária"
+},
+{
+"id": "7a5a0ce9",
+"n": 1,
+"e": "\"Ser aprovado no curso é condição necessária para tomar posse.\" Isso equivale a",
+"a": [
+"Tomou posse se, e somente se, foi aprovado.",
+"Se não tomou posse, então não foi aprovado.",
+"Tomou posse e não foi aprovado no curso.",
+"Se foi aprovado no curso, então tomou posse.",
+"Se tomou posse, então foi aprovado no curso."
+],
+"c": 4,
+"k": "O necessário fica depois da seta.",
+"b": "Lógica, condição necessária"
+},
+{
+"id": "1d99d51e",
+"n": 1,
+"e": "Na proposição \"p ou q, mas não ambos\", o valor é verdadeiro quando",
+"a": [
+"as duas são verdadeiras.",
+"q é falsa, qualquer que seja p.",
+"as duas são falsas.",
+"só uma das duas é verdadeira.",
+"p é verdadeira, qualquer que seja q."
+],
+"c": 3,
+"k": "É a disjunção exclusiva. No \"ou\" comum, as duas verdadeiras também servem.",
+"b": "Lógica, disjunção exclusiva"
+},
+{
+"id": "3458067b",
+"n": 1,
+"e": "Sejam p: \"Faz sol\" e q: \"Vou à praia\". A forma simbólica de \"Não faz sol e vou à praia\" é",
+"a": [
+"~(p ∧ q)",
+"p ∧ ~q",
+"~p ∨ q",
+"~p → q",
+"~p ∧ q"
+],
+"c": 4,
+"k": "O \"não\" atinge só p; o \"e\" é ∧.",
+"b": "Lógica, linguagem simbólica"
+},
+{
+"id": "58ae0884",
+"n": 1,
+"e": "Sendo p falsa e q verdadeira, é FALSA a proposição",
+"a": [
+"não p ou q.",
+"não p.",
+"p e q.",
+"se p, então q.",
+"p ou q."
+],
+"c": 2,
+"k": "F ∧ V é falsa. As outras são verdadeiras.",
+"b": "Lógica, tabela-verdade"
+},
+{
+"id": "52383bd8",
+"n": 1,
+"e": "Sendo p e q verdadeiras, é falsa a proposição",
+"a": [
+"se p, então não q.",
+"se não p, então q.",
+"p se, e somente se, q.",
+"p e q.",
+"p ou não q."
+],
+"c": 0,
+"k": "V → F é falsa.",
+"b": "Lógica, tabela-verdade"
+},
+{
+"id": "8e5e246a",
+"n": 1,
+"e": "A proposição \"p ou não p\" é",
+"a": [
+"uma sentença aberta.",
+"uma tautologia.",
+"sempre falsa.",
+"uma contingência.",
+"uma contradição."
+],
+"c": 1,
+"k": "Uma das duas é sempre verdadeira.",
+"b": "Lógica, tautologia"
+},
+{
+"id": "410a6c60",
+"n": 1,
+"e": "A negação de \"Pedro é alto se, e somente se, joga vôlei\" pode ser escrita como",
+"a": [
+"Se Pedro não é alto, então não joga vôlei.",
+"Pedro é alto e joga vôlei.",
+"Ou Pedro é alto, ou Pedro joga vôlei, mas não ambos.",
+"Pedro não é alto se, e somente se, não joga vôlei.",
+"Pedro não é alto e não joga vôlei."
+],
+"c": 2,
+"k": "A bicondicional é verdadeira com valores iguais; sua negação, com valores diferentes.",
+"b": "Lógica, bicondicional"
+},
+{
+"id": "59724c18",
+"n": 1,
+"e": "A negação de \"Marta não é pontual ou é atenta\" é",
+"a": [
+"Marta não é pontual e não é atenta.",
+"Marta é pontual e é atenta.",
+"Marta é pontual ou não é atenta.",
+"Marta é pontual e não é atenta.",
+"Marta não é pontual e é atenta."
+],
+"c": 3,
+"k": "Nega \"não é pontual\", vira \"é pontual\"; troca \"ou\" por \"e\"; nega \"é atenta\".",
+"b": "Lógica, leis de De Morgan"
+},
+{
+"id": "3b1eb6b0",
+"n": 1,
+"e": "A proposição \"Quando chove, a rua alaga\" tem o mesmo sentido lógico de",
+"a": [
+"Se chove, então a rua alaga.",
+"Chove ou a rua alaga.",
+"A rua alaga se, e somente se, chove.",
+"Chove e a rua alaga.",
+"Se a rua alaga, então chove."
+],
+"c": 0,
+"k": "\"Quando\", \"caso\" e \"sempre que\" introduzem a condição.",
+"b": "Lógica, linguagem corrente"
 },
 {
 "id": "27457c67",
@@ -233,28 +623,13 @@
 "a": [
 "Se recebo multa, então estaciono aqui.",
 "Se não estaciono aqui, então recebo multa.",
-"Se não estaciono aqui, não recebo multa.",
 "Se estaciono aqui, então recebo multa.",
+"Se não estaciono aqui, não recebo multa.",
 "Estaciono aqui e não recebo multa."
 ],
-"c": 3,
+"c": 2,
 "k": "\"Não p ou q\" equivale a \"se p, então q\". A alternativa \"Estaciono e não recebo\" é a negação.",
 "b": "Equivalências"
-},
-{
-"id": "5526a8f8",
-"n": 2,
-"e": "Os amigos Léo, Max e Nei são guarda, médico e professor, não necessariamente nessa ordem. Léo não é guarda nem médico. Max não é guarda. Então,",
-"a": [
-"Léo é médico.",
-"Max é guarda.",
-"Nei é guarda.",
-"Nei é médico.",
-"Max é professor."
-],
-"c": 2,
-"k": "Léo é professor; Max, que não é guarda, é médico; sobra guarda para Nei.",
-"b": "Associação lógica"
 },
 {
 "id": "40a1f4d9",
@@ -272,34 +647,124 @@
 "b": "Bicondicional"
 },
 {
-"id": "8a825f74",
+"id": "1e61b188",
 "n": 2,
-"e": "A sequência AZUL, AZUL, VERDE, BRANCO repete-se sempre nessa ordem. A 50ª cor é",
+"e": "A proposição (p → q) é falsa. Então, o valor de (~p ∨ q) e de (p ∧ ~q) é, respectivamente,",
 "a": [
-"azul.",
-"verde.",
-"branco.",
-"preto.",
-"impossível de determinar."
+"falso e falso.",
+"verdadeiro e falso.",
+"verdadeiro e verdadeiro.",
+"impossível de determinar.",
+"falso e verdadeiro."
 ],
-"c": 0,
-"k": "O ciclo tem 4 elementos: 50 ÷ 4 dá resto 2, e o 2º elemento é azul.",
-"b": "Sequências de figuras"
+"c": 4,
+"k": "p é V e q é F. (~p ∨ q) equivale à condicional, logo é falsa; (p ∧ ~q) é a negação dela, logo é verdadeira.",
+"b": "Lógica, equivalências"
 },
 {
-"id": "e89b06d0",
+"id": "2cae403c",
 "n": 2,
-"e": "\"Alguns motoristas são guardas\" e \"Todos os guardas são concursados\". Conclui-se necessariamente que",
+"e": "A negação de \"Se todos chegam cedo, então a rua fica livre\" é",
 "a": [
-"alguns motoristas não são concursados.",
-"alguns motoristas são concursados.",
-"todos os concursados são guardas.",
-"nenhum motorista é concursado.",
-"todos os motoristas são concursados."
+"Ninguém chega cedo e a rua não fica livre.",
+"Todos chegam cedo e a rua não fica livre.",
+"Todos chegam cedo ou a rua não fica livre.",
+"Alguém não chega cedo e a rua fica livre.",
+"Se alguém não chega cedo, a rua não fica livre."
 ],
 "c": 1,
-"k": "Os motoristas que são guardas estão no conjunto dos concursados. \"Alguns não são\" é possível, mas não é certo.",
-"b": "Quantificadores e argumentos"
+"k": "A primeira parte é mantida, inclusive o \"todos\". Só a segunda é negada.",
+"b": "Lógica, negação da condicional"
+},
+{
+"id": "08b22eb4",
+"n": 2,
+"e": "A proposição \"Se não treino, então não venço\" equivale a",
+"a": [
+"Não treino e venço.",
+"Se não venço, então não treino.",
+"Se treino, então venço.",
+"Treino e não venço.",
+"Se venço, então treino."
+],
+"c": 4,
+"k": "Contrapositiva: inverte e nega. ~(não venço) é venço; ~(não treino) é treino.",
+"b": "Lógica, contrapositiva"
+},
+{
+"id": "e9c14dce",
+"n": 2,
+"e": "É verdadeira a proposição \"p e não q\". Então, é verdadeira também",
+"a": [
+"se p, então q.",
+"se q, então p.",
+"q ou não p.",
+"p e q.",
+"não p ou q."
+],
+"c": 1,
+"k": "p é V e q é F. F → V é verdadeira. As outras são falsas.",
+"b": "Lógica, tabela-verdade"
+},
+{
+"id": "8ddd0103",
+"n": 2,
+"e": "Analise as afirmativas.\nI. (p → q) equivale a (q → p).\nII. ~(p ∧ q) equivale a (~p ∨ ~q).\nIII. (p → q) equivale a (~q → ~p).\nEstá correto o que se afirma em",
+"a": [
+"II e III, apenas.",
+"II, apenas.",
+"I e III, apenas.",
+"I e II, apenas.",
+"I, II e III."
+],
+"c": 0,
+"k": "I é a recíproca, que não equivale à condicional.",
+"b": "Lógica, equivalências"
+},
+{
+"id": "40c2918c",
+"n": 2,
+"e": "\"Alguns fiscais são guardas e nenhum fiscal é médico.\" A negação dessa frase é",
+"a": [
+"Nenhum fiscal é guarda ou todo fiscal é médico.",
+"Todos os fiscais são guardas ou nenhum é médico.",
+"Nenhum fiscal é guarda e algum fiscal é médico.",
+"Nenhum fiscal é guarda ou algum fiscal é médico.",
+"Alguns fiscais não são guardas ou todos são médicos."
+],
+"c": 3,
+"k": "Troca \"e\" por \"ou\" e nega cada parte: \"alguns são\" vira \"nenhum é\"; \"nenhum é\" vira \"algum é\".",
+"b": "Lógica, negação composta"
+},
+{
+"id": "c122a25f",
+"n": 2,
+"e": "Se é falsa a proposição \"Se Beto é alto, então Caio é magro ou Davi é forte\", então",
+"a": [
+"Beto é alto, Caio é magro e Davi não é forte.",
+"Beto não é alto, Caio não é magro e Davi não é forte.",
+"Beto é alto, Caio não é magro e Davi não é forte.",
+"Beto é alto, Caio não é magro e Davi é forte.",
+"Beto não é alto, Caio é magro e Davi é forte."
+],
+"c": 2,
+"k": "A condicional falsa exige V → F. O \"ou\" falso exige as duas partes falsas.",
+"b": "Lógica, tabela-verdade"
+},
+{
+"id": "933a41e2",
+"n": 2,
+"e": "Quantas linhas da tabela-verdade de \"(p ou q) e não r\" têm valor verdadeiro?",
+"a": [
+"4.",
+"3.",
+"5.",
+"6.",
+"2."
+],
+"c": 1,
+"k": "r deve ser falsa; (p ou q) é verdadeira em 3 das 4 combinações.",
+"b": "Lógica, tabela-verdade"
 }
 ]
 }

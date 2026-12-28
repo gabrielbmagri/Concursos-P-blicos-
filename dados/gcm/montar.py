@@ -52,6 +52,8 @@ for m in ed["materias"]:
         for g in m["topicos"]:
             if g[0] == tid: n_ = g
 ed["n"] = conta
+# questões que trocaram de tópico: o app leva junto o progresso já gravado
+ed["mv"] = json.loads((AQUI / "movidas.json").read_text())
 (SAI / "edital.json").write_text(json.dumps(ed, ensure_ascii=False))
 print(total, "questões;", conta)
 if erros: print("\n".join(erros)); sys.exit(1)

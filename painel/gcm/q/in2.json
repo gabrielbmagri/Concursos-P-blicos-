@@ -2,94 +2,274 @@
 "textos": {},
 "q": [
 {
-"id": "57a823ca",
-"n": 0,
-"e": "O golpe em que mensagens falsas imitam empresas ou órgãos para obter senhas e dados chama-se",
-"a": [
-"spam legítimo.",
-"backup.",
-"download.",
-"firewall.",
-"phishing."
-],
-"c": 4,
-"k": "\"Pescaria\" de dados. Desconfie de urgência, link estranho e erros no remetente.",
-"b": "Segurança da informação"
-},
-{
-"id": "f27a2cdb",
-"n": 0,
-"e": "Cópia de segurança dos arquivos, feita para recuperá-los em caso de perda, é o",
-"a": [
-"backup.",
-"login.",
-"cookie.",
-"upload de vírus.",
-"malware."
-],
-"c": 0,
-"k": "Boa prática: cópias em mídias diferentes e uma fora do local.",
-"b": "Cópia de segurança"
-},
-{
 "id": "6e0d2ef5",
 "n": 0,
 "e": "É exemplo de navegador de internet:",
 "a": [
-"Google Drive.",
 "Microsoft Edge.",
+"Google Drive.",
 "Outlook.",
 "Microsoft Excel.",
 "Windows Explorer de arquivos."
 ],
-"c": 1,
+"c": 0,
 "k": "Chrome, Firefox e Safari também são. Google é buscador; Chrome é navegador.",
 "b": "Internet"
 },
 {
-"id": "243763c8",
+"id": "2dc9a65f",
 "n": 0,
-"e": "Segundo a LGPD, dado pessoal é a informação relacionada a",
+"e": "É exemplo de mecanismo de busca na internet",
 "a": [
-"pessoa jurídica de direito privado.",
-"pessoa falecida há mais de dez anos.",
-"pessoa natural identificada ou identificável.",
-"qualquer órgão da Administração Pública.",
-"empresa com registro na junta comercial."
+"o Outlook.",
+"o Windows.",
+"o Google.",
+"o Word.",
+"o Excel."
 ],
 "c": 2,
-"k": "\"Identificável\" amplia: placa ou endereço, por exemplo, podem levar à pessoa.",
-"b": "Lei 13.709/2018, art. 5º, I"
+"k": "Bing e DuckDuckGo também são buscadores. Não confunda com navegador, como o Chrome.",
+"b": "Internet, busca"
 },
 {
-"id": "db33fddc",
+"id": "bfa192a3",
 "n": 0,
-"e": "A autenticação em dois fatores aumenta a segurança porque exige",
+"e": "O programa usado para acessar páginas da internet chama-se",
 "a": [
-"que dois usuários dividam a mesma conta.",
-"a troca do computador a cada novo acesso.",
-"que a senha seja digitada duas vezes seguidas.",
-"uma segunda prova de identidade além da senha.",
-"a presença de um técnico no momento do acesso."
+"servidor.",
+"navegador.",
+"antivírus.",
+"roteador.",
+"buscador."
 ],
-"c": 3,
-"k": "Pode ser código em aplicativo, token ou biometria. Nunca informe o código a ninguém.",
-"b": "Autenticação"
+"c": 1,
+"k": "Exemplos: Edge, Chrome, Firefox e Safari.",
+"b": "Internet, navegadores"
 },
 {
-"id": "5fa0739b",
-"n": 1,
-"e": "É dado pessoal sensível, segundo a LGPD,",
+"id": "ce5a2fb6",
+"n": 0,
+"e": "O endereço que identifica uma página na internet é conhecido como",
 "a": [
-"dado referente à saúde.",
-"nome completo.",
-"número de telefone.",
-"endereço de e-mail.",
-"endereço residencial."
+"URL.",
+"USB.",
+"CPU.",
+"RAM.",
+"PDF."
 ],
 "c": 0,
-"k": "A lista inclui origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato, saúde, vida sexual e dado genético ou biométrico.",
-"b": "Lei 13.709/2018, art. 5º, II"
+"k": "Exemplo: https://www.exemplo.gov.br/concursos.",
+"b": "Internet, endereços"
+},
+{
+"id": "84243a53",
+"n": 0,
+"e": "No Brasil, o final \".gov.br\" em um endereço indica site de",
+"a": [
+"instituição militar estrangeira.",
+"pessoa física.",
+"empresa comercial.",
+"organização sem fins lucrativos.",
+"órgão do governo."
+],
+"c": 4,
+"k": ".com.br é comercial; .org.br, organizações; .mil.br, militares; .jus.br, Judiciário.",
+"b": "Internet, domínios"
+},
+{
+"id": "7fb84667",
+"n": 0,
+"e": "O símbolo obrigatório em todo endereço de e-mail é",
+"a": [
+"&",
+"*",
+"#",
+"@",
+"%"
+],
+"c": 3,
+"k": "Ele separa o usuário do domínio: nome@dominio.",
+"b": "Correio eletrônico"
+},
+{
+"id": "353684b2",
+"n": 0,
+"e": "No e-mail, o campo Cc serve para",
+"a": [
+"anexar arquivos à mensagem.",
+"enviar cópia oculta a outros destinatários.",
+"enviar cópia visível a outros destinatários.",
+"cancelar o envio da mensagem.",
+"indicar o assunto da mensagem."
+],
+"c": 2,
+"k": "Na Cco, os demais não veem o endereço.",
+"b": "Correio eletrônico"
+},
+{
+"id": "96b75331",
+"n": 0,
+"e": "Para enviar um documento junto com um e-mail, deve-se",
+"a": [
+"marcar como lida.",
+"anexar o arquivo.",
+"imprimir a mensagem.",
+"encaminhar o contato.",
+"esvaziar a caixa de entrada."
+],
+"c": 1,
+"k": "O símbolo costuma ser um clipe de papel.",
+"b": "Correio eletrônico"
+},
+{
+"id": "1115d1ae",
+"n": 0,
+"e": "A pasta que recebe mensagens não solicitadas ou suspeitas é a de",
+"a": [
+"spam ou lixo eletrônico.",
+"favoritos.",
+"enviados.",
+"rascunhos.",
+"arquivo morto."
+],
+"c": 0,
+"k": "Mensagens legítimas às vezes caem lá, então convém conferir.",
+"b": "Correio eletrônico"
+},
+{
+"id": "316f0042",
+"n": 0,
+"e": "Uma mensagem escrita e ainda não enviada fica guardada em",
+"a": [
+"Lixeira.",
+"Spam.",
+"Rascunhos.",
+"Enviados.",
+"Caixa de Entrada."
+],
+"c": 2,
+"k": "Depois de enviada, passa para Enviados.",
+"b": "Correio eletrônico"
+},
+{
+"id": "2d02e493",
+"n": 0,
+"e": "A computação em nuvem permite",
+"a": [
+"dispensar o uso de senhas.",
+"usar arquivos e programas pela internet.",
+"aumentar o tamanho do monitor.",
+"usar o computador sem energia elétrica.",
+"imprimir sem impressora."
+],
+"c": 1,
+"k": "Os dados ficam em servidores remotos, acessados de qualquer lugar.",
+"b": "Computação em nuvem"
+},
+{
+"id": "5a684132",
+"n": 0,
+"e": "É exemplo de programa de videoconferência",
+"a": [
+"o Microsoft Teams.",
+"o Excel.",
+"o Explorador de Arquivos.",
+"o Bloco de Notas.",
+"o Paint."
+],
+"c": 0,
+"k": "Zoom e Google Meet também são.",
+"b": "Videoconferência"
+},
+{
+"id": "bbe05a98",
+"n": 0,
+"e": "O atalho que abre uma nova guia nos principais navegadores é",
+"a": [
+"Ctrl + N.",
+"Ctrl + P.",
+"Ctrl + B.",
+"Ctrl + T.",
+"Ctrl + G."
+],
+"c": 3,
+"k": "Ctrl + N abre nova janela; Ctrl + W fecha a guia.",
+"b": "Navegadores, atalhos"
+},
+{
+"id": "a04c7b06",
+"n": 0,
+"e": "A tecla que recarrega a página no navegador é",
+"a": [
+"F12.",
+"F1.",
+"F2.",
+"F7.",
+"F5."
+],
+"c": 4,
+"k": "Ctrl + F5 recarrega ignorando o cache.",
+"b": "Navegadores, atalhos"
+},
+{
+"id": "38c512a1",
+"n": 0,
+"e": "A lista de sites visitados fica guardada, no navegador, em",
+"a": [
+"Impressão.",
+"Histórico.",
+"Downloads.",
+"Extensões.",
+"Favoritos."
+],
+"c": 1,
+"k": "O atalho é Ctrl + H.",
+"b": "Navegadores"
+},
+{
+"id": "6483f65a",
+"n": 0,
+"e": "Para guardar o endereço de um site e voltar a ele com facilidade, usa-se o recurso",
+"a": [
+"Cookies.",
+"Histórico.",
+"Favoritos.",
+"Cache.",
+"Zoom."
+],
+"c": 2,
+"k": "O atalho Ctrl + D adiciona a página.",
+"b": "Navegadores"
+},
+{
+"id": "3769cc95",
+"n": 0,
+"e": "Baixar um arquivo da internet para o computador é fazer",
+"a": [
+"backup.",
+"logout.",
+"login.",
+"upload.",
+"download."
+],
+"c": 4,
+"k": "Upload é o envio do computador para a internet.",
+"b": "Internet"
+},
+{
+"id": "dedd9ce3",
+"n": 0,
+"e": "Enviar uma foto do computador para um site é fazer",
+"a": [
+"login.",
+"streaming.",
+"chat.",
+"upload.",
+"download."
+],
+"c": 3,
+"k": "Subir é upload; baixar é download.",
+"b": "Internet"
 },
 {
 "id": "b7af74de",
@@ -107,21 +287,6 @@
 "b": "Internet e intranet"
 },
 {
-"id": "15e30899",
-"n": 1,
-"e": "O malware que criptografa os arquivos da vítima e exige pagamento para liberá-los é o",
-"a": [
-"worm.",
-"adware.",
-"keylogger.",
-"ransomware.",
-"spyware."
-],
-"c": 3,
-"k": "Spyware espiona; keylogger registra teclas; adware exibe anúncios; worm se espalha sozinho pela rede.",
-"b": "Malware"
-},
-{
 "id": "7f11d9a1",
 "n": 1,
 "e": "Ao enviar e-mail, o campo Cco (cópia oculta) serve para",
@@ -137,47 +302,17 @@
 "b": "Correio eletrônico"
 },
 {
-"id": "67de3441",
-"n": 1,
-"e": "Um homem liga para a sede, diz ser do suporte técnico e pede a senha do agente para \"corrigir o sistema\". A técnica é chamada de",
-"a": [
-"atualização remota.",
-"certificação digital.",
-"criptografia.",
-"computação em nuvem.",
-"engenharia social."
-],
-"c": 4,
-"k": "Explora a confiança, e não uma falha técnica. A resposta certa é não informar a senha e comunicar o fato.",
-"b": "Engenharia social"
-},
-{
-"id": "2e871cc1",
-"n": 1,
-"e": "Assinale a alternativa com a senha mais segura.",
-"a": [
-"senhasenha",
-"angra2027",
-"12345678",
-"Mar#7canoa!Sol29vento",
-"qwertyuiop"
-],
-"c": 3,
-"k": "Longa, com tipos variados de caracteres e sem dados óbvios. Use uma senha diferente em cada serviço.",
-"b": "Senhas"
-},
-{
 "id": "41f48506",
 "n": 1,
 "e": "São exemplos de serviços de armazenamento em nuvem:",
 "a": [
-"OneDrive e Google Drive.",
 "Word e Excel instalados localmente.",
 "teclado e mouse sem fio.",
 "pen drive e HD externo.",
+"OneDrive e Google Drive.",
 "Windows e Linux."
 ],
-"c": 0,
+"c": 3,
 "k": "Na nuvem, o arquivo fica em servidores remotos e pode ser aberto em vários aparelhos.",
 "b": "Computação em nuvem"
 },
@@ -188,58 +323,238 @@
 "a": [
 "com hífen antes.",
 "entre parênteses.",
-"entre aspas.",
 "em letras maiúsculas.",
-"com asterisco no fim."
+"com asterisco no fim.",
+"entre aspas."
 ],
-"c": 2,
+"c": 4,
 "k": "O hífen antes de um termo exclui resultados com ele. \"site:\" restringe a um endereço.",
 "b": "Mecanismos de busca"
 },
 {
-"id": "9731ca50",
+"id": "8cde1bca",
 "n": 1,
-"e": "O princípio da LGPD que limita o tratamento ao mínimo de dados necessário para a realização de suas finalidades é o da",
+"e": "A janela anônima do navegador",
 "a": [
-"transparência.",
-"segurança.",
-"prevenção.",
-"livre acesso.",
-"necessidade."
+"não guarda o histórico no aparelho após ser fechada.",
+"criptografa todos os arquivos do computador.",
+"protege o computador contra vírus e golpes.",
+"torna o usuário invisível para os sites e o provedor.",
+"impede o empregador de ver o tráfego da rede."
+],
+"c": 0,
+"k": "Ela evita registros locais. Provedor, rede e sites continuam vendo o acesso.",
+"b": "Navegadores"
+},
+{
+"id": "b2904b81",
+"n": 1,
+"e": "Cookies são",
+"a": [
+"cópias de segurança feitas pelo navegador.",
+"atalhos para os sites mais visitados.",
+"programas que apagam vírus do computador.",
+"páginas falsas usadas para roubar senhas.",
+"pequenos arquivos em que sites guardam informações da navegação."
 ],
 "c": 4,
-"k": "Finalidade: propósito legítimo e informado. Adequação: compatível com a finalidade. Necessidade: só o mínimo.",
-"b": "Lei 13.709/2018, art. 6º, III"
+"k": "Mantêm o login e preferências, mas também servem para rastreamento.",
+"b": "Navegadores"
 },
 {
-"id": "84bf46ed",
-"n": 2,
-"e": "Dados coletados para o cadastro de um evento são usados depois para propaganda, sem aviso ao titular. Foi violado, sobretudo, o princípio da",
+"id": "796c374c",
+"n": 1,
+"e": "O cache do navegador serve para",
 "a": [
-"prevenção.",
-"finalidade.",
-"segurança.",
-"qualidade dos dados.",
-"livre acesso."
+"abrir mais rápido páginas já visitadas.",
+"guardar as senhas do usuário em papel.",
+"bloquear propagandas de sites.",
+"aumentar a velocidade contratada.",
+"traduzir páginas estrangeiras."
 ],
-"c": 1,
-"k": "O tratamento deve ter propósitos legítimos, específicos, explícitos e informados, sem uso posterior incompatível.",
-"b": "Lei 13.709/2018, art. 6º, I"
+"c": 0,
+"k": "Ele guarda cópias de imagens e arquivos. Limpar o cache pode resolver página desatualizada.",
+"b": "Navegadores"
 },
 {
-"id": "c6515534",
-"n": 2,
-"e": "Ao diferenciar vírus e worm, é correto afirmar que o worm",
+"id": "273f7b0b",
+"n": 1,
+"e": "A diferença entre internet e intranet é que a intranet",
 "a": [
-"serve apenas para exibir propaganda em páginas da internet.",
-"depende de contato físico entre os computadores para se espalhar.",
-"é um programa legítimo que protege a rede contra invasões externas.",
-"se propaga sozinho pela rede, sem precisar de um arquivo hospedeiro.",
-"só se propaga quando o usuário executa o arquivo que ele infectou."
+"não permite guardar documentos.",
+"não usa navegadores nem páginas.",
+"é mais antiga e está em desuso.",
+"tem acesso restrito aos integrantes da organização.",
+"só funciona com cabo e nunca sem fio."
 ],
 "c": 3,
-"k": "O vírus depende da execução do hospedeiro. Quem filtra o tráfego da rede é o firewall.",
-"b": "Malware"
+"k": "As duas usam as mesmas tecnologias e protocolos.",
+"b": "Internet e intranet"
+},
+{
+"id": "785775d4",
+"n": 1,
+"e": "A extensão do acesso à intranet para parceiros ou fornecedores autorizados chama-se",
+"a": [
+"subnet.",
+"telnet.",
+"extranet.",
+"internet.",
+"ethernet."
+],
+"c": 2,
+"k": "Ethernet é padrão de rede local por cabo.",
+"b": "Internet e intranet"
+},
+{
+"id": "f2669db3",
+"n": 1,
+"e": "Responder a todos, no e-mail, envia a resposta",
+"a": [
+"a todos os contatos da agenda.",
+"ao remetente e aos demais destinatários visíveis.",
+"ao remetente e a quem estava em cópia oculta.",
+"somente ao remetente da mensagem.",
+"somente a quem está em cópia oculta."
+],
+"c": 1,
+"k": "Quem estava em Cco não aparece e não recebe.",
+"b": "Correio eletrônico"
+},
+{
+"id": "c366e8bb",
+"n": 1,
+"e": "Ao encaminhar um e-mail que tem anexo, em regra, o anexo",
+"a": [
+"segue junto com a mensagem.",
+"é removido da mensagem.",
+"é enviado depois, em separado.",
+"é convertido em texto.",
+"fica só com o remetente original."
+],
+"c": 0,
+"k": "Ao responder, em regra, o anexo original não vai.",
+"b": "Correio eletrônico"
+},
+{
+"id": "b6190524",
+"n": 1,
+"e": "No Google, para buscar resultados apenas do site do governo de Angra, usa-se o operador",
+"a": [
+"title=",
+"from:",
+"file:",
+"only:",
+"site:"
+],
+"c": 4,
+"k": "Exemplo: concurso site:angra.rj.gov.br.",
+"b": "Internet, busca avançada"
+},
+{
+"id": "aa3267a2",
+"n": 1,
+"e": "No Google, para excluir uma palavra dos resultados, coloca-se antes dela o sinal",
+"a": [
+"de igual (=).",
+"de menos (-).",
+"de mais (+).",
+"de asterisco (*).",
+"de aspas (\")."
+],
+"c": 1,
+"k": "Exemplo: guarda -roupa.",
+"b": "Internet, busca avançada"
+},
+{
+"id": "35c3597c",
+"n": 1,
+"e": "No Google, para achar apenas arquivos em PDF sobre um tema, usa-se",
+"a": [
+"@pdf",
+"\"pdf\"-",
+"filetype:pdf",
+"pdf=arquivo",
+"site:pdf"
+],
+"c": 2,
+"k": "O operador limita pelo tipo de arquivo.",
+"b": "Internet, busca avançada"
+},
+{
+"id": "bad27f67",
+"n": 1,
+"e": "O protocolo que transfere páginas da internet com criptografia é o",
+"a": [
+"HTTP.",
+"SMTP.",
+"FTP.",
+"HTTPS.",
+"POP3."
+],
+"c": 3,
+"k": "O S é de seguro. SMTP envia e-mail; POP3 e IMAP recebem.",
+"b": "Internet, protocolos"
+},
+{
+"id": "6833c799",
+"n": 1,
+"e": "O protocolo usado para o envio de e-mails é o",
+"a": [
+"SMTP.",
+"HTTP.",
+"IMAP.",
+"DHCP.",
+"POP3."
+],
+"c": 0,
+"k": "IMAP e POP3 são de recebimento. O IMAP sincroniza com o servidor.",
+"b": "Correio eletrônico, protocolos"
+},
+{
+"id": "33a39184",
+"n": 1,
+"e": "O serviço que traduz o nome de um site no endereço numérico do servidor é o",
+"a": [
+"FTP.",
+"DNS.",
+"PDF.",
+"USB.",
+"HTML."
+],
+"c": 1,
+"k": "Funciona como uma agenda: nome vira número IP.",
+"b": "Internet, DNS"
+},
+{
+"id": "219d9ad5",
+"n": 1,
+"e": "O equipamento que distribui o sinal da internet para os aparelhos da casa é o",
+"a": [
+"monitor.",
+"scanner.",
+"nobreak.",
+"projetor.",
+"roteador."
+],
+"c": 4,
+"k": "Ele encaminha os dados entre a rede local e a internet.",
+"b": "Redes, equipamentos"
+},
+{
+"id": "bad8feb9",
+"n": 1,
+"e": "São vantagens do armazenamento em nuvem, EXCETO",
+"a": [
+"compartilhar pastas com outras pessoas.",
+"ampliar o espaço conforme a contratação.",
+"recuperar arquivos se o computador quebrar.",
+"dispensar conexão para sincronizar os arquivos.",
+"acessar arquivos em vários aparelhos."
+],
+"c": 3,
+"k": "Sem internet dá para abrir cópias locais, mas a sincronização espera a conexão.",
+"b": "Computação em nuvem"
 },
 {
 "id": "93604a77",
@@ -257,49 +572,109 @@
 "b": "Navegação segura"
 },
 {
-"id": "6e00b136",
-"n": 2,
-"e": "Analise as afirmativas sobre a LGPD.\nI. O dado biométrico vinculado a pessoa natural é sensível.\nII. A não discriminação proíbe o tratamento para fins discriminatórios ilícitos ou abusivos.\nIII. O princípio da transparência obriga a divulgar publicamente os dados pessoais tratados.\nEstá correto o que se afirma em",
-"a": [
-"I e III, apenas.",
-"I e II, apenas.",
-"I, II e III.",
-"II e III, apenas.",
-"II, apenas."
-],
-"c": 1,
-"k": "Transparência é dar ao titular informações claras sobre o tratamento, não expor os dados.",
-"b": "Lei 13.709/2018, arts. 5º, II, e 6º, VI e IX"
-},
-{
-"id": "cf4529a9",
-"n": 2,
-"e": "Um agente recebe e-mail do \"banco\" com anexo e prazo de uma hora para evitar o bloqueio da conta. A conduta mais adequada é",
-"a": [
-"encaminhar a mensagem aos colegas para que verifiquem o anexo.",
-"clicar no link e trocar a senha na página que for aberta.",
-"não abrir o anexo e procurar o banco pelos canais oficiais.",
-"abrir o anexo para conferir se a mensagem é verdadeira.",
-"responder ao e-mail pedindo a confirmação do remetente."
-],
-"c": 2,
-"k": "Urgência e ameaça são marcas de phishing. Responder confirma que o endereço está ativo.",
-"b": "Phishing"
-},
-{
 "id": "584b22cd",
 "n": 2,
 "e": "Em uma videoconferência com dados reservados, a medida que melhor protege a reunião é",
 "a": [
-"usar senha e sala de espera, admitindo só participantes identificados.",
 "deixar a sala aberta de forma permanente, com o mesmo link para todos.",
 "publicar o link em rede social para facilitar o acesso dos convidados.",
 "permitir que qualquer participante compartilhe a tela e grave a reunião.",
+"usar senha e sala de espera, admitindo só participantes identificados.",
 "desligar o microfone dos convidados, mantendo o acesso livre à sala."
 ],
-"c": 0,
+"c": 3,
 "k": "Controle quem entra, quem compartilha e quem grava.",
 "b": "Videoconferência"
+},
+{
+"id": "4e13ab63",
+"n": 2,
+"e": "Analise as afirmativas sobre correio eletrônico.\nI. Destinatário em Cco não é visto pelos demais.\nII. O assunto é obrigatório para que a mensagem seja enviada.\nIII. É possível enviar a mesma mensagem a vários destinatários.\nEstá correto o que se afirma em",
+"a": [
+"II e III, apenas.",
+"I e II, apenas.",
+"I e III, apenas.",
+"I, apenas.",
+"I, II e III."
+],
+"c": 2,
+"k": "Sem assunto, o programa costuma só avisar.",
+"b": "Correio eletrônico"
+},
+{
+"id": "6b4abd4f",
+"n": 2,
+"e": "Um comunicado será enviado a 80 moradores que não se conhecem. Para proteger os endereços, os destinatários devem ir no campo",
+"a": [
+"Para.",
+"Cco.",
+"Anexo.",
+"Cc.",
+"Assunto."
+],
+"c": 1,
+"k": "Assim ninguém vê o e-mail dos outros. É também cuidado com dados pessoais.",
+"b": "Correio eletrônico; LGPD"
+},
+{
+"id": "2eec4d24",
+"n": 2,
+"e": "Usar um editor de textos direto no navegador, sem instalar o programa, é exemplo do modelo de nuvem",
+"a": [
+"plataforma como serviço (PaaS).",
+"software sem licença.",
+"servidor local dedicado.",
+"infraestrutura como serviço (IaaS).",
+"software como serviço (SaaS)."
+],
+"c": 4,
+"k": "No SaaS o usuário usa o programa pronto. No IaaS contrata servidores; no PaaS, ambiente de desenvolvimento.",
+"b": "Computação em nuvem"
+},
+{
+"id": "ce9da590",
+"n": 2,
+"e": "Em videoconferência, os colegas ouvem eco quando um participante fala com o som alto e sem fone. A medida mais eficaz é",
+"a": [
+"usar fone ou silenciar o microfone quando não estiver falando.",
+"desligar a câmera de todos os participantes da reunião.",
+"fechar o editor de textos aberto em segundo plano.",
+"aumentar o volume das caixas para encobrir o som do eco.",
+"trocar o plano de fundo por uma imagem desfocada."
+],
+"c": 0,
+"k": "O microfone capta o som das caixas e o devolve à reunião.",
+"b": "Videoconferência"
+},
+{
+"id": "3e8b7ba1",
+"n": 2,
+"e": "Um arquivo foi apagado por engano na pasta sincronizada com o OneDrive. É correto afirmar que",
+"a": [
+"a cópia na nuvem permanece intacta, pois a sincronização só envia arquivos novos.",
+"o arquivo é perdido em definitivo, pois a nuvem não tem Lixeira.",
+"a exclusão se repete na nuvem, mas ele pode ser restaurado da Lixeira do serviço.",
+"a exclusão só ocorre na nuvem depois da autorização da Microsoft.",
+"o arquivo volta sozinho para a pasta em vinte e quatro horas."
+],
+"c": 2,
+"k": "Sincronizar não é o mesmo que fazer backup: o que se apaga de um lado some do outro.",
+"b": "Computação em nuvem"
+},
+{
+"id": "1925299a",
+"n": 2,
+"e": "Ao digitar no Google \"guarda municipal\" entre aspas seguido de Angra, o buscador",
+"a": [
+"procura apenas imagens da expressão entre aspas.",
+"ignora as aspas e busca palavra por palavra.",
+"procura páginas sem a expressão, mas com Angra.",
+"procura a expressão exata, junto com o termo Angra.",
+"procura apenas páginas do governo."
+],
+"c": 3,
+"k": "As aspas travam a ordem e a forma da expressão.",
+"b": "Internet, busca avançada"
 }
 ]
 }
