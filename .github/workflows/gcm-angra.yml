@@ -1,0 +1,46 @@
+# Publica só o site da GCM Angra (painel/gcm) em gcm-angra.web.app.
+# Não toca nos outros sites do projeto. A chave fica no segredo FIREBASE_SERVICE_ACCOUNT do GitHub.
+name: Publicar GCM Angra
+on:
+  push:
+    branches: [main, claude/project-thread-w9luzt]
+    paths: ["painel/gcm/**", "firebase.gcm.json", ".github/workflows/gcm-angra.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: gcm-angra
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ver se a chave existe
+        id: chave
+        env:
+          CHAVE: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -n "$CHAVE" ]; then echo "tem=sim" >> "$GITHUB_OUTPUT"
+          else echo "::warning::Falta o segredo FIREBASE_SERVICE_ACCOUNT; nada foi publicado"; fi
+      - uses: actions/checkout@v4
+        if: steps.chave.outputs.tem
+      - uses: actions/setup-node@v4
+        if: steps.chave.outputs.tem
+        with:
+          node-version: 20
+      - name: Publicar
+        if: steps.chave.outputs.tem
+        env:
+          CHAVE: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/chave.json"
+          printf '%s' "$CHAVE" > "$GOOGLE_APPLICATION_CREDENTIALS"
+          P="--project educacional-511014 --non-interactive"
+          npx -y firebase-tools@13 hosting:sites:get gcm-angra $P || npx -y firebase-tools@13 hosting:sites:create gcm-angra $P
+          npx -y firebase-tools@13 deploy --only hosting --config firebase.gcm.json $P
+      - name: Conferir no ar
+        if: steps.chave.outputs.tem
+        run: |
+          curl -fsS https://gcm-angra.web.app/ | grep -q "<title>GCM Angra dos Reis</title>"
+          curl -fsS https://gcm-angra.web.app/edital.json | cmp - painel/gcm/edital.json
+      - name: Apagar a chave
+        if: always()
+        run: rm -f "$RUNNER_TEMP/chave.json"

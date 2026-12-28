@@ -89,6 +89,7 @@ h1{font-size:clamp(35px,9.4vw,60px);line-height:1.04;letter-spacing:-.04em;font-
 /* folhas */
 #veu{position:fixed;inset:0;background:rgba(20,25,45,.22);z-index:5}
 #fol{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:6;max-width:560px;margin:0 auto;max-height:84%;overflow-y:auto;overscroll-behavior:contain;background:light-dark(rgba(250,251,254,.86),rgba(30,31,39,.86));-webkit-backdrop-filter:blur(40px) saturate(180%);backdrop-filter:blur(40px) saturate(180%);border:1px solid var(--edge);border-radius:32px;box-shadow:0 20px 60px rgba(20,30,70,.22);padding:22px 20px;outline:0}
+#fc input{display:block;width:100%;height:50px;border:0;border-radius:17px;background:var(--track);color:var(--ink);font:inherit;font-size:16px;padding:0 16px;margin-top:10px}#fc input::placeholder{color:var(--ink2);opacity:1}#fe{min-height:22px;margin:10px 2px;font-size:14px;color:var(--ink2)}
 #fol h2{font-size:21px;letter-spacing:-.022em;margin-bottom:12px}#fol h3{font-size:14px;color:var(--ink2);font-weight:500;margin:18px 2px 7px}
 .seg{display:flex;background:var(--track);border-radius:16px;padding:3px}.seg button{flex:1;min-height:42px;text-align:center;border-radius:13px;font-size:14px;padding:0 4px;line-height:1.15}.seg .on{background:light-dark(#fff,#63656f);font-weight:600;box-shadow:0 2px 8px rgba(30,45,90,.14)}
 .lst button{display:block;width:100%;min-height:50px;border-top:1px solid var(--rule);padding:0 4px}.lst button:first-child{border:0}.lst .p{color:var(--no)}
@@ -185,7 +186,7 @@ const corpoDoc=k=>k==="dias"?{d:S.d}:k==="cfg"?{c:S.c,m:S.m}:S.t[k.slice(2)];
 function marca(...ks){ks.forEach(k=>sujo.add(k));local();clearTimeout(timer);timer=setTimeout(grava,900)}
 async function grava(){
   if(!base||!pronto||gravando||!sujo.size)return;gravando=true;
-  for(const k of [...sujo]){sujo.delete(k);try{await base.doc(k).set(JSON.parse(JSON.stringify(corpoDoc(k))))}catch(e){if(e&&e.code==="unavailable"||e&&e.code==="resource_exhausted")sujo.add(k);else console.warn("sync",e&&e.code)}}
+  for(const k of [...sujo]){sujo.delete(k);try{await base.doc(k).set(JSON.parse(JSON.stringify(corpoDoc(k))))}catch(e){if(e&&e.code==="unavailable"||e&&e.code==="resource_exhausted"||e&&e.code==="resource-exhausted")sujo.add(k);else console.warn("sync",e&&e.code)}}
   gravando=false;if(sujo.size){clearTimeout(timer);timer=setTimeout(grava,8000)}
 }
 function junta(k,b){ // devolve true se este aparelho tem algo mais novo que a nuvem
@@ -200,18 +201,56 @@ function junta(k,b){ // devolve true se este aparelho tem algo mais novo que a n
   return mais;
 }
 async function liga(){
-  if(!window.claude||!claude.use)return;
+  if(!window.claude||!claude.use)return ligaSite();
   try{
     const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);const id=db&&user&&await user.id();if(!id)return;
-    base=db.collection("data/users/"+id);
-    base.onSnapshot(s=>{
+    escuta(db.collection("data/users/"+id));
+  }catch(e){console.warn("sync",e)}
+}
+function escuta(col){
+    base=col;
+    return base.onSnapshot(s=>{
       const vistos=new Set();
       s.docs.forEach(d=>{vistos.add(d.id);if(d.metadata.hasPendingWrites)return;if(junta(d.id,d.data())&&!s.metadata.fromCache)sujo.add(d.id)});
       if(!s.metadata.fromCache){if(!pronto){for(const t in S.t)if(!vistos.has("t_"+t)&&Object.keys(S.t[t].q).length)sujo.add("t_"+t);if(!vistos.has("dias")&&Object.keys(S.d).length)sujo.add("dias")}pronto=true;muda();if(sujo.size){clearTimeout(timer);timer=setTimeout(grava,900)}}
       else muda();
       local();vis();if(!ses)inicio();
-    },e=>{console.warn("sync",e.code);base=null});
-  }catch(e){console.warn("sync",e)}
+    },e=>{console.warn("sync",e.code);base=null;if(conta){conta.erro=true;if(!ses)inicio()}});
+}
+/* site próprio: a mesma conta do painel da Câmara, com os dados em usuarios/{uid}/gcm */
+let conta=null; // null dentro do Claude; no site, {pronta,user,auth,erro}
+const script=u=>new Promise((ok,no)=>{const s=document.createElement("script");s.src=u;s.onload=ok;s.onerror=no;document.head.append(s)});
+async function ligaSite(){
+  for(const [rel,href] of [["manifest","manifest.webmanifest"],["apple-touch-icon","icone-180.png"],["icon","icone-180.png"]]){const l=document.createElement("link");l.rel=rel;l.href=href;document.head.append(l)}
+  conta={pronta:false,user:null};
+  try{
+    for(const f of ["config","firebase-app-compat","firebase-auth-compat","firebase-firestore-compat"])await script("fb/"+f+".js");
+    firebase.initializeApp(window.FIREBASE_CONFIG);conta.auth=firebase.auth();conta.auth.languageCode="pt-BR";
+    let para=null;
+    conta.auth.onAuthStateChanged(u=>{
+      if(para){para();para=null}
+      base=null;pronto=false;conta.user=u;conta.pronta=true;conta.erro=false;
+      if(u)para=escuta(firebase.firestore().collection("usuarios").doc(u.uid).collection("gcm"));
+      if(!ses&&$("#vade").hidden)inicio();
+    });
+  }catch(e){console.warn("sync",e);conta.erro=true;if(!ses&&$("#vade").hidden)inicio()}
+}
+const erroConta=e=>{const c=e&&e.code||"";return/credential|password|user-not-found|invalid-email|invalid-login/.test(c)?"E-mail ou senha incorretos.":c==="auth/too-many-requests"?"Muitas tentativas. Espere alguns minutos.":c==="auth/network-request-failed"?"Sem conexão. Tente de novo.":"Não consegui entrar. Tente de novo."};
+function cartaoConta(){
+  if(!conta)return"";
+  if(conta.pronta&&!conta.user)return`<button class="vmc vidro" data-a="entrar" style="margin:18px 0"><div class="app"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.500 20c.8-4 3.700-6 7.500-6s6.700 2 7.500 6"/></svg></div><span><b>Entrar</b><small>Guarda o progresso e leva para o celular e o computador</small></span>${seta}</button>`;
+  return""}
+const peConta=()=>!conta?"":conta.erro?'<p class="pe">Sem sincronizar agora. O progresso está guardado neste aparelho.</p>':conta.user?'<p class="pe">Progresso sincronizado. <button data-a="sairconta" style="text-decoration:underline;color:inherit">Sair da conta</button></p>':"";
+/* progresso vindo de outro endereço: #trazer=<estado em base64url> */
+function traz(){
+  const h=location.hash;if(!h.startsWith("#trazer="))return;
+  history.replaceState(null,"",location.pathname);
+  try{
+    const x=JSON.parse(decodeURIComponent(escape(atob(h.slice(8).replace(/-/g,"+").replace(/_/g,"/")))));
+    for(const t in x.t)if(TOP[t])junta("t_"+t,x.t[t]);
+    junta("dias",{d:x.d||{}});for(const q in x.m||{})if(Math.abs(x.m[q])>Math.abs(S.m[q]||0))S.m[q]=x.m[q];
+    marca(...Object.keys(S.t).map(t=>"t_"+t),"dias","cfg");
+  }catch(e){console.warn("trazer",e)}
 }
 addEventListener("visibilitychange",()=>{if(document.hidden){clearTimeout(timer);grava()}else if(!ses&&ED)inicio()});
 
@@ -237,7 +276,7 @@ function inicio(){
   const falta=Math.round((new Date(ED.prova+"T12:00")-new Date(h+"T12:00"))/864e5);
   const sem=[...Array(7)].map((_,i)=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-6+i);const k=dia(d),n=matsFeitas(k),p=Math.max(n/ms.length,Object.values(S.d[k]||{}).some(x=>x)?.06:0);return`<div class="${k===h?"h":""}"><i title="${n} de ${ms.length} matérias"><u class="${n===ms.length?"f":""}" style="height:${p*100}%"></u></i>${"DSTQQSS"[d.getDay()]}</div>`}).join("");
   const anel=ms.map((m,i)=>{const p=Math.min(1,matDia(m,h)/ED.meta),a=arco(i,ms.length,68);return`<path class="t" d="${a}"/>`+(p?`<path class="v ${p===1?"f":""}" d="${a}" pathLength="100" stroke-dasharray="${p*100} 200"/>`:"")}).join("");
-  let html=`<div class="hero"><div class="hoje vidro"><div class="anel" role="img" aria-label="${ft} de ${ms.length} matérias estudadas hoje"><svg viewBox="0 0 152 152">${anel}</svg><div><b>${ft}/${ms.length}</b><span>matérias</span></div></div>
+  let html=cartaoConta()+`<div class="hero"><div class="hoje vidro"><div class="anel" role="img" aria-label="${ft} de ${ms.length} matérias estudadas hoje"><svg viewBox="0 0 152 152">${anel}</svg><div><b>${ft}/${ms.length}</b><span>matérias</span></div></div>
   <div><h2>${ft===ms.length?"Todas as matérias feitas hoje":tot?"Estudo de hoje":"Comece por qualquer tópico"}</h2><p>${tot} ${tot===1?"questão feita":"questões feitas"}. Cada matéria fecha com ${ED.meta}.</p><div class="sem">${sem}</div></div></div>
   <div class="fatos vidro"><div><b>${falta>0?falta+(falta===1?" dia":" dias"):falta===0?"É hoje":"Feita"}</b><span>prova 31/01</span></div><div><b>60</b><span>questões</span></div><div><b>5 h</b><span>de prova</span></div><div><b>200</b><span>vagas</span></div></div></div>`;
   const inf=Object.fromEntries(ED.blocos),cartao=m=>{
@@ -250,7 +289,7 @@ function inicio(){
   for(const m of ms){const c=alt.indexOf(Math.min(...alt));pil[c].push(cartao(m));alt[c]+=m.topicos.length+2.6}
   html+=`<div class="duas">${pil.map(p=>`<div class="pil">${p.join("")}</div>`).join("")}</div>`;
   html+=`<div class="fimini" style="margin-top:26px"><button class="cta" data-a="abre" data-k="tudo">Resolver o edital inteiro (${N} questões)</button></div><p class="pe">Edital 01/2026. Prova em 31/01/2027, das 13h às 18h.<br>Vencimento de R$ 3.872,27 mais 30% de periculosidade.</p>`;
-  html+=`<button class="vmc vidro" data-a="vade"><div class="app"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO.le}</svg></div><span><b>Vade Mecum</b><small>As leis da prova, só com os trechos que o edital cobra</small></span>${seta}</button>`;
+  html+=`<button class="vmc vidro" data-a="vade"><div class="app"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO.le}</svg></div><span><b>Vade Mecum</b><small>As leis da prova, só com os trechos que o edital cobra</small></span>${seta}</button>`+peConta();
   $("#home").innerHTML=html;
 }
 
@@ -348,8 +387,18 @@ const A={
   crtudo:()=>abreFolha(`<h2>Recomeçar do zero?</h2><p>As respostas deste bloco voltam a ficar em branco. O que você já fez hoje continua contando.</p><br><button class="cta" data-a="rtudo">Recomeçar</button><br><button class="cta s" data-a="fecha">Cancelar</button>`),
   rtudo:()=>{fecha();novaRodada();ses.fil="todas";monta()},
   rerr:()=>{const e=ses.ids.filter(q=>feita(q)&&!reg(q)[1]);e.forEach(q=>ses.redo.add(q.id));ses.ids=ses.mist?mistura(e):e;ses.i=0;ses.fim=false;mostra()},
-  rever:()=>{ses.fim=false;ses.i=0;mostra()}
+  rever:()=>{ses.fim=false;ses.i=0;mostra()},
+  entrar:()=>{abreFolha(`<h2>Entrar</h2><p>Use o mesmo e-mail e senha do painel da Câmara.</p><form id="fc"><input name="email" type="email" placeholder="E-mail" aria-label="E-mail" autocomplete="username" required><input name="senha" type="password" placeholder="Senha" aria-label="Senha" autocomplete="current-password" required><p id="fe" role="alert"></p><button class="cta">Entrar</button></form><div class="lst" style="margin-top:12px"><button data-a="esqueci">Esqueci a senha</button><button data-a="fecha">Fechar</button></div>`);$("#fc").email.focus()},
+  esqueci:async()=>{const m=$("#fc").email.value.trim();if(!m){$("#fe").textContent="Digite o seu e-mail primeiro.";return}try{await conta.auth.sendPasswordResetEmail(m);$("#fe").textContent="Enviei o link para criar outra senha."}catch(e){$("#fe").textContent=/user-not-found|invalid-email/.test(e.code)?"Confira o e-mail digitado.":erroConta(e).replace("entrar","enviar")}},
+  sairconta:()=>abreFolha('<h2>Sair da conta?</h2><p>O progresso continua guardado na conta e neste aparelho.</p><br><button class="cta" data-a="sairja">Sair</button><br><button class="cta s" data-a="fecha">Cancelar</button>'),
+  sairja:async()=>{fecha();await grava();conta.auth.signOut()}
 };
+document.addEventListener("submit",async e=>{
+  if(e.target.id!=="fc")return;e.preventDefault();
+  const f=e.target,b=f.querySelector(".cta");b.disabled=true;$("#fe").textContent="";
+  try{await conta.auth.signInWithEmailAndPassword(f.email.value.trim(),f.senha.value);fecha()}
+  catch(x){if(f.isConnected){$("#fe").textContent=erroConta(x);b.disabled=false}}
+});
 function foca(a,i){const e=document.querySelector(`[data-a=${a}][data-i="${i}"]`);if(e)e.focus({preventScroll:true})}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(b&&!b.disabled)A[b.dataset.a](b)});
 addEventListener("keydown",e=>{
@@ -418,7 +467,7 @@ vis();
   try{ED=await fetch("edital.json").then(r=>{if(!r.ok)throw r.status;return r.json()})}
   catch(e){$("#home").innerHTML='<p class="sub">Não consegui carregar o edital. Confira a internet e abra de novo.</p>';return}
   for(const m of ED.materias){MAT[m.id]=m;for(const t of m.topicos){TOP[t[0]]=t;t.mat=m.id}}
-  muda();local();addEventListener("hashchange",rota);rota();liga();
+  traz();muda();local();addEventListener("hashchange",rota);rota();liga();
 })();
 }
 </script>

@@ -2,6 +2,37 @@
   "prova": "2027-01-31",
   "meta": 20,
   "materias": [
+    {"id":"pt","nome":"Língua Portuguesa","bloco":"Língua Portuguesa","topicos":[
+      ["pt1","Conteúdo completo, embaralhado","mist"]]},
+    {"id":"rl","nome":"Raciocínio Lógico-Matemático","bloco":"Raciocínio Lógico-Matemático","topicos":[
+      ["rl1","Proposições, negações e equivalências"],
+      ["rl3","Argumentos, diagramas e sequências"],
+      ["rl2","Razão, proporção, regra de três e porcentagem"],
+      ["rl4","Contagem e probabilidade"]]},
+    {"id":"da","nome":"Direito Administrativo","bloco":"Administrativo e Constitucional","topicos":[
+      ["da1","Administração Pública e princípios"],
+      ["da2","Poderes administrativos e poder de polícia"],
+      ["da6","Atos administrativos"],
+      ["da3","Agentes públicos e Regime Jurídico de Angra"],
+      ["da4","Responsabilidade civil do Estado"],
+      ["da8","Bens públicos"],
+      ["da5","Improbidade administrativa"]]},
+    {"id":"dc","nome":"Direito Constitucional","bloco":"Administrativo e Constitucional","topicos":[
+      ["dc1","Princípios fundamentais e liberdades individuais"],
+      ["dc6","Garantias penais, direitos do preso e remédios constitucionais"],
+      ["dc2","O Município na Constituição"],
+      ["dc7","Segurança pública na Constituição"],
+      ["dc3","Meio ambiente e patrimônio cultural"],
+      ["dc8","Setor nuclear"],
+      ["dc4","Livro Azul das Guardas Municipais"],
+      ["dc5","Sistema Único de Segurança Pública (Susp)"]]},
+    {"id":"in","nome":"Noções de Informática","bloco":"Noções de Informática","topicos":[
+      ["in1","Hardware e software"],
+      ["in3","Windows"],
+      ["in4","Word"],
+      ["in5","Excel"],
+      ["in2","Internet, e-mail e nuvem"],
+      ["in6","Segurança e proteção de dados"]]},
     {"id":"dh","nome":"Direitos Humanos","bloco":"Conhecimentos Específicos","topicos":[
       ["dh1","Teoria geral e Declaração Universal"],
       ["dh5","Pacto de São José da Costa Rica"],
@@ -29,38 +60,7 @@
       ["le6","Juizados Especiais (Lei 9.099)"],
       ["le7","Trânsito"],
       ["le8","Estatuto da Criança e do Adolescente"],
-      ["le9","Crimes ambientais"]]},
-    {"id":"da","nome":"Direito Administrativo","bloco":"Administrativo e Constitucional","topicos":[
-      ["da1","Administração Pública e princípios"],
-      ["da2","Poderes administrativos e poder de polícia"],
-      ["da6","Atos administrativos"],
-      ["da3","Agentes públicos e Regime Jurídico de Angra"],
-      ["da4","Responsabilidade civil do Estado"],
-      ["da8","Bens públicos"],
-      ["da5","Improbidade administrativa"]]},
-    {"id":"dc","nome":"Direito Constitucional","bloco":"Administrativo e Constitucional","topicos":[
-      ["dc1","Princípios fundamentais e liberdades individuais"],
-      ["dc6","Garantias penais, direitos do preso e remédios constitucionais"],
-      ["dc2","O Município na Constituição"],
-      ["dc7","Segurança pública na Constituição"],
-      ["dc3","Meio ambiente e patrimônio cultural"],
-      ["dc8","Setor nuclear"],
-      ["dc4","Livro Azul das Guardas Municipais"],
-      ["dc5","Sistema Único de Segurança Pública (Susp)"]]},
-    {"id":"pt","nome":"Língua Portuguesa","bloco":"Língua Portuguesa","topicos":[
-      ["pt1","Conteúdo completo, embaralhado","mist"]]},
-    {"id":"rl","nome":"Raciocínio Lógico-Matemático","bloco":"Raciocínio Lógico-Matemático","topicos":[
-      ["rl1","Proposições, negações e equivalências"],
-      ["rl3","Argumentos, diagramas e sequências"],
-      ["rl2","Razão, proporção, regra de três e porcentagem"],
-      ["rl4","Contagem e probabilidade"]]},
-    {"id":"in","nome":"Noções de Informática","bloco":"Noções de Informática","topicos":[
-      ["in1","Hardware e software"],
-      ["in3","Windows"],
-      ["in4","Word"],
-      ["in5","Excel"],
-      ["in2","Internet, e-mail e nuvem"],
-      ["in6","Segurança e proteção de dados"]]}
+      ["le9","Crimes ambientais"]]}
   ],
   "blocos": [
     ["Conhecimentos Específicos","20 questões · peso 2 · 40 pontos"],
