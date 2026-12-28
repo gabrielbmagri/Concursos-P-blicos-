@@ -227,6 +227,171 @@
 "b": "CP, art. 155, § 4º, II"
 },
 {
+"id": "8424bbf3",
+"n": 0,
+"e": "O crime de furto está no Código Penal, artigo",
+"a": [
+"312",
+"163",
+"155",
+"157",
+"180"
+],
+"c": 2,
+"k": "157 roubo, 163 dano, 180 receptação, 312 peculato.",
+"b": "CP, art. 155"
+},
+{
+"id": "0dd31b01",
+"n": 0,
+"e": "O crime de roubo está no Código Penal, artigo",
+"a": [
+"157",
+"163",
+"158",
+"171",
+"155"
+],
+"c": 0,
+"k": "158 é extorsão; 171, estelionato.",
+"b": "CP, art. 157"
+},
+{
+"id": "6656d1b2",
+"n": 0,
+"e": "O repouso noturno, no furto,",
+"a": [
+"reduz a pena",
+"aumenta a pena",
+"não tem efeito",
+"transforma em roubo",
+"afasta o crime"
+],
+"c": 1,
+"k": "Aumento de metade, na redação atual.",
+"b": "CP, art. 155, § 1º"
+},
+{
+"id": "e0608246",
+"n": 0,
+"e": "Ligação clandestina de energia direto do poste, antes do medidor, é tratada como",
+"a": [
+"peculato",
+"roubo",
+"dano",
+"furto",
+"receptação"
+],
+"c": 3,
+"k": "A energia equipara-se à coisa móvel.",
+"b": "CP, art. 155, § 3º"
+},
+{
+"id": "3c1b7569",
+"n": 0,
+"e": "O concurso de pessoas, no roubo, é causa de",
+"a": [
+"redução de um terço",
+"isenção de pena",
+"aumento em triplo",
+"aumento em dobro",
+"aumento de um terço até metade"
+],
+"c": 4,
+"k": "§ 2º, II, do art. 157.",
+"b": "CP, art. 157, § 2º, II"
+},
+{
+"id": "e947bc42",
+"n": 0,
+"e": "A arma branca, no roubo, aumenta a pena de",
+"a": [
+"dois terços",
+"um oitavo",
+"um terço até metade",
+"o dobro",
+"um sexto"
+],
+"c": 2,
+"k": "A arma de fogo aumenta de dois terços.",
+"b": "CP, art. 157, § 2º, VII"
+},
+{
+"id": "1f7ca53f",
+"n": 0,
+"e": "O roubo seguido de morte causada pela violência é chamado",
+"a": [
+"feminicídio",
+"latrocínio",
+"homicídio privilegiado",
+"receptação",
+"concussão"
+],
+"c": 1,
+"k": "É o art. 157, § 3º, II.",
+"b": "CP, art. 157, § 3º, II"
+},
+{
+"id": "6f048928",
+"n": 0,
+"e": "O dano com substância inflamável é",
+"a": [
+"qualificado",
+"atípico",
+"privilegiado",
+"simples",
+"culposo"
+],
+"c": 0,
+"k": "Se o fato não for crime mais grave, como incêndio.",
+"b": "CP, art. 163, p.ú., II"
+},
+{
+"id": "ad4150ed",
+"n": 0,
+"e": "A pena do dano qualificado é de detenção de",
+"a": [
+"um a quatro anos",
+"um a seis meses, ou multa",
+"dois a oito anos, e multa",
+"quinze dias a seis meses",
+"seis meses a três anos, e multa"
+],
+"c": 4,
+"k": "Além da pena correspondente à violência.",
+"b": "CP, art. 163, p.ú."
+},
+{
+"id": "b74039e5",
+"n": 0,
+"e": "A receptação qualificada exige exercício de atividade",
+"a": [
+"religiosa ou política",
+"estudantil",
+"militar",
+"comercial ou industrial",
+"esportiva"
+],
+"c": 3,
+"k": "Inclui comércio clandestino e feito em casa.",
+"b": "CP, art. 180, §§ 1º e 2º"
+},
+{
+"id": "5f990da7",
+"n": 0,
+"e": "Usar um grampo para abrir a fechadura e furtar é furto com",
+"a": [
+"explosivo",
+"destreza",
+"chave falsa",
+"abuso de confiança",
+"escalada"
+],
+"c": 2,
+"k": "Chave falsa é qualquer instrumento que abra a fechadura sem arrombar.",
+"b": "CP, art. 155, § 4º, III"
+},
+{
 "id": "5363fe7c",
 "n": 1,
 "e": "Dois homens entram em uma loja fechada após arrombar a porta e subtraem mercadorias. Não havia ninguém no local. O crime é de",
@@ -662,6 +827,291 @@
 "b": "CP, art. 155, § 6º, I"
 },
 {
+"id": "75549e21",
+"n": 1,
+"e": "O agente puxa com força a bolsa do ombro da vítima, que cai e se fere. Predomina que há",
+"a": [
+"dano",
+"furto por destreza",
+"furto simples, por ser rápido",
+"apropriação indébita",
+"roubo, pela violência contra a pessoa"
+],
+"c": 4,
+"k": "Se a violência atinge a pessoa, não é furto.",
+"b": "CP, art. 157"
+},
+{
+"id": "1c5c7595",
+"n": 1,
+"e": "O agente simula ter arma sob a camisa e leva o celular da vítima, amedrontada. Há",
+"a": [
+"roubo, pela grave ameaça",
+"ameaça, apenas",
+"estelionato, pela simulação",
+"roubo com aumento por arma de fogo",
+"furto, pois não havia arma"
+],
+"c": 0,
+"k": "A simulação intimida, mas não gera o aumento da arma de fogo.",
+"b": "CP, art. 157"
+},
+{
+"id": "120611a1",
+"n": 1,
+"e": "O uso de arma de brinquedo no roubo, segundo o STJ,",
+"a": [
+"afasta o crime",
+"configura grave ameaça, sem o aumento da arma de fogo",
+"dobra a pena",
+"transforma o crime em furto",
+"gera o aumento de dois terços"
+],
+"c": 1,
+"k": "A antiga Súmula 174 do STJ, que admitia o aumento, foi cancelada.",
+"b": "CP, art. 157; STJ"
+},
+{
+"id": "fba72732",
+"n": 1,
+"e": "A consumação do roubo, segundo a Súmula 582 do STJ, ocorre com a",
+"a": [
+"saída da cidade",
+"posse mansa e pacífica",
+"venda do bem",
+"inversão da posse, mesmo por pouco tempo",
+"confissão do autor"
+],
+"c": 3,
+"k": "Não importa se há perseguição imediata e recuperação do bem.",
+"b": "Súmula 582 do STJ"
+},
+{
+"id": "11650bec",
+"n": 1,
+"e": "O empregado do caixa retira dinheiro sem o patrão perceber, aproveitando a confiança especial que tem. Há",
+"a": [
+"roubo",
+"receptação",
+"dano",
+"furto qualificado",
+"peculato"
+],
+"c": 3,
+"k": "Abuso de confiança. Não é peculato porque ele não é funcionário público.",
+"b": "CP, art. 155, § 4º, II"
+},
+{
+"id": "6b3ac762",
+"n": 1,
+"e": "O agente finge ser técnico da internet para entrar na casa e, enquanto o morador se distrai, leva um notebook. Há",
+"a": [
+"roubo",
+"concussão",
+"apropriação indébita",
+"estelionato",
+"furto mediante fraude"
+],
+"c": 4,
+"k": "Na fraude do furto, engana-se para tirar. No estelionato, a própria vítima entrega o bem.",
+"b": "CP, art. 155, § 4º, II"
+},
+{
+"id": "895bf4ea",
+"n": 1,
+"e": "Quem acha carteira na rua com documento do dono e fica com ela comete",
+"a": [
+"nenhum crime em qualquer caso",
+"roubo",
+"apropriação de coisa achada",
+"furto simples",
+"receptação"
+],
+"c": 2,
+"k": "Não houve subtração. O prazo de entrega é de 15 dias.",
+"b": "CP, art. 169, p.ú., II"
+},
+{
+"id": "9ed00a68",
+"n": 1,
+"e": "Mecânico compra peças baratas demais, sem nota, para usar em sua oficina, devendo saber da origem criminosa. Há receptação",
+"a": [
+"qualificada",
+"de animal",
+"simples",
+"culposa",
+"privilegiada"
+],
+"c": 0,
+"k": "Atividade comercial e \"deve saber\".",
+"b": "CP, art. 180, § 1º"
+},
+{
+"id": "37319506",
+"n": 1,
+"e": "O filho furta o próprio pai, de 50 anos, sem violência. Pelo Código Penal, o filho é",
+"a": [
+"punido só com multa",
+"isento de pena",
+"punido por roubo",
+"punido por receptação",
+"punido em dobro"
+],
+"c": 1,
+"k": "É a escusa absolutória. Não vale com violência nem contra vítima de 60 anos ou mais.",
+"b": "CP, arts. 181 e 183"
+},
+{
+"id": "1dec6034",
+"n": 1,
+"e": "O amigo que ajuda o filho a furtar o pai, no caso anterior de isenção,",
+"a": [
+"responde por favorecimento",
+"também é isento",
+"só responde se for parente",
+"responde só com multa",
+"responde pelo furto"
+],
+"c": 4,
+"k": "A isenção não se estende ao estranho.",
+"b": "CP, art. 183, II"
+},
+{
+"id": "58cdb86c",
+"n": 1,
+"e": "Furtar uma arma de fogo tem pena de reclusão de",
+"a": [
+"1 a 6 anos, e multa",
+"6 a 10 anos, e multa",
+"1 a 6 meses, ou multa",
+"4 a 10 anos, e multa",
+"2 a 8 anos, e multa"
+],
+"c": 3,
+"k": "§ 7º, II, na redação de 2026.",
+"b": "CP, art. 155, § 7º, II"
+},
+{
+"id": "a8805538",
+"n": 1,
+"e": "Furtar o cachorro de estimação do vizinho tem pena de reclusão de",
+"a": [
+"4 a 10 anos, e multa",
+"2 a 8 anos, e multa",
+"1 a 6 anos, e multa",
+"6 a 10 anos, e multa",
+"3 a 8 anos, e multa"
+],
+"c": 0,
+"k": "O § 6º, I, inclui o animal doméstico.",
+"b": "CP, art. 155, § 6º, I"
+},
+{
+"id": "3d86b197",
+"n": 1,
+"e": "Um grupo desvia combustível de duto. A pena base do furto, no § 10, é de reclusão de",
+"a": [
+"2 a 8 anos, e multa",
+"24 a 30 anos, e multa",
+"4 a 10 anos, e multa",
+"6 a 12 anos, e multa",
+"1 a 6 anos, e multa"
+],
+"c": 2,
+"k": "Se houver duas ou mais pessoas, aumenta de um terço (§ 11).",
+"b": "CP, art. 155, §§ 10 e 11"
+},
+{
+"id": "6e14e870",
+"n": 1,
+"e": "Roubo de celular, sem arma e por um só agente. Na redação atual, o fato de o bem ser um celular",
+"a": [
+"transforma o crime em furto",
+"aumenta a pena de um terço até metade",
+"não altera a pena",
+"reduz a pena",
+"dobra a pena"
+],
+"c": 1,
+"k": "Inciso IX do § 2º do art. 157.",
+"b": "CP, art. 157, § 2º, IX"
+},
+{
+"id": "81ed9578",
+"n": 1,
+"e": "Quem dirige, em proveito alheio, carro que sabe ser roubado comete",
+"a": [
+"receptação, na forma de conduzir",
+"fato atípico",
+"dano",
+"roubo, como coautor",
+"furto de uso"
+],
+"c": 0,
+"k": "Conduzir e transportar são verbos do tipo.",
+"b": "CP, art. 180"
+},
+{
+"id": "ea24d706",
+"n": 1,
+"e": "O próprio autor do furto vende o objeto furtado. Pela venda, ele",
+"a": [
+"responde por receptação simples",
+"responde por dano",
+"não responde também por receptação",
+"responde em dobro pelo furto",
+"responde por receptação qualificada"
+],
+"c": 2,
+"k": "É desdobramento do furto. Pode haver estelionato contra o comprador de boa-fé.",
+"b": "CP, arts. 155 e 180"
+},
+{
+"id": "1477f74b",
+"n": 1,
+"e": "O vigilante de rua quebra, por raiva, o retrovisor do carro de um desafeto particular. Sem outra circunstância, a ação penal é",
+"a": [
+"pública incondicionada",
+"inexistente",
+"do Ministro da Justiça",
+"privada, por queixa",
+"pública condicionada"
+],
+"c": 3,
+"k": "Dano simples: queixa.",
+"b": "CP, arts. 163 e 167"
+},
+{
+"id": "463bc564",
+"n": 1,
+"e": "Analise as afirmativas.\nI. O furto exige coisa alheia móvel.\nII. O roubo pode ocorrer por redução da vítima à impossibilidade de resistência.\nIII. O dano culposo é crime.\nEstá correto o que se afirma em",
+"a": [
+"I, II e III",
+"I e II, apenas",
+"II e III, apenas",
+"II, apenas",
+"I e III, apenas"
+],
+"c": 1,
+"k": "Não há dano culposo no Código Penal.",
+"b": "CP, arts. 155, 157 e 163"
+},
+{
+"id": "32cca627",
+"n": 1,
+"e": "O agente quebra o vidro do carro para furtar uma mochila de dentro. Segundo o STJ, em regra, há",
+"a": [
+"furto simples, sempre",
+"receptação",
+"dano e furto simples separados",
+"roubo pela violência ao vidro",
+"furto qualificado por rompimento de obstáculo"
+],
+"c": 4,
+"k": "A violência contra coisa não gera roubo.",
+"b": "CP, art. 155, § 4º, I"
+},
+{
 "id": "3abae057",
 "n": 2,
 "e": "A receptação é punível ainda que",
@@ -900,6 +1350,156 @@
 "c": 1,
 "k": "Incisos II e IX do § 2º e inciso I do § 2º-A. A arma de um se comunica ao outro que sabia dela.",
 "b": "CP, art. 157, §§ 2º e 2º-A"
+},
+{
+"id": "0d411b71",
+"n": 2,
+"e": "No roubo com arma de fogo de uso comum, a pena mínima de 6 anos aumenta de dois terços e passa a",
+"a": [
+"7 anos",
+"9 anos",
+"8 anos",
+"12 anos",
+"10 anos"
+],
+"c": 4,
+"k": "Dois terços de 6 é 4.",
+"b": "CP, art. 157, § 2º-A, I"
+},
+{
+"id": "0e6b0944",
+"n": 2,
+"e": "No roubo com arma de uso restrito, a pena mínima do caput, de 6 anos, passa a",
+"a": [
+"12 anos",
+"10 anos",
+"9 anos",
+"8 anos",
+"18 anos"
+],
+"c": 0,
+"k": "Aplica-se em dobro.",
+"b": "CP, art. 157, § 2º-B"
+},
+{
+"id": "18c379e4",
+"n": 2,
+"e": "No furto noturno simples, a pena mínima de 1 ano passa a",
+"a": [
+"2 anos",
+"1 ano e 2 meses",
+"1 ano e 6 meses",
+"3 anos",
+"1 ano e 4 meses"
+],
+"c": 2,
+"k": "Aumento de metade.",
+"b": "CP, art. 155, § 1º"
+},
+{
+"id": "ff77c65a",
+"n": 2,
+"e": "A vítima morre de tiro dado durante o roubo, e o agente não consegue levar nada. Pela Súmula 610 do STF, há",
+"a": [
+"homicídio e furto tentado",
+"latrocínio consumado",
+"latrocínio tentado",
+"homicídio culposo",
+"roubo tentado"
+],
+"c": 1,
+"k": "\"Há crime de latrocínio, quando o homicídio se consuma, ainda que não realize o agente a subtração.\"",
+"b": "Súmula 610 do STF"
+},
+{
+"id": "f3cfa442",
+"n": 2,
+"e": "Quanto à competência para julgar o latrocínio, é correto afirmar que ela é do",
+"a": [
+"Juizado Especial Criminal",
+"Supremo Tribunal Federal",
+"Tribunal do Júri",
+"juiz singular",
+"Tribunal Militar"
+],
+"c": 3,
+"k": "É crime contra o patrimônio. Súmula 603 do STF.",
+"b": "Súmula 603 do STF"
+},
+{
+"id": "e7969de3",
+"n": 2,
+"e": "A diferença entre roubo e extorsão está, principalmente, em que na extorsão",
+"a": [
+"a colaboração da vítima é indispensável",
+"o bem é sempre imóvel",
+"a vítima é sempre idosa",
+"não há vantagem",
+"não há ameaça"
+],
+"c": 0,
+"k": "Ex.: obrigar a vítima a passar a senha. No roubo, o agente pode tomar o bem.",
+"b": "CP, arts. 157 e 158"
+},
+{
+"id": "b3981bd8",
+"n": 2,
+"e": "Assinale a alternativa INCORRETA sobre a receptação.",
+"a": [
+"A pena pode dobrar em bens do Município.",
+"Existe forma culposa.",
+"Comércio clandestino em casa pode qualificar.",
+"Ocultar coisa que sabe ser furtada é receptação.",
+"Só há receptação se o autor do furto for condenado."
+],
+"c": 4,
+"k": "A receptação é autônoma: vale mesmo com autor desconhecido ou isento.",
+"b": "CP, art. 180, § 4º"
+},
+{
+"id": "bfb0c2c1",
+"n": 2,
+"e": "Agente furta objeto de R$ 30 de supermercado, é primário e o bem é devolvido. A defesa alega insignificância. Segundo o STF, esse princípio",
+"a": [
+"aplica-se a todo furto até um salário mínimo",
+"aplica-se também ao roubo",
+"pode afastar a tipicidade, conforme o caso",
+"nunca se aplica ao furto",
+"só reduz a pena pela metade"
+],
+"c": 2,
+"k": "Analisam-se valor, ofensividade e histórico. Não se aplica ao roubo, pela violência ou ameaça.",
+"b": "STF, HC 84.412"
+},
+{
+"id": "e44dde18",
+"n": 2,
+"e": "O furto privilegiado pode conviver com o qualificado, segundo a Súmula 511 do STJ, se a qualificadora for",
+"a": [
+"o abuso de confiança",
+"de ordem objetiva",
+"qualquer uma",
+"a reincidência",
+"de ordem subjetiva"
+],
+"c": 1,
+"k": "Exige também primariedade e pequeno valor.",
+"b": "Súmula 511 do STJ"
+},
+{
+"id": "4ac88250",
+"n": 2,
+"e": "Um comprador adquire cavalo furtado para revenda, devendo saber da origem. O crime é",
+"a": [
+"receptação culposa",
+"maus-tratos",
+"furto de semovente",
+"receptação de animal",
+"receptação simples"
+],
+"c": 3,
+"k": "Art. 180-A: finalidade de comercialização e \"sabe ou deve saber\".",
+"b": "CP, art. 180-A"
 }
 ]
 }

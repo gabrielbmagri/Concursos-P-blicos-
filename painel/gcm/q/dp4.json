@@ -227,6 +227,156 @@
 "b": "CP, art. 317"
 },
 {
+"id": "26468005",
+"n": 0,
+"e": "O crime de peculato está no Código Penal, artigo",
+"a": [
+"316",
+"312",
+"319",
+"317",
+"331"
+],
+"c": 1,
+"k": "316 concussão, 317 corrupção passiva, 319 prevaricação, 331 desacato.",
+"b": "CP, art. 312"
+},
+{
+"id": "242b3509",
+"n": 0,
+"e": "O verbo \"solicitar\" vantagem indevida identifica a",
+"a": [
+"corrupção passiva",
+"prevaricação",
+"concussão",
+"resistência",
+"corrupção ativa"
+],
+"c": 0,
+"k": "Exigir é concussão; oferecer é corrupção ativa.",
+"b": "CP, art. 317"
+},
+{
+"id": "43710c4e",
+"n": 0,
+"e": "A corrupção ativa é cometida, em regra, por",
+"a": [
+"guarda no exercício da função",
+"juiz",
+"particular",
+"servidor em serviço",
+"prefeito"
+],
+"c": 2,
+"k": "Está entre os crimes praticados por particular contra a Administração.",
+"b": "CP, art. 333"
+},
+{
+"id": "3ac96651",
+"n": 0,
+"e": "A resistência exige violência ou",
+"a": [
+"omissão",
+"fraude",
+"engano",
+"ameaça",
+"promessa"
+],
+"c": 3,
+"k": "Sem violência ou ameaça, pode haver desobediência.",
+"b": "CP, art. 329"
+},
+{
+"id": "1945c65d",
+"n": 0,
+"e": "A desobediência recai sobre ordem",
+"a": [
+"de parente",
+"ilegal de funcionário público",
+"de particular",
+"de empresa privada comum",
+"legal de funcionário público"
+],
+"c": 4,
+"k": "Ordem ilegal não obriga.",
+"b": "CP, art. 330"
+},
+{
+"id": "9469e467",
+"n": 0,
+"e": "Na prevaricação, o que move o funcionário é",
+"a": [
+"pedido de amigo",
+"vantagem oferecida por terceiro",
+"interesse ou sentimento pessoal",
+"descuido",
+"violência sofrida"
+],
+"c": 2,
+"k": "Ex.: vingança, amizade, preguiça por motivo pessoal.",
+"b": "CP, art. 319"
+},
+{
+"id": "5c7760f5",
+"n": 0,
+"e": "Estagiário sem salário, em órgão público, é funcionário público",
+"a": [
+"para efeitos penais",
+"para estabilidade",
+"para efeitos de aposentadoria",
+"para nenhum efeito",
+"para voto"
+],
+"c": 0,
+"k": "O art. 327 dispensa remuneração e permanência.",
+"b": "CP, art. 327"
+},
+{
+"id": "18150604",
+"n": 0,
+"e": "A pena da corrupção passiva é de reclusão de",
+"a": [
+"6 meses a 2 anos",
+"3 meses a 1 ano",
+"1 a 4 anos, e multa",
+"3 a 8 anos, e multa",
+"2 a 12 anos, e multa"
+],
+"c": 4,
+"k": "A mesma de peculato, concussão e corrupção ativa.",
+"b": "CP, art. 317"
+},
+{
+"id": "1d539fda",
+"n": 0,
+"e": "O particular que promete dinheiro ao fiscal comete o crime no momento da",
+"a": [
+"aceitação",
+"sentença",
+"prisão",
+"promessa",
+"entrega"
+],
+"c": 3,
+"k": "É crime formal.",
+"b": "CP, art. 333"
+},
+{
+"id": "895da159",
+"n": 0,
+"e": "O funcionário que retira da repartição, para si, bem que está sob sua posse em razão do cargo comete peculato",
+"a": [
+"por erro",
+"apropriação",
+"eletrônico",
+"culposo",
+"de uso autorizado"
+],
+"c": 1,
+"k": "Quem não tem a posse e subtrai pratica peculato-furto.",
+"b": "CP, art. 312"
+},
+{
 "id": "cc6898ff",
 "n": 1,
 "e": "Um guarda municipal que tem a posse de rádio comunicador em razão do cargo o vende e fica com o dinheiro. Ele comete",
@@ -647,6 +797,306 @@
 "b": "CP, art. 331"
 },
 {
+"id": "8e3c82ae",
+"n": 1,
+"e": "Guarda exige de camelô \"contribuição semanal\" para não apreender a mercadoria. O camelô não paga. Há",
+"a": [
+"extorsão tentada",
+"concussão tentada",
+"prevaricação",
+"corrupção passiva tentada",
+"concussão consumada"
+],
+"c": 4,
+"k": "A exigência já consuma o crime.",
+"b": "CP, art. 316"
+},
+{
+"id": "4dbdbaf7",
+"n": 1,
+"e": "O camelô que cede e paga à exigência do guarda, por medo,",
+"a": [
+"é partícipe da concussão",
+"comete corrupção ativa",
+"comete prevaricação",
+"é vítima da concussão",
+"comete peculato"
+],
+"c": 3,
+"k": "Quem é constrangido a pagar não oferece nem promete.",
+"b": "CP, arts. 316 e 333"
+},
+{
+"id": "5b100633",
+"n": 1,
+"e": "Guarda aceita promessa de presente para adiantar serviço, mas nunca recebe. O crime é",
+"a": [
+"corrupção passiva tentada",
+"corrupção passiva consumada",
+"concussão",
+"atípico",
+"prevaricação"
+],
+"c": 1,
+"k": "\"Aceitar promessa de tal vantagem\" já basta.",
+"b": "CP, art. 317"
+},
+{
+"id": "aa7bad80",
+"n": 1,
+"e": "Por vingança, servidor lavra contra o ex-amigo uma multa que sabe ser indevida. Ao praticar ato contra a lei por sentimento pessoal, ele comete",
+"a": [
+"corrupção passiva",
+"peculato",
+"prevaricação",
+"concussão",
+"desacato"
+],
+"c": 2,
+"k": "O art. 319 inclui praticar ato contra disposição expressa de lei. Pode haver também falsidade.",
+"b": "CP, art. 319"
+},
+{
+"id": "17d6e8bd",
+"n": 1,
+"e": "Servidor perde, por descuido, notebook da repartição, que ninguém furtou. No Código Penal, a conduta",
+"a": [
+"não é peculato culposo, por faltar crime de outrem",
+"é dano qualificado",
+"é peculato apropriação",
+"é peculato culposo",
+"é prevaricação"
+],
+"c": 0,
+"k": "O § 2º do art. 312 exige que se concorra para crime de outra pessoa.",
+"b": "CP, art. 312, § 2º"
+},
+{
+"id": "c87855a5",
+"n": 1,
+"e": "No peculato culposo, o servidor repara o dano depois da sentença irrecorrível. A pena é",
+"a": [
+"aumentada",
+"reduzida de um terço",
+"mantida",
+"extinta",
+"reduzida de metade"
+],
+"c": 4,
+"k": "Antes, extingue a punibilidade. Depois, reduz de metade.",
+"b": "CP, art. 312, § 3º"
+},
+{
+"id": "d6ac5226",
+"n": 1,
+"e": "No peculato doloso, a devolução voluntária do bem antes da denúncia",
+"a": [
+"afasta o crime",
+"pode reduzir a pena, pelo art. 16",
+"transforma em peculato culposo",
+"não tem qualquer efeito",
+"extingue sempre a punibilidade"
+],
+"c": 1,
+"k": "A extinção do § 3º é só para o culposo.",
+"b": "CP, arts. 16 e 312, § 3º"
+},
+{
+"id": "6c261f28",
+"n": 1,
+"e": "Guarda usa a viatura para fazer mudança particular e a devolve. Quanto ao peculato de uso, em regra,",
+"a": [
+"é concussão",
+"é corrupção passiva",
+"é peculato-furto consumado",
+"não é crime do art. 312, mas pode ser improbidade e falta grave",
+"é conduta permitida"
+],
+"c": 3,
+"k": "Falta a intenção de ficar com o bem. O combustível gasto pode mudar a análise.",
+"b": "CP, art. 312; Lei 8.429/1992"
+},
+{
+"id": "b66321a3",
+"n": 1,
+"e": "Preso empurra guarda para fugir da prisão em flagrante legal. O crime é",
+"a": [
+"desobediência",
+"corrupção ativa",
+"resistência",
+"desacato",
+"prevaricação"
+],
+"c": 2,
+"k": "Violência contra funcionário para impedir ato legal.",
+"b": "CP, art. 329"
+},
+{
+"id": "0871c469",
+"n": 1,
+"e": "Durante ordem legal de parada, o condutor foge sem usar violência. Segundo o STJ, em policiamento ostensivo, a fuga à ordem de parada pode caracterizar",
+"a": [
+"desobediência",
+"dano",
+"concussão",
+"desacato",
+"resistência"
+],
+"c": 0,
+"k": "Tema 1.060 do STJ: a conduta configura desobediência quando a ordem é dada em policiamento ostensivo.",
+"b": "STJ, Tema 1.060; CP, art. 330"
+},
+{
+"id": "c287a9ea",
+"n": 1,
+"e": "A desobediência, quando a lei já prevê sanção administrativa sem ressalvar a penal, segundo a jurisprudência,",
+"a": [
+"configura-se sempre",
+"vira desacato",
+"tem pena em dobro",
+"vira resistência",
+"não se configura"
+],
+"c": 4,
+"k": "Ex.: recusa que já é punida só com multa de trânsito.",
+"b": "CP, art. 330; STJ"
+},
+{
+"id": "25aab422",
+"n": 1,
+"e": "Cidadão critica, com palavras educadas, a atuação da guarda. A conduta é",
+"a": [
+"lícita, pela liberdade de expressão",
+"injúria racial",
+"resistência",
+"desobediência",
+"desacato"
+],
+"c": 0,
+"k": "Desacato exige ofensa que menospreza a função.",
+"b": "CP, art. 331; CF, art. 5º, IV"
+},
+{
+"id": "79130043",
+"n": 1,
+"e": "Sobre a validade do crime de desacato, o STF decidiu que ele",
+"a": [
+"viola a separação de Poderes",
+"depende de nova lei",
+"é compatível com a Constituição",
+"só vale para militares",
+"foi abolido"
+],
+"c": 2,
+"k": "ADPF 496, em 2020.",
+"b": "STF, ADPF 496"
+},
+{
+"id": "bb074157",
+"n": 1,
+"e": "Motorista entrega carteira com R$ 50 dobrados e diz \"dá um jeito aí, chefe\". O guarda deve",
+"a": [
+"devolver e liberar, sem registro",
+"aceitar e registrar depois",
+"aplicar advertência verbal",
+"prendê-lo em flagrante por corrupção ativa",
+"lavrar só a multa"
+],
+"c": 3,
+"k": "A oferta já consuma o crime.",
+"b": "CP, art. 333; CPP, art. 301"
+},
+{
+"id": "3a60ac9a",
+"n": 1,
+"e": "A corrupção ativa do art. 333 exige que a vantagem seja oferecida para que o funcionário",
+"a": [
+"faça favor particular sem relação com a função",
+"pratique, omita ou retarde ato de ofício",
+"viaje",
+"vote em alguém",
+"peça demissão"
+],
+"c": 1,
+"k": "Presente dado depois, sem acordo anterior, não se encaixa no tipo.",
+"b": "CP, art. 333"
+},
+{
+"id": "0d121fe4",
+"n": 1,
+"e": "Analise as afirmativas.\nI. A concussão tem o verbo exigir.\nII. A corrupção passiva exige que o ato seja ilegal.\nIII. A prevaricação dispensa vantagem.\nEstá correto o que se afirma em",
+"a": [
+"I, apenas",
+"II e III, apenas",
+"I, II e III",
+"I e III, apenas",
+"I e II, apenas"
+],
+"c": 3,
+"k": "Há corrupção mesmo se o ato for legal: o problema é a vantagem indevida.",
+"b": "CP, arts. 316, 317 e 319"
+},
+{
+"id": "713200fc",
+"n": 1,
+"e": "Funcionário de empresa terceirizada que opera atividade típica da Administração solicita propina. Ele responde por",
+"a": [
+"nenhum crime",
+"prevaricação",
+"corrupção ativa, por ser particular",
+"estelionato, por falta de cargo",
+"corrupção passiva, por equiparação"
+],
+"c": 4,
+"k": "Art. 327, § 1º.",
+"b": "CP, arts. 317 e 327, § 1º"
+},
+{
+"id": "1c9650ee",
+"n": 1,
+"e": "O comandante da guarda, em cargo em comissão, comete peculato. A pena é",
+"a": [
+"aumentada da metade",
+"aumentada da terça parte",
+"reduzida",
+"mantida",
+"dobrada"
+],
+"c": 1,
+"k": "§ 2º do art. 327.",
+"b": "CP, art. 327, § 2º"
+},
+{
+"id": "06ac7fe0",
+"n": 1,
+"e": "Fiscal cobra tributo devido humilhando o contribuinte em público com carro de som. O crime é",
+"a": [
+"desacato",
+"prevaricação",
+"excesso de exação",
+"peculato",
+"corrupção passiva"
+],
+"c": 2,
+"k": "Meio vexatório que a lei não autoriza.",
+"b": "CP, art. 316, § 1º"
+},
+{
+"id": "773c6205",
+"n": 1,
+"e": "O agente se opõe com ameaça a guarda e também ao cidadão que ajudava o guarda. Quanto ao auxiliar, a resistência",
+"a": [
+"também o protege, por expressa previsão",
+"não o protege, por ser particular",
+"só o protege se estiver fardado",
+"transforma-se em desacato",
+"só o protege se for parente"
+],
+"c": 0,
+"k": "\"Ou a quem lhe esteja prestando auxílio.\"",
+"b": "CP, art. 329"
+},
+{
 "id": "9fcb51e5",
 "n": 2,
 "e": "Um guarda diz ao comerciante: \"ou você me paga, ou lavro uma autuação e fecho sua loja\". Com medo, ele paga. Quanto ao comerciante e ao guarda, é correto afirmar que",
@@ -900,6 +1350,156 @@
 "c": 1,
 "k": "Havendo vantagem indevida, não é prevaricação. O retardamento em consequência da vantagem aumenta a pena de um terço.",
 "b": "CP, art. 317, § 1º"
+},
+{
+"id": "e595ac70",
+"n": 2,
+"e": "Guarda recebe R$ 200 para não lavrar auto e, de fato, não o lavra. A pena mínima de 2 anos aumenta de um terço e passa a",
+"a": [
+"2 anos e 4 meses",
+"4 anos",
+"2 anos e 8 meses",
+"3 anos",
+"2 anos e 6 meses"
+],
+"c": 2,
+"k": "Um terço de 24 meses é 8 meses.",
+"b": "CP, art. 317, § 1º"
+},
+{
+"id": "6f2081d8",
+"n": 2,
+"e": "O pai do detido pede ao guarda, chorando, que \"dê um jeito\", sem oferecer nada, e o guarda solta o detido. O guarda responde por",
+"a": [
+"peculato",
+"corrupção passiva privilegiada",
+"corrupção passiva simples",
+"concussão",
+"prevaricação"
+],
+"c": 1,
+"k": "Cedeu a pedido de outrem: § 2º do art. 317. Na prevaricação, a motivação é própria.",
+"b": "CP, art. 317, § 2º"
+},
+{
+"id": "a2d77b0a",
+"n": 2,
+"e": "A respeito da bilateralidade da corrupção, é correto afirmar que",
+"a": [
+"a ativa só existe se o funcionário aceitar",
+"uma sempre depende da outra",
+"as duas são o mesmo crime",
+"a passiva só existe com pagamento",
+"pode haver corrupção ativa sem corrupção passiva"
+],
+"c": 4,
+"k": "Se o funcionário recusa, só o particular responde.",
+"b": "CP, arts. 317 e 333"
+},
+{
+"id": "f1d01d1a",
+"n": 2,
+"e": "O funcionário solicita dinheiro, e o particular apenas entrega o que foi pedido. Quanto ao particular, segundo o texto do art. 333,",
+"a": [
+"não há corrupção ativa, pois não ofereceu nem prometeu",
+"há prevaricação",
+"há peculato em coautoria",
+"há concussão",
+"há corrupção ativa, pois pagou"
+],
+"c": 0,
+"k": "Os verbos são oferecer e prometer. \"Dar\" não está no tipo do art. 333.",
+"b": "CP, art. 333"
+},
+{
+"id": "1a98606a",
+"n": 2,
+"e": "Um guarda, em operação, encontra R$ 5 mil em carro apreendido e guarda para si metade. O crime é",
+"a": [
+"apropriação de coisa achada",
+"receptação",
+"furto simples, por ser bem particular",
+"peculato, sobre bem particular sob sua posse funcional",
+"roubo"
+],
+"c": 3,
+"k": "O art. 312 inclui bem \"público ou particular\".",
+"b": "CP, art. 312"
+},
+{
+"id": "667bc4a8",
+"n": 2,
+"e": "A insignificância nos crimes contra a Administração Pública, segundo a Súmula 599 do STJ, é",
+"a": [
+"inaplicável",
+"aplicável a servidor primário",
+"aplicável se houver devolução",
+"aplicável até R$ 20 mil",
+"aplicável ao peculato"
+],
+"c": 0,
+"k": "Protege-se também a moralidade. O STF admite exceções em casos concretos.",
+"b": "Súmula 599 do STJ"
+},
+{
+"id": "28382bf7",
+"n": 2,
+"e": "Resistência em que o ato legal deixou de ser executado e houve lesão no guarda. A punição é",
+"a": [
+"só detenção de 2 meses a 2 anos",
+"multa, apenas",
+"reclusão de 2 a 12 anos",
+"reclusão de 1 a 3 anos, mais a pena da lesão",
+"só a pena da lesão"
+],
+"c": 3,
+"k": "§§ 1º e 2º do art. 329.",
+"b": "CP, art. 329"
+},
+{
+"id": "67dde6cb",
+"n": 2,
+"e": "Dois guardas dividem dinheiro exigido de comerciante por um deles, com ciência do outro, que dava cobertura. O segundo responde por",
+"a": [
+"receptação do dinheiro",
+"concussão, em concurso de pessoas",
+"nenhum crime",
+"corrupção ativa",
+"prevaricação, por omissão"
+],
+"c": 1,
+"k": "Contribuiu para a exigência.",
+"b": "CP, arts. 29 e 316"
+},
+{
+"id": "78637e96",
+"n": 2,
+"e": "Agente de folga, sem farda, exige dinheiro dizendo \"sou da guarda e posso fechar seu bar\". O fato de estar de folga",
+"a": [
+"reduz a pena",
+"impede a concussão, por falta de serviço",
+"não impede a concussão, pois agiu em razão da função",
+"torna o crime estelionato",
+"torna o crime ameaça simples"
+],
+"c": 2,
+"k": "\"Ainda que fora da função.\"",
+"b": "CP, art. 316"
+},
+{
+"id": "77ec5f3b",
+"n": 2,
+"e": "Assinale a alternativa que ordena corretamente conduta e verbo.",
+"a": [
+"Concussão: receber; passiva: prometer; ativa: exigir",
+"Concussão: solicitar; passiva: oferecer; ativa: exigir",
+"Concussão: prometer; passiva: exigir; ativa: receber",
+"Concussão: oferecer; passiva: exigir; ativa: solicitar",
+"Concussão: exigir; corrupção passiva: solicitar; ativa: oferecer"
+],
+"c": 4,
+"k": "Os verbos resolvem a maioria das questões.",
+"b": "CP, arts. 316, 317 e 333"
 }
 ]
 }
