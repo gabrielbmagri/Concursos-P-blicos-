@@ -95,9 +95,31 @@ h1{font-size:clamp(35px,9.4vw,60px);line-height:1.04;letter-spacing:-.04em;font-
 .mapa{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px}.mapa button{height:46px;border-radius:14px;background:var(--track);text-align:center;font-variant-numeric:tabular-nums;font-size:15px}
 .mapa .ok{background:var(--okb);color:var(--ok);font-weight:600}.mapa .no{background:var(--nob);color:var(--no);font-weight:600}.mapa .fe{background:var(--fill);color:var(--on)}.mapa .at{box-shadow:0 0 0 2.5px var(--acc)}
 .fim{text-align:center;padding:38px 22px 26px}.fim .g{font-size:88px;font-weight:300;letter-spacing:-.05em;line-height:1}.fim p{color:var(--ink2);margin:8px 0 22px}.fim .cta{margin-top:10px}
+/* vade mecum */
+.vmc{display:grid;grid-template-columns:44px minmax(0,1fr) 9px;gap:14px;align-items:center;width:100%;padding:18px;margin-top:18px}.vmc b{display:block;font-size:18px;font-weight:600;letter-spacing:-.018em;line-height:1.2}.vmc small{display:block;font-size:13px;color:var(--ink2);margin-top:2px}
+#vade{overflow:hidden}
+#vm{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;outline:0}
+#vm>div{max-width:760px;margin:0 auto;padding:calc(86px + env(safe-area-inset-top)) 16px calc(60px + env(safe-area-inset-bottom))}
+#vm h2{font-size:clamp(28px,7.4vw,42px);font-weight:300;letter-spacing:-.035em;line-height:1.08;margin:0 4px;overflow-wrap:break-word}
+#vm .sub{margin:6px 4px 20px;font-size:15px}
+.ar{background:var(--glass2);border:1px solid var(--edge);border-radius:24px;padding:18px 19px 19px;margin-bottom:12px;box-shadow:0 4px 16px light-dark(rgba(40,60,120,.05),rgba(0,0,0,.18));font-size:calc(var(--fs) - 1px);line-height:1.58;scroll-margin-top:calc(80px + env(safe-area-inset-top));overflow-wrap:break-word}
+.ar h3{font-size:19px;font-weight:600;letter-spacing:-.018em;line-height:1.25}.ar h3 small{display:block;font-size:14px;font-weight:500;color:var(--ink2);letter-spacing:0;margin-top:2px}
+.ar p{margin-top:10px}.ar .i{padding-left:18px}.ar .l{padding-left:36px}.ar .pn{font-weight:600}.ar h4{font-size:15px;margin:18px 0 -4px;font-weight:600;color:var(--ink2)}
+.ar .av2{font-size:14px;line-height:1.45;padding:11px 14px;border-radius:14px;background:var(--track)}
+.ar mark{background:light-dark(#ffe9a8,#6b5510);color:inherit;border-radius:4px}
+button.ar{display:block;width:100%}
+#lat{position:absolute;z-index:4;left:8px;top:calc(8px + env(safe-area-inset-top));bottom:calc(8px + env(safe-area-inset-bottom));width:min(330px,calc(100% - 56px));display:flex;flex-direction:column;overflow:hidden;outline:0;background:light-dark(rgba(250,251,254,.9),rgba(30,31,39,.92))}
+#lat .bs{padding:12px 12px 8px}#lat input{width:100%;height:44px;border:0;border-radius:15px;background:var(--track);color:var(--ink);font:inherit;padding:0 15px;outline-offset:-2px}#lat input::placeholder{color:var(--ink2);opacity:1}
+#lat nav{overflow-y:auto;overscroll-behavior:contain;padding:0 8px 14px;flex:1}
+#lat h3{font-size:13px;font-weight:600;color:var(--ink2);padding:15px 10px 5px}
+.lei{display:block;width:100%;padding:9px 12px;border-radius:14px;min-height:44px}.lei b{display:block;font-size:15px;font-weight:500;line-height:1.25}.lei small{display:block;font-size:13px;color:var(--ink2);line-height:1.3}
+.lei.on{background:var(--fill);color:var(--on)}.lei.on small{color:inherit;opacity:.75}
+.nas{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:6px;padding:8px 4px 10px}.nas button{min-height:38px;border-radius:11px;background:var(--track);text-align:center;font-size:13px;font-variant-numeric:tabular-nums;padding:2px 4px}.nas.w{grid-template-columns:minmax(0,1fr)}
+#vel{position:absolute;inset:0;background:rgba(20,25,45,.22);z-index:3}
+@media(min-width:880px){#lat{display:flex!important;left:16px;top:16px;bottom:16px;width:320px}#vel,#vmm{display:none!important}#vade .cab{left:336px}#vm{left:336px}#vm>div{padding-inline:28px}}
 @media(max-width:370px){.hoje{grid-template-columns:116px minmax(0,1fr);gap:14px;padding:15px}.anel{width:116px;height:116px}.anel b{font-size:31px}.fatos b{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-@media(prefers-reduced-transparency:reduce){.vidro,.op,#fol,.rod>div{background:var(--solid)!important;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media(prefers-reduced-transparency:reduce){.vidro,.op,#fol,.rod>div,.ar{background:var(--solid)!important;-webkit-backdrop-filter:none;backdrop-filter:none}}
 </style>
 </head>
 <body>
@@ -120,6 +142,16 @@ h1{font-size:clamp(35px,9.4vw,60px);line-height:1.04;letter-spacing:-.04em;font-
     <button class="cta" data-a="ok" id="bO"></button>
     <button class="ic" data-a="prox" id="bP" aria-label="Próxima questão"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
   </div></footer>
+</section>
+<section id="vade" class="tela" hidden aria-label="Vade Mecum">
+  <header class="cab"><div>
+    <div class="vidro"><button class="ic" data-a="sair" aria-label="Voltar ao edital"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button></div>
+    <div class="vidro meio"><b id="vt">Vade Mecum</b><span id="vs"></span></div>
+    <div class="vidro" id="vmm"><button class="ic" data-a="lat" id="bL" aria-label="Abrir a lista de leis"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h9"/></svg></button></div>
+  </div></header>
+  <div id="vm" tabindex="-1"><div id="vc"></div></div>
+  <div id="vel" data-a="flat" hidden></div>
+  <aside id="lat" class="vidro" tabindex="-1" aria-label="Leis do Vade Mecum" hidden><div class="bs"><input id="vb" type="search" placeholder="Buscar nas leis" aria-label="Buscar nas leis" autocomplete="off" enterkeyhint="search"></div><nav id="vn"></nav></aside>
 </section>
 <div id="veu" data-a="fecha" hidden></div>
 <div id="fol" role="dialog" aria-modal="true" tabindex="-1" hidden></div>
@@ -219,6 +251,7 @@ function inicio(){
   for(const m of ms){const c=alt.indexOf(Math.min(...alt));pil[c].push(cartao(m));alt[c]+=m.topicos.length+2.6}
   html+=`<div class="duas">${pil.map(p=>`<div class="pil">${p.join("")}</div>`).join("")}</div>`;
   html+=`<div class="fimini" style="margin-top:26px"><button class="cta" data-a="abre" data-k="tudo">Resolver o edital inteiro (${N} questões)</button></div><p class="pe">Edital 01/2026. Prova em 31/01/2027, das 13h às 18h.<br>Vencimento de R$ 3.872,27 mais 30% de periculosidade.</p>`;
+  html+=`<button class="vmc vidro" data-a="vade"><div class="app"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO.le}</svg></div><span><b>Vade Mecum</b><small>As leis da prova, só com os trechos que o edital cobra</small></span>${seta}</button>`;
   $("#home").innerHTML=html;
 }
 
@@ -322,15 +355,63 @@ function foca(a,i){const e=document.querySelector(`[data-a=${a}][data-i="${i}"]`
 document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(b&&!b.disabled)A[b.dataset.a](b)});
 addEventListener("keydown",e=>{
   if(!$("#fol").hidden){if(e.key==="Escape")fecha();return}
+  if(!$("#vade").hidden){if(e.key==="Escape")latV(false);return}
   if(!ses||ses.fim||!ses.ids.length||e.metaKey||e.ctrlKey||e.altKey)return;
   const i="abcde".indexOf(e.key.toLowerCase()),j="12345".indexOf(e.key),k=i>=0?i:j;
   if(k>=0&&e.key.length===1)A.sel({dataset:{i:k}});else if(e.key==="Enter"&&!(e.target.closest&&e.target.closest("button")&&e.target.dataset.a!=="sel")){e.preventDefault();A.ok()}else if(e.key==="ArrowRight")A.prox();else if(e.key==="ArrowLeft")A.ant();
 });
+/* ---------- vade mecum: v/indice.json = [id,nome,apelido,matéria,[artigos]]; v/<id>.json = {url,a:[{n,r,t}]} ---------- */
+let VI=null,vL={},vA=null,vT=0;
+const leiV=id=>vL[id]||(vL[id]=fetch("v/"+id+".json").then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(e=>{delete vL[id];throw e}));
+const rotuloV=n=>/^\d/.test(n)?"Art. "+(/^\d$/.test(n)?n+"º":n):n;
+const planoV=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function paraV(x){
+  if(x.startsWith("* "))return`<p class="av2">${esc(x.slice(2))}</p>`;
+  const c=/^[a-z]\) /.test(x)?"l":/^[IVXLC]+(-[A-Z])? ?[-–.] ?/.test(x)?"i":/^Penas? ?[-–:]/.test(x)?"pn":"";
+  if(!c&&x.length<110&&!/^(§|Par|\d)/.test(x)&&!/[.;:,”"]$/.test(x))return`<h4>${esc(x)}</h4>`;
+  return`<p class="${c}">${esc(x)}</p>`}
+const artV=a=>`<article class="ar" id="a-${esc(a.n)}"><h3>${esc(rotuloV(a.n))}${a.r?`<small>${esc(a.r)}</small>`:""}</h3>${a.t.map(paraV).join("")}</article>`;
+function menuV(){
+  $("#vn").innerHTML=ED.materias.map(m=>{const l=VI.filter(v=>v[3]===m.id);return l.length?`<h3>${m.nome}</h3>`+l.map(v=>`<button class="lei ${v[0]===vA?"on":""}" data-a="lei" data-k="${v[0]}" ${v[0]===vA?'aria-current="page"':""}><b>${esc(v[1])}</b><small>${esc(v[2])}</small></button>`+(v[0]===vA&&v[4].length>1?`<div class="nas ${/^\d|Anexo/.test(v[4][0])?"":"w"}">${v[4].map(n=>`<button data-a="art" data-k="${esc(n)}" aria-label="${esc(rotuloV(n))}">${esc(/^\d$/.test(n)?n+"º":n)}</button>`).join("")}</div>`:"")).join(""):""}).join("");
+  const on=$("#vn .on");if(on)$("#vn").scrollTop=Math.max(0,on.offsetTop-$("#vn").offsetTop-60)}
+const latV=x=>{$("#lat").hidden=!x;$("#vel").hidden=!x;if(x&&!LARGO.matches)$("#lat").focus()};
+async function abreV(id){
+  $("#ini").hidden=$("#quiz").hidden=true;$("#vade").hidden=false;
+  try{
+    if(!VI)VI=await fetch("v/indice.json").then(r=>{if(!r.ok)throw r.status;return r.json()});
+    let g="";try{g=localStorage.getItem("gcm-vade")}catch(e){}
+    const v=VI.find(x=>x[0]===(id||g))||VI[0];vA=v[0];try{localStorage.setItem("gcm-vade",vA)}catch(e){}
+    $("#vb").value="";$("#vt").textContent=v[1];$("#vs").textContent=v[2];menuV();
+    const j=await leiV(vA);if(vA!==v[0]||$("#vade").hidden)return;
+    $("#vc").innerHTML=`<h2>${esc(v[1])}</h2><p class="sub">${esc(v[2])}. Só os trechos do edital, no texto que vale para a prova.</p>`+j.a.map(artV).join("")+(j.url?`<p class="pe">Fonte: <a href="${esc(j.url)}" target="_blank" rel="noopener" style="color:inherit">texto oficial</a></p>`:"");
+    $("#vm").scrollTop=0;
+  }catch(e){$("#vc").innerHTML='<h2>Vade Mecum</h2><p class="sub">Não consegui carregar as leis. Confira a internet.</p><button class="cta" data-a="lei" data-k="'+esc(id||"")+'">Tentar de novo</button>'}
+}
+async function buscaV(){
+  const q=planoV($("#vb").value.trim());if(q.length<3){if(q==="")abreV(vA);return}
+  const js=await Promise.all(VI.map(v=>leiV(v[0]).catch(()=>({a:[]}))));if(planoV($("#vb").value.trim())!==q)return;
+  let n=0,h="";
+  VI.forEach((v,i)=>{for(const a of js[i].a){
+    const x=[rotuloV(a.n)+" "+a.r,...a.t].find(x=>planoV(x).includes(q));if(!x)continue;if(++n>60)continue;
+    // o texto sem acento tem o mesmo comprimento do original em NFC
+    const o=x.normalize("NFC"),k=planoV(o).indexOf(q),d=Math.max(0,k-70);
+    h+=`<button class="ar" data-a="achou" data-k="${v[0]}" data-n="${esc(a.n)}"><h3>${esc(rotuloV(a.n))}<small>${esc(v[1])}${v[1]===v[2]?"":", "+esc(v[2])}</small></h3><p>${d?"…":""}${esc(o.slice(d,k))}<mark>${esc(o.slice(k,k+q.length))}</mark>${esc(o.slice(k+q.length,k+q.length+130))}${o.length>k+q.length+130?"…":""}</p></button>`}});
+  $("#vt").textContent="Busca";$("#vs").textContent=n===1?"1 artigo":n+" artigos";
+  $("#vc").innerHTML=`<h2>${esc($("#vb").value.trim())}</h2><p class="sub">${n?n>60?"Mostrando 60 de "+n+" artigos.":n===1?"1 artigo encontrado.":n+" artigos encontrados.":"Nenhum artigo tem esse trecho."}</p>`+h;$("#vm").scrollTop=0;
+}
+const pulaV=n=>{const e=document.getElementById("a-"+n);if(e)e.scrollIntoView({block:"start"})};
+Object.assign(A,{vade(){location.hash="vade"},lat(){latV(true)},flat(){latV(false)},
+  lei(b){latV(false);const h="#vade-"+b.dataset.k;if(location.hash===h)abreV(b.dataset.k);else history.replaceState(null,"",h),abreV(b.dataset.k)},
+  async achou(b){const n=b.dataset.n;latV(false);history.replaceState(null,"","#vade-"+b.dataset.k);await abreV(b.dataset.k);pulaV(n)},
+  async art(b){const n=b.dataset.k;latV(false);if(!document.getElementById("a-"+n))await abreV(vA);pulaV(n)}});
+$("#vb").addEventListener("input",()=>{clearTimeout(vT);vT=setTimeout(buscaV,250)});
+$("#vb").addEventListener("keydown",e=>{if(e.key==="Enter"){clearTimeout(vT);buscaV();e.target.blur();latV(false)}});
 let rolagem=0;
 function rota(){
   const k=location.hash.slice(1);if(!$("#fol").hidden)fecha();
-  if(k){if(!ses){rolagem=$("#ini").scrollTop}abre(k)}
-  else{ses=null;$("#quiz").hidden=true;$("#ini").hidden=false;inicio();$("#ini").scrollTop=rolagem}
+  if(k==="vade"||k.startsWith("vade-")){if(!$("#ini").hidden)rolagem=$("#ini").scrollTop;ses=null;latV(false);abreV(k.slice(5))}
+  else if(k){$("#vade").hidden=true;if(!ses){rolagem=$("#ini").scrollTop}abre(k)}
+  else{ses=null;$("#quiz").hidden=$("#vade").hidden=true;$("#ini").hidden=false;inicio();$("#ini").scrollTop=rolagem}
 }
 vis();
 (async()=>{
