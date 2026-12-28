@@ -8,6 +8,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="GCM Angra">
 <meta name="theme-color" content="#f4f6f9">
+<meta name="versao" content="6444b2403a09 1798475647853">
+<link rel="icon" href="perola-180.png"><link rel="apple-touch-icon" href="perola-180.png">
 <link rel="preload" href="figtree.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
@@ -29,7 +31,8 @@ h1,h2,h3,p{margin:0}svg{display:block}[hidden]{display:none!important}
 .col{max-width:1080px;margin:0 auto;padding:calc(26px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) calc(44px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left))}
 .vidro{background:var(--glass);-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);border:1px solid var(--edge);border-radius:28px;box-shadow:var(--som)}
 /* início */
-h1{font-size:clamp(35px,9.4vw,60px);line-height:1.04;letter-spacing:-.04em;font-weight:300}
+.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#nov{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));z-index:4;display:flex;align-items:center;gap:14px;border-radius:28px;padding:7px 7px 7px 20px;font-size:15px;font-weight:500;white-space:nowrap}#nov button{min-height:44px;padding:0 20px;border-radius:22px;background:var(--fill);color:var(--on);font-weight:600}#nov.s{padding:14px 22px}
 .sub{color:var(--ink2);margin-top:6px;font-size:17px}
 .hero{display:grid;gap:14px;margin-top:22px}
 .hoje{display:grid;grid-template-columns:148px minmax(0,1fr);gap:20px;align-items:center;padding:20px}
@@ -125,8 +128,7 @@ button.ar{display:block;width:100%}
 <body>
 <div id="bg" aria-hidden="true"></div><svg width="0" height="0" style="position:absolute" aria-hidden="true"><linearGradient id="gz" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="152" y2="152"><stop stop-color="var(--g1)"/><stop offset="1" stop-color="var(--g2)"/></linearGradient><linearGradient id="gv" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="152" y2="152"><stop stop-color="#7ee29a"/><stop offset="1" stop-color="#28b14c"/></linearGradient></svg>
 <main id="ini" class="tela"><div class="col">
-  <h1>GCM Angra dos Reis</h1>
-  <p class="sub">Guarda Civil Municipal, banca IDIB</p>
+  <h1 class="so">GCM Angra dos Reis</h1>
   <div id="home"><p class="sub">Carregando o edital…</p></div>
 </div></main>
 <section id="quiz" class="tela" hidden aria-label="Questões">
@@ -153,6 +155,7 @@ button.ar{display:block;width:100%}
   <div id="vel" data-a="flat" hidden></div>
   <aside id="lat" class="vidro" tabindex="-1" aria-label="Leis do Vade Mecum" hidden><div class="bs"><input id="vb" type="search" placeholder="Buscar nas leis" aria-label="Buscar nas leis" autocomplete="off" enterkeyhint="search"></div><nav id="vn"></nav></aside>
 </section>
+<div id="nov" class="vidro" role="status" hidden></div>
 <div id="veu" data-a="fecha" hidden></div>
 <div id="fol" role="dialog" aria-modal="true" tabindex="-1" hidden></div>
 <script>
@@ -221,8 +224,8 @@ function escuta(col){
 let conta=null; // null dentro do Claude; no site, {pronta,user,auth,erro}
 const script=u=>new Promise((ok,no)=>{const s=document.createElement("script");s.src=u;s.onload=ok;s.onerror=no;document.head.append(s)});
 async function ligaSite(){
-  for(const [rel,href] of [["manifest","manifest.webmanifest"],["apple-touch-icon","icone-180.png"],["icon","icone-180.png"]]){const l=document.createElement("link");l.rel=rel;l.href=href;document.head.append(l)}
-  conta={pronta:false,user:null};
+  const l=document.createElement("link");l.rel="manifest";l.href="manifest.webmanifest";document.head.append(l);
+  conta={pronta:false,user:null};ligaVersao();
   try{
     for(const f of ["config","firebase-app-compat","firebase-auth-compat","firebase-firestore-compat"])await script("fb/"+f+".js");
     firebase.initializeApp(window.FIREBASE_CONFIG);conta.auth=firebase.auth();conta.auth.languageCode="pt-BR";
@@ -235,6 +238,28 @@ async function ligaSite(){
     });
   }catch(e){console.warn("sync",e);conta.erro=true;if(!ses&&$("#vade").hidden)inicio()}
 }
+/* atualização: versao.json muda a cada publicação; o app compara ao abrir, ao voltar para a tela e a cada 10 minutos */
+const [VER,VERT]=document.querySelector("meta[name=versao]").content.split(" ");
+let nova=false,olhou=0;
+const data=t=>new Date(+t).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(", "," às ");
+async function versao(){
+  olhou=Date.now();
+  const j=await fetch("versao.json?"+olhou,{cache:"no-store"}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+  nova=j.v!==VER;pintaNova();return nova;
+}
+function pintaNova(){ // só na tela inicial, para não cobrir a questão
+  const n=$("#nov");if(n.classList.contains("s")&&!nova)return;
+  n.classList.remove("s");n.hidden=!nova||$("#ini").hidden;
+  if(nova)n.innerHTML='<span>Nova versão disponível</span><button data-a="atualiza">Atualizar</button>';
+}
+function recado(x){const n=$("#nov");n.className="vidro s";n.textContent=x;n.hidden=false;setTimeout(()=>{if(n.classList.contains("s")){n.classList.remove("s");n.hidden=true;pintaNova()}},2600)}
+function ligaVersao(){
+  if(!VER)return;
+  try{if(sessionStorage.getItem("gcm-att")){sessionStorage.removeItem("gcm-att");recado("Atualizado")}}catch(e){}
+  const ve=()=>{if(!document.hidden&&Date.now()-olhou>3e4)versao().catch(()=>{})};
+  ve();setInterval(ve,6e5);addEventListener("visibilitychange",ve);addEventListener("pageshow",ve);addEventListener("online",ve);
+}
+const peVersao=()=>conta&&VER?`<p class="pe">Versão de ${data(VERT)}. <button data-a="busca" style="text-decoration:underline;color:inherit">Buscar atualização</button></p>`:"";
 const erroConta=e=>{const c=e&&e.code||"";return/credential|password|user-not-found|invalid-email|invalid-login/.test(c)?"E-mail ou senha incorretos.":c==="auth/too-many-requests"?"Muitas tentativas. Espere alguns minutos.":c==="auth/network-request-failed"?"Sem conexão. Tente de novo.":"Não consegui entrar. Tente de novo."};
 function cartaoConta(){
   if(!conta)return"";
@@ -289,7 +314,7 @@ function inicio(){
   for(const m of ms){const c=alt.indexOf(Math.min(...alt));pil[c].push(cartao(m));alt[c]+=m.topicos.length+2.6}
   html+=`<div class="duas">${pil.map(p=>`<div class="pil">${p.join("")}</div>`).join("")}</div>`;
   html+=`<div class="fimini" style="margin-top:26px"><button class="cta" data-a="abre" data-k="tudo">Resolver o edital inteiro (${N} questões)</button></div><p class="pe">Edital 01/2026. Prova em 31/01/2027, das 13h às 18h.<br>Vencimento de R$ 3.872,27 mais 30% de periculosidade.</p>`;
-  html+=`<button class="vmc vidro" data-a="vade"><div class="app"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO.le}</svg></div><span><b>Vade Mecum</b><small>As leis da prova, só com os trechos que o edital cobra</small></span>${seta}</button>`+peConta();
+  html+=`<button class="vmc vidro" data-a="vade"><div class="app"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO.le}</svg></div><span><b>Vade Mecum</b><small>As leis da prova, só com os trechos que o edital cobra</small></span>${seta}</button>`+peConta()+peVersao();
   $("#home").innerHTML=html;
 }
 
@@ -388,6 +413,9 @@ const A={
   rtudo:()=>{fecha();novaRodada();ses.fil="todas";monta()},
   rerr:()=>{const e=ses.ids.filter(q=>feita(q)&&!reg(q)[1]);e.forEach(q=>ses.redo.add(q.id));ses.ids=ses.mist?mistura(e):e;ses.i=0;ses.fim=false;mostra()},
   rever:()=>{ses.fim=false;ses.i=0;mostra()},
+  atualiza:async()=>{const b=$("#nov button");if(b){b.disabled=true;b.textContent="Atualizando…"}local();
+    await Promise.race([grava(),new Promise(r=>setTimeout(r,2500))]);try{sessionStorage.setItem("gcm-att","1")}catch(e){}location.reload()},
+  busca:async()=>{try{if(!await versao())recado("Você já está na versão mais nova")}catch(e){recado("Sem conexão. Tente de novo.")}},
   entrar:()=>{abreFolha(`<h2>Entrar</h2><p>Use o mesmo e-mail e senha do painel da Câmara.</p><form id="fc"><input name="email" type="email" placeholder="E-mail" aria-label="E-mail" autocomplete="username" required><input name="senha" type="password" placeholder="Senha" aria-label="Senha" autocomplete="current-password" required><p id="fe" role="alert"></p><button class="cta">Entrar</button></form><div class="lst" style="margin-top:12px"><button data-a="esqueci">Esqueci a senha</button><button data-a="fecha">Fechar</button></div>`);$("#fc").email.focus()},
   esqueci:async()=>{const m=$("#fc").email.value.trim();if(!m){$("#fe").textContent="Digite o seu e-mail primeiro.";return}try{await conta.auth.sendPasswordResetEmail(m);$("#fe").textContent="Enviei o link para criar outra senha."}catch(e){$("#fe").textContent=/user-not-found|invalid-email/.test(e.code)?"Confira o e-mail digitado.":erroConta(e).replace("entrar","enviar")}},
   sairconta:()=>abreFolha('<h2>Sair da conta?</h2><p>O progresso continua guardado na conta e neste aparelho.</p><br><button class="cta" data-a="sairja">Sair</button><br><button class="cta s" data-a="fecha">Cancelar</button>'),
@@ -461,6 +489,7 @@ function rota(){
   if(k==="vade"||k.startsWith("vade-")){if(!$("#ini").hidden)rolagem=$("#ini").scrollTop;ses=null;latV(false);abreV(k.slice(5))}
   else if(k){$("#vade").hidden=true;if(!ses){rolagem=$("#ini").scrollTop}abre(k)}
   else{ses=null;$("#quiz").hidden=$("#vade").hidden=true;$("#ini").hidden=false;inicio();$("#ini").scrollTop=rolagem}
+  pintaNova();
 }
 vis();
 (async()=>{
