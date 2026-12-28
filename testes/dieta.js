@@ -42,7 +42,7 @@ const BASES={
  s3:null,s4:[['banana',100]],s5:[['azeite',5*0.92]],
  d6:[['banana',100],['leite',200]],d8:null,
  /* semana de secar (28 a 31/12/2026) */
- c2:[],c3:null,c4:null,c5:[['banana',100]],c6:[['azeite',5*0.92]],c3x:null,c4x:null,c5x:[['banana',100]],c6x:null,
+ c2:[],c3:null,c4:null,c5:[['banana',100]],c6:[['azeite',5*0.92]],c3x:null,c4x:null,c5x:[['banana',100]],c6x:null,c7:[['azeite',10*0.92]],
  /* desde 28/12/2026: whey no lugar do leite em pó e da granola (chave refeição@dia) */
  'm1@2027-01-04':[['banana',100],['aveia',15],['wheyps',20]],
  's2@2027-01-02':[['leite',250],['banana',100],['wheyps',30]]
@@ -66,7 +66,7 @@ const BASES={
     ok(Math.abs(calc-x.k)<=Math.max(8,x.k*0.13), /* 13%: a TACO conta a fibra no carbo (banana: 98 kcal, conta dá 110) */`alimento ${f}: ${x.k} kcal na tabela, ${r(calc)} pela conta 4P+4C+9G`)});
   const DIAS={semana:'2026-12-16',sabado:'2026-12-19',domingo:'2026-12-20',salada:'2026-12-28',secar:'2026-12-29',secar31:'2026-12-31',semana2:'2027-01-04',sabado2:'2027-01-02'};
   /* semana2/sabado2: com o whey (desde 28/12/2026) a proteína subiu um pouco; secar: 2.000 kcal de 28 a 31/12 */
-  const FAIXA={semana:[2385,2415,180,195],sabado:[2385,2415,160,180],domingo:[2385,2415,165,185],salada:[1985,2015,175,195],secar:[1985,2015,180,198],secar31:[1985,2015,180,198],semana2:[2385,2415,180,198],sabado2:[2385,2415,160,182]};
+  const FAIXA={semana:[2385,2415,180,195],sabado:[2385,2415,160,180],domingo:[2385,2415,165,185],salada:[1985,2015,175,195],secar:[1985,2015,180,198],secar31:[1985,2015,175,198],semana2:[2385,2415,180,198],sabado2:[2385,2415,160,182]};
   for(const [tipo,key] of Object.entries(DIAS)){
    fresh();const plan=D.planFor(key),T=D.targetFor(key),f=FAIXA[tipo];
    /* 3. metas */
@@ -152,6 +152,7 @@ const BASES={
      ['2026-12-19',[['s1','carb','arroz'],['s3','carb','arroz'],['s3','prot','carne'],['s5','carb','arroz']]],
      ['2026-12-20',[['d7','_v','pizza'],['d9','_v','churrasco']]],
      ['2026-12-29',[['c2','carb','pao'],['c3','carb','arroz'],['c3','prot','ovo'],['c4','prot','almondega'],['c6','carb','arroz']]],
+     ['2026-12-31',[['c3','carb','arroz'],['c4','prot','atum'],['c7','prot','frango'],['c7','carb','arroz']]],
      ['2026-12-28',[['c3x','prot','ovo'],['c4x','prot','frango'],['c6x','carb','arroz']]]]){
     fresh();lista.forEach(([mid,sid,f])=>D.setTroca(key,mid,sid,f));const T=D.targetFor(key),t=D.previsto(key);conta('flexibilidade');
     ok(Math.abs(t.k-T.k)<=25&&Math.abs(t.p-T.p)<=5,`flexibilidade ${key} ${JSON.stringify(lista)}: dia fica ${fmt(t)} (meta ${fmt(T)})`)}
