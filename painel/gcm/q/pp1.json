@@ -77,6 +77,156 @@
 "b": "CPP, art. 158-A"
 },
 {
+"id": "2a376509",
+"n": 0,
+"e": "A finalidade do inquérito policial é apurar",
+"a": [
+"as infrações penais e a sua autoria.",
+"a pena adequada ao condenado.",
+"a responsabilidade civil do Estado.",
+"a constitucionalidade das leis.",
+"as faltas disciplinares dos servidores."
+],
+"c": 0,
+"k": "A polícia judiciária apura; quem acusa é o Ministério Público; quem julga é o juiz.",
+"b": "CPP, art. 4º"
+},
+{
+"id": "f0cf6c60",
+"n": 0,
+"e": "Quanto à pessoa em flagrante delito, as autoridades policiais e seus agentes",
+"a": [
+"deverão apenas anotar seus dados.",
+"só poderão prendê-la durante o dia.",
+"deverão pedir mandado ao juiz.",
+"poderão prendê-la, se quiserem.",
+"deverão prendê-la."
+],
+"c": 4,
+"k": "Qualquer do povo \"poderá\" (facultativo); autoridades e agentes \"deverão\" (obrigatório).",
+"b": "CPP, art. 301"
+},
+{
+"id": "f7fa6bf0",
+"n": 0,
+"e": "Está em flagrante próprio quem",
+"a": [
+"é reconhecido em fotografia pela vítima.",
+"está cometendo a infração penal ou acaba de cometê-la.",
+"é encontrado com objetos do crime uma semana depois.",
+"tem mandado de prisão expedido contra si.",
+"confessa o crime na delegacia, sem perseguição."
+],
+"c": 1,
+"k": "Próprio: incisos I e II. Impróprio: perseguido logo após. Presumido: encontrado logo depois com objetos.",
+"b": "CPP, art. 302, I e II"
+},
+{
+"id": "3b196e53",
+"n": 0,
+"e": "A prisão será comunicada imediatamente ao juiz competente, à família do preso ou à pessoa por ele indicada e",
+"a": [
+"ao empregador do preso.",
+"à Câmara Municipal.",
+"ao Ministério Público.",
+"ao prefeito do Município.",
+"à imprensa local."
+],
+"c": 2,
+"k": "O CPP acrescenta o Ministério Público à lista da Constituição.",
+"b": "CPP, art. 306"
+},
+{
+"id": "818fef86",
+"n": 0,
+"e": "A nota de culpa, entregue ao preso em até 24 horas, informa",
+"a": [
+"o valor da indenização devida à vítima do crime.",
+"o nome dos peritos e o resultado dos exames.",
+"a pena que será aplicada ao preso pelo juiz.",
+"o motivo da prisão, o nome do condutor e os das testemunhas.",
+"os antecedentes criminais do preso e de sua família."
+],
+"c": 3,
+"k": "É entregue mediante recibo e assinada pela autoridade.",
+"b": "CPP, art. 306, § 2º"
+},
+{
+"id": "23a80e3d",
+"n": 0,
+"e": "Vestígio, para a cadeia de custódia, é todo objeto ou material bruto,",
+"a": [
+"visível ou latente, que se relaciona à infração penal.",
+"já examinado e descrito em laudo.",
+"visível a olho nu, de valor econômico.",
+"pertencente à vítima, com nota fiscal.",
+"encontrado apenas em locais fechados."
+],
+"c": 0,
+"k": "\"Latente\" é o que não se vê de imediato, como impressão digital.",
+"b": "CPP, art. 158-A, § 3º"
+},
+{
+"id": "624c6542",
+"n": 0,
+"e": "A coleta dos vestígios deverá ser realizada preferencialmente por",
+"a": [
+"guarda municipal.",
+"testemunha do fato.",
+"perito oficial.",
+"advogado das partes.",
+"familiar da vítima."
+],
+"c": 2,
+"k": "O guarda preserva o local; a coleta cabe, de preferência, ao perito.",
+"b": "CPP, art. 158-C"
+},
+{
+"id": "3404faad",
+"n": 0,
+"e": "Pela Súmula Vinculante 11, a excepcionalidade do uso de algemas deve ser",
+"a": [
+"comunicada verbalmente ao preso.",
+"autorizada antes pelo juiz.",
+"registrada apenas em vídeo.",
+"aprovada pela família do preso.",
+"justificada por escrito."
+],
+"c": 4,
+"k": "A falta de justificativa pode gerar responsabilidade e nulidade do ato.",
+"b": "Súmula Vinculante 11"
+},
+{
+"id": "5645085b",
+"n": 0,
+"e": "No crime de ação pública incondicionada, o inquérito policial pode ser iniciado",
+"a": [
+"somente por ordem do prefeito.",
+"apenas com autorização judicial.",
+"somente com representação da vítima.",
+"de ofício pela autoridade policial.",
+"apenas após a prisão do autor."
+],
+"c": 3,
+"k": "Também por requisição do juiz ou do Ministério Público ou por requerimento do ofendido.",
+"b": "CPP, art. 5º, I"
+},
+{
+"id": "012d18c9",
+"n": 0,
+"e": "Qualquer pessoa do povo que souber de infração penal de ação pública poderá comunicá-la à autoridade policial",
+"a": [
+"apenas por meio da Guarda Municipal.",
+"verbalmente ou por escrito.",
+"somente por escrito, com firma reconhecida.",
+"apenas se for parente da vítima.",
+"somente por advogado constituído."
+],
+"c": 1,
+"k": "É a chamada notícia do crime por qualquer pessoa. A autoridade verifica a procedência e instaura o inquérito.",
+"b": "CPP, art. 5º, § 3º"
+},
+{
 "id": "67fbbc8c",
 "n": 1,
 "e": "O início da cadeia de custódia dá-se com",
@@ -227,6 +377,306 @@
 "b": "Decreto 8.858/2016, art. 3º"
 },
 {
+"id": "b886fcb1",
+"n": 1,
+"e": "A primeira providência da autoridade policial, ao saber de infração penal, segundo o art. 6º do CPP, é",
+"a": [
+"apreender os objetos relacionados com o fato antes da chegada dos peritos criminais.",
+"comunicar o fato à imprensa, para que apareçam testemunhas e novas informações.",
+"dirigir-se ao local e providenciar para que não se alterem as coisas até a chegada dos peritos.",
+"ouvir o indiciado e colher a sua confissão, na presença de duas testemunhas do fato.",
+"remeter o caso ao juiz, para que este decida se haverá investigação do fato."
+],
+"c": 2,
+"k": "Inciso I. Os objetos só são apreendidos \"após liberados pelos peritos criminais\" (II).",
+"b": "CPP, art. 6º, I e II"
+},
+{
+"id": "00621c82",
+"n": 1,
+"e": "A entrada em local isolado e a remoção de vestígios antes da liberação pelo perito responsável",
+"a": [
+"são permitidas depois de duas horas do fato.",
+"são proibidas, mas sem consequência penal.",
+"são permitidas com autorização da família da vítima.",
+"são permitidas ao primeiro agente que chegar.",
+"são proibidas e podem configurar fraude processual."
+],
+"c": 4,
+"k": "A regra vale para todos, inclusive agentes públicos. O socorro à vítima é prioridade.",
+"b": "CPP, art. 158-C, § 2º"
+},
+{
+"id": "8e4e8291",
+"n": 1,
+"e": "A ordem das primeiras etapas da cadeia de custódia é",
+"a": [
+"reconhecimento, coleta, transporte e isolamento.",
+"fixação, reconhecimento, coleta e isolamento.",
+"isolamento, coleta, transporte e fixação.",
+"reconhecimento, isolamento, fixação e coleta.",
+"coleta, isolamento, reconhecimento e fixação."
+],
+"c": 3,
+"k": "Seguem: acondicionamento, transporte, recebimento, processamento, armazenamento e descarte. São dez etapas.",
+"b": "CPP, art. 158-B"
+},
+{
+"id": "fb272db3",
+"n": 1,
+"e": "Fixação, na cadeia de custódia, é",
+"a": [
+"a descrição detalhada do vestígio conforme se encontra no local.",
+"o ato de embalar cada vestígio de forma individualizada.",
+"o ato de recolher o vestígio que irá à perícia.",
+"o exame pericial feito em laboratório.",
+"a transferência formal da posse do vestígio."
+],
+"c": 0,
+"k": "Pode ser ilustrada por fotos, filmagens ou croqui, mas a descrição no laudo é indispensável.",
+"b": "CPP, art. 158-B, III"
+},
+{
+"id": "9941b7a3",
+"n": 1,
+"e": "Embalar cada vestígio de forma individualizada, com data, hora e nome de quem realizou a coleta, corresponde à etapa de",
+"a": [
+"processamento.",
+"acondicionamento.",
+"armazenamento.",
+"recebimento.",
+"isolamento."
+],
+"c": 1,
+"k": "Acondicionar é embalar; armazenar é guardar em condições adequadas.",
+"b": "CPP, art. 158-B, V"
+},
+{
+"id": "c75bba37",
+"n": 1,
+"e": "Os recipientes de vestígios deverão ser selados com lacres",
+"a": [
+"coloridos, conforme o crime.",
+"assinados pela vítima.",
+"de numeração individualizada.",
+"reutilizáveis e sem número.",
+"fornecidos pela defesa."
+],
+"c": 2,
+"k": "O lacre rompido vai para dentro do novo recipiente.",
+"b": "CPP, art. 158-D, §§ 1º e 5º"
+},
+{
+"id": "ceb77bf7",
+"n": 1,
+"e": "O recipiente lacrado só poderá ser aberto",
+"a": [
+"por qualquer policial que participe da investigação do fato.",
+"pelo guarda que preservou o local, a qualquer tempo.",
+"pelo advogado do investigado, sem necessidade de registro.",
+"pelo perito que fará a análise e, motivadamente, por pessoa autorizada.",
+"pela vítima ou por seus familiares, na presença do delegado."
+],
+"c": 3,
+"k": "Cada rompimento de lacre deve ser registrado na ficha de acompanhamento.",
+"b": "CPP, art. 158-D, §§ 3º e 4º"
+},
+{
+"id": "df82d5ca",
+"n": 1,
+"e": "Após a perícia, o material deverá",
+"a": [
+"ser entregue à Guarda Municipal.",
+"ser devolvido à central de custódia.",
+"ficar na posse do perito.",
+"ser devolvido ao investigado.",
+"ser descartado de imediato."
+],
+"c": 1,
+"k": "Se a central não tiver espaço ou condições, a autoridade policial ou judiciária define outro local.",
+"b": "CPP, art. 158-F"
+},
+{
+"id": "d0409395",
+"n": 1,
+"e": "Perseguido, logo após o crime, em situação que faça presumir ser o autor da infração, o agente está em flagrante",
+"a": [
+"impróprio.",
+"preparado.",
+"presumido.",
+"próprio.",
+"esperado."
+],
+"c": 0,
+"k": "Impróprio ou \"quase flagrante\": perseguição logo após. A lei não fixa o prazo de 24 horas para o fim da perseguição.",
+"b": "CPP, art. 302, III"
+},
+{
+"id": "8bc11e78",
+"n": 1,
+"e": "Um agente público induz alguém a praticar o crime e toma providências para que ele não se consume. Segundo a Súmula 145 do STF,",
+"a": [
+"há crime, por ser flagrante esperado.",
+"há tentativa, com redução de pena.",
+"há crime consumado, por ser flagrante próprio.",
+"há crime, se o agente for reincidente.",
+"não há crime, por ser flagrante preparado."
+],
+"c": 4,
+"k": "No flagrante esperado, a autoridade só aguarda, sem induzir: é válido.",
+"b": "Súmula 145 do STF"
+},
+{
+"id": "bbc5145b",
+"n": 1,
+"e": "A busca domiciliar, conforme o art. 240 do CPP, será autorizada quando houver",
+"a": [
+"simples curiosidade da autoridade.",
+"pedido de vizinho.",
+"fundadas razões.",
+"recusa do morador em abrir a porta.",
+"denúncia anônima isolada."
+],
+"c": 2,
+"k": "Entre os fins: prender criminosos, apreender armas, apreender coisas achadas ou obtidas por meio criminoso.",
+"b": "CPP, art. 240, § 1º"
+},
+{
+"id": "15a93cd6",
+"n": 1,
+"e": "A fundada suspeita que autoriza a busca pessoal deve basear-se em",
+"a": [
+"elementos concretos e objetivos que possam ser justificados.",
+"impressão pessoal ou intuição do agente experiente.",
+"cor da pele, forma de vestir e bairro de origem.",
+"classificação do local como área de criminalidade alta.",
+"recusa da pessoa em cumprimentar a guarnição."
+],
+"c": 0,
+"k": "O STJ (RHC 158.580) rejeita a busca baseada só em impressões subjetivas; o STF rejeita a busca baseada em raça, cor ou aparência.",
+"b": "CPP, art. 244"
+},
+{
+"id": "eea9e4d1",
+"n": 1,
+"e": "A busca em mulher, segundo o CPP, será feita",
+"a": [
+"apenas por médica, em ambiente hospitalar reservado.",
+"por outra mulher, sem nenhuma exceção prevista na lei.",
+"por qualquer agente, sem preferência definida na lei.",
+"somente com autorização escrita da pessoa revistada.",
+"por outra mulher, se não importar retardamento ou prejuízo da diligência."
+],
+"c": 4,
+"k": "É o art. 249 do CPP. A regra é a agente mulher; a exceção é a que está no texto.",
+"b": "CPP, art. 249"
+},
+{
+"id": "3f7337e4",
+"n": 1,
+"e": "A audiência de custódia deve ocorrer no prazo máximo de até",
+"a": [
+"48 horas após a denúncia.",
+"24 horas após a realização da prisão.",
+"72 horas após a prisão.",
+"10 dias após o inquérito.",
+"5 dias após a prisão."
+],
+"c": 1,
+"k": "Participam o preso, seu defensor e o Ministério Público.",
+"b": "CPP, art. 310"
+},
+{
+"id": "b94f6c1b",
+"n": 1,
+"e": "A busca pessoal também independerá de mandado",
+"a": [
+"durante todo evento festivo.",
+"contra quem se recuse a mostrar documento.",
+"em qualquer pessoa que ande à noite.",
+"no caso de prisão.",
+"em todos os ocupantes de ônibus."
+],
+"c": 3,
+"k": "Art. 244: prisão, fundada suspeita ou quando determinada no curso de busca domiciliar.",
+"b": "CPP, art. 244"
+},
+{
+"id": "d5c95554",
+"n": 1,
+"e": "Apresentado o preso à autoridade competente, a primeira pessoa a ser ouvida é",
+"a": [
+"o perito.",
+"o preso.",
+"o condutor.",
+"a vítima.",
+"o advogado."
+],
+"c": 2,
+"k": "Depois as testemunhas que o acompanham e, por fim, o interrogatório do acusado. O condutor recebe cópia do termo e recibo de entrega do preso.",
+"b": "CPP, art. 304"
+},
+{
+"id": "c61f55fb",
+"n": 1,
+"e": "Se o autuado não informar o nome de seu advogado, cópia integral do auto de prisão em flagrante será encaminhada",
+"a": [
+"à Ordem dos Advogados do Brasil.",
+"ao Conselho Tutelar.",
+"à Procuradoria do Município.",
+"à Defensoria Pública.",
+"à ouvidoria da Guarda."
+],
+"c": 3,
+"k": "O prazo é de até 24 horas após a prisão.",
+"b": "CPP, art. 306, § 1º"
+},
+{
+"id": "b4cd6c1b",
+"n": 1,
+"e": "A falta de testemunhas da infração, segundo o CPP,",
+"a": [
+"não impede o auto de prisão em flagrante.",
+"impede a lavratura do auto de prisão.",
+"obriga a soltura imediata do preso.",
+"transfere o caso para o juizado especial.",
+"exige a confissão do preso."
+],
+"c": 0,
+"k": "Devem assinar com o condutor ao menos duas pessoas que tenham testemunhado a apresentação do preso.",
+"b": "CPP, art. 304, § 2º"
+},
+{
+"id": "ffc7dc6c",
+"n": 1,
+"e": "O Decreto nº 8.858/2016, que regulamenta o emprego de algemas, tem como diretrizes",
+"a": [
+"a retenção do preso pelo maior tempo e a economia de recursos.",
+"a exposição do preso à imprensa e a prevenção geral por meio do exemplo.",
+"o uso obrigatório em toda condução e a dispensa de registro escrito.",
+"a decisão livre do agente e a ausência de controle posterior do ato.",
+"a dignidade da pessoa humana e a proibição de tortura e tratamento degradante."
+],
+"c": 4,
+"k": "Cita ainda as Regras de Bangkok e o Pacto de São José. Fora de resistência, fuga ou perigo, não se usam algemas.",
+"b": "Decreto 8.858/2016, art. 1º"
+},
+{
+"id": "ee68c542",
+"n": 1,
+"e": "O inquérito policial é dispensável para a ação penal quando",
+"a": [
+"a Guarda Municipal registrou a ocorrência.",
+"o Ministério Público já dispõe de elementos suficientes.",
+"o autor do fato é servidor público.",
+"o crime é grave e causa comoção social.",
+"a vítima pede rapidez no julgamento."
+],
+"c": 1,
+"k": "O inquérito é peça informativa. Se há prova por outro meio, a denúncia pode ser oferecida sem ele.",
+"b": "CPP, arts. 27 e 39, § 5º"
+},
+{
 "id": "2888a30e",
 "n": 2,
 "e": "Sobre os limites da guarda municipal na persecução penal, assinale a alternativa correta.",
@@ -300,6 +750,156 @@
 "c": 3,
 "k": "O art. 5º, XI, da CF admite a entrada a qualquer hora em flagrante, desastre ou para prestar socorro. A limitação ao dia só vale para o ingresso por determinação judicial.",
 "b": "CF, art. 5º, XI; CPP, art. 302"
+},
+{
+"id": "56f2ed14",
+"n": 2,
+"e": "Guardas patrulham uma praça e veem um homem entregar pacotes em troca de dinheiro, repetidamente, a pessoas diferentes. Quanto à busca pessoal, há",
+"a": [
+"justificativa, pois há elementos concretos observados pelos agentes.",
+"justificativa, porque a praça é local conhecido de tráfico.",
+"ilegalidade, pois só a confissão autorizaria a medida.",
+"ilegalidade, pois guardas nunca podem realizar busca pessoal.",
+"necessidade de mandado, pois toda busca exige ordem judicial."
+],
+"c": 0,
+"k": "O que legitima é o comportamento observado, e não o lugar por si só. Os tribunais exigem elementos objetivos e admitem a atuação da guarda, nos limites de suas atribuições.",
+"b": "CPP, arts. 244 e 301"
+},
+{
+"id": "1b239826",
+"n": 2,
+"e": "Uma pessoa é abordada apenas por ficar nervosa ao ver a guarnição. Segundo a jurisprudência do STJ sobre o art. 244 do CPP, a busca pessoal feita só com esse fundamento é",
+"a": [
+"lícita, se realizada em área central da cidade.",
+"lícita, se algum objeto ilícito for encontrado.",
+"ilícita, pois exigiria autorização do comandante.",
+"lícita, pois nervosismo é prova de culpa.",
+"ilícita, por se apoiar em impressão subjetiva."
+],
+"c": 4,
+"k": "O encontro posterior de objeto ilícito não valida a busca que começou sem fundada suspeita.",
+"b": "CPP, art. 244; STJ, RHC 158.580"
+},
+{
+"id": "ad82f121",
+"n": 2,
+"e": "Analise as afirmativas sobre a prisão em flagrante.\nI. Quem é encontrado, logo depois, com instrumentos que façam presumir ser o autor está em flagrante.\nII. Nas infrações permanentes, o flagrante dura enquanto não cessar a permanência.\nIII. Encerradas 24 horas do crime, o flagrante torna-se impossível, ainda que a perseguição continue.\nEstá correto o que se afirma em",
+"a": [
+"I, II e III.",
+"I e III, apenas.",
+"II e III, apenas.",
+"I e II, apenas.",
+"I, apenas."
+],
+"c": 3,
+"k": "Não existe essa regra de 24 horas. A perseguição ininterrupta, iniciada logo após, mantém o flagrante.",
+"b": "CPP, arts. 302 e 303"
+},
+{
+"id": "c893ec3f",
+"n": 2,
+"e": "Assinale a alternativa que associa corretamente a etapa ao conceito, na cadeia de custódia.",
+"a": [
+"Coleta: descrição do vestígio com fotos e croqui.",
+"Recebimento: transferência formal e documentada da posse do vestígio.",
+"Processamento: embalagem individual de cada vestígio coletado.",
+"Transporte: guarda do material para eventual contraperícia.",
+"Reconhecimento: exame pericial do vestígio em laboratório."
+],
+"c": 1,
+"k": "Processamento é o exame; armazenamento, a guarda; fixação, a descrição; reconhecimento, distinguir o que interessa à prova.",
+"b": "CPP, art. 158-B"
+},
+{
+"id": "2e26f667",
+"n": 2,
+"e": "Uma guarnição chega a um local de homicídio com a vítima ainda viva. O procedimento correto é",
+"a": [
+"remover a vítima e liberar o local, já que não houve morte no momento.",
+"limpar a área, para facilitar a passagem da equipe e dos moradores da rua.",
+"priorizar o socorro, alterando o mínimo possível, e registrar o que foi mudado.",
+"impedir qualquer aproximação, inclusive do socorro médico, até a perícia chegar.",
+"recolher a arma e os estojos, para evitar que curiosos os levem do local do fato."
+],
+"c": 2,
+"k": "A vida vem primeiro. Depois, isolar, preservar e informar ao perito toda alteração feita.",
+"b": "CPP, arts. 6º, I, e 158-A"
+},
+{
+"id": "56a28683",
+"n": 2,
+"e": "A autoridade que der causa, sem motivação idônea, à não realização da audiência de custódia no prazo legal",
+"a": [
+"responderá só administrativamente, com pena de advertência.",
+"será afastada de imediato, sem processo administrativo.",
+"responderá administrativa, civil e penalmente pela omissão.",
+"não responderá, se a prisão for depois confirmada.",
+"responderá apenas se o preso for depois absolvido."
+],
+"c": 2,
+"k": "A falta da audiência também pode tornar a prisão ilegal, sem impedir eventual preventiva.",
+"b": "CPP, art. 310, §§ 3º e 4º"
+},
+{
+"id": "2739e930",
+"n": 2,
+"e": "Sobre o cumprimento de ordem de busca domiciliar, assinale a alternativa correta.",
+"a": [
+"Os executores podem entrar sem mandado, se o morador estiver ausente.",
+"Os executores podem entrar à noite, se o mandado for de juiz criminal.",
+"Os executores devem avisar o morador com um dia de antecedência.",
+"Os executores mostrarão e lerão o mandado ao morador antes de entrar.",
+"Os executores podem revistar também as casas vizinhas, por segurança."
+],
+"c": 3,
+"k": "É o art. 245 do CPP. À noite, só com consentimento do morador.",
+"b": "CPP, art. 245"
+},
+{
+"id": "5e71287e",
+"n": 2,
+"e": "Nos crimes de ação penal privada, a autoridade policial somente poderá proceder a inquérito",
+"a": [
+"por solicitação do comandante da Guarda.",
+"por requisição do Ministério Público.",
+"de ofício, quando o crime for grave.",
+"por comunicação de qualquer pessoa do povo.",
+"a requerimento de quem tenha qualidade para intentar a ação."
+],
+"c": 4,
+"k": "Exemplo: dano simples. Na ação pública condicionada, é preciso a representação.",
+"b": "CPP, art. 5º, §§ 4º e 5º"
+},
+{
+"id": "bc5418a9",
+"n": 2,
+"e": "Um cidadão comum imobiliza um ladrão em flagrante e chama a Guarda. A conduta da guarnição deve ser",
+"a": [
+"receber o detido e apresentá-lo, com os envolvidos, à autoridade policial.",
+"lavrar o auto de prisão em flagrante na sede da Guarda.",
+"prender o cidadão, por constrangimento ilegal contra o detido.",
+"ouvir o detido e decidir se ele deve ou não ser liberado.",
+"soltar o detido, pois só agente público pode prender em flagrante."
+],
+"c": 0,
+"k": "Qualquer do povo pode prender em flagrante. Quem lavra o auto é a autoridade policial.",
+"b": "CPP, arts. 301 e 304"
+},
+{
+"id": "2aa6fa54",
+"n": 2,
+"e": "Encerrada a perícia e já com o laudo pronto, um servidor joga fora o vestígio por falta de espaço. A conduta é",
+"a": [
+"regular, pois o vestígio perde a utilidade depois de examinado pelo perito.",
+"irregular, pois o descarte segue a legislação e, quando pertinente, exige autorização judicial.",
+"irregular, pois todo vestígio deve ser devolvido ao dono em até dez dias.",
+"regular, pois a cadeia de custódia termina com a entrega do laudo ao delegado.",
+"regular, desde que a vítima tenha sido avisada com antecedência do descarte."
+],
+"c": 1,
+"k": "O descarte é a última etapa. O material volta à central de custódia, inclusive para eventual contraperícia.",
+"b": "CPP, arts. 158-B, X, e 158-F"
 }
 ]
 }

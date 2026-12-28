@@ -77,6 +77,156 @@
 "b": "CP, art. 155, § 3º"
 },
 {
+"id": "bb0f39f4",
+"n": 0,
+"e": "A pena do roubo simples, na redação atual do Código Penal, é de reclusão de",
+"a": [
+"seis a dez anos, e multa.",
+"quatro a dez anos, e multa.",
+"dois a oito anos, e multa.",
+"oito a vinte anos, e multa.",
+"um a seis anos, e multa."
+],
+"c": 0,
+"k": "A Lei 15.397/2026 elevou o mínimo de 4 para 6 anos.",
+"b": "CP, art. 157"
+},
+{
+"id": "f5181cfb",
+"n": 0,
+"e": "A pena da receptação simples, na redação atual do Código Penal, é de reclusão de",
+"a": [
+"três a oito anos, e multa.",
+"um a seis anos, e multa.",
+"dois a seis anos, e multa.",
+"seis a dez anos, e multa.",
+"um a quatro anos, e multa."
+],
+"c": 2,
+"k": "A receptação qualificada (comércio) tem 3 a 8 anos.",
+"b": "CP, art. 180"
+},
+{
+"id": "b992b319",
+"n": 0,
+"e": "O latrocínio, na redação atual do Código Penal, tem pena de reclusão de",
+"a": [
+"20 a 30 anos, e multa.",
+"20 a 40 anos, e multa.",
+"12 a 30 anos, e multa.",
+"7 a 18 anos, e multa.",
+"24 a 30 anos, e multa."
+],
+"c": 4,
+"k": "Lesão grave no roubo: 7 a 18 anos. Morte: 24 a 30.",
+"b": "CP, art. 157, § 3º, II"
+},
+{
+"id": "c7513c16",
+"n": 0,
+"e": "A pena do furto qualificado pelo concurso de duas ou mais pessoas é de reclusão de",
+"a": [
+"quatro a dez anos, e multa.",
+"dois a oito anos, e multa.",
+"três a oito anos, e multa.",
+"um a quatro anos, e multa.",
+"seis a dez anos, e multa."
+],
+"c": 1,
+"k": "É a pena de todas as hipóteses do § 4º.",
+"b": "CP, art. 155, § 4º, IV"
+},
+{
+"id": "7150c277",
+"n": 0,
+"e": "É hipótese de furto qualificado a subtração cometida",
+"a": [
+"contra pessoa desconhecida.",
+"durante o dia, em local movimentado.",
+"por agente primário.",
+"com emprego de chave falsa.",
+"com posterior confissão."
+],
+"c": 3,
+"k": "Também rompimento de obstáculo, abuso de confiança, fraude, escalada, destreza e concurso de pessoas.",
+"b": "CP, art. 155, § 4º, III"
+},
+{
+"id": "5900fd2e",
+"n": 0,
+"e": "A receptação de animal tem pena de reclusão de",
+"a": [
+"seis a dez anos, e multa.",
+"um a quatro anos, e multa.",
+"três a oito anos, e multa.",
+"dois a cinco anos, sem multa.",
+"um a seis meses, ou multa."
+],
+"c": 2,
+"k": "Art. 180-A, com pena elevada em 2026.",
+"b": "CP, art. 180-A"
+},
+{
+"id": "2f354fbe",
+"n": 0,
+"e": "O dano simples é punido com",
+"a": [
+"detenção de um a seis meses, ou multa.",
+"reclusão de um a seis anos, e multa.",
+"reclusão de dois a oito anos, e multa.",
+"prestação de serviços, apenas.",
+"detenção de seis meses a três anos, e multa."
+],
+"c": 0,
+"k": "A pena de seis meses a três anos é a do dano qualificado.",
+"b": "CP, art. 163"
+},
+{
+"id": "cd7c14f3",
+"n": 0,
+"e": "Pichar ou quebrar vidraças de prédio da Prefeitura, com intenção de destruir, atinge patrimônio público e configura dano",
+"a": [
+"atípico.",
+"culposo.",
+"privilegiado.",
+"simples.",
+"qualificado."
+],
+"c": 4,
+"k": "Patrimônio da União, Estado, DF, Município, autarquia, empresa pública etc. A pichação tem tipo próprio na Lei 9.605, art. 65; quebrar vidraças é dano qualificado.",
+"b": "CP, art. 163, parágrafo único, III"
+},
+{
+"id": "2bba467c",
+"n": 0,
+"e": "Mostrar uma faca à vítima e exigir o celular, levando-o, configura",
+"a": [
+"receptação, pela posse do celular da vítima.",
+"roubo, com aumento de pena pelo uso de arma branca.",
+"ameaça, com aumento pelo valor do bem.",
+"furto qualificado pelo emprego de arma branca.",
+"roubo simples, pois faca não é considerada arma."
+],
+"c": 1,
+"k": "Arma branca: aumento de um terço até metade. Arma de fogo: dois terços.",
+"b": "CP, art. 157, § 2º, VII"
+},
+{
+"id": "d7191c7c",
+"n": 0,
+"e": "Quem furta por meio de escalada comete furto",
+"a": [
+"tentado.",
+"de uso.",
+"simples.",
+"qualificado.",
+"privilegiado."
+],
+"c": 3,
+"k": "Escalada é entrar por via anormal, com esforço incomum: pular muro alto, por exemplo.",
+"b": "CP, art. 155, § 4º, II"
+},
+{
 "id": "5363fe7c",
 "n": 1,
 "e": "Dois homens entram em uma loja fechada após arrombar a porta e subtraem mercadorias. Não havia ninguém no local. O crime é de",
@@ -212,6 +362,306 @@
 "b": "CP, art. 180-A"
 },
 {
+"id": "fbe71bde",
+"n": 1,
+"e": "A pena do furto de veículo automotor que venha a ser transportado para outro Estado é de reclusão de",
+"a": [
+"seis a doze anos, e multa.",
+"dois a oito anos, e multa.",
+"um a seis anos, e multa.",
+"três a oito anos, e multa.",
+"quatro a dez anos, e multa."
+],
+"c": 4,
+"k": "É preciso que o veículo seja efetivamente levado a outro Estado ou ao exterior.",
+"b": "CP, art. 155, § 5º"
+},
+{
+"id": "10530292",
+"n": 1,
+"e": "O furto de aparelho de telefonia celular passou a ser punido com reclusão de",
+"a": [
+"um a seis anos, e multa.",
+"seis a dez anos, e multa.",
+"dois a oito anos, e multa.",
+"quatro a dez anos, e multa.",
+"três a oito anos, e multa."
+],
+"c": 3,
+"k": "A regra vale também para computador, tablet e dispositivos semelhantes.",
+"b": "CP, art. 155, § 6º, II"
+},
+{
+"id": "003f5bea",
+"n": 1,
+"e": "Um homem corta e leva cabos de telefonia da rede pública. O furto de fios e cabos tem pena de reclusão de",
+"a": [
+"um a quatro anos, e multa.",
+"dois a oito anos, e multa.",
+"quatro a dez anos, e multa.",
+"um a seis anos, e multa.",
+"seis a doze anos, e multa."
+],
+"c": 1,
+"k": "§ 8º: energia, telefonia, transferência de dados e material ferroviário ou metroviário.",
+"b": "CP, art. 155, § 8º"
+},
+{
+"id": "1cd90f22",
+"n": 1,
+"e": "O furto mediante fraude cometido por dispositivo eletrônico ou informático tem pena de reclusão de",
+"a": [
+"quatro a dez anos, e multa.",
+"três a seis anos, e multa.",
+"um a quatro anos, e multa.",
+"dois a oito anos, e multa.",
+"seis a dez anos, e multa."
+],
+"c": 0,
+"k": "Não importa se o aparelho estava ou não conectado à rede.",
+"b": "CP, art. 155, § 4º-B"
+},
+{
+"id": "6c3e933f",
+"n": 1,
+"e": "No furto com emprego de explosivo que cause perigo comum, a pena é de reclusão de",
+"a": [
+"um a seis anos, e multa.",
+"seis a dez anos, e multa.",
+"quatro a dez anos, e multa.",
+"oito a quinze anos, e multa.",
+"dois a oito anos, e multa."
+],
+"c": 2,
+"k": "Caso típico: explosão de caixa eletrônico sem ninguém por perto. Com ameaça a pessoas, vira roubo.",
+"b": "CP, art. 155, § 4º-A"
+},
+{
+"id": "b6269fa8",
+"n": 1,
+"e": "São causas que aumentam a pena do roubo de um terço até metade, EXCETO",
+"a": [
+"a restrição da liberdade da vítima.",
+"o emprego de arma de fogo.",
+"a subtração de aparelho celular.",
+"o emprego de arma branca.",
+"o concurso de duas ou mais pessoas."
+],
+"c": 1,
+"k": "Arma de fogo aumenta mais: dois terços (§ 2º-A).",
+"b": "CP, art. 157, §§ 2º e 2º-A"
+},
+{
+"id": "67d22265",
+"n": 1,
+"e": "No roubo com violência exercida com arma de fogo de uso restrito ou proibido,",
+"a": [
+"aumenta-se a pena de um sexto.",
+"aumenta-se a pena de um terço até metade.",
+"aplica-se a pena do latrocínio.",
+"aplica-se a mesma pena do roubo simples.",
+"aplica-se em dobro a pena do caput."
+],
+"c": 4,
+"k": "Uso permitido: mais dois terços. Uso restrito ou proibido: em dobro.",
+"b": "CP, art. 157, § 2º-B"
+},
+{
+"id": "127ea341",
+"n": 1,
+"e": "Se da violência do roubo resulta lesão corporal grave, a pena é de reclusão de",
+"a": [
+"quatro a doze anos, e multa.",
+"dois a oito anos, e multa.",
+"vinte e quatro a trinta anos, e multa.",
+"sete a dezoito anos, e multa.",
+"seis a dez anos, e multa."
+],
+"c": 3,
+"k": "É roubo qualificado pelo resultado.",
+"b": "CP, art. 157, § 3º, I"
+},
+{
+"id": "ffe0344e",
+"n": 1,
+"e": "O agente prende a dona da casa no banheiro por uma hora enquanto recolhe os bens. No roubo, essa circunstância",
+"a": [
+"aumenta a pena, por restrição da liberdade da vítima.",
+"não altera a pena, por ser parte do roubo.",
+"reduz a pena, por evitar agressão.",
+"transforma o fato em dano qualificado.",
+"transforma o fato em furto qualificado."
+],
+"c": 0,
+"k": "Inciso V do § 2º: manter a vítima em seu poder, restringindo sua liberdade.",
+"b": "CP, art. 157, § 2º, V"
+},
+{
+"id": "34f20dd1",
+"n": 1,
+"e": "O agente coloca sonífero na bebida da vítima e, com ela desacordada, leva sua carteira. O crime é de",
+"a": [
+"furto mediante fraude, por não haver agressão física.",
+"furto simples, pois a vítima não percebeu a subtração.",
+"roubo, pela redução da vítima à impossibilidade de resistência.",
+"lesão corporal, com absorção da subtração.",
+"receptação, pois a vítima entregou a bebida."
+],
+"c": 2,
+"k": "É a \"violência imprópria\": reduzir a vítima, por qualquer meio, à impossibilidade de resistir.",
+"b": "CP, art. 157, caput"
+},
+{
+"id": "8a9f4758",
+"n": 1,
+"e": "A empregada de confiança da família usa a chave que recebeu para subtrair joias. O furto é",
+"a": [
+"simples, pois tinha acesso à casa.",
+"qualificado pela chave falsa.",
+"roubo impróprio, pela quebra de lealdade.",
+"qualificado pelo abuso de confiança.",
+"privilegiado, pela relação de emprego."
+],
+"c": 3,
+"k": "A chave era verdadeira. A confiança depositada facilitou a subtração.",
+"b": "CP, art. 155, § 4º, II"
+},
+{
+"id": "1ce55117",
+"n": 1,
+"e": "O batedor de carteira que retira o celular do bolso da vítima sem que ela perceba comete furto",
+"a": [
+"qualificado pela destreza.",
+"simples, por falta de violência.",
+"privilegiado pela rapidez.",
+"majorado pelo repouso noturno.",
+"qualificado pela escalada."
+],
+"c": 0,
+"k": "Destreza é a habilidade especial que faz a vítima não notar a subtração.",
+"b": "CP, art. 155, § 4º, II"
+},
+{
+"id": "835cb6f3",
+"n": 1,
+"e": "O dano é qualificado quando cometido, entre outras hipóteses,",
+"a": [
+"com abuso de confiança ou por meio de fraude do agente.",
+"por motivo egoístico ou com prejuízo considerável para a vítima.",
+"durante o repouso noturno ou em local de pouca iluminação.",
+"por agente reincidente ou com maus antecedentes criminais.",
+"contra vizinho ou parente que more na mesma residência."
+],
+"c": 1,
+"k": "As outras: violência ou grave ameaça à pessoa, substância inflamável ou explosiva e patrimônio público.",
+"b": "CP, art. 163, parágrafo único"
+},
+{
+"id": "b3b4f76b",
+"n": 1,
+"e": "Procede-se mediante queixa no crime de",
+"a": [
+"receptação.",
+"dano contra patrimônio do Município.",
+"dano simples.",
+"roubo simples.",
+"furto qualificado."
+],
+"c": 2,
+"k": "Também no dano por motivo egoístico ou com prejuízo considerável. Os demais são de ação pública.",
+"b": "CP, art. 167"
+},
+{
+"id": "da7fc34c",
+"n": 1,
+"e": "Quebrar sem querer, por distração, o vidro do carro de outra pessoa",
+"a": [
+"é crime de dano simples, punido com detenção ou multa.",
+"é crime de dano qualificado, pelo prejuízo causado à vítima.",
+"é contravenção penal de perturbação da tranquilidade.",
+"é crime de dano culposo, com a pena reduzida de um terço.",
+"não é crime de dano, pois a lei não prevê a forma culposa."
+],
+"c": 4,
+"k": "O crime culposo depende de previsão expressa. Resta o dever civil de indenizar.",
+"b": "CP, arts. 18, parágrafo único, e 163"
+},
+{
+"id": "acb9bf29",
+"n": 1,
+"e": "Na receptação de bens do patrimônio do Município, a pena prevista no caput",
+"a": [
+"reduz-se da metade.",
+"não se altera.",
+"aplica-se em dobro.",
+"aumenta-se de um terço.",
+"aumenta-se de um sexto."
+],
+"c": 2,
+"k": "§ 6º: bens da União, Estados, DF, Municípios, autarquias, empresas públicas, concessionárias etc.",
+"b": "CP, art. 180, § 6º"
+},
+{
+"id": "66f02689",
+"n": 1,
+"e": "Quem compra cabos de energia furtados, sabendo da origem, responde por receptação com a pena",
+"a": [
+"igual à do dano simples.",
+"limitada a multa.",
+"reduzida de um terço.",
+"aplicada em dobro.",
+"aumentada de um sexto."
+],
+"c": 3,
+"k": "§ 7º do art. 180: fios, cabos e equipamentos de energia, telefonia, dados e cargas ferroviárias.",
+"b": "CP, art. 180, § 7º"
+},
+{
+"id": "8a9b5447",
+"n": 1,
+"e": "Influir para que terceiro, de boa-fé, adquira coisa produto de crime",
+"a": [
+"configura apenas ilícito civil.",
+"é fato atípico.",
+"configura furto.",
+"configura dano qualificado.",
+"configura receptação."
+],
+"c": 4,
+"k": "É a receptação imprópria, segunda parte do art. 180, caput. O terceiro de boa-fé não comete crime.",
+"b": "CP, art. 180, caput"
+},
+{
+"id": "895df0ae",
+"n": 1,
+"e": "No roubo, a vítima estava em serviço de transporte de valores. Para que a pena aumente, é necessário que o agente",
+"a": [
+"conheça essa circunstância.",
+"leve quantia superior a cem salários mínimos.",
+"use arma de fogo.",
+"tenha trabalhado na empresa.",
+"cause lesão grave."
+],
+"c": 0,
+"k": "O inciso III exige \"e o agente conhece tal circunstância\".",
+"b": "CP, art. 157, § 2º, III"
+},
+{
+"id": "b21c3dcd",
+"n": 1,
+"e": "Subtrair animal de criação, mesmo já abatido ou dividido em partes no local, é furto punido com reclusão de",
+"a": [
+"três a oito anos, e multa.",
+"quatro a dez anos, e multa.",
+"dois a cinco anos, e multa.",
+"dois a oito anos, e multa.",
+"um a seis anos, e multa."
+],
+"c": 1,
+"k": "A mesma pena alcança a subtração de animal doméstico. A receptação de animal é que tem 3 a 8.",
+"b": "CP, art. 155, § 6º, I"
+},
+{
 "id": "3abae057",
 "n": 2,
 "e": "A receptação é punível ainda que",
@@ -300,6 +750,156 @@
 "c": 0,
 "k": "No roubo, arma e concurso são majorantes (frações sobre a pena). Qualificadoras são os resultados do § 3º, lesão grave e morte, que têm pena própria.",
 "b": "CP, art. 157, §§ 2º, 2º-A e 3º"
+},
+{
+"id": "93f88e7e",
+"n": 2,
+"e": "Sobre o roubo próprio e o impróprio, assinale a alternativa correta.",
+"a": [
+"No próprio, a violência ocorre antes ou durante a subtração; no impróprio, logo depois.",
+"No próprio, a vítima é pessoa física; no impróprio, a vítima é pessoa jurídica.",
+"No próprio, há arma de fogo; no impróprio, o agente usa somente arma branca.",
+"No próprio, a violência ocorre logo depois da subtração; no impróprio, antes ou durante.",
+"No próprio, o agente leva o bem; no impróprio, foge sem levar nada da vítima."
+],
+"c": 0,
+"k": "No impróprio, a violência serve para garantir a impunidade ou a posse da coisa.",
+"b": "CP, art. 157, caput e § 1º"
+},
+{
+"id": "42f27728",
+"n": 2,
+"e": "Dias depois de furtar uma bicicleta, o agente encontra a vítima, que o reconhece, e a agride para não ser denunciado. Há",
+"a": [
+"roubo próprio, pois houve subtração e violência contra a mesma vítima.",
+"latrocínio tentado, pois houve violência posterior à subtração.",
+"roubo impróprio, pois a violência buscou assegurar a impunidade do crime.",
+"furto e lesão corporal, pois a violência não foi logo depois da subtração.",
+"receptação e ameaça, pois a bicicleta já estava na posse do agente."
+],
+"c": 3,
+"k": "Falta a imediatidade (\"logo depois de subtraída a coisa\") exigida no § 1º do art. 157.",
+"b": "CP, art. 157, § 1º"
+},
+{
+"id": "db5aed32",
+"n": 2,
+"e": "O agente furta, à noite, R$ 40,00 de uma gaveta. É primário. Quanto à pena, o juiz",
+"a": [
+"pode apenas suspender o processo.",
+"deve aplicar a pena do furto qualificado.",
+"pode reduzi-la de um a dois terços ou aplicar só multa.",
+"deve absolvê-lo, pelo pequeno valor.",
+"não pode aplicar benefício, por ser furto noturno."
+],
+"c": 2,
+"k": "Primariedade e pequeno valor: art. 155, § 2º. O benefício não é absolvição automática.",
+"b": "CP, art. 155, § 2º"
+},
+{
+"id": "6c5af539",
+"n": 2,
+"e": "Analise as afirmativas sobre a receptação.\nI. A receptação qualificada alcança o comércio exercido em residência.\nII. A receptação culposa considera a desproporção entre o valor e o preço da coisa.\nIII. A receptação só é punível após a condenação do autor do crime anterior.\nEstá correto o que se afirma em",
+"a": [
+"II, apenas.",
+"II e III, apenas.",
+"I e III, apenas.",
+"I, II e III.",
+"I e II, apenas."
+],
+"c": 4,
+"k": "III é falsa: é punível ainda que desconhecido ou isento de pena o autor do crime anterior.",
+"b": "CP, art. 180, §§ 2º a 4º"
+},
+{
+"id": "2372c64a",
+"n": 2,
+"e": "Um grupo rouba equipamentos de um hospital, comprometendo seu funcionamento. Na redação atual, a pena-base do roubo nesse caso é de reclusão de",
+"a": [
+"quatro a dez anos, e multa.",
+"seis a doze anos, e multa.",
+"sete a dezoito anos, e multa.",
+"dois a oito anos, e multa.",
+"seis a dez anos, e multa."
+],
+"c": 1,
+"k": "§ 1º-A: bens que comprometam o funcionamento de órgãos públicos ou de estabelecimentos que prestem serviços essenciais.",
+"b": "CP, art. 157, § 1º-A"
+},
+{
+"id": "2fcb222a",
+"n": 2,
+"e": "Um casal furta, sem violência, a bateria da estação que alimenta os semáforos do Município, e os sinais param. O furto é",
+"a": [
+"roubo, pois a paralisação equivale a grave ameaça.",
+"dano qualificado, pois o objetivo não era a subtração.",
+"simples, pois a bateria não é bem de uso comum do povo.",
+"qualificado, por comprometer o funcionamento de órgão ou serviço essencial.",
+"atípico, pois bem público não pode ser objeto de furto."
+],
+"c": 3,
+"k": "§ 4º, V. Soma-se ainda o concurso de duas pessoas (IV).",
+"b": "CP, art. 155, § 4º, IV e V"
+},
+{
+"id": "6c9c5f50",
+"n": 2,
+"e": "Quem compra um filhote furtado para criar em casa como animal de estimação, sabendo da origem criminosa, comete",
+"a": [
+"receptação do art. 180, por não haver fim de produção ou comércio.",
+"receptação de animal do art. 180-A, pois basta ser um animal.",
+"furto qualificado, em coautoria com quem subtraiu o animal.",
+"receptação culposa, pois o fim era apenas o de companhia.",
+"fato atípico, pois animal não é coisa para o direito penal."
+],
+"c": 0,
+"k": "O art. 180-A exige \"finalidade de produção ou de comercialização\". Sem ela, resta a receptação comum.",
+"b": "CP, arts. 180 e 180-A"
+},
+{
+"id": "57e2f5c4",
+"n": 2,
+"e": "Assinale a alternativa que traz, em ordem crescente de pena máxima, os crimes na forma simples.",
+"a": [
+"Dano, roubo, furto.",
+"Furto, roubo, dano.",
+"Roubo, furto, dano.",
+"Furto, dano, roubo.",
+"Dano, furto, roubo."
+],
+"c": 4,
+"k": "Dano: 6 meses. Furto: 6 anos. Roubo: 10 anos.",
+"b": "CP, arts. 155, 157 e 163"
+},
+{
+"id": "1e1d0d96",
+"n": 2,
+"e": "Um preso quebra a parede da delegacia municipal para escapar. Em tese, segundo o tipo legal, o dano ao bem público é",
+"a": [
+"culposo, pois a finalidade principal da conduta era a fuga.",
+"sempre lícito, por exercício regular do direito de fuga.",
+"qualificado, embora parte da jurisprudência exija intenção de causar prejuízo.",
+"simples, pois o patrimônio público não recebe proteção especial.",
+"furto qualificado, por rompimento de obstáculo."
+],
+"c": 2,
+"k": "A lei qualifica o dano ao patrimônio público. O STJ tem decisões que exigem a vontade específica de causar prejuízo, o que afasta o crime na fuga.",
+"b": "CP, art. 163, parágrafo único, III"
+},
+{
+"id": "d1124894",
+"n": 2,
+"e": "Dois agentes, um deles armado com revólver, abordam um entregador e levam seu celular. A respeito das causas de aumento, há",
+"a": [
+"apenas emprego de arma de fogo, pois o celular só agrava o furto.",
+"concurso de pessoas, subtração de celular e emprego de arma de fogo.",
+"apenas concurso de pessoas, pois as demais são absorvidas pelo roubo.",
+"concurso de pessoas e arma branca, pois só um deles estava armado.",
+"nenhuma, pois as três situações são elementos do roubo simples."
+],
+"c": 1,
+"k": "Incisos II e IX do § 2º e inciso I do § 2º-A. A arma de um se comunica ao outro que sabia dela.",
+"b": "CP, art. 157, §§ 2º e 2º-A"
 }
 ]
 }
