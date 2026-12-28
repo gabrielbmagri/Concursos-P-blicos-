@@ -396,7 +396,7 @@
 "n": 0,
 "e": "O concurso de pessoas ocorre quando o crime é praticado por",
 "a": [
-"um agente público sozinho",
+"um agente público sozinho, durante o serviço",
 "um menor sozinho",
 "duas ou mais pessoas unidas pelo mesmo fim",
 "uma pessoa contra várias",
@@ -638,7 +638,7 @@
 "a": [
 "responde pelo furto, na medida de sua culpabilidade.",
 "responde só como testemunha.",
-"não responde, pois nada subtraiu.",
+"não responde, pois nada subtraiu nem entrou no imóvel.",
 "responde por receptação.",
 "responde por omissão de socorro."
 ],
@@ -711,7 +711,7 @@
 "n": 1,
 "e": "Homem furta remédio para salvar filho em perigo atual, sem outra forma de obtê-lo. O fato",
 "a": [
-"é crime, pois o furto não admite excludente",
+"é crime, pois o furto não admite excludente em nenhuma situação",
 "não é crime, se presentes os requisitos do estado de necessidade",
 "é crime com pena em dobro",
 "é lícito por legítima defesa",
@@ -850,7 +850,7 @@
 "é sempre isento de pena",
 "pode ter a pena reduzida de um a dois terços",
 "age em exercício de direito",
-"é punido sem qualquer redução"
+"é punido sem qualquer redução, por ser maior de idade"
 ],
 "c": 2,
 "k": "É o semi-imputável do parágrafo único do art. 26.",
@@ -936,7 +936,7 @@
 "n": 1,
 "e": "Vizinho ouve o plano de um furto, nada diz e nada faz. Não tinha dever de agir. Ele",
 "a": [
-"responde pela metade da pena",
+"responde pela metade da pena aplicada ao autor",
 "é partícipe por silêncio",
 "é coautor por omissão",
 "é autor mediato",
@@ -1086,7 +1086,7 @@
 "n": 1,
 "e": "Ladrão invade casa. O morador o empurra e tranca em um quarto até a chegada da guarda. A conduta do morador é",
 "a": [
-"ilícita, por exercício arbitrário",
+"ilícita, por exercício arbitrário das próprias razões",
 "lícita, por defesa moderada e prisão em flagrante",
 "ilícita, por cárcere privado",
 "ilícita, por abuso de autoridade",
@@ -1103,7 +1103,7 @@
 "a": [
 "não afasta a defesa, se for o único meio e houver moderação",
 "exige autorização judicial posterior",
-"transforma a defesa em crime hediondo",
+"transforma a defesa em crime hediondo, mesmo sem outro meio",
 "só é aceita se o agressor for maior",
 "afasta sempre a legítima defesa"
 ],
@@ -1360,7 +1360,7 @@
 "crime doloso, por intenção de ferir",
 "crime culposo, por negligência",
 "dever legal, por ordem de juiz",
-"estado de necessidade, por perigo atual"
+"estado de necessidade, por perigo atual causado pelo invasor"
 ],
 "c": 0,
 "k": "Meios visíveis e moderados de proteção são aceitos. O excesso é punível.",
@@ -1479,7 +1479,7 @@
 "no momento em que se colocou em estado de embriaguez",
 "no momento do exame de alcoolemia",
 "no momento do interrogatório",
-"no momento da prisão em flagrante",
+"no momento da prisão em flagrante, pela autoridade policial",
 "no momento da sentença"
 ],
 "c": 0,

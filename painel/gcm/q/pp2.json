@@ -517,7 +517,7 @@
 "e": "A busca em mulher, segundo o CPP, será feita",
 "a": [
 "apenas por médica, em ambiente hospitalar reservado.",
-"por outra mulher, sem nenhuma exceção prevista na lei.",
+"por outra mulher, sem nenhuma exceção prevista na lei, ainda que haja demora.",
 "por qualquer agente, sem preferência definida na lei.",
 "somente com autorização escrita da pessoa revistada.",
 "por outra mulher, se não importar retardamento ou prejuízo da diligência."
@@ -894,7 +894,7 @@
 "controle externo da polícia",
 "investigação criminal própria",
 "patrulhamento de fronteira",
-"atividade de polícia judiciária",
+"atividade de polícia judiciária, com abertura de inquérito",
 "policiamento ostensivo e comunitário, respeitados os outros órgãos"
 ],
 "c": 4,
@@ -955,7 +955,7 @@
 "se houver câmera",
 "se esperar causar prejuízo ou retardar a diligência",
 "em qualquer situação",
-"se ela for maior de idade"
+"se ela for maior de idade e não apresentar documento"
 ],
 "c": 2,
 "k": "A regra é outra mulher; a exceção deve ser justificada.",
@@ -966,7 +966,7 @@
 "n": 1,
 "e": "A equipe entra em casa por \"sentir cheiro\" vago e sem outro dado, e nada registra. Diante do Tema 280 do STF, a entrada",
 "a": [
-"é livre em crime permanente",
+"é livre em crime permanente, sem necessidade de justificativa",
 "é válida, por ser de dia",
 "é válida, se achar algo",
 "precisa de fundadas razões demonstradas, sob pena de nulidade",
@@ -1072,7 +1072,7 @@
 "e": "Se a busca domiciliar começou de dia e se prolongou até a noite, em regra,",
 "a": [
 "é nula desde o início",
-"deve parar ao pôr do sol",
+"deve parar ao pôr do sol, em qualquer situação",
 "depende de novo mandado",
 "depende do vizinho",
 "pode prosseguir, se iniciada no período legal"
@@ -1179,7 +1179,7 @@
 "destruir o objeto",
 "avaliar o contexto e registrar, sem prisão automática",
 "algemar e conduzir",
-"prender em flagrante sempre",
+"prender em flagrante sempre, por porte de arma branca",
 "aplicar multa penal"
 ],
 "c": 1,
@@ -1432,7 +1432,7 @@
 "e": "Mandado autoriza busca na casa 10. A equipe, por engano evitável, entra na casa 12 e acha arma. A prova é",
 "a": [
 "lícita, se o morador for reincidente",
-"lícita, pela boa-fé, em qualquer caso",
+"lícita, pela boa-fé, em qualquer caso de engano",
 "lícita, pelo flagrante descoberto",
 "ilícita só se for à noite",
 "ilícita, por falta de autorização para aquela casa"
@@ -1480,7 +1480,7 @@
 "elas foram proibidas",
 "elas são medida excepcional, dependente do caso",
 "elas dependem do preso",
-"elas só cabem em presídio"
+"elas só cabem em presídio, para presos condenados"
 ],
 "c": 2,
 "k": "Até nas hipóteses autorizadas, exige-se necessidade e registro.",

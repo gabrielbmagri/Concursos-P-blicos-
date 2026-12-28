@@ -84,7 +84,7 @@
 "proibido em qualquer hipótese.",
 "permitido apenas a militares.",
 "livre para quem tem registro.",
-"livre para maiores de 21 anos.",
+"livre para maiores de 21 anos sem antecedentes.",
 "proibido, salvo nos casos previstos em lei."
 ],
 "c": 4,
@@ -175,7 +175,7 @@
 "crime apenas se houver explosão.",
 "crime, nas penas do art. 16 do Estatuto do Desarmamento.",
 "contravenção penal.",
-"fato atípico, se guardado em casa."
+"fato atípico, se o artefato for guardado em casa."
 ],
 "c": 2,
 "k": "O inciso III do § 1º alcança possuir, deter, fabricar ou empregar o artefato.",
@@ -216,7 +216,7 @@
 "n": 0,
 "e": "A pena dos crimes de porte ilegal, disparo e posse ou porte de arma de uso restrito é aumentada da metade quando o agente",
 "a": [
-"for primário e de bons antecedentes.",
+"for primário e de bons antecedentes, sem outra ação.",
 "for reincidente específico em crimes dessa natureza.",
 "confessar o fato.",
 "não souber atirar.",
@@ -594,7 +594,7 @@
 "ocorrer durante a noite.",
 "for feito para o alto.",
 "não atingir ninguém.",
-"for feito com arma registrada.",
+"for feito com arma registrada em nome do autor.",
 "tiver como finalidade a prática de outro crime."
 ],
 "c": 4,
@@ -607,7 +607,7 @@
 "e": "Quem empresta, sem autorização, arma de uso permitido a um amigo para \"se proteger\" no caminho de casa",
 "a": [
 "não pratica crime, se nada receber.",
-"pratica crime apenas se o amigo atirar.",
+"pratica crime apenas se o amigo atirar em alguém.",
 "pratica posse irregular.",
 "pratica o crime do art. 14, que inclui o verbo emprestar.",
 "pratica apenas infração administrativa."
@@ -760,7 +760,7 @@
 "o agente for primário.",
 "a arma for antiga.",
 "a arma estiver registrada em nome do agente.",
-"a arma estiver descarregada."
+"a arma estiver descarregada e sem munição por perto."
 ],
 "c": 3,
 "k": "É a letra da lei. O STF declarou essa regra inconstitucional na ADI 3.112.",
@@ -802,7 +802,7 @@
 "e": "Acionar munição em lugar habitado, ainda que sem arma de fogo,",
 "a": [
 "é fato atípico.",
-"é crime apenas se ferir alguém.",
+"é crime apenas se ferir alguém ou causar dano a imóvel.",
 "está previsto no mesmo artigo do disparo de arma de fogo.",
 "é infração ambiental.",
 "é posse irregular."
@@ -819,7 +819,7 @@
 "lugar habitado, suas adjacências, via pública ou em direção a ela.",
 "prédio público, somente.",
 "interior de residência, somente.",
-"qualquer lugar, mesmo ermo e desabitado.",
+"qualquer lugar, mesmo ermo, desabitado e longe de vias.",
 "área rural, somente."
 ],
 "c": 0,
@@ -831,7 +831,7 @@
 "n": 1,
 "e": "Homem tem em casa pistola de uso restrito, sem autorização. O crime é o do art.",
 "a": [
-"12, pois está em casa",
+"12, pois a arma está dentro de casa",
 "13, por descuido",
 "15, pelo risco",
 "14, pois é porte",
@@ -907,7 +907,7 @@
 "e": "Caminhoneiro guarda arma sem autorização na cabine. Segundo o STJ, há",
 "a": [
 "posse, pois a cabine é casa",
-"posse, por ser local de trabalho",
+"posse, por ser o local de trabalho do motorista",
 "omissão de cautela",
 "porte ilegal, pois o caminhão é instrumento de trabalho",
 "fato atípico"
@@ -922,7 +922,7 @@
 "e": "Quem dá, de graça, munição de uso permitido a outra pessoa, sem autorização, pratica",
 "a": [
 "crime do art. 12",
-"fato atípico, por ser gratuito",
+"fato atípico, por ser gratuito e entre conhecidos",
 "crime do art. 14, na forma de fornecer ou ceder",
 "crime do art. 15",
 "simples doação civil"
@@ -999,7 +999,7 @@
 "configura o crime em qualquer caso",
 "não configura o crime, por falta de forma culposa",
 "configura posse irregular",
-"configura o crime com pena reduzida",
+"configura o crime com pena reduzida pela metade",
 "configura omissão de socorro"
 ],
 "c": 1,
@@ -1177,7 +1177,7 @@
 "e": "Um guarda municipal, de folga, é flagrado com pistola de uso restrito obtida de forma clandestina. Na aplicação da pena do art. 16,",
 "a": [
 "aplica-se a pena do art. 12.",
-"não há aumento, por ser agente de segurança.",
+"não há aumento, por ser agente de segurança no exercício da função.",
 "aplica-se somente sanção disciplinar.",
 "incide aumento da metade, por ser integrante de órgão do art. 6º.",
 "a pena é reduzida pela metade."
@@ -1206,7 +1206,7 @@
 "n": 2,
 "e": "Durante desentendimento, homem dispara contra o vizinho com intenção de matá-lo, em via pública, e erra. Quanto ao disparo,",
 "a": [
-"é o único crime, pois ninguém se feriu.",
+"é o único crime, pois ninguém se feriu com os disparos.",
 "fica absorvido, pois a finalidade era praticar outro crime.",
 "converte-se em contravenção.",
 "é punido em dobro.",
@@ -1417,7 +1417,7 @@
 "e": "Autor de roubo com arma é preso logo depois, ainda com ela. Quanto ao porte ilegal, a regra da jurisprudência é que ele",
 "a": [
 "vira posse",
-"soma sempre à pena do roubo",
+"soma sempre à pena do roubo, em qualquer caso",
 "vira disparo",
 "fica absorvido, se a arma serviu só ao roubo",
 "substitui o roubo"
@@ -1477,7 +1477,7 @@
 "e": "No mesmo contexto, em casa, há arma de uso permitido e outra de uso restrito, ambas irregulares. Segundo o STJ, em regra, há",
 "a": [
 "crime único do art. 14",
-"apenas infração administrativa",
+"apenas infração administrativa, sem crime algum",
 "crimes dos arts. 12 e 16, por serem tipos diversos",
 "crime do art. 15",
 "crime único do art. 12"

@@ -113,7 +113,7 @@
 "a": [
 "ordem escrita e fundamentada da autoridade judiciária.",
 "portaria do prefeito municipal.",
-"ordem verbal do delegado de polícia.",
+"ordem verbal do delegado de polícia, dada por telefone.",
 "decisão do comandante da guarda.",
 "requerimento da vítima."
 ],
@@ -203,7 +203,7 @@
 "a": [
 "somente a vítima e as testemunhas.",
 "o juiz, o Ministério Público e a família ou pessoa indicada.",
-"o prefeito, o vereador e a imprensa.",
+"o prefeito, o vereador mais votado e a imprensa da cidade.",
 "somente o empregador do preso.",
 "o Tribunal de Contas e a Câmara."
 ],
@@ -474,7 +474,7 @@
 "convertida em multa",
 "imediatamente relaxada pela autoridade judiciária",
 "confirmada em 30 dias",
-"mantida até a sentença",
+"mantida até a sentença, se o crime for grave",
 "paga em dinheiro"
 ],
 "c": 1,
@@ -758,7 +758,7 @@
 "a": [
 "a existência de filhos, idades, eventual deficiência e responsável pelos cuidados.",
 "o histórico escolar e as notas do ensino médio.",
-"a religião, o partido político e a profissão dos pais.",
+"a religião, o partido político, a profissão dos pais e a renda mensal da família.",
 "o tipo sanguíneo e o plano de saúde da família.",
 "o valor dos bens e o saldo em conta bancária."
 ],
@@ -818,7 +818,7 @@
 "a": [
 "em qualquer dia e hora, respeitada a inviolabilidade do domicílio.",
 "somente na comarca do juiz que a decretou.",
-"somente na presença do advogado do procurado.",
+"somente na presença do advogado do procurado e em dia útil.",
 "somente em dias úteis, das 6h às 18h.",
 "somente durante o dia, em qualquer lugar."
 ],
@@ -891,7 +891,7 @@
 "n": 1,
 "e": "A perseguição começou \"logo após\" o furto e durou 30 horas sem parar. A prisão ao fim é",
 "a": [
-"ilegal, por passar de 24 horas",
+"ilegal, por passar de 24 horas desde o momento do furto",
 "legal só com mandado",
 "legal só se for de dia",
 "ilegal, por mudar de bairro",
@@ -909,7 +909,7 @@
 "não cabe, pois não há situação do art. 302",
 "cabe, pela confissão",
 "cabe, se houver vítima",
-"cabe, se for crime grave",
+"cabe, se for crime grave e houver testemunha",
 "cabe, por 24 horas"
 ],
 "c": 0,
@@ -970,7 +970,7 @@
 "não se impõe, lavrando-se termo circunstanciado",
 "é obrigatória por 24 horas",
 "é convertida em preventiva",
-"exige audiência de custódia sempre"
+"exige audiência de custódia sempre, em até 24 horas"
 ],
 "c": 1,
 "k": "Art. 69, p.ú., da Lei 9.099. Exceção: violência doméstica.",
@@ -985,7 +985,7 @@
 "soltar o preso",
 "pedir que ele negue",
 "esperar a audiência",
-"omitir, para evitar suspeita"
+"omitir, para evitar suspeita sobre a equipe"
 ],
 "c": 0,
 "k": "O registro protege o preso e o agente.",
@@ -1042,7 +1042,7 @@
 "e": "O presidente da República, em relação à prisão em flagrante por crime comum,",
 "a": [
 "só pode ser preso por guarda",
-"está sujeito como qualquer pessoa",
+"está sujeito, como qualquer pessoa do povo, sem exceção",
 "só é preso à noite",
 "responde com fiança",
 "não está sujeito a ela antes da sentença condenatória"
@@ -1058,7 +1058,7 @@
 "a": [
 "denunciado",
 "apreendido em flagrante de ato infracional",
-"detido por averiguação",
+"detido por averiguação, até a chegada dos pais",
 "internado de imediato",
 "indiciado"
 ],
@@ -1118,7 +1118,7 @@
 "a": [
 "transfere o auto à guarda",
 "impede a lavratura",
-"suspende o prazo por 5 dias",
+"suspende o prazo por 5 dias, até a volta do servidor",
 "obriga a soltar o preso",
 "permite designar outra pessoa, com compromisso legal"
 ],
@@ -1132,7 +1132,7 @@
 "e": "A liberdade provisória não se confunde com o relaxamento porque",
 "a": [
 "extingue o processo",
-"só vale para crime culposo",
+"só vale para crime culposo e com fiança paga",
 "pressupõe prisão legal, mas desnecessária",
 "pressupõe prisão ilegal",
 "depende da vítima"
@@ -1149,7 +1149,7 @@
 "isso reduz a pena",
 "o regimento exige foto",
 "a Constituição garante saber quem o prendeu",
-"isso substitui a nota de culpa",
+"isso substitui a nota de culpa e o auto de prisão",
 "a vítima assim pediu"
 ],
 "c": 2,
@@ -1492,7 +1492,7 @@
 "e": "O auto de flagrante revela que o autor agiu em estado de necessidade. O § 1º do art. 310 condiciona a liberdade provisória a",
 "a": [
 "confissão",
-"entrega do passaporte, sempre",
+"entrega do passaporte, sempre, ao delegado",
 "pagamento de fiança em dobro",
 "prestação de serviços",
 "termo de comparecimento aos atos do processo"

@@ -307,7 +307,7 @@
 "e": "Culpa concorrente ocorre quando",
 "a": [
 "a vítima e o agente contribuem para o dano.",
-"só a vítima causa o dano.",
+"só a vítima causa o dano, sem ação do agente.",
 "só o agente causa o dano.",
 "ninguém causa o dano.",
 "o juiz causa o dano."
@@ -594,7 +594,7 @@
 "só o guarda responde, pois agiu com imprudência.",
 "o Município só responde se o guarda for condenado.",
 "ninguém responde, pois o disparo não foi intencional.",
-"só o Município responde, e não pode cobrar do guarda.",
+"só o Município responde, e não pode cobrar do guarda nem se houver culpa.",
 "o Município responde de forma objetiva, e o guarda, em regresso, por culpa."
 ],
 "c": 4,
@@ -636,7 +636,7 @@
 "n": 1,
 "e": "A responsabilidade do Estado por morte de detento, segundo o STF, decorre",
 "a": [
-"da condenação criminal do preso.",
+"da condenação criminal do preso, seja qual for a causa da morte.",
 "da vontade da família do preso.",
 "da natureza privada do presídio.",
 "da inobservância do dever específico de proteção do preso.",
@@ -1296,7 +1296,7 @@
 "n": 2,
 "e": "Em perseguição, o guarda segue as normas, mas o fugitivo invade a calçada e fere um pedestre. A favor do Município, na ação de indenização, pesa",
 "a": [
-"a boa intenção do guarda, em qualquer caso.",
+"a boa intenção do guarda, em qualquer caso, mesmo com falha sua.",
 "a ausência de testemunhas do acidente.",
 "a teoria do risco integral.",
 "o fato exclusivo de terceiro, se não houve falha da guarda.",

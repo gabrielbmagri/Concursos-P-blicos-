@@ -700,7 +700,7 @@
 "inclui só quem mora há um ano",
 "exclui quem não paga aluguel",
 "inclui as pessoas esporadicamente agregadas",
-"inclui só a esposa e as filhas"
+"inclui só a esposa e as filhas do dono da casa"
 ],
 "c": 3,
 "k": "São as palavras finais do inciso I.",
@@ -786,7 +786,7 @@
 "n": 1,
 "e": "O juiz cível, em ação de família, concede medida protetiva. O agressor a descumpre. O crime do art. 24-A",
 "a": [
-"não se configura, por ser questão de família",
+"não se configura, por ser questão de família, sem efeito penal",
 "não se configura, por faltar juiz criminal",
 "configura-se só se houver divórcio",
 "configura-se só se houver nova agressão",
@@ -850,7 +850,7 @@
 "exame de DNA",
 "autorização da escola",
 "concordância do agressor",
-"sentença criminal definitiva"
+"sentença criminal definitiva contra o agressor"
 ],
 "c": 0,
 "k": "É a única medida do art. 22 com essa oitiva expressa.",
@@ -906,7 +906,7 @@
 "n": 1,
 "e": "A lista de medidas do art. 22 é",
 "a": [
-"taxativa, pois limita a liberdade",
+"taxativa, pois limita a liberdade do agressor",
 "restrita às três primeiras",
 "exemplificativa, pois o texto diz \"entre outras\"",
 "válida só para casados",
@@ -924,7 +924,7 @@
 "publicado em rede social",
 "automático e simultâneo à vítima e à polícia",
 "enviado só ao agressor",
-"enviado à vítima no dia seguinte",
+"enviado à vítima no dia seguinte, por carta registrada",
 "manual e apenas ao juiz"
 ],
 "c": 1,
@@ -1012,7 +1012,7 @@
 "e": "A violência vicária pode atingir, além de filhos,",
 "a": [
 "ascendentes e pessoas da rede de apoio da mulher",
-"apenas crianças menores de 12 anos",
+"apenas crianças menores de 12 anos que morem na casa",
 "apenas o novo companheiro",
 "apenas filhos comuns do casal",
 "apenas animais de estimação"
@@ -1073,7 +1073,7 @@
 "a": [
 "apenas ao fabricante da arma",
 "apenas à imprensa local",
-"ao clube de tiro mais próximo",
+"ao clube de tiro mais próximo da residência do agressor",
 "ao CONTRAN",
 "ao órgão competente, conforme o Estatuto do Desarmamento"
 ],
@@ -1088,7 +1088,7 @@
 "a": [
 "instrução sobre o uso e as áreas proibidas, com termo nos autos",
 "pagamento adiantado de caução",
-"publicação do endereço da vítima",
+"publicação do endereço da vítima, para conhecimento dos vizinhos",
 "autorização escrita da vítima",
 "perícia médica da vítima"
 ],
@@ -1313,7 +1313,7 @@
 "a": [
 "aplica-se, por ser a vítima mulher",
 "aplica-se, por haver lesão corporal",
-"aplica-se, por morarem no mesmo prédio",
+"aplica-se, por morarem no mesmo prédio e se conhecerem de vista",
 "aplica-se, se a vítima for idosa",
 "não se aplica, por faltar qualquer dos âmbitos do art. 5º"
 ],
@@ -1342,7 +1342,7 @@
 "e": "Segundo o STF, a representação da vítima nos casos de lesão corporal leve em violência doméstica é",
 "a": [
 "desnecessária só para lesão grave",
-"necessária, no prazo de seis meses",
+"necessária, no prazo de seis meses após a agressão",
 "necessária, se houver casamento",
 "necessária, se a vítima for maior",
 "desnecessária, pois a ação é pública incondicionada"
@@ -1357,7 +1357,7 @@
 "e": "Após agressão contra a esposa, a defesa pede transação penal pela Lei nº 9.099/1995. O pedido é",
 "a": [
 "incabível, pois essa lei não se aplica ao caso",
-"cabível, se o autor for primário",
+"cabível, se o autor for primário e reparar o dano",
 "cabível, se a vítima concordar",
 "cabível, se a lesão for leve",
 "incabível só em caso de morte"
@@ -1371,7 +1371,7 @@
 "n": 2,
 "e": "O agressor, ciente da medida, pede a um amigo que leve recados à ofendida. Quanto à proibição de contato, a conduta",
 "a": [
-"não a viola, por usar terceira pessoa",
+"não a viola, por usar terceira pessoa e não falar com a ofendida",
 "só a viola se houver ameaça",
 "pode violá-la, pois o contato por qualquer meio é vedado",
 "só a viola se for por telefone",
@@ -1433,7 +1433,7 @@
 "a": [
 "de divórcio em andamento",
 "de risco iminente à integridade da vítima",
-"de falta de vagas na prisão",
+"de falta de vagas na prisão mais próxima da vítima",
 "de pedido do agressor",
 "de ausência de filhos"
 ],
@@ -1480,7 +1480,7 @@
 "errada, pois a lei prevê outras formas de violência",
 "errada, só se houver casamento",
 "certa, se não houver testemunha",
-"certa, pois a lei só trata de lesão"
+"certa, pois a lei só trata de lesão comprovada em exame"
 ],
 "c": 1,
 "k": "Psicológica, sexual, patrimonial, moral e vicária também contam.",

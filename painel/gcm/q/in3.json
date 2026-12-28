@@ -325,7 +325,7 @@
 "apagar o arquivo aberto.",
 "encerrar o programa.",
 "recolhê-la à barra de tarefas, sem fechar.",
-"reduzir a letra do texto."
+"reduzir a letra do texto até caber na tela."
 ],
 "c": 3,
 "k": "O programa continua aberto.",
@@ -502,7 +502,7 @@
 "e": "Esvaziar a Lixeira faz com que os arquivos",
 "a": [
 "sejam excluídos dela de forma definitiva.",
-"sejam enviados por e-mail.",
+"sejam enviados por e-mail ao administrador.",
 "fiquem compactados.",
 "voltem à pasta de origem.",
 "mudem de nome."
@@ -907,7 +907,7 @@
 "e": "O usuário quer ver dois documentos lado a lado. O atalho adequado é",
 "a": [
 "Windows + seta para a esquerda ou para a direita.",
-"Shift + Delete em cada documento.",
+"Shift + Delete em cada um dos documentos abertos.",
 "Ctrl + Alt + Del duas vezes.",
 "Windows + L e, depois, Enter.",
 "Alt + F4 em cada janela aberta."
@@ -970,7 +970,7 @@
 "copia um item, e o segundo o cola.",
 "alterna entre janelas, e o segundo mostra a área de trabalho.",
 "abre pastas, e o segundo as exclui.",
-"bloqueia a tela, e o segundo a desbloqueia."
+"bloqueia a tela, e o segundo a desbloqueia sem pedir a senha."
 ],
 "c": 2,
 "k": "São atalhos cobrados com frequência.",
@@ -997,7 +997,7 @@
 "e": "Um arquivo foi copiado e colado na mesma pasta. O Windows, em regra,",
 "a": [
 "cria uma cópia com nome ligeiramente diferente.",
-"substitui o original sem avisar.",
+"substitui o original sem avisar e sem deixar cópia.",
 "apaga os dois arquivos.",
 "impede a operação.",
 "envia o original à Lixeira."
@@ -1463,7 +1463,7 @@
 "a": [
 "separar arquivos, configurações e registros de cada um.",
 "aumentar a velocidade do processador.",
-"permitir que todos usem a mesma senha.",
+"permitir que todos usem a mesma senha, sem confusão.",
 "impedir a impressão de documentos.",
 "dispensar o antivírus."
 ],
@@ -1493,7 +1493,7 @@
 "a": [
 "um texto simples com imagem.",
 "um atalho para a internet.",
-"uma foto comum em alta resolução.",
+"uma foto comum em alta resolução, sem risco algum.",
 "um programa executável, possivelmente malicioso.",
 "uma pasta compactada."
 ],

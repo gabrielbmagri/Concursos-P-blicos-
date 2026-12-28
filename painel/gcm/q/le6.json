@@ -322,7 +322,7 @@
 "e": "A audiência de conciliação no Juizado Especial Cível, segundo a Lei nº 9.099/1995, pode ser feita",
 "a": [
 "apenas por carta.",
-"apenas por telefone, sem registro.",
+"apenas por telefone, sem registro e com aceite prévio do juiz.",
 "também de forma não presencial, com som e imagem em tempo real.",
 "somente de forma presencial.",
 "somente no fórum da capital."
@@ -579,7 +579,7 @@
 "precisa de autorização do réu para ajuizar a causa.",
 "recebe o valor integral, em qualquer hipótese.",
 "renuncia ao que exceder quarenta salários, salvo em caso de conciliação.",
-"cobra o excedente depois, em nova ação na vara comum.",
+"cobra o excedente depois, em nova ação na vara comum, sem perder nada do valor.",
 "tem o processo extinto, sem outra opção."
 ],
 "c": 2,
@@ -623,7 +623,7 @@
 "a": [
 "a sessão é remarcada quantas vezes forem necessárias.",
 "ele é conduzido à força, por ordem do conciliador.",
-"o processo é extinto, com condenação do autor em custas.",
+"o processo é extinto, com condenação do autor em custas e multa por má-fé.",
 "reputam-se verdadeiros os fatos do pedido, salvo convicção contrária do juiz.",
 "o processo fica suspenso até que ele seja localizado."
 ],
@@ -969,7 +969,7 @@
 "viável, até quarenta salários mínimos.",
 "viável, se o Município concordar.",
 "inviável, pois pessoa jurídica de direito público não pode ser parte.",
-"inviável, pois só empresas podem ser rés.",
+"inviável, pois só empresas privadas e bancos podem ser processados ali.",
 "viável, se houver advogado."
 ],
 "c": 2,
@@ -1060,7 +1060,7 @@
 "indevida, pois a lei afasta a prisão em flagrante e a fiança.",
 "devida, por se tratar de contravenção.",
 "devida, no valor de um salário mínimo.",
-"indevida, pois só o juiz lavra o termo."
+"indevida, pois só o juiz lavra o termo e arbitra o valor."
 ],
 "c": 1,
 "k": "O parágrafo único do art. 69 diz que não se imporá prisão em flagrante nem se exigirá fiança.",
@@ -1075,7 +1075,7 @@
 "pode, pois o acordo só vale no cível.",
 "pode, se devolver metade do valor.",
 "pode, no prazo de seis meses.",
-"não pode, pois só o MP oferece queixa."
+"não pode, pois só o Ministério Público oferece queixa no Juizado."
 ],
 "c": 0,
 "k": "O acordo homologado gera renúncia ao direito de queixa ou representação nas ações privadas e nas públicas condicionadas.",
@@ -1343,7 +1343,7 @@
 "a": [
 "a perda do poder familiar de forma imediata.",
 "a aplicação antecipada da pena de multa.",
-"a internação do autor em clínica de reabilitação.",
+"a internação do autor em clínica de reabilitação por prazo incerto.",
 "a prisão do autor até a audiência preliminar.",
 "o afastamento do autor do lar ou local de convivência com a vítima."
 ],
@@ -1359,7 +1359,7 @@
 "não cabe nenhum dos dois institutos.",
 "cabem a transação penal e a suspensão condicional do processo.",
 "cabe só a composição civil.",
-"cabe só a suspensão condicional do processo.",
+"cabe só a suspensão condicional do processo, sem transação.",
 "cabe só a transação penal."
 ],
 "c": 1,

@@ -190,7 +190,7 @@
 "criar leis municipais.",
 "distribuir tarefas e fiscalizar os subordinados.",
 "punir qualquer cidadão nas ruas.",
-"cobrar tributos sem previsão legal."
+"cobrar tributos sem previsão legal, se houver urgência."
 ],
 "c": 2,
 "k": "Ordenar, coordenar, controlar e corrigir são expressões da hierarquia.",
@@ -457,7 +457,7 @@
 "e": "São atributos do poder de polícia:",
 "a": [
 "discricionariedade, autoexecutoriedade e coercibilidade.",
-"vinculação, gratuidade e transitoriedade.",
+"vinculação absoluta, gratuidade, transitoriedade e sigilo.",
 "competência, finalidade e forma.",
 "publicidade, moralidade e eficiência.",
 "hierarquia, disciplina e obediência."
@@ -681,7 +681,7 @@
 "n": 1,
 "e": "O Município pode exercer poder de polícia sobre",
 "a": [
-"o registro de partidos políticos.",
+"o registro de partidos políticos e as eleições locais.",
 "as fronteiras nacionais.",
 "a emissão de passaportes.",
 "o comércio, as posturas e as construções locais.",
@@ -759,7 +759,7 @@
 "o particular comum, sem vínculo especial com a Administração.",
 "o ocupante de cargo em comissão.",
 "o servidor em estágio probatório.",
-"a empresa contratada pela prefeitura.",
+"a empresa contratada pela prefeitura que descumpre o contrato.",
 "o servidor estável da prefeitura."
 ],
 "c": 0,
@@ -1118,7 +1118,7 @@
 "a": [
 "legítima, pois a polícia administrativa é preventiva.",
 "legítima, só se houver ordem judicial.",
-"ilegítima, pois exige denúncia escrita.",
+"ilegítima, pois exige denúncia escrita de algum morador.",
 "ilegítima, pois feirante é particular.",
 "ilegítima, pois exige crime anterior."
 ],

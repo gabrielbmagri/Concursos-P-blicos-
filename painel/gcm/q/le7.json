@@ -322,7 +322,7 @@
 "e": "Implantar, manter e operar a sinalização nas vias municipais compete",
 "a": [
 "à Polícia Civil.",
-"ao Ministério Público.",
+"ao Ministério Público do Estado, na comarca.",
 "à Câmara Municipal.",
 "ao Corpo de Bombeiros.",
 "ao órgão executivo de trânsito do Município."
@@ -1060,7 +1060,7 @@
 "gravíssima, com multa simples.",
 "média, com multa simples.",
 "gravíssima, com multa três vezes e suspensão.",
-"grave, com retenção do veículo."
+"grave, com multa simples e retenção do veículo."
 ],
 "c": 3,
 "k": "O excesso é de 40 km/h, cerca de 67%.",
@@ -1101,7 +1101,7 @@
 "n": 1,
 "e": "Dirigir ameaçando pedestres que atravessam a via é infração",
 "a": [
-"média, com multa e retenção do veículo.",
+"média, com multa e retenção do veículo até a chegada da perícia.",
 "grave, com multa e sem suspensão.",
 "gravíssima, com multa e suspensão do direito de dirigir.",
 "leve, com advertência por escrito.",
@@ -1284,7 +1284,7 @@
 "média, com retenção.",
 "grave, sem suspensão.",
 "leve, com advertência.",
-"atípica, se não houver placa.",
+"atípica, se não houver placa no local do bloqueio.",
 "gravíssima, com suspensão do direito de dirigir."
 ],
 "c": 4,
@@ -1569,7 +1569,7 @@
 "aplica-se multa pela metade.",
 "não se imporá prisão em flagrante nem se exigirá fiança.",
 "concede-se absolvição imediata.",
-"fica proibida a abertura de inquérito.",
+"fica proibida a abertura de inquérito sobre o acidente.",
 "aplica-se perdão judicial automático."
 ],
 "c": 1,
@@ -1884,7 +1884,7 @@
 "gravíssima, com multa cinco vezes e suspensão.",
 "média, com multa simples.",
 "leve, com advertência.",
-"gravíssima, com multa vinte vezes.",
+"gravíssima, com multa vinte vezes e apreensão.",
 "grave, com multa simples."
 ],
 "c": 0,

@@ -726,7 +726,7 @@
 "n": 1,
 "e": "Recém-aprovado em concurso, ainda não empossado, um candidato exige dinheiro de comerciante, dizendo que o perseguirá quando assumir. Ele comete",
 "a": [
-"fato atípico, pois ainda não é funcionário público.",
+"fato atípico, pois ainda não é funcionário público nem recebe salário.",
 "concussão, pois a lei alcança o ato anterior à posse, em razão da função.",
 "corrupção ativa, por ser particular.",
 "desacato, por abusar da futura função.",
@@ -863,7 +863,7 @@
 "a": [
 "não é peculato culposo, por faltar crime de outrem",
 "é dano qualificado",
-"é peculato apropriação",
+"é peculato apropriação, pois o bem era público",
 "é peculato culposo",
 "é prevaricação"
 ],
@@ -908,7 +908,7 @@
 "a": [
 "é concussão",
 "é corrupção passiva",
-"é peculato-furto consumado",
+"é peculato-furto consumado, ainda que a viatura seja devolvida",
 "não é crime do art. 312, mas pode ser improbidade e falta grave",
 "é conduta permitida"
 ],
@@ -1405,7 +1405,7 @@
 "há prevaricação",
 "há peculato em coautoria",
 "há concussão",
-"há corrupção ativa, pois pagou"
+"há corrupção ativa, pois pagou e se beneficiou do ato do agente"
 ],
 "c": 0,
 "k": "Os verbos são oferecer e prometer. \"Dar\" não está no tipo do art. 333.",
@@ -1418,7 +1418,7 @@
 "a": [
 "apropriação de coisa achada",
 "receptação",
-"furto simples, por ser bem particular",
+"furto simples, por ser bem particular e não do Município",
 "peculato, sobre bem particular sob sua posse funcional",
 "roubo"
 ],
@@ -1446,7 +1446,7 @@
 "n": 2,
 "e": "Resistência em que o ato legal deixou de ser executado e houve lesão no guarda. A punição é",
 "a": [
-"só detenção de 2 meses a 2 anos",
+"só detenção de 2 meses a 2 anos, absorvida a lesão",
 "multa, apenas",
 "reclusão de 2 a 12 anos",
 "reclusão de 1 a 3 anos, mais a pena da lesão",

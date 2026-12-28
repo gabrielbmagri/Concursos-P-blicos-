@@ -144,7 +144,7 @@
 "convertida em multa.",
 "mantida até a sentença.",
 "relaxada só após trinta dias.",
-"relaxada só com pagamento de fiança.",
+"relaxada só com o pagamento de fiança pela família.",
 "imediatamente relaxada pela autoridade judiciária."
 ],
 "c": 4,
@@ -159,7 +159,7 @@
 "por sua prisão ou por seu interrogatório.",
 "pela perícia do local.",
 "pela denúncia anônima.",
-"pela escala de serviço.",
+"pela escala de serviço de toda a delegacia.",
 "pela limpeza da cela."
 ],
 "c": 0,
@@ -325,7 +325,7 @@
 "crimes de ação privada.",
 "inafiançáveis e insuscetíveis de graça ou anistia.",
 "punidos só com multa.",
-"crimes de menor potencial ofensivo."
+"crimes de menor potencial ofensivo, sem prisão."
 ],
 "c": 2,
 "k": "É o inciso XLIII.",
@@ -354,7 +354,7 @@
 "comete crime de desobediência.",
 "perde o direito a advogado.",
 "exerce direito garantido pela Constituição.",
-"confessa o crime pelo silêncio.",
+"confessa o crime pelo silêncio, segundo a lei.",
 "deve pagar multa."
 ],
 "c": 2,
@@ -399,7 +399,7 @@
 "recurso contra a condenação.",
 "imposto cobrado do réu.",
 "pena aplicada na sentença.",
-"multa paga à vítima do crime.",
+"multa paga à vítima do crime antes da sentença.",
 "garantia em dinheiro ou bens para responder em liberdade."
 ],
 "c": 4,
@@ -516,7 +516,7 @@
 "n": 1,
 "e": "O habeas corpus pode ser impetrado",
 "a": [
-"só por advogado, em nome do preso.",
+"só por advogado, em nome do preso e com procuração.",
 "por qualquer pessoa, em favor próprio ou de outra.",
 "só pela família do preso.",
 "só pela autoridade que prendeu.",
@@ -592,7 +592,7 @@
 "e": "Ninguém será levado à prisão ou nela mantido quando a lei admitir",
 "a": [
 "a prestação de contas.",
-"a prisão domiciliar noturna.",
+"a prisão domiciliar noturna, com vigilância.",
 "a liberdade provisória, com ou sem fiança.",
 "a transferência de comarca.",
 "a confissão parcial."
@@ -652,7 +652,7 @@
 "e": "O silêncio do preso, no interrogatório,",
 "a": [
 "permite aumento da pena.",
-"equivale a confissão do crime.",
+"equivale a confissão do crime, segundo a Constituição.",
 "é crime de desobediência.",
 "não pode ser interpretado em prejuízo da defesa.",
 "autoriza a prisão preventiva."
@@ -894,7 +894,7 @@
 "pode ser provado de imediato, por documentos.",
 "vale dinheiro em espécie.",
 "ainda será criado por lei.",
-"foi prometido verbalmente.",
+"foi prometido verbalmente pela autoridade.",
 "depende de longa perícia."
 ],
 "c": 0,
@@ -996,7 +996,7 @@
 "n": 1,
 "e": "A Constituição assegura aos presos o respeito à integridade moral. É conduta que fere essa garantia",
 "a": [
-"permitir contato com advogado.",
+"permitir contato reservado com o advogado.",
 "registrar seus pertences.",
 "ridicularizar o preso diante de curiosos.",
 "informar seus direitos.",
@@ -1101,7 +1101,7 @@
 "n": 1,
 "e": "Detido é mantido por três horas na viatura, para \"pensar\", sem ser levado à delegacia. A conduta",
 "a": [
-"é legal, até o limite de seis horas.",
+"é legal, até o limite de seis horas, se houver suspeita.",
 "é ilegal, só se ele tiver advogado.",
 "é legal, se houver água na viatura.",
 "é ilegal, pois a pessoa deve ser apresentada sem demora.",
@@ -1284,7 +1284,7 @@
 "Pode ser preventivo.",
 "É ação gratuita.",
 "Cabe para anular multa de trânsito sem reflexo na liberdade.",
-"Pode ser impetrado em favor de outra pessoa.",
+"Pode ser impetrado em favor de outra pessoa, sem procuração.",
 "Cabe contra ilegalidade ou abuso de poder."
 ],
 "c": 2,

@@ -96,7 +96,7 @@
 "n": 0,
 "e": "A finalidade essencial das penas privativas de liberdade, no Pacto de São José, é",
 "a": [
-"o trabalho em favor do Estado",
+"o trabalho em favor do Estado, sem remuneração",
 "a vingança da vítima",
 "a punição exemplar",
 "o isolamento permanente",
@@ -204,7 +204,7 @@
 "deve pagar as custas",
 "fica sob vigilância",
 "não pode ser submetido a novo processo pelos mesmos fatos",
-"pode ser julgado de novo em um ano",
+"pode ser julgado de novo em um ano, se a vítima insistir",
 "perde os direitos políticos"
 ],
 "c": 2,
@@ -219,7 +219,7 @@
 "sempre secreto",
 "sempre sigiloso para o réu",
 "gratuito para o Estado",
-"conduzido por autoridade policial",
+"conduzido por autoridade policial, sem presença de juiz",
 "público, salvo para preservar os interesses da justiça"
 ],
 "c": 4,
@@ -280,7 +280,7 @@
 "apenas maus-tratos a crianças",
 "apenas penas de multa",
 "apenas torturas com morte",
-"qualquer pena privativa de liberdade"
+"qualquer pena privativa de liberdade, ainda que breve"
 ],
 "c": 0,
 "k": "O art. 5, item 2, é amplo e protege toda pessoa privada de liberdade.",
@@ -353,7 +353,7 @@
 "a": [
 "raça, cor, sexo, idioma e religião, entre outros",
 "apenas sexo e idade",
-"apenas nacionalidade",
+"apenas nacionalidade, e só em tempo de guerra",
 "apenas raça",
 "apenas religião"
 ],
@@ -489,7 +489,7 @@
 "inadimplemento voluntário e inescusável de obrigação alimentícia.",
 "financiamento de veículo não pago.",
 "depositário infiel nomeado pelo juiz.",
-"aluguel atrasado por mais de três meses.",
+"aluguel atrasado por mais de três meses, com contrato assinado.",
 "dívida de imposto em valor elevado."
 ],
 "c": 0,
@@ -591,7 +591,7 @@
 "n": 1,
 "e": "O art. 11 do Pacto de São José protege",
 "a": [
-"a propriedade privada, contra a desapropriação.",
+"a propriedade privada, contra a desapropriação sem justa indenização.",
 "a honra e a dignidade, contra ingerências arbitrárias na vida privada.",
 "o direito de reunião pacífica e sem armas.",
 "o direito de circulação e de residência.",
@@ -651,7 +651,7 @@
 "n": 1,
 "e": "Um preso provisório é colocado na mesma cela que condenados, sem situação excepcional. Pelo Pacto de São José, a situação é",
 "a": [
-"regular, se o preso concordar",
+"regular, se o preso concordar e assinar termo de aceitação",
 "irregular só para menores",
 "irregular, pois processados devem ficar separados dos condenados",
 "regular, por falta de regra",
@@ -669,7 +669,7 @@
 "julgamento sem defesa",
 "defesa feita pelo acusador",
 "prisão até que nomeie um",
-"suspensão definitiva do processo",
+"suspensão definitiva do processo, sem julgamento",
 "defensor proporcionado pelo Estado, direito irrenunciável"
 ],
 "c": 4,
@@ -697,7 +697,7 @@
 "e": "A confissão obtida mediante ameaça, segundo o Pacto de São José, é",
 "a": [
 "válida, se verdadeira",
-"válida, se houver testemunha",
+"válida, se houver testemunha que a confirme em juízo",
 "válida, se gravada",
 "inválida, pois só vale sem coação de nenhuma natureza",
 "inválida só se houver lesão"
@@ -713,7 +713,7 @@
 "a": [
 "ser posto em liberdade, sem prejuízo do processo",
 "escolher outro juiz",
-"ter a pena reduzida pela metade",
+"ter a pena reduzida pela metade na sentença",
 "ser absolvido",
 "pagar fiança dobrada"
 ],
@@ -787,7 +787,7 @@
 "e": "O art. 11 do Pacto de São José protege contra ingerências arbitrárias ou abusivas",
 "a": [
 "na eleição de autoridades",
-"na fiscalização de tributos",
+"na fiscalização de tributos e de posturas municipais",
 "no comércio e na indústria",
 "na vida privada, família, domicílio e correspondência",
 "na atividade sindical"
@@ -833,7 +833,7 @@
 "a": [
 "respeitar os direitos e garantir seu exercício",
 "apenas divulgar os direitos",
-"criar tribunal em cada cidade",
+"criar tribunal internacional em cada cidade",
 "apenas indenizar vítimas",
 "adotar a mesma lei penal"
 ],
@@ -850,7 +850,7 @@
 "formado por militares",
 "criado depois do fato",
 "competente, independente, imparcial e estabelecido antes por lei",
-"escolhido pela vítima"
+"escolhido pela vítima e aceito pela autoridade policial"
 ],
 "c": 3,
 "k": "Tribunal criado depois do fato é de exceção e é proibido.",
@@ -862,7 +862,7 @@
 "e": "O direito do acusado de inquirir testemunhas, no Pacto de São José, inclui obter o comparecimento de",
 "a": [
 "parentes do juiz",
-"qualquer autoridade estrangeira",
+"qualquer autoridade estrangeira, mesmo sem relação com o caso",
 "testemunhas ou peritos que possam esclarecer os fatos",
 "membros da imprensa",
 "jurados de outra comarca"
@@ -879,7 +879,7 @@
 "para qualquer crime",
 "para os delitos mais graves, por sentença final e lei anterior ao fato",
 "para crimes patrimoniais",
-"por decreto do Executivo",
+"por decreto do Executivo, em situação de crise de segurança",
 "por decisão policial"
 ],
 "c": 1,
@@ -1030,7 +1030,7 @@
 "o STF e o STJ",
 "o Tribunal de Haia e a Interpol",
 "a OIT e a OMS",
-"o Conselho de Segurança e a OTAN"
+"o Conselho de Segurança e a Organização do Atlântico Norte"
 ],
 "c": 0,
 "k": "A Comissão fica em Washington; a Corte, em San José.",
@@ -1297,7 +1297,7 @@
 "e": "A Constituição prevê a prisão civil do depositário infiel, mas ela não ocorre mais no Brasil porque",
 "a": [
 "a Corte Interamericana anulou o artigo",
-"a Constituição foi revogada pelo Pacto",
+"a Constituição foi revogada pelo Pacto e perdeu toda a eficácia",
 "houve plebiscito",
 "o Pacto tem força de emenda",
 "as leis que a regulavam perderam eficácia diante do Pacto supralegal"
@@ -1330,7 +1330,7 @@
 "ter tradutor e pedir anistia",
 "saber as razões da detenção e ser apresentado sem demora",
 "não ser julgado duas vezes",
-"ter processo público e duplo grau"
+"ter processo público e recorrer a tribunal superior"
 ],
 "c": 2,
 "k": "São os itens 4 e 5 do art. 7.",
@@ -1344,7 +1344,7 @@
 "O preso não condenado deve receber tratamento adequado à sua condição.",
 "O preso condenado deve ficar com o processado.",
 "A pena visa à vingança pública.",
-"A separação é proibida por ser discriminatória.",
+"A separação é proibida por ser discriminatória entre os presos.",
 "O menor deve ser julgado pelo tribunal comum."
 ],
 "c": 0,
@@ -1388,7 +1388,7 @@
 "a": [
 "não aparece no tratado",
 "está no art. 5 e trata do corpo",
-"está no art. 7 e trata da liberdade",
+"está no art. 7 e trata da liberdade e segurança pessoais",
 "está no art. 4 e trata da vida",
 "está no art. 11 e trata de honra, dignidade e vida privada"
 ],
@@ -1435,7 +1435,7 @@
 "art. 8, sobre tradutor",
 "art. 11, contra ingerência no domicílio e na correspondência",
 "art. 1, sobre conceito de pessoa",
-"art. 5, sobre finalidade da pena"
+"art. 5, sobre finalidade da pena e separação de condenados"
 ],
 "c": 2,
 "k": "Domicílio e correspondência aparecem juntos no art. 11, item 2.",
@@ -1447,7 +1447,7 @@
 "e": "Assinale a alternativa que traz apenas garantias do art. 8 do Pacto de São José.",
 "a": [
 "Proibição da pena de morte e anistia",
-"Proteção da honra e da correspondência",
+"Proteção da honra, da correspondência e do domicílio",
 "Tradutor gratuito, defensor de escolha e direito de recorrer",
 "Separação de presos e readaptação",
 "Prisão por alimentos e fiança"
@@ -1480,7 +1480,7 @@
 "contraria o Pacto, que exige tribunal estabelecido anteriormente por lei",
 "é válida em emergência",
 "não é tratada pelo Pacto",
-"é válida se o juiz for civil"
+"é válida, se o juiz for civil e o julgamento for transmitido ao público"
 ],
 "c": 1,
 "k": "É a vedação do tribunal de exceção.",
@@ -1494,7 +1494,7 @@
 "certa, salvo para menores",
 "errada, pois ele protege também a integridade psíquica e moral",
 "certa, para presos condenados",
-"errada, pois ele não trata de tortura",
+"errada, pois ele não trata de tortura, mas só de prisão ilegal",
 "certa, pela letra do art. 5"
 ],
 "c": 1,

@@ -144,7 +144,7 @@
 "a fauna.",
 "o ordenamento urbano e o patrimônio cultural.",
 "a flora.",
-"a administração ambiental.",
+"a administração ambiental e a fé pública.",
 "a saúde pública."
 ],
 "c": 1,
@@ -234,7 +234,7 @@
 "ameaçadas de extinção, somente.",
 "exóticas mantidas em zoológicos.",
 "nativas, migratórias e outras, aquáticas ou terrestres, com ciclo de vida no território brasileiro.",
-"domésticas criadas em áreas rurais do território brasileiro.",
+"domésticas criadas em áreas rurais do território brasileiro, para trabalho, companhia ou consumo.",
 "nativas terrestres, excluídas as aquáticas."
 ],
 "c": 2,
@@ -309,7 +309,7 @@
 "apenas os ameaçados de extinção.",
 "silvestres, domésticos ou domesticados, nativos ou exóticos.",
 "apenas cães e gatos.",
-"apenas os que tenham dono conhecido.",
+"apenas os que tenham dono conhecido e registro oficial.",
 "apenas silvestres e nativos."
 ],
 "c": 1,
@@ -338,7 +338,7 @@
 "a": [
 "detenção de quinze dias.",
 "perda do cargo público.",
-"multa administrativa, apenas.",
+"multa administrativa, apenas, sem natureza penal.",
 "advertência verbal ao tutor.",
 "as mesmas penas dos maus-tratos a cão e gato."
 ],
@@ -698,7 +698,7 @@
 "a": [
 "é a do homicídio, por analogia.",
 "é dobrada, por se tratar de animal doméstico.",
-"é de detenção, de três meses a um ano, sem aumento.",
+"é de detenção, de três meses a um ano, e multa, sem aumento pela morte do animal.",
 "é apenas de multa e proibição da guarda.",
 "é de reclusão, de dois a cinco anos, aumentada de um sexto a um terço pela morte."
 ],
@@ -847,7 +847,7 @@
 "e": "O dano que afete espécie ameaçada de extinção no interior de Unidade de Conservação de Proteção Integral será considerado",
 "a": [
 "circunstância agravante para a fixação da pena.",
-"causa de extinção da punibilidade.",
+"causa de extinção da punibilidade do autor.",
 "circunstância atenuante.",
 "mera infração administrativa.",
 "crime autônomo, com pena em dobro."
@@ -862,7 +862,7 @@
 "e": "Uma empresa despeja resíduos no rio, e a cidade fica sem abastecimento público de água. A conduta é",
 "a": [
 "infração administrativa, somente.",
-"poluição simples, com reclusão de um a quatro anos.",
+"poluição simples, com reclusão de um a quatro anos, sem outra consequência.",
 "crime contra a flora, com detenção.",
 "forma mais grave do crime de poluição, com reclusão de um a cinco anos.",
 "crime de dano a unidade de conservação."
@@ -909,7 +909,7 @@
 "apenas sanção civil.",
 "a pena da poluição culposa.",
 "as penas da forma mais grave de poluição, de um a cinco anos.",
-"isenção de pena, se não houver dano.",
+"isenção de pena, se não houver dano nem reclamação dos moradores.",
 "a pena da pichação."
 ],
 "c": 2,
@@ -922,7 +922,7 @@
 "e": "Destruir, por negligência, bem especialmente protegido por ato administrativo",
 "a": [
 "é crime culposo, punido com detenção de seis meses a um ano, e multa.",
-"é crime com a pena reduzida em dois terços.",
+"é crime com a pena reduzida em dois terços, se o autor for primário.",
 "é crime com a mesma pena do doloso.",
 "não é crime, por faltar o dolo.",
 "é infração somente disciplinar."
@@ -951,7 +951,7 @@
 "n": 1,
 "e": "O grafite em muro particular é lícito quando tem o objetivo de valorizar o patrimônio e",
 "a": [
-"fica exposto por até um ano.",
+"fica exposto por até um ano no mesmo lugar.",
 "usa tinta removível.",
 "é feito durante o dia.",
 "conta com o consentimento do proprietário.",
@@ -969,7 +969,7 @@
 "comunicação à Polícia Civil.",
 "decisão judicial prévia.",
 "licença do Ibama.",
-"aprovação em audiência pública, somente.",
+"aprovação em audiência pública, somente, com a presença de artistas.",
 "autorização do órgão competente e observância das posturas municipais."
 ],
 "c": 4,
@@ -982,7 +982,7 @@
 "e": "As infrações administrativas ambientais são apuradas em",
 "a": [
 "ação civil pública, somente.",
-"sindicância sigilosa, sem recurso.",
+"sindicância sigilosa, sem recurso e sem ciência do autuado.",
 "inquérito policial, sem defesa.",
 "processo administrativo próprio, com ampla defesa e contraditório.",
 "processo judicial, somente."
@@ -1043,7 +1043,7 @@
 "a": [
 "afasta a Lei nº 9.605/1998.",
 "aumenta de metade a pena do crime contra a fauna.",
-"reduz a pena, pela rapidez da morte.",
+"reduz a pena, pela rapidez da morte dos animais.",
 "só gera responsabilidade civil.",
 "transforma o fato em pichação."
 ],
@@ -1387,7 +1387,7 @@
 "e": "Jovem grafita viaduto público com bela obra de arte, sem autorização. A conduta",
 "a": [
 "não é crime, pois o viaduto não tem dono.",
-"não é crime, se a população gostar da obra.",
+"não é crime, se a população gostar da obra e pedir que fique.",
 "não é crime, pois arte nunca é pichação.",
 "é crime de dano a unidade de conservação.",
 "pode ser crime, pois faltou autorização do órgão competente."
@@ -1611,7 +1611,7 @@
 "n": 2,
 "e": "Autoridade ambiental toma conhecimento de infração e nada faz. De acordo com a Lei nº 9.605/1998, ela",
 "a": [
-"responde somente se houver dano à saúde humana.",
+"responde somente se houver dano à saúde humana e morte de animais.",
 "não responde, pois a apuração é facultativa.",
 "deve aguardar denúncia formal para agir.",
 "transfere o dever ao proprietário da área.",
@@ -1656,7 +1656,7 @@
 "n": 2,
 "e": "Provocar desastre ambiental que prejudique o bem-estar de animais silvestres ou domésticos, segundo a redação atual da Lei nº 9.605/1998,",
 "a": [
-"só é crime quando atinge cães e gatos.",
+"só é crime quando atinge cães e gatos com dono identificado.",
 "constitui crime contra a flora.",
 "só é crime se houver vítima humana.",
 "sujeita o autor às mesmas penas do crime de maus-tratos.",
@@ -1671,7 +1671,7 @@
 "n": 2,
 "e": "Na mesma noite, um homem caça espécie ameaçada de extinção no interior de unidade de conservação. As causas de aumento presentes no art. 29 são",
 "a": [
-"duas: noite e unidade de conservação.",
+"duas: noite e unidade de conservação, pois a espécie não conta.",
 "duas: espécie ameaçada e noite.",
 "uma: espécie ameaçada.",
 "nenhuma, pois se aplica só o art. 40.",

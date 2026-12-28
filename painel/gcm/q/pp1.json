@@ -67,7 +67,7 @@
 "e": "Vestígio, para a cadeia de custódia, é todo objeto ou material bruto,",
 "a": [
 "já examinado e descrito em laudo.",
-"visível a olho nu, de valor econômico.",
+"visível a olho nu, de valor econômico para a vítima.",
 "visível ou latente, que se relaciona à infração penal.",
 "pertencente à vítima, com nota fiscal.",
 "encontrado apenas em locais fechados."
@@ -351,7 +351,7 @@
 "n": 0,
 "e": "O juiz pode condenar com base apenas em elementos do inquérito?",
 "a": [
-"Sim, se houver confissão",
+"Sim, se houver confissão assinada na presença do delegado",
 "Não, salvo provas cautelares, não repetíveis e antecipadas",
 "Sim, se for crime grave",
 "Sim, sempre",
@@ -801,7 +801,7 @@
 "n": 1,
 "e": "A guarnição chega ao local e um parente quer mover o corpo da vítima já morta. O correto é",
 "a": [
-"permitir, por respeito à família",
+"permitir, por respeito à família e à religião",
 "mover e anotar a posição",
 "permitir, se houver chuva",
 "impedir a movimentação até a liberação do perito",
@@ -817,7 +817,7 @@
 "e": "Um guarda recolhe a faca do chão \"para não perder\", antes do perito, sem risco no local. A conduta",
 "a": [
 "é correta, se avisar depois",
-"é irrelevante para a perícia",
+"é irrelevante para a perícia, pois a faca foi salva",
 "é correta, pela rapidez",
 "é correta, se usar luvas",
 "quebra a preservação do local e compromete a prova"
@@ -833,7 +833,7 @@
 "a": [
 "cobrir a área sem tocar nos vestígios e avisar a perícia",
 "esperar a chuva passar",
-"recolher a terra em sacola comum",
+"recolher a terra em sacola comum e levá-la à base",
 "pisar ao lado para comparar",
 "varrer o local"
 ],
@@ -849,7 +849,7 @@
 "apenas o corpo da vítima",
 "o ambiente imediato, o mediato e o relacionado aos vestígios",
 "apenas a sala do fato",
-"apenas a rua inteira do bairro",
+"apenas a rua inteira do bairro, sem olhar o interior",
 "apenas objetos de valor"
 ],
 "c": 1,
@@ -921,7 +921,7 @@
 "n": 1,
 "e": "A central de custódia não tem espaço para um caminhão periciado. O CPP permite",
 "a": [
-"entrega à guarda sem registro",
+"entrega à guarda, sem registro e sem prazo",
 "abandono na via",
 "depósito em local diverso, por decisão da autoridade",
 "descarte imediato",
@@ -939,7 +939,7 @@
 "a pena provável",
 "nome de quem transportou e de quem recebeu, entre outros dados",
 "o nome do prefeito",
-"o valor de mercado do bem",
+"o valor de mercado do bem, segundo três orçamentos",
 "o endereço da imprensa"
 ],
 "c": 1,
@@ -967,7 +967,7 @@
 "e": "Armazenamento, na cadeia de custódia, é a guarda do material para",
 "a": [
 "uso pela equipe",
-"devolução automática ao réu",
+"devolução automática ao réu depois da audiência",
 "exposição ao público",
 "venda em leilão imediato",
 "contraperícia, descarte ou transporte, em condições adequadas"
@@ -1086,7 +1086,7 @@
 "n": 1,
 "e": "Uma arma é achada por guarda em terreno baldio, sem local de crime conhecido. O correto é",
 "a": [
-"testar a arma para ver se funciona",
+"testar a arma para ver se funciona e se tem munição",
 "desmontar para limpar",
 "guardar no armário da sede",
 "entregar ao dono do terreno",
@@ -1103,7 +1103,7 @@
 "a": [
 "a autenticidade e a confiabilidade da prova",
 "a arrecadação",
-"a imagem da corporação",
+"a imagem da corporação diante da imprensa",
 "o sigilo bancário",
 "a rapidez do trânsito"
 ],
@@ -1148,7 +1148,7 @@
 "a": [
 "indiciar os suspeitos",
 "presidir o auto de reconhecimento",
-"conduzir a investigação até o fim",
+"conduzir a investigação até o fim e indiciar o autor",
 "preservar o local e acionar os órgãos competentes",
 "fazer a perícia preliminar"
 ],
@@ -1255,7 +1255,7 @@
 "a requerimento de quem tenha qualidade para intentar a ação.",
 "por requisição do Ministério Público.",
 "de ofício, quando o crime for grave.",
-"por comunicação de qualquer pessoa do povo."
+"por comunicação de qualquer pessoa do povo, mesmo sem interesse."
 ],
 "c": 1,
 "k": "Exemplo: dano simples. Na ação pública condicionada, é preciso a representação.",
@@ -1285,7 +1285,7 @@
 "à validade plena da prova",
 "à prisão do perito",
 "ao arquivamento automático",
-"à absolvição automática em todo caso"
+"à absolvição automática em todo caso, sem outra análise"
 ],
 "c": 0,
 "k": "A consequência depende do prejuízo e das demais provas.",
@@ -1341,7 +1341,7 @@
 "n": 2,
 "e": "O delegado preside inquérito em que o crime é de ação privada. O procedimento só será regular se houver",
 "a": [
-"requisição do prefeito",
+"requisição do prefeito ou do comandante",
 "denúncia anônima",
 "clamor público",
 "requerimento de quem pode propor a queixa",
@@ -1390,7 +1390,7 @@
 "pertence às guardas",
 "é exclusiva da União",
 "pertence ao Judiciário",
-"exclui qualquer outra investigação"
+"exclui qualquer outra investigação, ainda que legal"
 ],
 "c": 0,
 "k": "Ex.: CPI, Ministério Público e órgãos fiscais.",
@@ -1431,7 +1431,7 @@
 "n": 2,
 "e": "O arquivamento do inquérito, na sistemática atual do CPP interpretada pelo STF, parte do",
 "a": [
-"delegado, sem controle",
+"delegado, sem controle de outra autoridade",
 "comandante da guarda",
 "Ministério Público, com controle previsto em lei",
 "investigado",
@@ -1464,7 +1464,7 @@
 "impedem nova investigação",
 "não anulam, por si só, o processo, mas a prova ilícita é excluída",
 "extinguem a punibilidade",
-"anulam sempre todo o processo",
+"anulam sempre todo o processo, mesmo que haja outras provas",
 "são corrigidos pelo guarda"
 ],
 "c": 1,

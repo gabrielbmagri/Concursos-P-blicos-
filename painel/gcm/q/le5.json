@@ -113,7 +113,7 @@
 "a": [
 "somente com remuneração.",
 "somente por concurso.",
-"somente em caráter permanente.",
+"somente em caráter permanente e com concurso.",
 "ainda que transitoriamente ou sem remuneração.",
 "somente na esfera federal."
 ],
@@ -143,7 +143,7 @@
 "a": [
 "somente com autorização da corregedoria.",
 "em substituição às sanções civis.",
-"somente se não houver punição disciplinar.",
+"somente se não houver punição disciplinar pelo mesmo fato.",
 "somente após a sanção administrativa.",
 "independentemente das sanções civis e administrativas cabíveis."
 ],
@@ -217,7 +217,7 @@
 "e": "A perda do cargo, como efeito da condenação por abuso de autoridade, só é possível se o condenado for",
 "a": [
 "ocupante de cargo em comissão.",
-"servidor há menos de três anos.",
+"servidor há menos de três anos, sem estabilidade.",
 "primário.",
 "militar.",
 "reincidente em crime de abuso de autoridade."
@@ -323,7 +323,7 @@
 "a": [
 "é permitido em operações noturnas.",
 "é punido apenas se houver lesão.",
-"é fato atípico, se o preso não perguntar.",
+"é fato atípico, se o preso não perguntar o nome verdadeiro.",
 "é punido só com advertência.",
 "é punido com a mesma pena de quem deixa de se identificar."
 ],
@@ -339,7 +339,7 @@
 "somente depois da condenação.",
 "apenas quando o preso for idoso.",
 "na captura e quando o agente deva fazê-lo durante a detenção ou prisão.",
-"somente se o preso estiver com advogado.",
+"somente se o preso estiver com advogado e fizer o pedido por escrito.",
 "apenas na audiência de custódia."
 ],
 "c": 2,
@@ -547,7 +547,7 @@
 "e": "Quanto ao dever de indenizar, a condenação por abuso de autoridade",
 "a": [
 "transfere a obrigação ao Estado, sempre.",
-"depende sempre de nova ação para reconhecer a culpa.",
+"depende sempre de nova ação para reconhecer a culpa do agente condenado.",
 "afasta essa obrigação, já cumprida pela pena.",
 "gera indenização fixada de ofício, sem pedido.",
 "torna certa essa obrigação, e o juiz fixa valor mínimo a pedido do ofendido."
@@ -594,7 +594,7 @@
 "substituir o juiz na instrução.",
 "aditar a queixa e retomar a ação em caso de negligência do querelante.",
 "impedir o ajuizamento da queixa.",
-"extinguir a ação por conveniência.",
+"extinguir a ação por conveniência, sem ouvir o ofendido ou o juiz.",
 "apenas assistir às audiências."
 ],
 "c": 1,
@@ -637,7 +637,7 @@
 "e": "O crime de violência institucional, do art. 15-A da Lei nº 13.869/2019, tem como vítimas",
 "a": [
 "o preso e o advogado.",
-"o estrangeiro e o refugiado.",
+"o estrangeiro, o refugiado e o turista em situação irregular.",
 "o réu e o jurado.",
 "o servidor e seu superior.",
 "a vítima de infração penal e a testemunha de crimes violentos."
@@ -683,7 +683,7 @@
 "a": [
 "é crime equiparado à invasão de domicílio do art. 22.",
 "é crime só se houver dano.",
-"é lícito, se feito durante o dia.",
+"é lícito, se feito durante o dia e na presença de testemunhas.",
 "é apenas falta disciplinar.",
 "é lícito, se houver suspeita."
 ],
@@ -713,7 +713,7 @@
 "a": [
 "proteger a vítima.",
 "preservar a cena do crime.",
-"acelerar o trabalho da perícia.",
+"acelerar o trabalho da perícia e liberar logo o local à população.",
 "facilitar o tráfego no local.",
 "eximir-se de responsabilidade ou responsabilizar criminalmente alguém."
 ],
@@ -727,7 +727,7 @@
 "e": "No art. 24 da Lei nº 13.869/2019, a finalidade de constranger o funcionário de hospital a admitir pessoa já morta é",
 "a": [
 "garantir a doação de órgãos.",
-"permitir a visita da família.",
+"permitir a visita da família e facilitar o registro do óbito.",
 "cumprir ordem judicial.",
 "alterar local ou momento de crime, prejudicando sua apuração.",
 "reduzir o custo do velório."
@@ -759,7 +759,7 @@
 "pelo advogado que comenta a defesa.",
 "pelo jornalista que noticia a prisão.",
 "pelo responsável pelas investigações que antecipa, por meio de comunicação, atribuição de culpa.",
-"por qualquer pessoa que critique a investigação.",
+"por qualquer pessoa que critique a investigação em rede social ou em entrevista à imprensa.",
 "pela vítima que publica o caso."
 ],
 "c": 2,
@@ -773,7 +773,7 @@
 "a": [
 "a prescrição administrativa.",
 "o valor da indenização.",
-"a sanção disciplinar aplicável.",
+"a sanção disciplinar aplicável ao servidor público condenado.",
 "a competência da corregedoria.",
 "a existência ou a autoria do fato já decididas no juízo criminal."
 ],
@@ -834,7 +834,7 @@
 "publicadas na imprensa oficial.",
 "julgadas pela Câmara Municipal.",
 "informadas à autoridade competente, com vistas à apuração.",
-"enviadas ao Tribunal de Contas, sempre.",
+"enviadas ao Tribunal de Contas, sempre, para julgamento.",
 "arquivadas até a sentença penal."
 ],
 "c": 2,
@@ -847,7 +847,7 @@
 "e": "Guarda recebe ordem duvidosa e a cumpre por entender, de boa-fé, que a lei permitia. Depois, o juiz adota outra interpretação. A conduta",
 "a": [
 "só deixa de ser crime se a vítima perdoar.",
-"é abuso, pois o erro do agente nunca é admitido.",
+"é abuso, pois o erro do agente nunca é admitido em matéria penal.",
 "é abuso culposo, punido com detenção.",
 "é abuso, mas com a pena reduzida pela metade.",
 "não é abuso, pois divergência de interpretação não configura o crime."
@@ -910,7 +910,7 @@
 "à invasão de domicílio do art. 22.",
 "à violência institucional do art. 15-A.",
 "à divulgação de gravação do art. 28.",
-"à mera divergência de avaliação de provas."
+"à mera divergência de avaliação de provas, que não configura crime."
 ],
 "c": 0,
 "k": "O art. 23, parágrafo único, II, pune omitir dados ou divulgar dados incompletos para desviar o curso da investigação, da diligência ou do processo.",
@@ -922,7 +922,7 @@
 "e": "Agente planta droga na mochila de um suspeito, durante a diligência, para que ele responda por crime. Na Lei nº 13.869/2019, isso é",
 "a": [
 "proceder a revitimização.",
-"constranger preso a produzir prova contra si.",
+"constranger preso a produzir prova contra si, mediante violência.",
 "inovar artificiosamente o estado de coisa para incriminar alguém.",
 "exigir obrigação sem amparo legal.",
 "antecipar atribuição de culpa."
@@ -954,7 +954,7 @@
 "pela metade.",
 "somente na forma de multa.",
 "apenas se o preso for primário.",
-"em substituição à pena da lesão.",
+"em substituição à pena da lesão, que fica absorvida.",
 "sem prejuízo da pena correspondente à violência."
 ],
 "c": 4,
@@ -970,7 +970,7 @@
 "falta um elemento do crime, que é o constrangimento por esses meios.",
 "há crime, se a foto for colorida.",
 "há crime, pois toda foto de preso é punida.",
-"há violência institucional contra testemunha."
+"há violência institucional contra testemunha de crime violento."
 ],
 "c": 1,
 "k": "O tipo do art. 13 exige constranger mediante violência, grave ameaça ou redução da capacidade de resistência. Sem isso, o art. 13 não se aplica, embora outras normas protejam a imagem do preso.",
@@ -1238,7 +1238,7 @@
 "a": [
 "é automática para os dois.",
 "não é possível para nenhum.",
-"pode ser declarada quanto aos dois.",
+"pode ser declarada quanto aos dois, de forma automática.",
 "pode ser declarada, com motivação, apenas quanto a Bento.",
 "é automática para Bento."
 ],
@@ -1253,7 +1253,7 @@
 "a": [
 "antecipou atribuição de culpa.",
 "obteve prova por meio ilícito.",
-"inovou artificiosamente o estado de lugar.",
+"inovou artificiosamente o estado de lugar para fugir da multa.",
 "invocou a condição de agente público para se eximir de obrigação.",
 "deixou de se identificar ao preso."
 ],
@@ -1313,7 +1313,7 @@
 "a": [
 "deve fixar o valor mínimo de ofício.",
 "deve remeter o caso à Justiça do Trabalho.",
-"deve substituir a indenização por multa penal.",
+"deve substituir a indenização por multa penal paga ao Município.",
 "deve negar o direito à indenização.",
 "não deve fixar o valor mínimo, pois ele depende de requerimento."
 ],
@@ -1372,7 +1372,7 @@
 "e": "O reincidente em crime de furto é condenado pela primeira vez por abuso de autoridade. A inabilitação para função pública",
 "a": [
 "cabe, mas limitada a seis meses.",
-"não cabe, pois só atinge mandato eletivo.",
+"não cabe, pois só atinge mandato eletivo de quem é político.",
 "cabe automaticamente, por cinco anos.",
 "cabe, pois qualquer reincidência serve.",
 "não cabe, pois a reincidência deve ser em abuso de autoridade."
@@ -1476,7 +1476,7 @@
 "n": 2,
 "e": "Policiais forçam, com arma, enfermeiro a registrar como vivo um homem que já chegara morto, para mudar o local do crime. Quanto à pena, aplica-se",
 "a": [
-"somente a do crime de lesão corporal.",
+"somente a do crime de lesão corporal praticado contra a vítima.",
 "a do art. 28, reduzida de um terço.",
 "a do art. 24, além da pena correspondente à violência.",
 "a do art. 24, sem multa.",
