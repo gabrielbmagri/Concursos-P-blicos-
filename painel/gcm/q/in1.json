@@ -332,6 +332,366 @@
 "b": "Informática, conexões"
 },
 {
+"id": "60c316cf",
+"n": 0,
+"e": "O mouse é um dispositivo de",
+"a": [
+"armazenamento.",
+"processamento.",
+"saída.",
+"entrada.",
+"rede."
+],
+"c": 3,
+"k": "Ele envia comandos do usuário ao computador.",
+"b": "Periféricos"
+},
+{
+"id": "90a65ecc",
+"n": 0,
+"e": "A caixa de som é um dispositivo de",
+"a": [
+"saída.",
+"leitura.",
+"processamento.",
+"armazenamento.",
+"entrada."
+],
+"c": 0,
+"k": "Ela transmite ao usuário o som produzido pelo computador.",
+"b": "Periféricos"
+},
+{
+"id": "8a58a77a",
+"n": 0,
+"e": "O microfone é um dispositivo de",
+"a": [
+"armazenamento.",
+"saída.",
+"entrada.",
+"impressão.",
+"energia."
+],
+"c": 2,
+"k": "Leva o som do ambiente para o computador.",
+"b": "Periféricos"
+},
+{
+"id": "196a84ec",
+"n": 0,
+"e": "O projetor é um dispositivo de",
+"a": [
+"entrada.",
+"digitalização.",
+"memória.",
+"processamento.",
+"saída."
+],
+"c": 4,
+"k": "Exibe a imagem gerada pelo computador.",
+"b": "Periféricos"
+},
+{
+"id": "a6ffc13a",
+"n": 0,
+"e": "O scanner tem a função de",
+"a": [
+"imprimir fotos.",
+"aumentar a memória.",
+"tocar sons.",
+"digitalizar documentos.",
+"resfriar o processador."
+],
+"c": 3,
+"k": "É dispositivo de entrada.",
+"b": "Periféricos"
+},
+{
+"id": "0b8784b9",
+"n": 0,
+"e": "A sigla CPU refere-se à unidade central de",
+"a": [
+"pagamento.",
+"processamento.",
+"programação visual.",
+"impressão.",
+"proteção."
+],
+"c": 1,
+"k": "É o processador, que executa as instruções.",
+"b": "Hardware"
+},
+{
+"id": "b3bd9f09",
+"n": 0,
+"e": "A sigla HD refere-se a um dispositivo de",
+"a": [
+"armazenamento.",
+"entrada de texto.",
+"impressão.",
+"refrigeração.",
+"vídeo."
+],
+"c": 0,
+"k": "O disco rígido guarda dados de forma permanente.",
+"b": "Armazenamento"
+},
+{
+"id": "4e91d7ce",
+"n": 0,
+"e": "A sigla SSD identifica uma unidade de",
+"a": [
+"som digital.",
+"saída de dispositivo.",
+"estado sólido.",
+"segurança de dados.",
+"sistema de disco óptico."
+],
+"c": 2,
+"k": "É armazenamento sem partes móveis.",
+"b": "Armazenamento"
+},
+{
+"id": "a14c4189",
+"n": 0,
+"e": "A sigla RAM designa uma memória de acesso",
+"a": [
+"repetido.",
+"aleatório.",
+"reduzido.",
+"remoto.",
+"restrito."
+],
+"c": 1,
+"k": "É a memória de trabalho do computador, volátil.",
+"b": "Memória"
+},
+{
+"id": "0c0ca56b",
+"n": 0,
+"e": "O monitor comum, sem toque, é um dispositivo de",
+"a": [
+"armazenamento.",
+"rede.",
+"processamento.",
+"entrada.",
+"saída."
+],
+"c": 4,
+"k": "Só exibe imagens. Com toque, é entrada e saída.",
+"b": "Periféricos"
+},
+{
+"id": "54a558f2",
+"n": 0,
+"e": "O Excel é um exemplo de software",
+"a": [
+"de sistema operacional.",
+"malicioso.",
+"de driver.",
+"aplicativo.",
+"de BIOS."
+],
+"c": 3,
+"k": "Aplicativo executa tarefa do usuário.",
+"b": "Software"
+},
+{
+"id": "786c8d4c",
+"n": 0,
+"e": "O Linux é um exemplo de",
+"a": [
+"navegador.",
+"periférico.",
+"planilha.",
+"antivírus.",
+"sistema operacional."
+],
+"c": 4,
+"k": "Windows, Linux e macOS são sistemas operacionais.",
+"b": "Software"
+},
+{
+"id": "3a1be80b",
+"n": 0,
+"e": "O Android é um sistema operacional usado, principalmente, em",
+"a": [
+"impressoras.",
+"teclados.",
+"monitores comuns.",
+"celulares.",
+"pen drives."
+],
+"c": 3,
+"k": "O iOS é o equivalente nos aparelhos da Apple.",
+"b": "Software"
+},
+{
+"id": "06943487",
+"n": 0,
+"e": "O cartão de memória usado em câmeras é um dispositivo de",
+"a": [
+"refrigeração.",
+"armazenamento.",
+"impressão.",
+"processamento.",
+"entrada de voz."
+],
+"c": 1,
+"k": "Usa memória flash, como o pen drive.",
+"b": "Armazenamento"
+},
+{
+"id": "beba7630",
+"n": 0,
+"e": "1 GB, no padrão de 1.024, equivale a",
+"a": [
+"1.024 KB.",
+"100 MB.",
+"1.024 MB.",
+"1.024 TB.",
+"8 MB."
+],
+"c": 2,
+"k": "Cada unidade é 1.024 vezes a anterior.",
+"b": "Unidades de medida"
+},
+{
+"id": "7026e5c5",
+"n": 0,
+"e": "1 TB é maior que",
+"a": [
+"1 GB.",
+"1 PB.",
+"2 TB.",
+"1.000 TB.",
+"5 TB."
+],
+"c": 0,
+"k": "A ordem é KB, MB, GB, TB e PB.",
+"b": "Unidades de medida"
+},
+{
+"id": "4968f85b",
+"n": 0,
+"e": "O mouse sem fio costuma usar conexão por radiofrequência USB ou",
+"a": [
+"VGA.",
+"DVI.",
+"HDMI.",
+"Bluetooth.",
+"RJ-45."
+],
+"c": 3,
+"k": "HDMI, VGA e DVI são conexões de vídeo; RJ-45 é de rede.",
+"b": "Conexões"
+},
+{
+"id": "b0c69b9d",
+"n": 0,
+"e": "Instalar um programa significa",
+"a": [
+"imprimir seu manual completo.",
+"trocar a placa-mãe.",
+"prepará-lo para ser usado no computador.",
+"apagar seus arquivos do disco.",
+"desligar o sistema operacional."
+],
+"c": 2,
+"k": "Os arquivos são copiados e configurados no sistema.",
+"b": "Software"
+},
+{
+"id": "4cf4b460",
+"n": 0,
+"e": "A impressora que usa pó (toner) é a",
+"a": [
+"a laser.",
+"manual.",
+"térmica.",
+"jato de tinta.",
+"matricial."
+],
+"c": 0,
+"k": "Jato de tinta usa cartucho líquido.",
+"b": "Periféricos"
+},
+{
+"id": "3b772ef0",
+"n": 0,
+"e": "A impressora de recibos que usa calor e papel especial é a",
+"a": [
+"matricial.",
+"térmica.",
+"a laser.",
+"tridimensional.",
+"jato de tinta."
+],
+"c": 1,
+"k": "É comum em caixas de lojas e em multas impressas na hora.",
+"b": "Periféricos"
+},
+{
+"id": "64590ebc",
+"n": 0,
+"e": "A resolução de uma tela é medida em",
+"a": [
+"bytes por segundo.",
+"hertz.",
+"graus.",
+"watts.",
+"pixels."
+],
+"c": 4,
+"k": "Exemplo: 1920 × 1080 pixels.",
+"b": "Hardware"
+},
+{
+"id": "74c727bc",
+"n": 0,
+"e": "Em uma pasta com vídeos de 3 GB, 2 GB e 1 GB, o espaço ocupado é de",
+"a": [
+"60 GB.",
+"6 GB.",
+"3 GB.",
+"5 GB.",
+"6 MB."
+],
+"c": 1,
+"k": "Basta somar, pois a unidade é a mesma.",
+"b": "Unidades de medida"
+},
+{
+"id": "73a81b26",
+"n": 0,
+"e": "O teclado numérico, à direita do teclado, é ativado pela tecla",
+"a": [
+"Tab.",
+"Alt.",
+"Num Lock.",
+"Esc.",
+"Caps Lock."
+],
+"c": 2,
+"k": "Caps Lock fixa as letras maiúsculas.",
+"b": "Periféricos"
+},
+{
+"id": "83dca61e",
+"n": 0,
+"e": "A tecla que fixa a digitação em letras maiúsculas é",
+"a": [
+"Insert.",
+"Ctrl.",
+"Num Lock.",
+"Caps Lock.",
+"Home."
+],
+"c": 3,
+"k": "Um novo toque desativa.",
+"b": "Periféricos"
+},
+{
 "id": "8c81bf01",
 "n": 1,
 "e": "A memória RAM caracteriza-se por ser",
@@ -572,6 +932,321 @@
 "b": "Informática, periféricos"
 },
 {
+"id": "b6b8cbb6",
+"n": 1,
+"e": "O processador com mais núcleos tende a",
+"a": [
+"funcionar sem energia elétrica.",
+"dispensar a memória RAM do computador.",
+"executar melhor várias tarefas ao mesmo tempo.",
+"impedir a ação de qualquer vírus.",
+"ter mais espaço para guardar arquivos."
+],
+"c": 2,
+"k": "Núcleos dividem o trabalho de processamento.",
+"b": "Processador"
+},
+{
+"id": "eb9564c7",
+"n": 1,
+"e": "Aumentar o tamanho do SSD de um computador aumenta",
+"a": [
+"a resolução do monitor.",
+"o número de núcleos.",
+"a velocidade da internet.",
+"a capacidade de guardar arquivos.",
+"a memória volátil."
+],
+"c": 3,
+"k": "Espaço de armazenamento não é memória RAM.",
+"b": "Armazenamento"
+},
+{
+"id": "8965b8c3",
+"n": 1,
+"e": "O usuário diz: \"Meu computador tem 8 GB de memória e 256 GB de espaço\". Os valores referem-se, nessa ordem, a",
+"a": [
+"RAM e SSD.",
+"SSD e RAM.",
+"HD e processador.",
+"ROM e cache.",
+"cache e placa de vídeo."
+],
+"c": 0,
+"k": "A RAM costuma ter bem menos capacidade que o armazenamento.",
+"b": "Memória e armazenamento"
+},
+{
+"id": "c1aefb85",
+"n": 1,
+"e": "O firmware é um software",
+"a": [
+"usado para digitar textos e montar apresentações.",
+"malicioso, que se espalha por e-mail.",
+"baixado para ouvir música pela internet.",
+"que substitui o sistema operacional do celular.",
+"gravado no próprio equipamento, para controlar seu funcionamento."
+],
+"c": 4,
+"k": "BIOS e UEFI são exemplos de firmware.",
+"b": "Software"
+},
+{
+"id": "a8a4787e",
+"n": 1,
+"e": "A placa de rede sem fio permite ao computador",
+"a": [
+"imprimir em cores.",
+"armazenar arquivos grandes.",
+"aumentar o volume do som.",
+"conectar-se ao Wi-Fi.",
+"resfriar o processador."
+],
+"c": 3,
+"k": "A placa pode vir integrada à placa-mãe.",
+"b": "Hardware"
+},
+{
+"id": "8de93dec",
+"n": 1,
+"e": "O conector USB-C tem como característica",
+"a": [
+"ser exclusivo de impressoras.",
+"encaixar nos dois lados.",
+"servir só para áudio.",
+"exigir parafusos.",
+"transmitir só energia."
+],
+"c": 1,
+"k": "Pode transmitir dados, vídeo e energia, conforme o aparelho.",
+"b": "Conexões"
+},
+{
+"id": "c67a7359",
+"n": 1,
+"e": "O conector VGA difere do HDMI porque o VGA",
+"a": [
+"serve para rede.",
+"transmite áudio digital.",
+"transmite só vídeo analógico.",
+"é sem fio.",
+"é mais moderno."
+],
+"c": 2,
+"k": "HDMI leva vídeo e áudio digitais.",
+"b": "Conexões"
+},
+{
+"id": "b2ced425",
+"n": 1,
+"e": "Um software de código proprietário caracteriza-se por",
+"a": [
+"ter uso limitado pela licença do dono.",
+"poder ser alterado por qualquer pessoa.",
+"ser sempre gratuito.",
+"não ter suporte técnico.",
+"funcionar só em celular."
+],
+"c": 0,
+"k": "O Windows é exemplo. No software livre, o código pode ser estudado e alterado.",
+"b": "Software"
+},
+{
+"id": "847593eb",
+"n": 1,
+"e": "Gratuito e livre são coisas diferentes. Um programa gratuito",
+"a": [
+"nunca recebe atualização.",
+"é sempre livre.",
+"não pode ser instalado.",
+"é sempre ilegal.",
+"pode ter código fechado."
+],
+"c": 4,
+"k": "Livre refere-se às liberdades de uso, estudo, alteração e distribuição.",
+"b": "Software"
+},
+{
+"id": "4f299dcb",
+"n": 1,
+"e": "A função do sistema operacional é",
+"a": [
+"criar apenas planilhas.",
+"editar somente textos.",
+"gerenciar o hardware e os programas.",
+"imprimir sem impressora.",
+"proteger a tomada elétrica."
+],
+"c": 2,
+"k": "Ele faz a ligação entre usuário, programas e equipamento.",
+"b": "Software"
+},
+{
+"id": "581e9301",
+"n": 1,
+"e": "O usuário liga o computador e nada acontece: sem luz e sem som. O primeiro item a verificar é",
+"a": [
+"o papel da impressora.",
+"o histórico do navegador.",
+"a senha do e-mail.",
+"a energia, o cabo e a fonte.",
+"a versão do Word."
+],
+"c": 3,
+"k": "Sem qualquer sinal, suspeita-se da alimentação elétrica.",
+"b": "Hardware"
+},
+{
+"id": "742310f8",
+"n": 1,
+"e": "O computador liga, mas mostra a hora errada todos os dias. A causa provável é",
+"a": [
+"o mouse sem fio.",
+"o monitor pequeno.",
+"o teclado sujo.",
+"a falta de papel.",
+"a bateria da placa-mãe gasta."
+],
+"c": 4,
+"k": "A bateria mantém o relógio e as configurações com o computador desligado.",
+"b": "Hardware"
+},
+{
+"id": "a4222fd9",
+"n": 1,
+"e": "Backup em HD externo utiliza um dispositivo de armazenamento",
+"a": [
+"que perde os dados sem energia.",
+"removível e não volátil.",
+"que só lê e nunca grava.",
+"de saída de som.",
+"volátil e interno."
+],
+"c": 1,
+"k": "O conteúdo permanece sem energia.",
+"b": "Armazenamento"
+},
+{
+"id": "0e220040",
+"n": 1,
+"e": "O CD-R difere do CD-RW porque o primeiro",
+"a": [
+"não pode ser regravado.",
+"é volátil.",
+"guarda mais que um SSD.",
+"é magnético.",
+"não pode ser lido."
+],
+"c": 0,
+"k": "RW indica que se pode regravar.",
+"b": "Armazenamento"
+},
+{
+"id": "fc5a163e",
+"n": 1,
+"e": "O HD tradicional armazena dados por meio",
+"a": [
+"magnético.",
+"de papel.",
+"óptico.",
+"térmico.",
+"sonoro."
+],
+"c": 0,
+"k": "CD e DVD: óptico. SSD e pen drive: memória flash.",
+"b": "Armazenamento"
+},
+{
+"id": "d4e0b361",
+"n": 1,
+"e": "Um tablet com caneta que escreve direto na tela usa a tela como dispositivo de",
+"a": [
+"saída, apenas.",
+"armazenamento.",
+"entrada, apenas.",
+"energia.",
+"entrada e saída."
+],
+"c": 4,
+"k": "A tela exibe e recebe comandos.",
+"b": "Periféricos"
+},
+{
+"id": "a24a2e5b",
+"n": 1,
+"e": "Fones com microfone, usados em videoconferência, são dispositivos de",
+"a": [
+"saída, apenas.",
+"entrada e saída.",
+"entrada, apenas.",
+"armazenamento, apenas.",
+"processamento."
+],
+"c": 1,
+"k": "O microfone é entrada; os fones são saída.",
+"b": "Periféricos"
+},
+{
+"id": "54ebe6fa",
+"n": 1,
+"e": "A velocidade de uma conexão de internet é informada em Mbps, que significa",
+"a": [
+"modo básico por servidor.",
+"megabytes por semana.",
+"milhões de bytes por sinal.",
+"megabits por segundo.",
+"memória base por sistema."
+],
+"c": 3,
+"k": "Bit usa \"b\" minúsculo; byte, \"B\" maiúsculo.",
+"b": "Unidades de medida"
+},
+{
+"id": "9dc99b13",
+"n": 1,
+"e": "Compactar um arquivo serve para",
+"a": [
+"melhorar a tela.",
+"aumentar a memória RAM.",
+"reduzir seu tamanho.",
+"imprimir mais rápido.",
+"apagar vírus."
+],
+"c": 2,
+"k": "A extensão .zip é a mais comum.",
+"b": "Software"
+},
+{
+"id": "52088d11",
+"n": 1,
+"e": "Desfragmentar é tarefa indicada para",
+"a": [
+"memória RAM, pois a torna permanente.",
+"monitor, pois melhora a imagem.",
+"SSD, pois aumenta sua vida útil.",
+"HD, pois reorganiza partes dos arquivos.",
+"pen drive, pois apaga vírus."
+],
+"c": 3,
+"k": "No SSD, não há ganho de leitura e há desgaste extra. O Windows usa outra otimização.",
+"b": "Armazenamento"
+},
+{
+"id": "b9341190",
+"n": 1,
+"e": "Um equipamento reúne computador e tela no mesmo gabinete, sem torre separada. Ele é chamado de",
+"a": [
+"hub.",
+"all in one.",
+"nobreak.",
+"roteador.",
+"servidor de e-mail."
+],
+"c": 1,
+"k": "Significa \"tudo em um\".",
+"b": "Hardware"
+},
+{
 "id": "7babecee",
 "n": 2,
 "e": "Analise as afirmativas.\nI. O SSD usa memória flash.\nII. O HD usa discos magnéticos.\nIII. A memória RAM conserva os dados com o computador desligado.\nEstá correto o que se afirma em",
@@ -660,6 +1335,186 @@
 "c": 2,
 "k": "É um firmware: software gravado em chip da placa-mãe.",
 "b": "Informática, firmware"
+},
+{
+"id": "90a2fa13",
+"n": 2,
+"e": "Uma conexão de 80 Mbps transfere, no máximo teórico, por segundo,",
+"a": [
+"10 MB.",
+"80 MB.",
+"640 MB.",
+"1 MB.",
+"8 MB."
+],
+"c": 0,
+"k": "8 bits formam 1 byte: 80 ÷ 8 = 10.",
+"b": "Unidades de medida"
+},
+{
+"id": "75dd987e",
+"n": 2,
+"e": "Uma câmera grava 1,5 GB por hora. Em um cartão de 32 GB vazio, desprezando perdas, cabem aproximadamente",
+"a": [
+"32 horas.",
+"15 horas.",
+"48 horas.",
+"12 horas.",
+"21 horas."
+],
+"c": 4,
+"k": "32 ÷ 1,5 ≈ 21,3.",
+"b": "Unidades de medida"
+},
+{
+"id": "489a800e",
+"n": 2,
+"e": "Relacione o item à classe.\n1. Hardware\n2. Software de sistema\n3. Software aplicativo\n( ) Windows\n( ) PowerPoint\n( ) Memória RAM\nA sequência correta é",
+"a": [
+"1, 2, 3.",
+"2, 3, 1.",
+"3, 2, 1.",
+"2, 1, 3.",
+"1, 3, 2."
+],
+"c": 1,
+"k": "Windows gerencia a máquina; PowerPoint é aplicativo; RAM é peça física.",
+"b": "Hardware e software"
+},
+{
+"id": "21df2c71",
+"n": 2,
+"e": "Analise as afirmativas sobre memórias.\nI. A RAM é volátil.\nII. A ROM perde o conteúdo sem energia.\nIII. A cache é mais rápida que a RAM.\nEstá correto o que se afirma em",
+"a": [
+"I, apenas.",
+"I e II, apenas.",
+"I e III, apenas.",
+"I, II e III.",
+"II e III, apenas."
+],
+"c": 2,
+"k": "II está errada: a ROM não é volátil.",
+"b": "Memória"
+},
+{
+"id": "05e9000f",
+"n": 2,
+"e": "Assinale a alternativa que traz apenas dispositivos de armazenamento.",
+"a": [
+"HD, teclado e monitor.",
+"HD, pen drive e cartão de memória.",
+"SSD, processador e microfone.",
+"Impressora, DVD e webcam.",
+"Pen drive, scanner e mouse."
+],
+"c": 1,
+"k": "Todos guardam dados de modo não volátil.",
+"b": "Armazenamento"
+},
+{
+"id": "57e17c13",
+"n": 2,
+"e": "Assinale a alternativa INCORRETA sobre componentes do computador.",
+"a": [
+"O SSD não tem partes mecânicas.",
+"O driver permite o uso de um periférico.",
+"A RAM guarda arquivos mesmo sem energia.",
+"A placa-mãe conecta os componentes.",
+"O teclado é dispositivo de entrada."
+],
+"c": 2,
+"k": "A RAM é volátil.",
+"b": "Hardware"
+},
+{
+"id": "8e7273b0",
+"n": 2,
+"e": "Computador antigo passou a usar SSD, mas ainda trava com muitas guias do navegador abertas. A medida mais indicada é",
+"a": [
+"trocar o monitor.",
+"comprar impressora a laser.",
+"trocar o cabo de rede.",
+"aumentar a memória RAM.",
+"instalar outro HD."
+],
+"c": 3,
+"k": "Guias e programas abertos ocupam a RAM.",
+"b": "Memória"
+},
+{
+"id": "6462ea75",
+"n": 2,
+"e": "A impressora foi ligada ao computador, mas não imprime e o sistema a mostra como \"dispositivo desconhecido\". O mais provável é a falta",
+"a": [
+"do driver.",
+"do antivírus.",
+"da placa de vídeo.",
+"do cabo HDMI.",
+"do navegador."
+],
+"c": 0,
+"k": "O driver faz a comunicação entre sistema e periférico.",
+"b": "Software"
+},
+{
+"id": "1d5b88e8",
+"n": 2,
+"e": "O arquivo aberto e em edição está na RAM. Ao clicar em Salvar, ele é gravado",
+"a": [
+"na memória cache.",
+"no monitor.",
+"na fonte.",
+"no processador.",
+"no armazenamento permanente."
+],
+"c": 4,
+"k": "O HD ou SSD guarda os dados após o desligamento.",
+"b": "Memória e armazenamento"
+},
+{
+"id": "282aaeb3",
+"n": 2,
+"e": "Relacione o conector ao uso.\n1. RJ-45\n2. HDMI\n3. P2\n( ) fone de ouvido\n( ) cabo de rede\n( ) monitor ou TV\nA sequência correta é",
+"a": [
+"1, 3, 2.",
+"3, 2, 1.",
+"1, 2, 3.",
+"2, 1, 3.",
+"3, 1, 2."
+],
+"c": 4,
+"k": "P2 é o conector de áudio de 3,5 mm.",
+"b": "Conexões"
+},
+{
+"id": "be59de0a",
+"n": 2,
+"e": "Computadores com arquitetura de 64 bits, em comparação com os de 32 bits, permitem",
+"a": [
+"gastar o dobro de papel.",
+"usar mais memória RAM.",
+"funcionar sem sistema operacional.",
+"dispensar o processador.",
+"ler apenas arquivos de texto."
+],
+"c": 1,
+"k": "Sistemas de 32 bits ficam limitados a cerca de 4 GB de memória.",
+"b": "Processador"
+},
+{
+"id": "f3f86374",
+"n": 2,
+"e": "A virtualização permite",
+"a": [
+"executar um sistema dentro de outro, em máquina virtual.",
+"aumentar o tamanho real do monitor.",
+"eliminar a necessidade de energia elétrica.",
+"transformar um HD em memória cache física.",
+"imprimir documentos sem impressora ou papel."
+],
+"c": 0,
+"k": "É muito usada em servidores e na nuvem.",
+"b": "Software"
 }
 ]
 }

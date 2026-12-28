@@ -242,6 +242,336 @@
 "b": "Excel, funções"
 },
 {
+"id": "21d1e660",
+"n": 0,
+"e": "O Microsoft Excel é um programa de",
+"a": [
+"desenho livre.",
+"proteção contra vírus.",
+"edição de vídeo.",
+"navegação na internet.",
+"planilhas eletrônicas."
+],
+"c": 4,
+"k": "Trabalha com células, fórmulas e gráficos.",
+"b": "Excel"
+},
+{
+"id": "2c0e7559",
+"n": 0,
+"e": "No Excel, as linhas são identificadas por",
+"a": [
+"letras.",
+"nomes de meses.",
+"números.",
+"cores.",
+"símbolos."
+],
+"c": 2,
+"k": "Colunas: letras. Linhas: números.",
+"b": "Células"
+},
+{
+"id": "874a8add",
+"n": 0,
+"e": "A célula na coluna B e na linha 10 é a",
+"a": [
+"B10.",
+"B1.",
+"10B.",
+"A10.",
+"J2."
+],
+"c": 0,
+"k": "Primeiro a coluna, depois a linha.",
+"b": "Células"
+},
+{
+"id": "55611acd",
+"n": 0,
+"e": "No Excel, o operador de adição é",
+"a": [
+"+.",
+"*.",
+"/.",
+"^.",
+"&."
+],
+"c": 0,
+"k": "O asterisco multiplica, e a barra divide.",
+"b": "Operadores"
+},
+{
+"id": "9db3f903",
+"n": 0,
+"e": "No Excel, o operador de potência é",
+"a": [
+"*.",
+"^.",
+"%.",
+"&.",
+"/."
+],
+"c": 1,
+"k": "=3^2 resulta em 9.",
+"b": "Operadores"
+},
+{
+"id": "0dc1ed81",
+"n": 0,
+"e": "A fórmula =5*4 resulta, no Excel, em",
+"a": [
+"1.",
+"54.",
+"9.",
+"20.",
+"1,25."
+],
+"c": 3,
+"k": "O asterisco indica multiplicação.",
+"b": "Fórmulas"
+},
+{
+"id": "eef24c35",
+"n": 0,
+"e": "A fórmula =20/4 resulta, no Excel, em",
+"a": [
+"24.",
+"4.",
+"16.",
+"80.",
+"5."
+],
+"c": 4,
+"k": "A barra indica divisão.",
+"b": "Fórmulas"
+},
+{
+"id": "4fb8592b",
+"n": 0,
+"e": "Com A1 = 15 e A2 = 5, a fórmula =A1-A2 resulta em",
+"a": [
+"3.",
+"−10.",
+"10.",
+"20.",
+"75."
+],
+"c": 2,
+"k": "15 menos 5.",
+"b": "Fórmulas"
+},
+{
+"id": "3057126e",
+"n": 0,
+"e": "O intervalo B2:B6 contém",
+"a": [
+"5 células.",
+"6 células.",
+"2 células.",
+"3 células.",
+"4 células."
+],
+"c": 0,
+"k": "Linhas 2, 3, 4, 5 e 6.",
+"b": "Intervalos"
+},
+{
+"id": "e8cb4427",
+"n": 0,
+"e": "Os dois-pontos, em =SOMA(B1:B9), significam",
+"a": [
+"e.",
+"menos.",
+"vezes.",
+"até.",
+"ou."
+],
+"c": 3,
+"k": "O ponto e vírgula separa itens, com sentido de \"e\".",
+"b": "Intervalos"
+},
+{
+"id": "76b6adf0",
+"n": 0,
+"e": "O botão AutoSoma do Excel insere a função",
+"a": [
+"MÍNIMO.",
+"HOJE.",
+"SE.",
+"PROCV.",
+"SOMA."
+],
+"c": 4,
+"k": "O símbolo é a letra grega sigma (Σ).",
+"b": "Funções"
+},
+{
+"id": "213faaee",
+"n": 0,
+"e": "A função do Excel que retorna a data atual é",
+"a": [
+"MÁXIMO.",
+"SOMA.",
+"HOJE.",
+"SE.",
+"CONT.SE."
+],
+"c": 2,
+"k": "Escreve-se =HOJE(). A função AGORA traz data e hora.",
+"b": "Funções"
+},
+{
+"id": "15c11317",
+"n": 0,
+"e": "Para editar o conteúdo da célula selecionada no Excel, usa-se a tecla",
+"a": [
+"Esc.",
+"F2.",
+"F7.",
+"F5.",
+"F12."
+],
+"c": 1,
+"k": "A mesma tecla renomeia arquivos no Explorador do Windows.",
+"b": "Edição"
+},
+{
+"id": "b0a5d3b8",
+"n": 0,
+"e": "No Excel, após digitar um dado, a tecla que confirma e desce uma célula é",
+"a": [
+"Home.",
+"Enter.",
+"Alt.",
+"Tab.",
+"Esc."
+],
+"c": 1,
+"k": "Tab confirma e vai para a direita; Esc cancela.",
+"b": "Edição"
+},
+{
+"id": "34bd5e55",
+"n": 0,
+"e": "No Excel, a tecla Tab, após a digitação, leva a seleção para",
+"a": [
+"a célula acima.",
+"outra pasta.",
+"a célula à direita.",
+"o início da planilha.",
+"a célula abaixo."
+],
+"c": 2,
+"k": "Enter vai para baixo.",
+"b": "Edição"
+},
+{
+"id": "d897b5c5",
+"n": 0,
+"e": "O gráfico mais usado para mostrar partes de um todo é o de",
+"a": [
+"radar.",
+"linhas.",
+"dispersão.",
+"ações.",
+"pizza."
+],
+"c": 4,
+"k": "Cada fatia representa uma parte do total.",
+"b": "Gráficos"
+},
+{
+"id": "1a332243",
+"n": 0,
+"e": "O gráfico mais indicado para mostrar a evolução ao longo dos meses é o de",
+"a": [
+"linhas.",
+"caixa.",
+"mapa.",
+"rosca.",
+"pizza."
+],
+"c": 0,
+"k": "A linha mostra tendência no tempo.",
+"b": "Gráficos"
+},
+{
+"id": "87bd7fad",
+"n": 0,
+"e": "O recurso do Excel que coloca nomes em ordem alfabética é",
+"a": [
+"Congelar.",
+"Imprimir.",
+"Proteger.",
+"Classificar.",
+"Mesclar."
+],
+"c": 3,
+"k": "Ordena de A a Z ou de Z a A.",
+"b": "Dados"
+},
+{
+"id": "542d3a05",
+"n": 0,
+"e": "O formato de célula que mostra o valor com \"R$\" é",
+"a": [
+"Científico.",
+"Data.",
+"Texto.",
+"Moeda.",
+"Fração."
+],
+"c": 3,
+"k": "O formato Contábil também mostra o símbolo.",
+"b": "Formatação"
+},
+{
+"id": "e31feeec",
+"n": 0,
+"e": "O arquivo do Excel, com suas várias planilhas, chama-se",
+"a": [
+"página de rosto.",
+"caixa de entrada.",
+"pasta de trabalho.",
+"banco de fontes.",
+"modelo de texto."
+],
+"c": 2,
+"k": "Cada guia é uma planilha.",
+"b": "Excel"
+},
+{
+"id": "7812bc63",
+"n": 0,
+"e": "Para inserir uma nova planilha na pasta de trabalho, clica-se",
+"a": [
+"na barra de fórmulas.",
+"no botão Fechar.",
+"na alça de preenchimento.",
+"na caixa de nome.",
+"no sinal de mais, ao lado das guias."
+],
+"c": 4,
+"k": "O atalho é Shift + F11.",
+"b": "Excel"
+},
+{
+"id": "54c0846b",
+"n": 0,
+"e": "O local que mostra o conteúdo ou a fórmula da célula ativa é a",
+"a": [
+"barra de tarefas.",
+"barra de fórmulas.",
+"régua.",
+"barra de status.",
+"barra de rolagem."
+],
+"c": 1,
+"k": "Na célula, aparece o resultado; na barra, a fórmula.",
+"b": "Excel"
+},
+{
 "id": "d220d960",
 "n": 1,
 "e": "No Excel, a fórmula que soma os valores das células A1 até A5 é",
@@ -557,6 +887,366 @@
 "b": "Excel, função SE"
 },
 {
+"id": "77ffb032",
+"n": 1,
+"e": "Com A1 = 2, A2 = 4 e A3 = 9, =MÉDIA(A1:A3) resulta em",
+"a": [
+"5.",
+"15.",
+"7,5.",
+"9.",
+"4."
+],
+"c": 0,
+"k": "(2 + 4 + 9) ÷ 3.",
+"b": "Funções"
+},
+{
+"id": "4090d479",
+"n": 1,
+"e": "Com A1 = 3, A2 = 8 e A3 = 5, =MÁXIMO(A1:A3)-MÍNIMO(A1:A3) resulta em",
+"a": [
+"3.",
+"11.",
+"8.",
+"5.",
+"16."
+],
+"c": 3,
+"k": "8 − 3.",
+"b": "Funções"
+},
+{
+"id": "14790d11",
+"n": 1,
+"e": "Com A1 = 4, A2 = 6 e A3 = 10, =SOMA(A1:A3)/2 resulta em",
+"a": [
+"5.",
+"7.",
+"10.",
+"20.",
+"14."
+],
+"c": 2,
+"k": "A soma é 20; dividida por 2, dá 10.",
+"b": "Funções"
+},
+{
+"id": "2d285e9f",
+"n": 1,
+"e": "A fórmula =(8+2)*3 resulta em",
+"a": [
+"14.",
+"30.",
+"24.",
+"13.",
+"26."
+],
+"c": 1,
+"k": "O parêntese é calculado primeiro.",
+"b": "Fórmulas"
+},
+{
+"id": "8abcd2c5",
+"n": 1,
+"e": "A fórmula =8+2*3 resulta em",
+"a": [
+"16.",
+"48.",
+"30.",
+"13.",
+"14."
+],
+"c": 4,
+"k": "A multiplicação vem antes da soma.",
+"b": "Fórmulas"
+},
+{
+"id": "f93dd2d4",
+"n": 1,
+"e": "A fórmula =2+3^2 resulta em",
+"a": [
+"11.",
+"8.",
+"13.",
+"25.",
+"10."
+],
+"c": 0,
+"k": "Potência primeiro: 3^2 = 9; depois 2 + 9.",
+"b": "Fórmulas"
+},
+{
+"id": "b991fd34",
+"n": 1,
+"e": "A fórmula =100*20% resulta em",
+"a": [
+"120.",
+"5.",
+"80.",
+"2.000.",
+"20."
+],
+"c": 4,
+"k": "20% vale 0,2.",
+"b": "Fórmulas"
+},
+{
+"id": "64dd50ea",
+"n": 1,
+"e": "Com A1 = 1, A2 = 2, A3 = 3 e A4 = 4, =SOMA(A1:A3;A4) resulta em",
+"a": [
+"10.",
+"5.",
+"7.",
+"4.",
+"6."
+],
+"c": 0,
+"k": "Soma o intervalo e mais a célula A4.",
+"b": "Funções"
+},
+{
+"id": "bf85b3d3",
+"n": 1,
+"e": "Com A1 = 1, A2 = 2, A3 = 3 e A4 = 4, =SOMA(A1;A4) resulta em",
+"a": [
+"6.",
+"10.",
+"3.",
+"5.",
+"4."
+],
+"c": 3,
+"k": "Ponto e vírgula soma só as duas células citadas.",
+"b": "Funções"
+},
+{
+"id": "557abb87",
+"n": 1,
+"e": "Com A1 = 5, a fórmula =SE(A1=5;\"Sim\";\"Não\") exibe",
+"a": [
+"Não",
+"VERDADEIRO",
+"Sim",
+"#NOME?",
+"5"
+],
+"c": 2,
+"k": "A condição é verdadeira.",
+"b": "Função SE"
+},
+{
+"id": "88cebdcb",
+"n": 1,
+"e": "Com A1 = 3, a fórmula =SE(A1>5;10;20) exibe",
+"a": [
+"3.",
+"20.",
+"10.",
+"5.",
+"30."
+],
+"c": 1,
+"k": "3 não é maior que 5: vale a segunda opção.",
+"b": "Função SE"
+},
+{
+"id": "58e72b71",
+"n": 1,
+"e": "Na função =SE(A;B;C), a parte C é o resultado quando a condição é",
+"a": [
+"numérica.",
+"verdadeira.",
+"falsa.",
+"repetida.",
+"vazia, apenas."
+],
+"c": 2,
+"k": "A é o teste; B, o resultado se verdadeiro.",
+"b": "Função SE"
+},
+{
+"id": "16288a51",
+"n": 1,
+"e": "A célula C2 contém =A2*B2. Copiada para C5, a fórmula será",
+"a": [
+"=A5*B5",
+"=D2*E2",
+"=A2*B2",
+"=A5*B2",
+"=C5*B5"
+],
+"c": 0,
+"k": "A referência relativa acompanha a linha.",
+"b": "Referências"
+},
+{
+"id": "48632ad5",
+"n": 1,
+"e": "A célula C2 contém =A2*B2. Copiada para D2, a fórmula será",
+"a": [
+"=B3*C3",
+"=B2*C2",
+"=A3*B3",
+"=A2*B2",
+"=C2*D2"
+],
+"c": 1,
+"k": "Ao copiar para a direita, mudam as colunas.",
+"b": "Referências"
+},
+{
+"id": "2374cecc",
+"n": 1,
+"e": "A célula B1 contém =$A$1+A2. Copiada para B2, a fórmula será",
+"a": [
+"=$B$1+B2",
+"=$A$2+A2",
+"=$A$1+A2",
+"=$A$2+A3",
+"=$A$1+A3"
+],
+"c": 4,
+"k": "Só a referência sem cifrão se ajusta.",
+"b": "Referências"
+},
+{
+"id": "71d7342a",
+"n": 1,
+"e": "Na referência $A1, ao copiar a fórmula para outras células,",
+"a": [
+"coluna e linha ficam fixas.",
+"coluna e linha variam.",
+"o valor é apagado.",
+"a coluna fica fixa, e a linha varia.",
+"a linha fica fixa, e a coluna varia."
+],
+"c": 3,
+"k": "O cifrão fixa o elemento que vem logo depois dele.",
+"b": "Referências"
+},
+{
+"id": "24813b73",
+"n": 1,
+"e": "Para alternar entre A1, $A$1, A$1 e $A1 durante a edição da fórmula, usa-se",
+"a": [
+"F9.",
+"F7.",
+"F2.",
+"F4.",
+"F12."
+],
+"c": 3,
+"k": "Cada toque muda o tipo de referência.",
+"b": "Referências"
+},
+{
+"id": "209e5f6f",
+"n": 1,
+"e": "As células A1 a A4 têm: 10, texto \"folga\", 20 e vazia. =CONT.NÚM(A1:A4) resulta em",
+"a": [
+"3.",
+"1.",
+"30.",
+"4.",
+"2."
+],
+"c": 4,
+"k": "Só conta números.",
+"b": "Funções"
+},
+{
+"id": "b4afd996",
+"n": 1,
+"e": "As células A1 a A4 têm: 10, texto \"folga\", 20 e vazia. =CONT.VALORES(A1:A4) resulta em",
+"a": [
+"3.",
+"1.",
+"2.",
+"30.",
+"4."
+],
+"c": 0,
+"k": "Conta todas as células não vazias.",
+"b": "Funções"
+},
+{
+"id": "7998175e",
+"n": 1,
+"e": "Os valores 5, 8, 12 e 20 estão em A1:A4. =CONT.SE(A1:A4;\">8\") resulta em",
+"a": [
+"1.",
+"2.",
+"32.",
+"4.",
+"3."
+],
+"c": 1,
+"k": "Só 12 e 20 são maiores que 8. O 8 não entra.",
+"b": "Funções"
+},
+{
+"id": "25af2079",
+"n": 1,
+"e": "Os valores 5, 8, 12 e 20 estão em A1:A4. =CONT.SE(A1:A4;\">=8\") resulta em",
+"a": [
+"1.",
+"2.",
+"3.",
+"40.",
+"4."
+],
+"c": 2,
+"k": "8, 12 e 20 atendem ao critério.",
+"b": "Funções"
+},
+{
+"id": "f22d6b25",
+"n": 1,
+"e": "Os valores 5, 8, 12 e 20 estão em A1:A4. =SOMASE(A1:A4;\">10\") resulta em",
+"a": [
+"12.",
+"2.",
+"45.",
+"20.",
+"32."
+],
+"c": 4,
+"k": "Soma 12 + 20.",
+"b": "Funções"
+},
+{
+"id": "e3e0a844",
+"n": 1,
+"e": "A função ARRED serve para",
+"a": [
+"mostrar a hora.",
+"arredondar um número.",
+"localizar erro.",
+"unir células.",
+"contar textos."
+],
+"c": 1,
+"k": "=ARRED(3,146;2) resulta em 3,15.",
+"b": "Funções"
+},
+{
+"id": "635dfd7f",
+"n": 1,
+"e": "=ARRED(7,864;1) resulta em",
+"a": [
+"7,86.",
+"7,8.",
+"7,9.",
+"8.",
+"7,87."
+],
+"c": 2,
+"k": "Uma casa decimal: 7,864 passa a 7,9.",
+"b": "Funções"
+},
+{
 "id": "f8dde9db",
 "n": 2,
 "e": "No Excel, a célula B1 contém =A1*$D$1. Ao copiar B1 para B2, a fórmula obtida será",
@@ -705,6 +1395,126 @@
 "c": 3,
 "k": "O critério com operador vai entre aspas. A SOMASE daria o total de horas, não de plantões.",
 "b": "Excel, funções"
+},
+{
+"id": "0133ee03",
+"n": 2,
+"e": "Relacione o erro à causa.\n1. #DIV/0!\n2. #NOME?\n3. #VALOR!\n( ) texto usado em conta\n( ) nome de função digitado errado\n( ) divisão por zero\nA sequência correta é",
+"a": [
+"3, 2, 1.",
+"1, 2, 3.",
+"2, 1, 3.",
+"2, 3, 1.",
+"3, 1, 2."
+],
+"c": 0,
+"k": "#REF! é outro erro comum, por célula excluída.",
+"b": "Erros"
+},
+{
+"id": "2e973a5b",
+"n": 2,
+"e": "Relacione a função ao uso.\n1. SOMASE\n2. CONT.SE\n3. PROCV\n( ) contar com critério\n( ) procurar valor em tabela\n( ) somar com critério\nA sequência correta é",
+"a": [
+"2, 1, 3.",
+"1, 2, 3.",
+"1, 3, 2.",
+"2, 3, 1.",
+"3, 2, 1."
+],
+"c": 3,
+"k": "\"SE\" no nome indica condição.",
+"b": "Funções"
+},
+{
+"id": "de319b4b",
+"n": 2,
+"e": "Analise as afirmativas.\nI. =SOMA(A1:A3) equivale a =A1+A2+A3, com números nas três células.\nII. =MÉDIA(A1:A3) equivale a =A1+A2+A3/3.\nIII. $ serve para fixar referência.\nEstá correto o que se afirma em",
+"a": [
+"I e II, apenas.",
+"II e III, apenas.",
+"I e III, apenas.",
+"I, II e III.",
+"III, apenas."
+],
+"c": 2,
+"k": "II está errada: faltam os parênteses, pois só A3 seria dividida.",
+"b": "Fórmulas"
+},
+{
+"id": "d9a3908b",
+"n": 2,
+"e": "A1 contém o preço 80, e B1, o desconto 25%. A fórmula do preço final é",
+"a": [
+"=A1/(1-B1)",
+"=A1*(1+B1)",
+"=A1*B1",
+"=A1*(1-B1)",
+"=A1-B1"
+],
+"c": 3,
+"k": "80 × 0,75 = 60.",
+"b": "Fórmulas"
+},
+{
+"id": "83317991",
+"n": 2,
+"e": "Com A1 = 6 e A2 = 9, a fórmula =SE(MÉDIA(A1:A2)>=7,5;\"Apto\";\"Inapto\") exibe",
+"a": [
+"Apto",
+"15",
+"Inapto",
+"7,5",
+"#VALOR!"
+],
+"c": 0,
+"k": "A média é 7,5, e o sinal >= aceita a igualdade.",
+"b": "Função SE"
+},
+{
+"id": "d1f84f6a",
+"n": 2,
+"e": "Com A1 = 10 e B1 = 0, a fórmula =SE(B1=0;\"Sem dado\";A1/B1) exibe",
+"a": [
+"#DIV/0!",
+"0",
+"#NOME?",
+"10",
+"Sem dado"
+],
+"c": 4,
+"k": "O teste evita a divisão por zero.",
+"b": "Função SE"
+},
+{
+"id": "9c03a4ce",
+"n": 2,
+"e": "Com A1 = 5 e B1 = 12, a fórmula =SE(E(A1>3;B1<10);\"X\";\"Y\") exibe",
+"a": [
+"12",
+"Y",
+"VERDADEIRO",
+"5",
+"X"
+],
+"c": 1,
+"k": "A função E exige as duas condições; 12 não é menor que 10.",
+"b": "Funções lógicas"
+},
+{
+"id": "476fa3bd",
+"n": 2,
+"e": "Com A1 = 5 e B1 = 12, a fórmula =SE(OU(A1>3;B1<10);\"X\";\"Y\") exibe",
+"a": [
+"X",
+"FALSO",
+"Y",
+"17",
+"12"
+],
+"c": 0,
+"k": "A função OU aceita uma condição verdadeira.",
+"b": "Funções lógicas"
 }
 ]
 }

@@ -1,0 +1,51 @@
+F|O valor de 3! (três fatorial) é|6.;;3.;;9.;;12.;;27.|3 × 2 × 1. ## Fatorial
+F|O valor de 4! é|24.;;12.;;16.;;20.;;8.|4 × 3 × 2 × 1. ## Fatorial
+F|Por definição, 0! é igual a|1.;;0.;;10.;;−1.;;2.|É uma convenção da análise combinatória. ## Fatorial
+F|Uma lanchonete tem 3 sanduíches e 5 sucos. O número de pedidos com um sanduíche e um suco é|15.;;8.;;10.;;12.;;20.|3 × 5. ## Princípio fundamental da contagem
+F|Um prédio tem 4 portas. De quantas formas alguém pode entrar por uma e sair por outra diferente?|12.;;16.;;8.;;7.;;4.|4 opções para entrar e 3 para sair. ## Princípio fundamental da contagem
+F|Um prédio tem 5 portas. De quantas formas alguém pode entrar e sair, podendo usar a mesma porta?|25.;;20.;;10.;;15.;;5.|5 × 5. ## Princípio fundamental da contagem
+F|De quantas formas 3 viaturas diferentes podem ser estacionadas em 3 vagas?|6.;;3.;;9.;;12.;;27.|3! = 6. ## Permutação
+F|De quantas formas 5 livros diferentes podem ser colocados em fila na estante?|120.;;25.;;60.;;24.;;20.|5! = 120. ## Permutação
+F|A probabilidade de um evento certo é|1.;;0.;;1/2.;;10.;;2.|Evento certo sempre ocorre: 100%. ## Probabilidade
+F|No lançamento de um dado comum, a probabilidade de sair o número 3 é|1/6.;;1/3.;;1/2.;;3/6.;;2/3.|Um caso favorável em seis. ## Probabilidade
+F|No lançamento de um dado comum, a probabilidade de sair número menor que 3 é|1/3.;;1/2.;;1/6.;;2/3.;;5/6.|Casos: 1 e 2, isto é, 2/6. ## Probabilidade
+F|Uma caixa tem 8 fichas vermelhas e 2 pretas. A probabilidade de sair preta é|1/5.;;1/4.;;1/2.;;1/10.;;4/5.|2 em 10. ## Probabilidade
+F|Em uma gaveta há 6 chaves, e só uma abre a porta. A probabilidade de acertar na primeira tentativa é|1/6.;;1/5.;;1/2.;;5/6.;;1/3.|Um caso favorável em seis. ## Probabilidade
+F|A chance de um rádio falhar é 5%. A chance de não falhar é|95%.;;5%.;;50%.;;90%.;;105%.|Evento complementar: 100% − 5%. ## Probabilidade
+F|A probabilidade de um evento é sempre um número entre|0 e 1.;;1 e 10.;;−1 e 1.;;0 e 10.;;1 e 100.|Em porcentagem, entre 0% e 100%. ## Probabilidade
+F|Para escolher presidente e secretário de uma comissão, a ordem importa. Trata-se de|arranjo.;;combinação.;;porcentagem.;;proporção.;;média.|Trocar os cargos gera resultado diferente. ## Arranjo
+F|Para escolher 3 agentes para a mesma equipe, sem cargos, usa-se|combinação.;;arranjo.;;permutação com repetição.;;regra de três.;;progressão.|A ordem não muda a equipe. ## Combinação
+F|Quantas duplas podem ser formadas com 4 pessoas?|6.;;4.;;8.;;12.;;16.|C(4,2) = 4 × 3 ÷ 2. ## Combinação
+F|Quantas duplas podem ser formadas com 5 pessoas?|10.;;5.;;20.;;25.;;15.|5 × 4 ÷ 2. ## Combinação
+F|Quantos anagramas tem a palavra PAZ?|6.;;3.;;9.;;12.;;4.|3! = 6, pois as letras são diferentes. ## Permutação
+M|Uma senha tem 4 algarismos, de 0 a 9, podendo repetir. O total de senhas é|10.000.;;5.040.;;1.000.;;40.;;9.999.|10 × 10 × 10 × 10. ## Princípio fundamental da contagem
+M|Uma senha tem 4 algarismos distintos, de 0 a 9. O total de senhas é|5.040.;;10.000.;;210.;;3.024.;;6.561.|10 × 9 × 8 × 7. ## Arranjo
+M|Quantos números de 3 algarismos distintos existem, usando 0 a 9 e sem começar por zero?|648.;;720.;;900.;;504.;;810.|9 × 9 × 8. ## Princípio fundamental da contagem
+M|Quantos números de 3 algarismos existem no sistema decimal, com repetição permitida?|900.;;1.000.;;999.;;720.;;648.|De 100 a 999: 9 × 10 × 10. ## Princípio fundamental da contagem
+M|Uma placa tem 3 letras (26 opções cada) seguidas de um algarismo (10 opções). O total de placas, com repetição, é|175.760.;;17.576.;;156.000.;;78.000.;;26.000.|26 × 26 × 26 × 10. ## Princípio fundamental da contagem
+M|Com 7 agentes, quantas equipes de 3 podem ser formadas?|35.;;21.;;210.;;42.;;30.|C(7,3) = 7 × 6 × 5 ÷ 6. ## Combinação
+M|Com 9 agentes, quantas equipes de 2 podem ser formadas?|36.;;72.;;18.;;81.;;45.|9 × 8 ÷ 2. ## Combinação
+M|Com 8 agentes, quantas equipes de 4 podem ser formadas?|70.;;56.;;1.680.;;32.;;84.|C(8,4) = 70. ## Combinação
+M|Escolher 5 pessoas de um grupo de 7 dá o mesmo total que escolher|2 de 7.;;3 de 7.;;5 de 9.;;1 de 7.;;4 de 7.|C(7,5) = C(7,2) = 21: escolher quem entra equivale a escolher quem fica fora. ## Combinação
+M|Entre 10 candidatos, serão escolhidos presidente, vice e secretário. O número de resultados possíveis é|720.;;120.;;30.;;1.000.;;27.|10 × 9 × 8: a ordem importa. ## Arranjo
+M|Em um torneio com 6 times, cada um joga uma vez contra cada outro. O total de jogos é|15.;;30.;;12.;;36.;;6.|C(6,2) = 15. ## Combinação
+M|Em um torneio com 6 times, cada dupla de times joga duas vezes, em ida e volta. O total de jogos é|30.;;15.;;36.;;12.;;60.|6 × 5 = 30. ## Arranjo
+M|Quantos anagramas tem a palavra ANA?|3.;;6.;;2.;;9.;;1.|3! ÷ 2!, pois a letra A se repete. ## Permutação com repetição
+M|Quantos anagramas tem a palavra ARARA?|10.;;120.;;20.;;60.;;12.|5! ÷ (3! × 2!) = 10. ## Permutação com repetição
+M|Quantos anagramas da palavra LIVRO começam pela letra L?|24.;;120.;;5.;;20.;;60.|Fixa-se o L e permutam-se as outras 4 letras: 4!. ## Permutação
+M|Quantos anagramas da palavra LIVRO terminam em vogal?|48.;;24.;;120.;;60.;;12.|2 vogais para a última posição × 4! = 48. ## Permutação
+M|No lançamento de dois dados comuns, a probabilidade de a soma ser 12 é|1/36.;;1/12.;;1/6.;;1/18.;;1/9.|Só o par (6, 6). ## Probabilidade
+M|No lançamento de dois dados comuns, a probabilidade de sair números iguais é|1/6.;;1/36.;;1/12.;;1/3.;;5/6.|Há 6 pares iguais em 36. ## Probabilidade
+M|No lançamento de dois dados comuns, a probabilidade de a soma ser 5 é|1/9.;;5/36.;;1/6.;;1/12.;;1/18.|Pares: (1,4), (2,3), (3,2) e (4,1): 4 em 36. ## Probabilidade
+M|No lançamento de três moedas, a probabilidade de saírem três caras é|1/8.;;1/3.;;1/6.;;3/8.;;1/2.|1/2 × 1/2 × 1/2. ## Probabilidade
+M|Sorteia-se um número de 1 a 30. A probabilidade de ser múltiplo de 6 é|1/6.;;1/5.;;1/3.;;2/15.;;1/10.|Múltiplos: 6, 12, 18, 24 e 30: 5 em 30. ## Probabilidade
+M|De um baralho de 52 cartas, a probabilidade de tirar uma carta de copas é|1/4.;;1/13.;;1/52.;;1/2.;;4/13.|São 13 de copas em 52. ## Probabilidade
+M|Em um grupo com 15 homens e 10 mulheres, sorteia-se uma pessoa. A probabilidade de ser mulher é|40%.;;10%.;;60%.;;66%.;;25%.|10 em 25. ## Probabilidade
+M|Duas chaves são tiradas, sem reposição, de um molho com 3 boas e 2 ruins. A probabilidade de ambas serem boas é|3/10.;;9/25.;;3/5.;;1/2.;;6/25.|3/5 × 2/4 = 6/20. ## Probabilidade
+D|De quantas maneiras 6 pessoas podem formar uma fila, com Ana sempre na primeira posição?|120.;;720.;;600.;;24.;;60.|Fixada Ana, permutam-se 5 pessoas: 5!. ## Permutação
+D|De quantas maneiras 5 pessoas podem formar uma fila com Ana e Bia separadas?|72.;;48.;;120.;;96.;;60.|Total 120 menos juntas 48. ## Permutação
+D|De 5 homens e 5 mulheres, formam-se equipes de 3 com pelo menos um homem e uma mulher. O número de equipes é|100.;;120.;;110.;;50.;;90.|C(10,3) = 120, menos 10 só de homens e 10 só de mulheres. ## Combinação
+D|Uma urna tem 4 bolas brancas e 5 pretas. Retiram-se duas, sem reposição. A probabilidade de serem da mesma cor é|4/9.;;5/9.;;1/2.;;41/81.;;5/18.|(6 + 10) ÷ 36 = 16/36. ## Probabilidade
+D|A chance de cada câmera falhar é 10%, de forma independente. A probabilidade de pelo menos uma entre duas falhar é|19%.;;20%.;;10%.;;1%.;;81%.|1 − 0,9 × 0,9 = 0,19. ## Probabilidade
+D|Sorteia-se um agente entre 50. Vinte são motoristas, 15 são socorristas e 5 são as duas coisas. A probabilidade de ser motorista ou socorrista é|3/5.;;7/10.;;4/5.;;1/2.;;2/5.|(20 + 15 − 5) ÷ 50. ## Probabilidade da união
+D|Lançou-se um dado comum e saiu número par. A probabilidade de ter sido o 6 é|1/3.;;1/6.;;1/2.;;2/3.;;1/4.|O espaço se reduz a 2, 4 e 6. ## Probabilidade condicional

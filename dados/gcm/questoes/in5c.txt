@@ -1,0 +1,54 @@
+F|O Microsoft Excel é um programa de|planilhas eletrônicas.;;edição de vídeo.;;navegação na internet.;;proteção contra vírus.;;desenho livre.|Trabalha com células, fórmulas e gráficos. ## Excel
+F|No Excel, as linhas são identificadas por|números.;;letras.;;cores.;;símbolos.;;nomes de meses.|Colunas: letras. Linhas: números. ## Células
+F|A célula na coluna B e na linha 10 é a|B10.;;10B.;;B1.;;J2.;;A10.|Primeiro a coluna, depois a linha. ## Células
+F|No Excel, o operador de adição é|+.;;*.;;/.;;^.;;&.|O asterisco multiplica, e a barra divide. ## Operadores
+F|No Excel, o operador de potência é|^.;;*.;;/.;;%.;;&.|=3^2 resulta em 9. ## Operadores
+F|A fórmula =5*4 resulta, no Excel, em|20.;;9.;;54.;;1.;;1,25.|O asterisco indica multiplicação. ## Fórmulas
+F|A fórmula =20/4 resulta, no Excel, em|5.;;80.;;16.;;24.;;4.|A barra indica divisão. ## Fórmulas
+F|Com A1 = 15 e A2 = 5, a fórmula =A1-A2 resulta em|10.;;20.;;3.;;75.;;−10.|15 menos 5. ## Fórmulas
+F|O intervalo B2:B6 contém|5 células.;;4 células.;;6 células.;;2 células.;;3 células.|Linhas 2, 3, 4, 5 e 6. ## Intervalos
+F|Os dois-pontos, em =SOMA(B1:B9), significam|até.;;e.;;ou.;;menos.;;vezes.|O ponto e vírgula separa itens, com sentido de "e". ## Intervalos
+F|O botão AutoSoma do Excel insere a função|SOMA.;;SE.;;PROCV.;;HOJE.;;MÍNIMO.|O símbolo é a letra grega sigma (Σ). ## Funções
+F|A função do Excel que retorna a data atual é|HOJE.;;SOMA.;;MÁXIMO.;;SE.;;CONT.SE.|Escreve-se =HOJE(). A função AGORA traz data e hora. ## Funções
+F|Para editar o conteúdo da célula selecionada no Excel, usa-se a tecla|F2.;;F5.;;F7.;;F12.;;Esc.|A mesma tecla renomeia arquivos no Explorador do Windows. ## Edição
+F|No Excel, após digitar um dado, a tecla que confirma e desce uma célula é|Enter.;;Esc.;;Tab.;;Home.;;Alt.|Tab confirma e vai para a direita; Esc cancela. ## Edição
+F|No Excel, a tecla Tab, após a digitação, leva a seleção para|a célula à direita.;;a célula abaixo.;;o início da planilha.;;outra pasta.;;a célula acima.|Enter vai para baixo. ## Edição
+F|O gráfico mais usado para mostrar partes de um todo é o de|pizza.;;linhas.;;dispersão.;;radar.;;ações.|Cada fatia representa uma parte do total. ## Gráficos
+F|O gráfico mais indicado para mostrar a evolução ao longo dos meses é o de|linhas.;;pizza.;;rosca.;;mapa.;;caixa.|A linha mostra tendência no tempo. ## Gráficos
+F|O recurso do Excel que coloca nomes em ordem alfabética é|Classificar.;;Mesclar.;;Congelar.;;Imprimir.;;Proteger.|Ordena de A a Z ou de Z a A. ## Dados
+F|O formato de célula que mostra o valor com "R$" é|Moeda.;;Texto.;;Data.;;Fração.;;Científico.|O formato Contábil também mostra o símbolo. ## Formatação
+F|O arquivo do Excel, com suas várias planilhas, chama-se|pasta de trabalho.;;página de rosto.;;banco de fontes.;;caixa de entrada.;;modelo de texto.|Cada guia é uma planilha. ## Excel
+F|Para inserir uma nova planilha na pasta de trabalho, clica-se|no sinal de mais, ao lado das guias.;;na barra de fórmulas.;;no botão Fechar.;;na alça de preenchimento.;;na caixa de nome.|O atalho é Shift + F11. ## Excel
+F|O local que mostra o conteúdo ou a fórmula da célula ativa é a|barra de fórmulas.;;barra de tarefas.;;barra de rolagem.;;barra de status.;;régua.|Na célula, aparece o resultado; na barra, a fórmula. ## Excel
+M|Com A1 = 2, A2 = 4 e A3 = 9, =MÉDIA(A1:A3) resulta em|5.;;15.;;4.;;9.;;7,5.|(2 + 4 + 9) ÷ 3. ## Funções
+M|Com A1 = 3, A2 = 8 e A3 = 5, =MÁXIMO(A1:A3)-MÍNIMO(A1:A3) resulta em|5.;;8.;;3.;;11.;;16.|8 − 3. ## Funções
+M|Com A1 = 4, A2 = 6 e A3 = 10, =SOMA(A1:A3)/2 resulta em|10.;;20.;;7.;;5.;;14.|A soma é 20; dividida por 2, dá 10. ## Funções
+M|A fórmula =(8+2)*3 resulta em|30.;;14.;;13.;;24.;;26.|O parêntese é calculado primeiro. ## Fórmulas
+M|A fórmula =8+2*3 resulta em|14.;;30.;;13.;;16.;;48.|A multiplicação vem antes da soma. ## Fórmulas
+M|A fórmula =2+3^2 resulta em|11.;;25.;;8.;;10.;;13.|Potência primeiro: 3^2 = 9; depois 2 + 9. ## Fórmulas
+M|A fórmula =100*20% resulta em|20.;;2.000.;;120.;;80.;;5.|20% vale 0,2. ## Fórmulas
+M|Com A1 = 1, A2 = 2, A3 = 3 e A4 = 4, =SOMA(A1:A3;A4) resulta em|10.;;6.;;5.;;7.;;4.|Soma o intervalo e mais a célula A4. ## Funções
+M|Com A1 = 1, A2 = 2, A3 = 3 e A4 = 4, =SOMA(A1;A4) resulta em|5.;;10.;;4.;;3.;;6.|Ponto e vírgula soma só as duas células citadas. ## Funções
+M|Com A1 = 5, a fórmula =SE(A1=5;"Sim";"Não") exibe|Sim;;Não;;5;;VERDADEIRO;;#NOME?|A condição é verdadeira. ## Função SE
+M|Com A1 = 3, a fórmula =SE(A1>5;10;20) exibe|20.;;10.;;3.;;5.;;30.|3 não é maior que 5: vale a segunda opção. ## Função SE
+M|Na função =SE(A;B;C), a parte C é o resultado quando a condição é|falsa.;;verdadeira.;;vazia, apenas.;;numérica.;;repetida.|A é o teste; B, o resultado se verdadeiro. ## Função SE
+M|A célula C2 contém =A2*B2. Copiada para C5, a fórmula será|=A5*B5;;=A2*B2;;=C5*B5;;=A5*B2;;=D2*E2|A referência relativa acompanha a linha. ## Referências
+M|A célula C2 contém =A2*B2. Copiada para D2, a fórmula será|=B2*C2;;=A2*B2;;=A3*B3;;=C2*D2;;=B3*C3|Ao copiar para a direita, mudam as colunas. ## Referências
+M|A célula B1 contém =$A$1+A2. Copiada para B2, a fórmula será|=$A$1+A3;;=$A$2+A3;;=$A$1+A2;;=$B$1+B2;;=$A$2+A2|Só a referência sem cifrão se ajusta. ## Referências
+M|Na referência $A1, ao copiar a fórmula para outras células,|a coluna fica fixa, e a linha varia.;;a linha fica fixa, e a coluna varia.;;coluna e linha ficam fixas.;;coluna e linha variam.;;o valor é apagado.|O cifrão fixa o elemento que vem logo depois dele. ## Referências
+M|Para alternar entre A1, $A$1, A$1 e $A1 durante a edição da fórmula, usa-se|F4.;;F2.;;F7.;;F9.;;F12.|Cada toque muda o tipo de referência. ## Referências
+M|As células A1 a A4 têm: 10, texto "folga", 20 e vazia. =CONT.NÚM(A1:A4) resulta em|2.;;3.;;4.;;1.;;30.|Só conta números. ## Funções
+M|As células A1 a A4 têm: 10, texto "folga", 20 e vazia. =CONT.VALORES(A1:A4) resulta em|3.;;2.;;4.;;1.;;30.|Conta todas as células não vazias. ## Funções
+M|Os valores 5, 8, 12 e 20 estão em A1:A4. =CONT.SE(A1:A4;">8") resulta em|2.;;3.;;1.;;32.;;4.|Só 12 e 20 são maiores que 8. O 8 não entra. ## Funções
+M|Os valores 5, 8, 12 e 20 estão em A1:A4. =CONT.SE(A1:A4;">=8") resulta em|3.;;2.;;1.;;40.;;4.|8, 12 e 20 atendem ao critério. ## Funções
+M|Os valores 5, 8, 12 e 20 estão em A1:A4. =SOMASE(A1:A4;">10") resulta em|32.;;2.;;45.;;20.;;12.|Soma 12 + 20. ## Funções
+M|A função ARRED serve para|arredondar um número.;;contar textos.;;mostrar a hora.;;localizar erro.;;unir células.|=ARRED(3,146;2) resulta em 3,15. ## Funções
+M|=ARRED(7,864;1) resulta em|7,9.;;7,8.;;8.;;7,86.;;7,87.|Uma casa decimal: 7,864 passa a 7,9. ## Funções
+D|Relacione o erro à causa.\n1. #DIV/0!\n2. #NOME?\n3. #VALOR!\n( ) texto usado em conta\n( ) nome de função digitado errado\n( ) divisão por zero\nA sequência correta é|3, 2, 1.;;1, 2, 3.;;2, 3, 1.;;3, 1, 2.;;2, 1, 3.|#REF! é outro erro comum, por célula excluída. ## Erros
+D|Relacione a função ao uso.\n1. SOMASE\n2. CONT.SE\n3. PROCV\n( ) contar com critério\n( ) procurar valor em tabela\n( ) somar com critério\nA sequência correta é|2, 3, 1.;;1, 2, 3.;;3, 2, 1.;;2, 1, 3.;;1, 3, 2.|"SE" no nome indica condição. ## Funções
+D|Analise as afirmativas.\nI. =SOMA(A1:A3) equivale a =A1+A2+A3, com números nas três células.\nII. =MÉDIA(A1:A3) equivale a =A1+A2+A3/3.\nIII. $ serve para fixar referência.\nEstá correto o que se afirma em|I e III, apenas.;;I e II, apenas.;;II e III, apenas.;;III, apenas.;;I, II e III.|II está errada: faltam os parênteses, pois só A3 seria dividida. ## Fórmulas
+D|A1 contém o preço 80, e B1, o desconto 25%. A fórmula do preço final é|=A1*(1-B1);;=A1-B1;;=A1*B1;;=A1/(1-B1);;=A1*(1+B1)|80 × 0,75 = 60. ## Fórmulas
+D|Com A1 = 6 e A2 = 9, a fórmula =SE(MÉDIA(A1:A2)>=7,5;"Apto";"Inapto") exibe|Apto;;Inapto;;7,5;;15;;#VALOR!|A média é 7,5, e o sinal >= aceita a igualdade. ## Função SE
+D|Com A1 = 10 e B1 = 0, a fórmula =SE(B1=0;"Sem dado";A1/B1) exibe|Sem dado;;#DIV/0!;;0;;10;;#NOME?|O teste evita a divisão por zero. ## Função SE
+D|Com A1 = 5 e B1 = 12, a fórmula =SE(E(A1>3;B1<10);"X";"Y") exibe|Y;;X;;VERDADEIRO;;5;;12|A função E exige as duas condições; 12 não é menor que 10. ## Funções lógicas
+D|Com A1 = 5 e B1 = 12, a fórmula =SE(OU(A1>3;B1<10);"X";"Y") exibe|X;;Y;;FALSO;;17;;12|A função OU aceita uma condição verdadeira. ## Funções lógicas
