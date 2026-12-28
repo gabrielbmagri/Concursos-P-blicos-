@@ -3,7 +3,7 @@
 uso: python3 dados/gcm/vade.py <pasta com os htm do Planalto>   (baixa o que faltar)
 Saída: painel/gcm/v/<id>.json e painel/gcm/v/indice.json.
 
-- LEIS: id, nome, apelido, matéria, fonte e recorte. Recorte: "1-9,11" (artigos) e,
+- LEIS: id, nome, apelido, fonte e recorte, na ordem do menu. Cada lei aparece uma vez só, com tudo o que cai dela. Recorte: "1-9,11" (artigos) e,
   com colchetes, partes do artigo: "5[caput,I-IV,§2]".
 - Fonte terminada em .txt fica em dados/gcm/leis (textos fora do Planalto).
 - O edital (17.6 e 17.7) só cobra norma publicada até 18/11/2026: o que veio nas normas
@@ -20,55 +20,86 @@ NOTAS = re.compile(r"\((?:Reda[çc]|Inclu|Vide|Renumer|Vig[êe]|Acresc|Regula|Pr
 ROT = re.compile(r"^\W{0,3}(Art\s?\.? ?\d[\d.]*\s?[ºo°ª]?(?:-[A-Z]{1,2})?|§ ?\d+\s?[ºo°]?(?:-[A-Z])?|Parágrafo único|[IVXLC]+(?:-[A-Z])?(?= ?[-–.])|[a-z]\)|Pena|\d+\.)", re.I)
 
 LEIS = [
-    # Noções de Direitos Humanos
-    ("cfdh", "Constituição Federal", "Tratados de direitos humanos", "dh", "cf|constituicao/constituicaocompilado.htm", "5[§2,§3]"),
-    ("dudh", "Declaração Universal dos Direitos Humanos", "ONU, 1948", "dh", "dudh.txt", ""),
-    ("cadh", "Pacto de São José da Costa Rica", "Convenção Americana, Decreto 678/1992", "dh", "d678|decreto/d0678.htm", "1,4,5,7,8,11"),
-    ("bangkok", "Regras de Bangkok", "Mulheres presas, Resolução ONU 2010/16", "dh", "bangkok.txt", ""),
-    ("cat", "Convenção da ONU contra a Tortura", "Decreto 40/1991", "dh", "d40|decreto/1990-1994/d0040.htm", "1"),
-    ("l9455", "Lei de Tortura", "Lei 9.455/1997", "dh", "l9455|leis/l9455.htm", "1-4"),
-    ("conduta", "Código de Conduta para Agentes da Lei", "ONU, Resolução 34/169", "dh", "conduta.txt", ""),
-    ("pbuf", "Princípios Básicos sobre o Uso da Força", "ONU, 1990", "dh", "pbuf.txt", ""),
-    ("p855", "Portaria do Uso da Força", "Portaria MJSP 855/2025", "dh", "p855.txt", ""),
-    ("l7716", "Lei do Racismo", "Lei 7.716/1989", "dh", "l7716|leis/l7716.htm", "1,2-A,20"),
-    ("l11340", "Lei Maria da Penha", "Lei 11.340/2006", "dh", "mp|_ato2004-2006/2006/lei/l11340.htm", "5,7,22,24-A"),
-    ("d7053", "População em Situação de Rua", "Decreto 7.053/2009", "dh", "d7053|_ato2007-2010/2009/decreto/d7053.htm", "1[§unico],5"),
-    # Penal e Processual Penal
-    ("cp", "Código Penal", "Decreto-Lei 2.848/1940", "dp", "cp|decreto-lei/del2848compilado.htm", "1,2,13-18,23-29,121[caput,§1,§2],121-A,121-B,129,135,147,147-A,147-B,147-C,155,157,163,180,180-A,312,316,317,319,327,329,330,331,333"),
-    ("cpp", "Código de Processo Penal", "Decreto-Lei 3.689/1941", "pp", "cpp|decreto-lei/del3689compilado.htm", "4-6,158-A,158-B,158-C,158-D,158-E,158-F,240,244,301-306,310"),
-    ("d8858", "Uso de Algemas", "Decreto 8.858/2016", "pp", "d8858|_ato2015-2018/2016/decreto/d8858.htm", "1-4"),
-    ("sv", "Súmulas Vinculantes", "STF, súmulas 11 e 25", "pp", "sv.txt", ""),
-    # Legislação extravagante
-    ("l13022", "Estatuto Geral das Guardas Municipais", "Lei 13.022/2014", "le", "l13022|_ato2011-2014/2014/lei/l13022.htm", "1-22"),
-    ("l2872", "Lei da Guarda de Angra", "Lei Municipal 2.872/2012", "le", "l2872.txt", ""),
-    ("l10826", "Estatuto do Desarmamento", "Lei 10.826/2003", "le", "l10826|leis/2003/l10.826compilado.htm", "6[caput,III,IV,§3],12,14,15,16,20"),
-    ("l13869", "Lei de Abuso de Autoridade", "Lei 13.869/2019", "le", "l13869|_ato2019-2022/2019/lei/l13869.htm", "1-8,13,15-A,16,22-25,28,33,38"),
-    ("l13060", "Instrumentos de Menor Potencial Ofensivo", "Lei 13.060/2014", "le", "l13060|_ato2011-2014/2014/lei/l13060.htm", "1-8"),
-    ("d12341", "Decreto do Uso da Força", "Decreto 12.341/2024", "le", "d12341|_ato2023-2026/2024/decreto/d12341.htm", "1-11"),
-    ("l9099", "Lei dos Juizados Especiais", "Lei 9.099/1995", "le", "l9099|leis/l9099.htm", "1-97"),
-    ("ctb", "Código de Trânsito Brasileiro", "Lei 9.503/1997", "le", "ctb|leis/l9503compilado.htm", "24,161-312,312-A,312-B"),
-    ("r947", "Resolução CONTRAN 947/2022", "Resolução do CONTRAN", "le", "r947.txt", ""),
-    ("r996", "Resolução CONTRAN 996/2023", "Ciclomotores, bicicletas elétricas e autopropelidos", "le", "r996.txt", ""),
-    ("eca", "Estatuto da Criança e do Adolescente", "Lei 8.069/1990", "le", "l8069|leis/l8069compilado.htm", "2,13,103-109,171-178"),
-    ("l9605", "Lei de Crimes Ambientais", "Lei 9.605/1998", "le", "l9605|leis/l9605.htm", "29,32,38,38-A,40,41,54,62,63,65,70"),
-    # Administrativo
-    ("cfda", "Constituição Federal", "Administração e servidores", "da", "cf|constituicao/constituicaocompilado.htm", "37[caput,I-V,§6],41"),
-    ("ctn", "Código Tributário Nacional", "Poder de polícia, Lei 5.172/1966", "da", "ctn|leis/l5172compilado.htm", "78"),
-    ("l412", "Estatuto do Servidor de Angra", "Lei Municipal 412/1995", "da", "l412.txt", ""),
-    ("cc", "Código Civil", "Bens públicos, Lei 10.406/2002", "da", "cc|leis/2002/l10406compilada.htm", "98-103"),
-    ("l8429", "Lei de Improbidade Administrativa", "Lei 8.429/1992", "da", "l8429|leis/l8429compilada.htm", "1,9-12"),
-    # Constitucional
-    ("cf", "Constituição Federal", "Princípios, direitos, Município, segurança e ambiente", "dc", "cf|constituicao/constituicaocompilado.htm",
-     "1-4,5[caput,I-IV,X,XI,XV,XVI,XLI-XLIII,XLIX,LIV-LVII,LXI-LXVI,LXVIII,LXIX],18,21[caput,XXIII],22[caput,XXVI],23[caput,III,IV,VI,VII],29-31,144,177[caput,V],216[caput,I-V,§1],225[caput,§1,III,§3,§4,§6]"),
-    ("l4118", "Lei da CNEN", "Lei 4.118/1962", "dc", "l4118|leis/l4118.htm", "1-4"),
-    ("l7781", "Lei 7.781/1989", "Altera a política nuclear (Lei 6.189/1974)", "dc", "l7781|leis/l7781.htm", "*"),
-    ("l10308", "Lei dos Rejeitos Radioativos", "Lei 10.308/2001", "dc", "l10308|leis/leis_2001/l10308.htm", "1-13"),
-    ("l12731", "Lei do SIPRON", "Lei 12.731/2012", "dc", "l12731|_ato2011-2014/2012/lei/l12731.htm", "1-6"),
-    ("l14222", "Lei da Autoridade Nacional de Segurança Nuclear", "Lei 14.222/2021", "dc", "l14222|_ato2019-2022/2021/lei/l14222.htm", "1-6"),
-    ("l14514", "Lei dos Minérios Nucleares", "Lei 14.514/2022", "dc", "l14514|_ato2019-2022/2022/lei/l14514.htm", "1-8"),
-    ("l13675", "Lei do Susp", "Lei 13.675/2018", "dc", "l13675|_ato2015-2018/2018/lei/l13675.htm", "*"),
-    # Informática
-    ("lgpd", "Lei Geral de Proteção de Dados", "Lei 13.709/2018", "in", "lgpd|_ato2015-2018/2018/lei/l13709compilado.htm", "5[caput,I,II],6"),
+    ("cf", "Constituição Federal", "Todos os artigos do edital", "cf|constituicao/constituicaocompilado.htm",
+     "1-4,5[caput,I-IV,X,XI,XV,XVI,XLI-XLIII,XLIX,LIV-LVII,LXI-LXVI,LXVIII,LXIX,§2,§3],18,21[caput,XXIII],22[caput,XXVI],23[caput,III,IV,VI,VII],29,30,31,37[caput,I-V,§6],41,144,177[caput,V],216[caput,I-V,§1],225[caput,§1,III,§3,§4,§6]"),
+    ("sv", "Súmulas Vinculantes", "STF, súmulas 11 e 25", "sv.txt",
+     ""),
+    ("cp", "Código Penal", "Decreto-Lei 2.848/1940", "cp|decreto-lei/del2848compilado.htm",
+     "1,2,13-18,23-29,121[caput,§1,§2],121-A,121-B,129,135,147,147-A,147-B,147-C,155,157,163,180,180-A,312,316,317,319,327,329,330,331,333"),
+    ("cpp", "Código de Processo Penal", "Decreto-Lei 3.689/1941", "cpp|decreto-lei/del3689compilado.htm",
+     "4-6,158-A,158-B,158-C,158-D,158-E,158-F,240,244,301-306,310"),
+    ("ctb", "Código de Trânsito Brasileiro", "Lei 9.503/1997", "ctb|leis/l9503compilado.htm",
+     "24,161-312,312-A,312-B"),
+    ("cc", "Código Civil", "Bens públicos, Lei 10.406/2002", "cc|leis/2002/l10406compilada.htm",
+     "98-103"),
+    ("ctn", "Código Tributário Nacional", "Poder de polícia, Lei 5.172/1966", "ctn|leis/l5172compilado.htm",
+     "78"),
+    ("eca", "Estatuto da Criança e do Adolescente", "Lei 8.069/1990", "l8069|leis/l8069compilado.htm",
+     "2,13,103-109,171-178"),
+    ("l13022", "Estatuto Geral das Guardas Municipais", "Lei 13.022/2014", "l13022|_ato2011-2014/2014/lei/l13022.htm",
+     "1-22"),
+    ("l10826", "Estatuto do Desarmamento", "Lei 10.826/2003", "l10826|leis/2003/l10.826compilado.htm",
+     "6[caput,III,IV,§3],12,14,15,16,20"),
+    ("l13869", "Lei de Abuso de Autoridade", "Lei 13.869/2019", "l13869|_ato2019-2022/2019/lei/l13869.htm",
+     "1-8,13,15-A,16,22-25,28,33,38"),
+    ("l11340", "Lei Maria da Penha", "Lei 11.340/2006", "mp|_ato2004-2006/2006/lei/l11340.htm",
+     "5,7,22,24-A"),
+    ("l9455", "Lei de Tortura", "Lei 9.455/1997", "l9455|leis/l9455.htm",
+     "1-4"),
+    ("l7716", "Lei do Racismo", "Lei 7.716/1989", "l7716|leis/l7716.htm",
+     "1,2-A,20"),
+    ("l9605", "Lei de Crimes Ambientais", "Lei 9.605/1998", "l9605|leis/l9605.htm",
+     "29,32,38,38-A,40,41,54,62,63,65,70"),
+    ("l9099", "Lei dos Juizados Especiais", "Lei 9.099/1995", "l9099|leis/l9099.htm",
+     "1-97"),
+    ("l8429", "Lei de Improbidade Administrativa", "Lei 8.429/1992", "l8429|leis/l8429compilada.htm",
+     "1,9-12"),
+    ("l13675", "Lei do Susp", "Lei 13.675/2018", "l13675|_ato2015-2018/2018/lei/l13675.htm",
+     "*"),
+    ("l13060", "Instrumentos de Menor Potencial Ofensivo", "Lei 13.060/2014", "l13060|_ato2011-2014/2014/lei/l13060.htm",
+     "1-8"),
+    ("lgpd", "Lei Geral de Proteção de Dados", "Lei 13.709/2018", "lgpd|_ato2015-2018/2018/lei/l13709compilado.htm",
+     "5[caput,I,II],6"),
+    ("l4118", "Lei da CNEN", "Lei 4.118/1962", "l4118|leis/l4118.htm",
+     "1-4"),
+    ("l7781", "Lei 7.781/1989", "Altera a política nuclear (Lei 6.189/1974)", "l7781|leis/l7781.htm",
+     "*"),
+    ("l10308", "Lei dos Rejeitos Radioativos", "Lei 10.308/2001", "l10308|leis/leis_2001/l10308.htm",
+     "1-13"),
+    ("l12731", "Lei do SIPRON", "Lei 12.731/2012", "l12731|_ato2011-2014/2012/lei/l12731.htm",
+     "1-6"),
+    ("l14222", "Lei da Autoridade Nacional de Segurança Nuclear", "Lei 14.222/2021", "l14222|_ato2019-2022/2021/lei/l14222.htm",
+     "1-6"),
+    ("l14514", "Lei dos Minérios Nucleares", "Lei 14.514/2022", "l14514|_ato2019-2022/2022/lei/l14514.htm",
+     "1-8"),
+    ("d12341", "Decreto do Uso da Força", "Decreto 12.341/2024", "d12341|_ato2023-2026/2024/decreto/d12341.htm",
+     "1-11"),
+    ("p855", "Portaria do Uso da Força", "Portaria MJSP 855/2025", "p855.txt",
+     ""),
+    ("d8858", "Uso de Algemas", "Decreto 8.858/2016", "d8858|_ato2015-2018/2016/decreto/d8858.htm",
+     "1-4"),
+    ("d7053", "População em Situação de Rua", "Decreto 7.053/2009", "d7053|_ato2007-2010/2009/decreto/d7053.htm",
+     "1[§unico],5"),
+    ("r996", "Resolução CONTRAN 996/2023", "Ciclomotores, bicicletas elétricas e autopropelidos", "r996.txt",
+     ""),
+    ("r947", "Resolução CONTRAN 947/2022", "Ciclomotores, revogada pela 996", "r947.txt",
+     ""),
+    ("l2872", "Lei da Guarda de Angra", "Lei Municipal 2.872/2012", "l2872.txt",
+     ""),
+    ("l412", "Estatuto do Servidor de Angra", "Lei Municipal 412/1995", "l412.txt",
+     ""),
+    ("dudh", "Declaração Universal dos Direitos Humanos", "ONU, 1948", "dudh.txt",
+     ""),
+    ("cadh", "Pacto de São José da Costa Rica", "Convenção Americana, Decreto 678/1992", "d678|decreto/d0678.htm",
+     "1,4,5,7,8,11"),
+    ("cat", "Convenção da ONU contra a Tortura", "Decreto 40/1991", "d40|decreto/1990-1994/d0040.htm",
+     "1"),
+    ("bangkok", "Regras de Bangkok", "Mulheres presas, Resolução ONU 2010/16", "bangkok.txt",
+     ""),
+    ("conduta", "Código de Conduta para Agentes da Lei", "ONU, Resolução 34/169", "conduta.txt",
+     ""),
+    ("pbuf", "Princípios Básicos sobre o Uso da Força", "ONU, 1990", "pbuf.txt",
+     ""),
 ]
 
 # avisos ao aluno, fora do texto da lei (o app mostra em destaque)
@@ -257,7 +288,7 @@ def texto(f):
 def main():
     pasta = pathlib.Path(sys.argv[1]); pasta.mkdir(parents=True, exist_ok=True); SAI.mkdir(exist_ok=True)
     idx, cache, falhou = [], {}, False
-    for id_, nome, sub, mat, fonte, spec in LEIS:
+    for id_, nome, sub, fonte, spec in LEIS:
         if fonte.endswith(".txt"):
             if not (TXT / fonte).exists(): print("FALTA", fonte); continue
             arts, url = texto(TXT / fonte)
@@ -278,7 +309,7 @@ def main():
         vazio = [a["n"] for a in arts if not a["t"]]
         if vazio: print("ERRO", id_, "vazios", vazio); falhou = True
         (SAI / (id_ + ".json")).write_text(json.dumps({"url": url, "a": arts}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        idx.append([id_, nome, sub, mat, [a["n"] for a in arts]])
+        idx.append([id_, nome, sub, [a["n"] for a in arts]])
         print(f"{id_:8} {len(arts):4} {(SAI/(id_+'.json')).stat().st_size//1024:4} KB")
     (SAI / "indice.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     sys.exit(falhou)

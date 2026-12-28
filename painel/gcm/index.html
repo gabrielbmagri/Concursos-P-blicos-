@@ -66,7 +66,7 @@ h1{font-size:clamp(35px,9.4vw,60px);line-height:1.04;letter-spacing:-.04em;font-
 .cab{position:absolute;left:0;right:0;top:0;z-index:2;padding:calc(8px + env(safe-area-inset-top)) 12px 26px;pointer-events:none;background:linear-gradient(var(--b0) 45%,transparent)}
 .cab>div{max-width:760px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;text-align:center;pointer-events:auto}
 .cab .vidro{border-radius:24px;background:light-dark(rgba(255,255,255,.82),rgba(58,59,65,.8))}.cab .meio{padding:5px 16px 6px;min-height:46px;position:relative;overflow:hidden}.cab .par{display:flex}
-.cab b{display:block;font-size:15px;line-height:1.25;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cab span{display:block;font-size:13px;line-height:1.25;color:var(--ink2);font-variant-numeric:tabular-nums}
+.cab b{display:block;font-size:15px;line-height:1.25;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cab span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;line-height:1.25;color:var(--ink2);font-variant-numeric:tabular-nums}
 .ic{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}.ic:active{background:var(--track)}.ic svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .fio{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--track)}.fio u{display:block;height:100%;background:linear-gradient(90deg,var(--g2),var(--g1))}
 #rol{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;outline:0}
@@ -111,10 +111,9 @@ button.ar{display:block;width:100%}
 #lat{position:absolute;z-index:4;left:8px;top:calc(8px + env(safe-area-inset-top));bottom:calc(8px + env(safe-area-inset-bottom));width:min(330px,calc(100% - 56px));display:flex;flex-direction:column;overflow:hidden;outline:0;background:light-dark(rgba(250,251,254,.9),rgba(30,31,39,.92))}
 #lat .bs{padding:12px 12px 8px}#lat input{width:100%;height:44px;border:0;border-radius:15px;background:var(--track);color:var(--ink);font:inherit;padding:0 15px;outline-offset:-2px}#lat input::placeholder{color:var(--ink2);opacity:1}
 #lat nav{overflow-y:auto;overscroll-behavior:contain;padding:0 8px 14px;flex:1}
-#lat h3{font-size:13px;font-weight:600;color:var(--ink2);padding:15px 10px 5px}
 .lei{display:block;width:100%;padding:9px 12px;border-radius:14px;min-height:44px}.lei b{display:block;font-size:15px;font-weight:500;line-height:1.25}.lei small{display:block;font-size:13px;color:var(--ink2);line-height:1.3}
 .lei.on{background:var(--fill);color:var(--on)}.lei.on small{color:inherit;opacity:.75}
-.nas{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:6px;padding:8px 4px 10px}.nas button{min-height:38px;border-radius:11px;background:var(--track);text-align:center;font-size:13px;font-variant-numeric:tabular-nums;padding:2px 4px}.nas.w{grid-template-columns:minmax(0,1fr)}
+.nas{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:6px;padding:8px 4px 10px}.nas button{min-height:38px;border-radius:11px;background:var(--track);text-align:center;font-size:13px;font-variant-numeric:tabular-nums;padding:2px 4px}.nas.w{grid-template-columns:repeat(auto-fill,minmax(98px,1fr))}
 #vel{position:absolute;inset:0;background:rgba(20,25,45,.22);z-index:3}
 @media(min-width:880px){#lat{display:flex!important;left:16px;top:16px;bottom:16px;width:320px}#vel,#vmm{display:none!important}#vade .cab{left:336px}#vm{left:336px}#vm>div{padding-inline:28px}}
 @media(max-width:370px){.hoje{grid-template-columns:116px minmax(0,1fr);gap:14px;padding:15px}.anel{width:116px;height:116px}.anel b{font-size:31px}.fatos b{font-size:16px}}
@@ -360,7 +359,7 @@ addEventListener("keydown",e=>{
   const i="abcde".indexOf(e.key.toLowerCase()),j="12345".indexOf(e.key),k=i>=0?i:j;
   if(k>=0&&e.key.length===1)A.sel({dataset:{i:k}});else if(e.key==="Enter"&&!(e.target.closest&&e.target.closest("button")&&e.target.dataset.a!=="sel")){e.preventDefault();A.ok()}else if(e.key==="ArrowRight")A.prox();else if(e.key==="ArrowLeft")A.ant();
 });
-/* ---------- vade mecum: v/indice.json = [id,nome,apelido,matéria,[artigos]]; v/<id>.json = {url,a:[{n,r,t}]} ---------- */
+/* ---------- vade mecum: v/indice.json = [id,nome,apelido,[artigos]], uma vez cada lei; v/<id>.json = {url,a:[{n,r,t}]} ---------- */
 let VI=null,vL={},vA=null,vT=0;
 const leiV=id=>vL[id]||(vL[id]=fetch("v/"+id+".json").then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(e=>{delete vL[id];throw e}));
 const rotuloV=n=>/^\d/.test(n)?"Art. "+(/^\d$/.test(n)?n+"º":n):n;
@@ -372,9 +371,10 @@ function paraV(x){
   return`<p class="${c}">${esc(x)}</p>`}
 const artV=a=>`<article class="ar" id="a-${esc(a.n)}"><h3>${esc(rotuloV(a.n))}${a.r?`<small>${esc(a.r)}</small>`:""}</h3>${a.t.map(paraV).join("")}</article>`;
 function menuV(){
-  $("#vn").innerHTML=ED.materias.map(m=>{const l=VI.filter(v=>v[3]===m.id);return l.length?`<h3>${m.nome}</h3>`+l.map(v=>`<button class="lei ${v[0]===vA?"on":""}" data-a="lei" data-k="${v[0]}" ${v[0]===vA?'aria-current="page"':""}><b>${esc(v[1])}</b><small>${esc(v[2])}</small></button>`+(v[0]===vA&&v[4].length>1?`<div class="nas ${/^\d|Anexo/.test(v[4][0])?"":"w"}">${v[4].map(n=>`<button data-a="art" data-k="${esc(n)}" aria-label="${esc(rotuloV(n))}">${esc(/^\d$/.test(n)?n+"º":n)}</button>`).join("")}</div>`:"")).join(""):""}).join("");
-  const on=$("#vn .on");if(on)$("#vn").scrollTop=Math.max(0,on.offsetTop-$("#vn").offsetTop-60)}
-const latV=x=>{$("#lat").hidden=!x;$("#vel").hidden=!x;if(x&&!LARGO.matches)$("#lat").focus()};
+  $("#vn").innerHTML=VI.map(v=>{const on=v[0]===vA;return`<button class="lei ${on?"on":""}" data-a="lei" data-k="${v[0]}" ${on?'aria-current="page"':""}><b>${esc(v[1])}</b><small>${esc(v[2])}</small></button>`+(on&&v[3].length>1?`<div class="nas ${v[3].every(n=>/^(\d|Anexo|Aviso)/.test(n))?"":"w"}">${v[3].map(n=>`<button data-a="art" data-k="${esc(n)}" aria-label="${esc(rotuloV(n))}">${esc(/^\d$/.test(n)?n+"º":n)}</button>`).join("")}</div>`:"")}).join("");
+  mostraV()}
+function mostraV(){const on=$("#vn .on");if(on)$("#vn").scrollTop=Math.max(0,on.offsetTop-$("#vn").offsetTop-60)}
+const latV=x=>{$("#lat").hidden=!x;$("#vel").hidden=!x;if(x)mostraV();if(x&&!LARGO.matches)$("#lat").focus()};
 async function abreV(id){
   $("#ini").hidden=$("#quiz").hidden=true;$("#vade").hidden=false;
   try{
