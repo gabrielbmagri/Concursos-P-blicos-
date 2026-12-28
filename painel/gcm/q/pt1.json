@@ -3,7 +3,13 @@
 "t1": "Na praça do bairro, ninguém mais se sentava à noite. O banco sob a amendoeira, antes disputado, virou lugar de passagem rápida. Não foi a polícia que mudou o cenário, nem o muro que alguém sugeriu erguer. Primeiro, trocaram as lâmpadas. Depois, dona Lourdes levou a cadeira e o tabuleiro de damas. Em duas semanas, havia quatro tabuleiros. A guarda municipal, que já passava por ali, passou a parar: conhecia os nomes, sabia quem faltava.\nSegurança, dizem os técnicos, é sensação e é estatística. Na praça, foi antes de tudo ocupação. O espaço vazio convida ao medo; o espaço usado vigia a si mesmo.",
 "t2": "COMUNICADO\nInformamos que, no próximo sábado, das 8h às 12h, a Rua do Comércio ficará interditada para a realização de simulado de emergência. Durante o exercício, serão acionadas sirenes. Não há motivo para alarme: trata-se de treinamento. Os motoristas devem utilizar a Avenida da Praia como rota alternativa. Moradores com dificuldade de locomoção podem solicitar apoio pelo telefone 153.",
 "t3": "O sistema de câmeras do centro completou um ano. Nesse período, os furtos na área caíram 18%, segundo a prefeitura. O número anima, mas pede cautela. No mesmo intervalo, os registros cresceram em dois bairros vizinhos, onde não há câmeras. Pode ser coincidência; pode ser migração do crime. Sem um estudo que compare as regiões, comemorar é apressado. A tecnologia ajuda a ver, porém não decide sozinha o que fazer com aquilo que mostra.",
-"t4": "Às 14h20, a equipe foi acionada para atender a uma queda de motocicleta na Avenida Central. No local, encontrou o condutor consciente, sentado no meio-fio, com escoriações no braço direito. O trânsito foi sinalizado, e o serviço de emergência, chamado. A vítima foi conduzida ao hospital às 14h45. A motocicleta ficou sob a responsabilidade de um familiar."
+"t4": "Às 14h20, a equipe foi acionada para atender a uma queda de motocicleta na Avenida Central. No local, encontrou o condutor consciente, sentado no meio-fio, com escoriações no braço direito. O trânsito foi sinalizado, e o serviço de emergência, chamado. A vítima foi conduzida ao hospital às 14h45. A motocicleta ficou sob a responsabilidade de um familiar.",
+"t5": "Dona Lourdes vende café na esquina há vinte e dois anos. Conhece o ônibus pelo barulho do freio e o cliente pelo passo. Quando a obra fechou a rua por três meses, muitos comerciantes foram embora. Ela ficou. \"Quem muda de lugar perde a freguesia; quem espera perde só o dinheiro\", dizia, servindo os operários. No fim da obra, a rua reabriu mais larga, e os operários, já de folga, voltaram com a família para o café.",
+"t6": "A maré não avisa quem dorme. Todo verão, barcos mal amarrados amanhecem longe do cais, e seus donos culpam o vento. Os pescadores mais velhos sorriem: o vento sopra para todos, mas só leva o que está solto. A lição serve para quem cuida da cidade. Enchente, incêndio e deslizamento raramente são surpresa; quase sempre são descuido com data marcada.",
+"t7": "Uso obrigatório de colete salva-vidas. Antes do embarque, verifique o estado das fitas e do fecho. Ajuste o colete ao corpo. Não o retire durante a travessia. Em caso de queda na água, mantenha a calma, incline a cabeça para trás e aguarde o resgate.",
+"t8": "É comum ouvir que o jovem não lê. A afirmação é repetida com tanta segurança que poucos pedem a prova. O jovem lê, e muito: mensagens, legendas, comentários, instruções de jogo. O que mudou foi o suporte e, com ele, o fôlego. Ler cem frases curtas não treina o leitor para uma página longa, assim como correr cem vezes até a esquina não prepara ninguém para a maratona. O problema, portanto, não é a falta de leitura, mas a falta de demora.",
+"t9": "O mirante fica no alto de uma escada de pedra, estreita e úmida. À esquerda, a mata fecha a vista. À direita, abre-se a baía, com ilhas verdes espalhadas sobre a água clara. Há dois bancos de madeira, uma placa desbotada e um silêncio cortado apenas pelos pássaros.",
+"t10": "O novo semáforo da Rua das Flores começou a funcionar ontem, às 6h. Segundo a Secretaria de Trânsito, o equipamento foi instalado após 11 acidentes registrados no cruzamento neste ano. Durante a primeira semana, agentes orientarão motoristas e pedestres. A partir do dia 10, quem avançar o sinal vermelho será autuado."
 },
 "q": [
 {
@@ -173,6 +179,598 @@
 "c": 0,
 "k": "Completam a lista coesão e coerência, padronização e uso da norma-padrão.",
 "b": "Manual de Redação da Presidência, 3ª ed."
+},
+{
+"id": "1495f311",
+"n": 0,
+"e": "Dona Lourdes, durante a obra,",
+"a": [
+"fechou o café.",
+"mudou de rua.",
+"foi trabalhar na obra.",
+"perdeu todos os clientes.",
+"continuou no mesmo lugar."
+],
+"c": 4,
+"k": "O texto diz: \"Ela ficou\".",
+"b": "Compreensão de texto",
+"x": "t5"
+},
+{
+"id": "6cb0589d",
+"n": 0,
+"e": "Segundo os pescadores mais velhos, o vento leva",
+"a": [
+"só barcos novos.",
+"o que está solto.",
+"os pescadores.",
+"os barcos do cais.",
+"todos os barcos."
+],
+"c": 1,
+"k": "\"Só leva o que está solto.\"",
+"b": "Compreensão de texto",
+"x": "t6"
+},
+{
+"id": "4b9c04be",
+"n": 0,
+"e": "O texto tem a finalidade principal de",
+"a": [
+"criticar o serviço.",
+"descrever um barco.",
+"narrar um naufrágio.",
+"vender coletes.",
+"orientar os passageiros."
+],
+"c": 4,
+"k": "É um texto de instruções de segurança.",
+"b": "Finalidade do texto",
+"x": "t7"
+},
+{
+"id": "16fa76d0",
+"n": 0,
+"e": "Segundo o autor, o jovem",
+"a": [
+"lê apenas livros longos.",
+"prefere correr a ler.",
+"só lê na escola.",
+"não lê nada.",
+"lê muito, mas textos curtos."
+],
+"c": 4,
+"k": "Ele cita mensagens, legendas e comentários.",
+"b": "Compreensão de texto",
+"x": "t8"
+},
+{
+"id": "90d62c72",
+"n": 0,
+"e": "O texto tem por objetivo",
+"a": [
+"anunciar um produto.",
+"contar uma aventura.",
+"defender uma opinião.",
+"dar ordens ao visitante.",
+"apresentar as características de um lugar."
+],
+"c": 4,
+"k": "Trata-se de uma descrição.",
+"b": "Finalidade do texto",
+"x": "t9"
+},
+{
+"id": "19e916a6",
+"n": 0,
+"e": "O texto pertence ao gênero",
+"a": [
+"carta pessoal.",
+"receita.",
+"poema.",
+"notícia.",
+"ata."
+],
+"c": 3,
+"k": "Informa um fato recente, com data, local e fonte.",
+"b": "Gêneros textuais",
+"x": "t10"
+},
+{
+"id": "d0313ede",
+"n": 0,
+"e": "Quem avançar o sinal vermelho será autuado",
+"a": [
+"após um ano.",
+"somente à noite.",
+"desde ontem.",
+"a partir do dia 10.",
+"depois de 11 acidentes."
+],
+"c": 3,
+"k": "Na primeira semana, haverá orientação.",
+"b": "Compreensão de texto",
+"x": "t10"
+},
+{
+"id": "cb6b04f0",
+"n": 0,
+"e": "Assinale a palavra corretamente grafada.",
+"a": [
+"privilejo",
+"privilégio",
+"previlejo",
+"previlégio",
+"privílegio"
+],
+"c": 1,
+"k": "Escreve-se com \"i\" na primeira sílaba.",
+"b": "Ortografia"
+},
+{
+"id": "d2513282",
+"n": 0,
+"e": "Assinale a palavra corretamente grafada, entre as opções abaixo.",
+"a": [
+"empessilho",
+"impecílio",
+"empecilho",
+"impecilho",
+"empecílho"
+],
+"c": 2,
+"k": "Começa por \"em\".",
+"b": "Ortografia"
+},
+{
+"id": "bbcde00d",
+"n": 0,
+"e": "Está escrita corretamente a palavra",
+"a": [
+"benificente.",
+"benefisciente.",
+"beneficiente.",
+"benefissente.",
+"beneficente."
+],
+"c": 4,
+"k": "Vem de \"beneficência\".",
+"b": "Ortografia"
+},
+{
+"id": "ad29c693",
+"n": 0,
+"e": "Está escrita corretamente, segundo a norma-padrão, a palavra",
+"a": [
+"reivindiccar.",
+"reinvidicar.",
+"reinvindicar.",
+"reivindicar.",
+"revindicar."
+],
+"c": 3,
+"k": "Não há \"n\" depois do primeiro \"rei\".",
+"b": "Ortografia"
+},
+{
+"id": "e31a21e2",
+"n": 0,
+"e": "Completa corretamente a frase \"O agente agiu com ___\" a palavra",
+"a": [
+"descrissão.",
+"discrição.",
+"discrissão.",
+"descreção.",
+"discreção."
+],
+"c": 1,
+"k": "Discrição: qualidade de ser discreto. Descrição: ato de descrever.",
+"b": "Parônimos"
+},
+{
+"id": "e4a95ab3",
+"n": 0,
+"e": "Assinale a palavra proparoxítona.",
+"a": [
+"lâmpada",
+"papel",
+"fácil",
+"guarda",
+"café"
+],
+"c": 0,
+"k": "A sílaba tônica é a antepenúltima, e todas são acentuadas.",
+"b": "Acentuação"
+},
+{
+"id": "80f75be0",
+"n": 0,
+"e": "Recebe acento por ser oxítona terminada em \"e\" a palavra",
+"a": [
+"você.",
+"táxi.",
+"médico.",
+"fácil.",
+"saúde."
+],
+"c": 0,
+"k": "Oxítonas terminadas em a, e, o e em são acentuadas.",
+"b": "Acentuação"
+},
+{
+"id": "171ee9d3",
+"n": 0,
+"e": "Complete: \"Não sei ___ ele faltou.\"",
+"a": [
+"porquê",
+"por que",
+"por quê",
+"purque",
+"porque"
+],
+"c": 1,
+"k": "Pergunta indireta: \"por que\", separado e sem acento.",
+"b": "Uso dos porquês"
+},
+{
+"id": "45718a0e",
+"n": 0,
+"e": "Complete: \"Ele faltou ___ estava doente.\"",
+"a": [
+"por o que",
+"por que",
+"por quê",
+"porquê",
+"porque"
+],
+"c": 4,
+"k": "Introduz causa: junto e sem acento.",
+"b": "Uso dos porquês"
+},
+{
+"id": "47ce2b37",
+"n": 0,
+"e": "Complete: \"O agente faltou ___?\"",
+"a": [
+"por que",
+"pôr que",
+"porquê",
+"por quê",
+"porque"
+],
+"c": 3,
+"k": "No fim da frase, separado e com acento.",
+"b": "Uso dos porquês"
+},
+{
+"id": "3c03ce45",
+"n": 0,
+"e": "Complete: \"Ninguém entendeu o ___ da mudança.\"",
+"a": [
+"porquê",
+"por que",
+"porque",
+"por queê",
+"por quê"
+],
+"c": 0,
+"k": "É substantivo, vem com artigo: junto e com acento.",
+"b": "Uso dos porquês"
+},
+{
+"id": "b719a259",
+"n": 0,
+"e": "Na frase \"A viatura nova chegou\", a palavra \"nova\" é",
+"a": [
+"substantivo.",
+"advérbio.",
+"verbo.",
+"adjetivo.",
+"artigo."
+],
+"c": 3,
+"k": "Caracteriza o substantivo \"viatura\".",
+"b": "Classes de palavras"
+},
+{
+"id": "288bc104",
+"n": 0,
+"e": "Na frase \"O guarda chegou cedo\", a palavra \"guarda\" é",
+"a": [
+"substantivo.",
+"pronome.",
+"adjetivo.",
+"advérbio.",
+"verbo."
+],
+"c": 0,
+"k": "Vem com artigo e nomeia pessoa. Em \"Ele guarda a chave\", seria verbo.",
+"b": "Classes de palavras"
+},
+{
+"id": "12099bd0",
+"n": 0,
+"e": "Na frase \"Ele guarda os documentos\", a palavra \"guarda\" é",
+"a": [
+"substantivo.",
+"adjetivo.",
+"artigo.",
+"verbo.",
+"preposição."
+],
+"c": 3,
+"k": "A classe depende do uso na frase.",
+"b": "Classes de palavras"
+},
+{
+"id": "59cf3149",
+"n": 0,
+"e": "Na frase \"Dois agentes saíram\", a palavra \"Dois\" é",
+"a": [
+"conjunção.",
+"verbo.",
+"numeral.",
+"artigo.",
+"pronome."
+],
+"c": 2,
+"k": "Indica quantidade.",
+"b": "Classes de palavras"
+},
+{
+"id": "b7c60f7c",
+"n": 0,
+"e": "Na frase \"Ela saiu com o rádio\", a palavra \"com\" é",
+"a": [
+"artigo.",
+"preposição.",
+"advérbio.",
+"pronome.",
+"conjunção."
+],
+"c": 1,
+"k": "Liga dois termos da oração.",
+"b": "Classes de palavras"
+},
+{
+"id": "80012761",
+"n": 0,
+"e": "Na frase \"Amanhã patrulharemos a orla\", o verbo está no",
+"a": [
+"pretérito imperfeito.",
+"futuro do presente.",
+"futuro do pretérito.",
+"presente.",
+"pretérito perfeito."
+],
+"c": 1,
+"k": "Ação que ainda ocorrerá.",
+"b": "Tempos verbais"
+},
+{
+"id": "f22283a2",
+"n": 0,
+"e": "Na frase \"Ontem ele preencheu o livro\", o verbo está no",
+"a": [
+"pretérito perfeito.",
+"pretérito imperfeito.",
+"futuro do presente.",
+"imperativo.",
+"presente."
+],
+"c": 0,
+"k": "Ação concluída no passado.",
+"b": "Tempos verbais"
+},
+{
+"id": "810de2b5",
+"n": 0,
+"e": "Na oração \"O supervisor elogiou a equipe\", o termo \"a equipe\" é",
+"a": [
+"vocativo.",
+"predicativo.",
+"adjunto adverbial.",
+"sujeito.",
+"objeto direto."
+],
+"c": 4,
+"k": "Completa o verbo sem preposição.",
+"b": "Termos da oração"
+},
+{
+"id": "0a104501",
+"n": 0,
+"e": "Na oração \"O morador precisa de ajuda\", o termo \"de ajuda\" é",
+"a": [
+"objeto direto.",
+"aposto.",
+"objeto indireto.",
+"sujeito.",
+"vocativo."
+],
+"c": 2,
+"k": "Completa o verbo com preposição.",
+"b": "Termos da oração"
+},
+{
+"id": "13b353da",
+"n": 0,
+"e": "Na oração \"A equipe está atenta\", o termo \"atenta\" é",
+"a": [
+"objeto direto.",
+"adjunto adverbial.",
+"sujeito.",
+"predicativo do sujeito.",
+"aposto."
+],
+"c": 3,
+"k": "Atribui característica ao sujeito por verbo de ligação.",
+"b": "Termos da oração"
+},
+{
+"id": "4647a107",
+"n": 0,
+"e": "Na oração \"Guardas, atenção!\", o termo \"Guardas\" é",
+"a": [
+"objeto direto.",
+"sujeito.",
+"predicativo.",
+"aposto.",
+"vocativo."
+],
+"c": 4,
+"k": "É o termo que chama o interlocutor.",
+"b": "Termos da oração"
+},
+{
+"id": "9c674268",
+"n": 0,
+"e": "Assinale a frase com concordância correta.",
+"a": [
+"O agente chegaram cedo.",
+"Os agente chegaram cedo.",
+"Os agentes chegaram cedo.",
+"Os agentes chegou cedo.",
+"As equipe chegaram cedo."
+],
+"c": 2,
+"k": "O verbo concorda com o sujeito em número e pessoa.",
+"b": "Concordância verbal"
+},
+{
+"id": "b42effc6",
+"n": 0,
+"e": "Assinale a frase correta quanto à regência do verbo \"assistir\", com o sentido de ver.",
+"a": [
+"Assistimos pelo jogo.",
+"Assistimos ao jogo.",
+"Assistimos o jogo.",
+"Assistimos no jogo.",
+"Assistimos do jogo."
+],
+"c": 1,
+"k": "No sentido de ver, pede a preposição \"a\".",
+"b": "Regência verbal"
+},
+{
+"id": "4aa49b13",
+"n": 0,
+"e": "Há crase obrigatória em",
+"a": [
+"Falei a ela.",
+"Escreveu a lápis.",
+"Andamos a pé.",
+"Fomos à praia.",
+"Começou a chover."
+],
+"c": 3,
+"k": "Não há crase antes de verbo, palavra masculina ou pronome pessoal.",
+"b": "Crase"
+},
+{
+"id": "eb163ee4",
+"n": 0,
+"e": "Não ocorre crase antes de",
+"a": [
+"hora determinada.",
+"palavra feminina com artigo.",
+"verbo.",
+"\"aquela\", com preposição.",
+"locução adverbial feminina."
+],
+"c": 2,
+"k": "Exemplo: \"começou a chover\".",
+"b": "Crase"
+},
+{
+"id": "abece052",
+"n": 0,
+"e": "A vírgula está correta na frase",
+"a": [
+"Pedro, trouxe o rádio.",
+"Os guardas de plantão, chegaram.",
+"Ela comprou, pão.",
+"O agente, saiu cedo.",
+"Pedro, traga o rádio."
+],
+"c": 4,
+"k": "O vocativo é separado por vírgula. Não se separa sujeito do verbo.",
+"b": "Pontuação"
+},
+{
+"id": "257210ce",
+"n": 0,
+"e": "O antônimo de \"escasso\" é",
+"a": [
+"raro.",
+"insuficiente.",
+"pouco.",
+"limitado.",
+"abundante."
+],
+"c": 4,
+"k": "Escasso é o que existe em pouca quantidade.",
+"b": "Semântica"
+},
+{
+"id": "ef6e47e0",
+"n": 0,
+"e": "O sinônimo de \"cordial\" é",
+"a": [
+"gentil.",
+"distante.",
+"lento.",
+"rude.",
+"severo."
+],
+"c": 0,
+"k": "O atendimento cordial é educado e amável.",
+"b": "Semântica"
+},
+{
+"id": "cee1d919",
+"n": 0,
+"e": "O antônimo de \"prudente\" é",
+"a": [
+"cauteloso.",
+"imprudente.",
+"sensato.",
+"cuidadoso.",
+"atento."
+],
+"c": 1,
+"k": "O prefixo \"im-\" traz ideia de negação.",
+"b": "Semântica"
+},
+{
+"id": "f78bc98f",
+"n": 0,
+"e": "Na redação oficial, para autoridade de mesma hierarquia ou de hierarquia inferior, usa-se o fecho",
+"a": [
+"Cordialmente, um abraço.",
+"Beijos.",
+"Atenciosamente.",
+"Sem mais para o momento.",
+"Respeitosamente."
+],
+"c": 2,
+"k": "\"Respeitosamente\" é para autoridade superior.",
+"b": "Manual de Redação da Presidência"
+},
+{
+"id": "757dfa4f",
+"n": 0,
+"e": "A linguagem da redação oficial deve ser",
+"a": [
+"cheia de gírias.",
+"irônica.",
+"poética.",
+"clara e objetiva.",
+"muito enfeitada."
+],
+"c": 3,
+"k": "O texto oficial deve ser entendido por todos.",
+"b": "Manual de Redação da Presidência"
 },
 {
 "id": "e38aeda0",
@@ -497,6 +1095,1606 @@
 "b": "Manual de Redação da Presidência, 3ª ed."
 },
 {
+"id": "bd154238",
+"n": 1,
+"e": "Em \"Conhece o ônibus pelo barulho do freio e o cliente pelo passo\", a informação mostra que a personagem",
+"a": [
+"tem medo do trânsito intenso.",
+"não enxerga bem os clientes.",
+"observa com atenção a rotina da rua.",
+"deseja mudar-se da cidade.",
+"trabalha como motorista de ônibus."
+],
+"c": 2,
+"k": "Os detalhes revelam longa convivência com o lugar.",
+"b": "Inferência",
+"x": "t5"
+},
+{
+"id": "0ef0f9bc",
+"n": 1,
+"e": "Na fala da personagem, \"quem espera perde só o dinheiro\", a palavra \"só\" indica que, para ela, o dinheiro",
+"a": [
+"pertence aos operários.",
+"deve ser gasto depressa.",
+"é o bem mais importante.",
+"vale menos que a freguesia.",
+"nunca faz falta."
+],
+"c": 3,
+"k": "A palavra diminui a importância da perda financeira.",
+"b": "Inferência",
+"x": "t5"
+},
+{
+"id": "85392fc9",
+"n": 1,
+"e": "O desfecho do texto permite concluir que a espera de Dona Lourdes",
+"a": [
+"trouxe novos clientes.",
+"afastou as famílias.",
+"causou sua falência.",
+"atrasou a obra.",
+"irritou os operários."
+],
+"c": 0,
+"k": "Os operários voltaram com a família.",
+"b": "Interpretação",
+"x": "t5"
+},
+{
+"id": "98a6c624",
+"n": 1,
+"e": "Predomina no texto a tipologia",
+"a": [
+"argumentativa.",
+"narrativa.",
+"descritiva.",
+"injuntiva.",
+"expositiva."
+],
+"c": 1,
+"k": "Há personagem, tempo, acontecimentos e desfecho.",
+"b": "Tipologia textual",
+"x": "t5"
+},
+{
+"id": "f472928b",
+"n": 1,
+"e": "Em \"Quando a obra fechou a rua por três meses, muitos comerciantes foram embora\", a oração iniciada por \"Quando\" exprime",
+"a": [
+"condição.",
+"comparação.",
+"causa.",
+"finalidade.",
+"tempo."
+],
+"c": 4,
+"k": "Indica o momento em que os comerciantes saíram.",
+"b": "Orações subordinadas",
+"x": "t5"
+},
+{
+"id": "d11e4201",
+"n": 1,
+"e": "A tese do texto é a de que os desastres urbanos",
+"a": [
+"acontecem só no verão.",
+"são castigos da natureza.",
+"decorrem, em geral, da falta de prevenção.",
+"atingem somente pescadores.",
+"não podem ser evitados."
+],
+"c": 2,
+"k": "A imagem dos barcos soltos prepara a ideia de descuido.",
+"b": "Ideia central",
+"x": "t6"
+},
+{
+"id": "24d810ed",
+"n": 1,
+"e": "A expressão \"descuido com data marcada\" sugere que os desastres",
+"a": [
+"ocorrem no mesmo dia.",
+"eram previsíveis.",
+"são raros demais.",
+"foram planejados por alguém.",
+"são festejados."
+],
+"c": 1,
+"k": "O sentido é figurado: sabia-se que iriam ocorrer.",
+"b": "Sentido conotativo",
+"x": "t6"
+},
+{
+"id": "a2d436a0",
+"n": 1,
+"e": "No trecho \"A maré não avisa quem dorme\", a palavra \"dorme\" tem o sentido de",
+"a": [
+"ter boa saúde.",
+"estar cansado.",
+"estar desatento.",
+"trabalhar à noite.",
+"viajar de barco."
+],
+"c": 2,
+"k": "É uso conotativo: quem dorme é quem não se previne.",
+"b": "Sentido conotativo",
+"x": "t6"
+},
+{
+"id": "dd7710e4",
+"n": 1,
+"e": "Em \"o vento sopra para todos, mas só leva o que está solto\", a palavra \"mas\" expressa",
+"a": [
+"adição.",
+"causa.",
+"finalidade.",
+"oposição.",
+"conclusão."
+],
+"c": 3,
+"k": "Liga duas ideias contrastantes.",
+"b": "Conjunções",
+"x": "t6"
+},
+{
+"id": "b4a11737",
+"n": 1,
+"e": "O recurso usado pelo autor para defender sua ideia foi",
+"a": [
+"uma comparação com a vida dos pescadores.",
+"a apresentação de dados estatísticos.",
+"a citação de uma lei municipal.",
+"a descrição técnica de um barco.",
+"a entrevista com um especialista."
+],
+"c": 0,
+"k": "O caso dos barcos é aplicado ao cuidado com a cidade.",
+"b": "Argumentação",
+"x": "t6"
+},
+{
+"id": "80062a91",
+"n": 1,
+"e": "Predomina no texto a tipologia",
+"a": [
+"poética.",
+"descritiva.",
+"narrativa.",
+"injuntiva.",
+"argumentativa."
+],
+"c": 3,
+"k": "As formas \"verifique\", \"ajuste\" e \"mantenha\" dão instruções.",
+"b": "Tipologia textual",
+"x": "t7"
+},
+{
+"id": "99e4caae",
+"n": 1,
+"e": "Em \"Não o retire durante a travessia\", o pronome \"o\" refere-se ao",
+"a": [
+"fecho.",
+"resgate.",
+"colete.",
+"corpo.",
+"embarque."
+],
+"c": 2,
+"k": "Retoma \"o colete\", citado na frase anterior.",
+"b": "Coesão referencial",
+"x": "t7"
+},
+{
+"id": "b7e945ac",
+"n": 1,
+"e": "Os verbos \"verifique\", \"ajuste\" e \"aguarde\" estão no modo",
+"a": [
+"indicativo.",
+"imperativo.",
+"infinitivo.",
+"subjuntivo, com ideia de dúvida.",
+"gerúndio."
+],
+"c": 1,
+"k": "O imperativo expressa ordem, conselho ou instrução.",
+"b": "Modos verbais",
+"x": "t7"
+},
+{
+"id": "e073d9d9",
+"n": 1,
+"e": "Na frase \"Não o retire\", o pronome vem antes do verbo porque há",
+"a": [
+"vírgula antes.",
+"palavra negativa.",
+"sujeito oculto.",
+"verbo no futuro.",
+"verbo no início da frase."
+],
+"c": 1,
+"k": "\"Não\" atrai o pronome: próclise.",
+"b": "Colocação pronominal",
+"x": "t7"
+},
+{
+"id": "57ca1325",
+"n": 1,
+"e": "A comparação com a maratona serve para mostrar que ler textos curtos",
+"a": [
+"é inútil em qualquer situação.",
+"substitui os livros da escola.",
+"não prepara para a leitura longa.",
+"cansa mais que correr.",
+"melhora a saúde do corpo."
+],
+"c": 2,
+"k": "A quantidade de leituras breves não treina o fôlego.",
+"b": "Argumentação",
+"x": "t8"
+},
+{
+"id": "b75bcc50",
+"n": 1,
+"e": "A expressão \"falta de demora\", no fim do texto, significa falta de",
+"a": [
+"leitura atenta e prolongada.",
+"livros nas bibliotecas.",
+"acesso à internet.",
+"tempo livre nos fins de semana.",
+"pressa para terminar."
+],
+"c": 0,
+"k": "A demora é vista como algo positivo: o tempo de concentração.",
+"b": "Interpretação",
+"x": "t8"
+},
+{
+"id": "a301ea6c",
+"n": 1,
+"e": "Predomina no texto a tipologia",
+"a": [
+"dialogal.",
+"narrativa.",
+"injuntiva.",
+"dissertativo-argumentativa.",
+"descritiva."
+],
+"c": 3,
+"k": "O autor defende um ponto de vista com argumentos.",
+"b": "Tipologia textual",
+"x": "t8"
+},
+{
+"id": "31accc87",
+"n": 1,
+"e": "A conjunção \"portanto\", no último período, expressa",
+"a": [
+"condição.",
+"conclusão.",
+"alternância.",
+"oposição.",
+"tempo."
+],
+"c": 1,
+"k": "Introduz a conclusão do raciocínio.",
+"b": "Conjunções",
+"x": "t8"
+},
+{
+"id": "d277e291",
+"n": 1,
+"e": "No trecho \"assim como correr cem vezes até a esquina\", a expressão \"assim como\" expressa",
+"a": [
+"comparação.",
+"finalidade.",
+"causa.",
+"proporção.",
+"oposição."
+],
+"c": 0,
+"k": "Aproxima a leitura e a corrida.",
+"b": "Conjunções",
+"x": "t8"
+},
+{
+"id": "94c6e073",
+"n": 1,
+"e": "Predomina no texto a tipologia",
+"a": [
+"descritiva.",
+"preditiva.",
+"narrativa.",
+"argumentativa.",
+"injuntiva."
+],
+"c": 0,
+"k": "Há retrato do lugar, sem ação que avance no tempo.",
+"b": "Tipologia textual",
+"x": "t9"
+},
+{
+"id": "7571107e",
+"n": 1,
+"e": "Em \"um silêncio cortado apenas pelos pássaros\", a palavra \"cortado\" foi usada em sentido",
+"a": [
+"jurídico.",
+"contrário.",
+"técnico.",
+"denotativo.",
+"conotativo."
+],
+"c": 4,
+"k": "Silêncio não se corta de modo literal.",
+"b": "Sentido conotativo",
+"x": "t9"
+},
+{
+"id": "dc783bb3",
+"n": 1,
+"e": "Em \"Há dois bancos de madeira\", a troca de \"Há\" por \"existir\", na forma correta, resulta em",
+"a": [
+"Existe dois bancos.",
+"Existem dois bancos.",
+"Existiu dois bancos.",
+"Existia dois bancos.",
+"Existem-se dois bancos."
+],
+"c": 1,
+"k": "\"Haver\" no sentido de existir é impessoal; \"existir\" concorda com o sujeito.",
+"b": "Concordância verbal",
+"x": "t9"
+},
+{
+"id": "e083f4a7",
+"n": 1,
+"e": "O motivo apresentado para a instalação do semáforo é",
+"a": [
+"a obra em outra rua.",
+"o pedido dos comerciantes.",
+"o aumento das multas.",
+"a falta de agentes.",
+"o número de acidentes no local."
+],
+"c": 4,
+"k": "Foram 11 acidentes no ano.",
+"b": "Compreensão de texto",
+"x": "t10"
+},
+{
+"id": "6a675e63",
+"n": 1,
+"e": "A expressão \"Segundo a Secretaria de Trânsito\" indica",
+"a": [
+"a fonte da informação.",
+"a ordem dos fatos.",
+"o local do acidente.",
+"a opinião do leitor.",
+"o tempo do evento."
+],
+"c": 0,
+"k": "\"Segundo\", aí, equivale a \"conforme\".",
+"b": "Coesão",
+"x": "t10"
+},
+{
+"id": "0fb84b5c",
+"n": 1,
+"e": "Em \"o equipamento foi instalado\", a palavra \"equipamento\" retoma",
+"a": [
+"o acidente.",
+"o agente.",
+"o semáforo.",
+"o cruzamento.",
+"o motorista."
+],
+"c": 2,
+"k": "É coesão por palavra de sentido mais geral.",
+"b": "Coesão referencial",
+"x": "t10"
+},
+{
+"id": "566cdf69",
+"n": 1,
+"e": "Segundo o Acordo Ortográfico, deixou de receber acento a palavra",
+"a": [
+"chapéu.",
+"papéis.",
+"herói.",
+"ideia.",
+"céu."
+],
+"c": 3,
+"k": "Os ditongos abertos \"ei\" e \"oi\" perderam o acento nas paroxítonas. Nas oxítonas e monossílabos, ele permanece.",
+"b": "Acentuação"
+},
+{
+"id": "60d3068c",
+"n": 1,
+"e": "Segundo o Acordo Ortográfico, está correta a grafia",
+"a": [
+"crêem.",
+"voo.",
+"enjôo.",
+"vôo.",
+"lêem."
+],
+"c": 1,
+"k": "Os hiatos \"oo\" e \"eem\" perderam o circunflexo.",
+"b": "Acentuação"
+},
+{
+"id": "c6dc2329",
+"n": 1,
+"e": "A diferença entre \"tem\" e \"têm\" está em que a forma com acento indica",
+"a": [
+"dúvida.",
+"futuro.",
+"plural.",
+"passado.",
+"ordem."
+],
+"c": 2,
+"k": "Ele tem; eles têm.",
+"b": "Acentuação"
+},
+{
+"id": "0749bc8e",
+"n": 1,
+"e": "O acento de \"saúde\" se explica porque o \"u\"",
+"a": [
+"é ditongo aberto.",
+"pertence a palavra oxítona.",
+"é mudo.",
+"está em proparoxítona.",
+"forma hiato e fica sozinho na sílaba."
+],
+"c": 4,
+"k": "Sa-ú-de. O mesmo ocorre em \"saída\".",
+"b": "Acentuação"
+},
+{
+"id": "0b52f333",
+"n": 1,
+"e": "Quanto ao hífen, está correta a grafia",
+"a": [
+"mini-saia.",
+"auto-estima.",
+"autoestima.",
+"ante-sala.",
+"anti-social."
+],
+"c": 2,
+"k": "Vogais diferentes: junta. Antes de \"s\" ou \"r\", dobra-se a letra: antissocial, antessala, minissaia.",
+"b": "Hífen"
+},
+{
+"id": "436718a3",
+"n": 1,
+"e": "Quanto ao hífen, está correta também a grafia",
+"a": [
+"contra-ataque.",
+"contra-dizer.",
+"contraataque.",
+"contra-regra.",
+"contra-senha."
+],
+"c": 0,
+"k": "Vogais iguais pedem hífen. Com \"r\" e \"s\", dobra-se: contrarregra, contrassenha.",
+"b": "Hífen"
+},
+{
+"id": "b67949b2",
+"n": 1,
+"e": "Assinale a frase em que \"mal\" e \"mau\" foram usados corretamente.",
+"a": [
+"O mal exemplo causou mau à equipe.",
+"Ela passou mau no plantão.",
+"O mal tempo atrasou a ronda.",
+"Ele dirige mau e é mal colega.",
+"O mau exemplo causou mal à equipe."
+],
+"c": 4,
+"k": "Mau opõe-se a bom; mal opõe-se a bem.",
+"b": "Uso de palavras"
+},
+{
+"id": "843dda08",
+"n": 1,
+"e": "Assinale a frase em que \"há\" e \"a\" foram usados corretamente.",
+"a": [
+"Daqui há três dias, haverá concurso.",
+"Ele saiu há duas horas e volta daqui há pouco.",
+"Ele saiu a duas horas e volta daqui a pouco.",
+"Ele saiu há duas horas e volta daqui a pouco.",
+"Ele saiu a duas horas e volta daqui há pouco."
+],
+"c": 3,
+"k": "Há: tempo passado. A: tempo futuro ou distância.",
+"b": "Uso de palavras"
+},
+{
+"id": "f3c691f1",
+"n": 1,
+"e": "Assinale a frase correta quanto ao uso de \"onde\" e \"aonde\".",
+"a": [
+"Aonde fica a delegacia?",
+"Não sei aonde ele está.",
+"Aonde a viatura vai agora?",
+"Aonde ele mora hoje?",
+"Onde você vai com pressa?"
+],
+"c": 2,
+"k": "\"Aonde\" acompanha verbo de movimento que pede \"a\": ir a.",
+"b": "Uso de palavras"
+},
+{
+"id": "4ac244f0",
+"n": 1,
+"e": "Assinale a frase em que \"mas\" e \"mais\" estão corretos.",
+"a": [
+"Ele é o mas antigo.",
+"Quis ir mais cedo, mas choveu.",
+"Ela estudou mais não passou.",
+"Quis ir mas cedo, mas choveu.",
+"Quis ir mas cedo, mais choveu."
+],
+"c": 1,
+"k": "Mais: quantidade. Mas: oposição.",
+"b": "Uso de palavras"
+},
+{
+"id": "31aab71d",
+"n": 1,
+"e": "Assinale a frase em que \"sessão\", \"seção\" ou \"cessão\" está correta.",
+"a": [
+"Assinou a seção de seus direitos.",
+"A sessão de peças da loja fechou.",
+"A cessão eleitoral fica na escola.",
+"A seção de cinema começou tarde.",
+"A sessão da Câmara durou três horas."
+],
+"c": 4,
+"k": "Sessão: reunião. Seção: divisão. Cessão: ato de ceder.",
+"b": "Homônimos"
+},
+{
+"id": "90544ae2",
+"n": 1,
+"e": "\"Infligir\" e \"infringir\" significam, nessa ordem,",
+"a": [
+"aplicar pena e violar norma.",
+"aumentar e reduzir.",
+"violar norma e aplicar pena.",
+"perdoar e obedecer.",
+"informar e esconder."
+],
+"c": 0,
+"k": "O motorista infringe a lei; a autoridade inflige a multa.",
+"b": "Parônimos"
+},
+{
+"id": "651ab53f",
+"n": 1,
+"e": "\"Ratificar\" uma informação significa",
+"a": [
+"corrigi-la.",
+"escondê-la.",
+"confirmá-la.",
+"negá-la.",
+"repeti-la com erro."
+],
+"c": 2,
+"k": "Retificar é corrigir.",
+"b": "Parônimos"
+},
+{
+"id": "bf98a696",
+"n": 1,
+"e": "\"Flagrante\" e \"fragrante\" significam, nessa ordem,",
+"a": [
+"urgente e lento.",
+"evidente e perfumado.",
+"perfumado e evidente.",
+"culpado e inocente.",
+"preso e solto."
+],
+"c": 1,
+"k": "O flagrante é o que se surpreende no momento.",
+"b": "Parônimos"
+},
+{
+"id": "2752a9e8",
+"n": 1,
+"e": "Na frase \"Os agentes estavam bastante cansados\", a palavra \"bastante\" é",
+"a": [
+"substantivo.",
+"pronome.",
+"adjetivo.",
+"numeral.",
+"advérbio."
+],
+"c": 4,
+"k": "Intensifica o adjetivo e não varia. Em \"bastantes motivos\", é pronome e varia.",
+"b": "Classes de palavras"
+},
+{
+"id": "df9695d5",
+"n": 1,
+"e": "Em \"Alguém deixou a porta aberta\", a palavra \"Alguém\" é pronome",
+"a": [
+"pessoal.",
+"possessivo.",
+"indefinido.",
+"demonstrativo.",
+"relativo."
+],
+"c": 2,
+"k": "Refere-se a pessoa de modo vago.",
+"b": "Pronomes"
+},
+{
+"id": "0a56a9bc",
+"n": 1,
+"e": "Em \"O carro que bateu era azul\", a palavra \"que\" é pronome",
+"a": [
+"relativo.",
+"demonstrativo.",
+"possessivo.",
+"indefinido.",
+"interrogativo."
+],
+"c": 0,
+"k": "Retoma \"o carro\" e pode ser trocado por \"o qual\".",
+"b": "Pronomes"
+},
+{
+"id": "d846b2d2",
+"n": 1,
+"e": "Em \"É preciso que todos colaborem\", a palavra \"que\" é",
+"a": [
+"preposição.",
+"pronome relativo.",
+"pronome interrogativo.",
+"conjunção integrante.",
+"advérbio de intensidade."
+],
+"c": 3,
+"k": "Liga a oração subordinada substantiva; não retoma termo.",
+"b": "Conjunções"
+},
+{
+"id": "60e146df",
+"n": 1,
+"e": "Assinale a frase correta quanto ao uso do pronome relativo.",
+"a": [
+"A praça que me refiro foi reformada.",
+"A praça onde me refiro foi reformada.",
+"A praça cuja me refiro foi reformada.",
+"A praça de que me refiro foi reformada.",
+"A praça a que me refiro foi reformada."
+],
+"c": 4,
+"k": "Quem se refere, refere-se a algo.",
+"b": "Pronomes e regência"
+},
+{
+"id": "8044b683",
+"n": 1,
+"e": "Assinale a frase em que \"cujo\" foi usado corretamente.",
+"a": [
+"O agente cujo estuda aqui chegou.",
+"O agente cujo filho estuda aqui chegou.",
+"O agente cujo o filho estuda aqui chegou.",
+"O filho cujo o agente chegou estuda aqui.",
+"O agente que cujo filho estuda aqui chegou."
+],
+"c": 1,
+"k": "\"Cujo\" não aceita artigo depois.",
+"b": "Pronomes"
+},
+{
+"id": "71667aca",
+"n": 1,
+"e": "Assinale a frase correta quanto ao pronome.",
+"a": [
+"Vi ele na praça, segundo a norma-padrão.",
+"Trouxe o livro para tu.",
+"Entregaram o relatório para eu ler.",
+"Entregaram o relatório para mim ler.",
+"Isso fica entre eu e você."
+],
+"c": 2,
+"k": "\"Eu\" é sujeito de \"ler\". Depois de preposição sem verbo, usa-se \"mim\": entre mim e você.",
+"b": "Pronomes"
+},
+{
+"id": "96f8b57a",
+"n": 1,
+"e": "A colocação pronominal está correta na frase",
+"a": [
+"Quando entregaram-me o documento, li-o.",
+"Não entregaram-me o documento.",
+"Ninguém entregou-me o documento.",
+"Me entregaram o documento.",
+"Entregaram-me o documento."
+],
+"c": 4,
+"k": "Não se inicia frase com pronome átono. Negação e conjunção subordinativa atraem a próclise.",
+"b": "Colocação pronominal"
+},
+{
+"id": "02fd90f0",
+"n": 1,
+"e": "Na frase \"Naquele tempo, ele patrulhava a praia todos os dias\", o verbo no pretérito imperfeito indica",
+"a": [
+"dúvida no presente.",
+"desejo futuro.",
+"ordem.",
+"fato concluído uma vez.",
+"hábito no passado."
+],
+"c": 4,
+"k": "O imperfeito mostra ação contínua ou repetida.",
+"b": "Tempos verbais"
+},
+{
+"id": "b4cf323b",
+"n": 1,
+"e": "Assinale a frase em que o verbo está corretamente conjugado.",
+"a": [
+"Se ele manter a calma, resolverá.",
+"Se ele mantiver a calma, resolverá.",
+"Se eles pôrem o cinto, sairemos.",
+"Quando ele vim, avise.",
+"Quando ele ver o aviso, voltará."
+],
+"c": 1,
+"k": "Futuro do subjuntivo: mantiver, vir (de ver), puserem, vier (de vir).",
+"b": "Conjugação verbal"
+},
+{
+"id": "7b39869c",
+"n": 1,
+"e": "Assinale a forma verbal correta para completar \"Talvez ele ___ amanhã\".",
+"a": [
+"veio",
+"vir",
+"viesse-se",
+"venha",
+"vem"
+],
+"c": 3,
+"k": "\"Talvez\" antes do verbo pede subjuntivo.",
+"b": "Modos verbais"
+},
+{
+"id": "be41a79e",
+"n": 1,
+"e": "Assinale a frase em que o verbo \"intervir\" está correto.",
+"a": [
+"A guarda intervinhou na briga.",
+"A guarda interviu na briga.",
+"A guarda interveio na briga.",
+"A guarda interviram na briga.",
+"A guarda interveu na briga."
+],
+"c": 2,
+"k": "Conjuga-se como \"vir\": veio, interveio.",
+"b": "Conjugação verbal"
+},
+{
+"id": "a4b57e23",
+"n": 1,
+"e": "Assinale a frase correta quanto ao particípio.",
+"a": [
+"O documento foi entregue ontem.",
+"Ele tinha chego cedo.",
+"Ele havia trago o rádio.",
+"A conta foi pagada.",
+"O documento foi entregado ontem."
+],
+"c": 0,
+"k": "Com \"ser\", usa-se \"entregue\". As formas corretas são \"tinha chegado\" e \"havia trazido\".",
+"b": "Particípio"
+},
+{
+"id": "2e2586a8",
+"n": 1,
+"e": "Na voz passiva sintética, a frase \"Foram registradas três ocorrências\" corresponde a",
+"a": [
+"Registraram três ocorrências.",
+"Registrou-se três ocorrências.",
+"Três ocorrências registram.",
+"Registraram-se três ocorrências.",
+"Tinha registrado três ocorrências."
+],
+"c": 3,
+"k": "O verbo concorda com o sujeito \"três ocorrências\".",
+"b": "Vozes verbais"
+},
+{
+"id": "8d9d53fd",
+"n": 1,
+"e": "A frase \"A rua foi interditada pelos agentes\" na voz ativa é",
+"a": [
+"Interditou-se a rua.",
+"Os agentes interditaram a rua.",
+"Os agentes interditam a rua.",
+"A rua interditou os agentes.",
+"Os agentes interditarão a rua."
+],
+"c": 1,
+"k": "Mantém-se o tempo verbal: pretérito perfeito.",
+"b": "Vozes verbais"
+},
+{
+"id": "dccea50f",
+"n": 1,
+"e": "Está na voz reflexiva a frase",
+"a": [
+"O agente feriu-se no portão.",
+"Choveu durante a ronda.",
+"Vendem-se rádios usados.",
+"O agente abriu o portão.",
+"O portão foi aberto cedo."
+],
+"c": 0,
+"k": "O sujeito pratica e sofre a ação.",
+"b": "Vozes verbais"
+},
+{
+"id": "aef94028",
+"n": 1,
+"e": "Em \"Angra dos Reis, cidade do litoral fluminense, recebe turistas\", o termo entre vírgulas é",
+"a": [
+"vocativo.",
+"aposto.",
+"predicativo.",
+"objeto indireto.",
+"sujeito."
+],
+"c": 1,
+"k": "Explica o termo anterior.",
+"b": "Termos da oração"
+},
+{
+"id": "1dec2ba0",
+"n": 1,
+"e": "Na oração \"A ronda começou às seis horas\", o termo \"às seis horas\" é",
+"a": [
+"adjunto adverbial de tempo.",
+"objeto indireto.",
+"aposto.",
+"predicativo do sujeito.",
+"complemento nominal."
+],
+"c": 0,
+"k": "Indica quando ocorreu a ação.",
+"b": "Termos da oração"
+},
+{
+"id": "aca3990c",
+"n": 1,
+"e": "Na oração \"Havia muitas pessoas na praça\", o sujeito é",
+"a": [
+"a praça.",
+"composto.",
+"inexistente.",
+"oculto.",
+"muitas pessoas."
+],
+"c": 2,
+"k": "\"Haver\" no sentido de existir é impessoal.",
+"b": "Sujeito"
+},
+{
+"id": "c4a36b2e",
+"n": 1,
+"e": "Na oração \"Roubaram a bicicleta\", o sujeito é",
+"a": [
+"inexistente.",
+"indeterminado.",
+"composto.",
+"simples e expresso.",
+"a bicicleta."
+],
+"c": 1,
+"k": "O verbo está na terceira pessoa do plural, sem referência a alguém citado.",
+"b": "Sujeito"
+},
+{
+"id": "7345b5f1",
+"n": 1,
+"e": "Na oração \"Saímos cedo da base\", o sujeito é",
+"a": [
+"cedo.",
+"indeterminado.",
+"a base.",
+"inexistente.",
+"oculto (nós)."
+],
+"c": 4,
+"k": "A terminação do verbo mostra a pessoa.",
+"b": "Sujeito"
+},
+{
+"id": "28a15d75",
+"n": 1,
+"e": "Em \"Tenho confiança na equipe\", o termo \"na equipe\" é",
+"a": [
+"adjunto adverbial de lugar.",
+"objeto indireto.",
+"aposto.",
+"complemento nominal.",
+"sujeito."
+],
+"c": 3,
+"k": "Completa o substantivo \"confiança\", não o verbo.",
+"b": "Termos da oração"
+},
+{
+"id": "15d3ba2f",
+"n": 1,
+"e": "No período \"Cheguei, vi e anotei\", as orações são",
+"a": [
+"coordenadas.",
+"subordinadas substantivas.",
+"subordinadas adjetivas.",
+"reduzidas de gerúndio.",
+"subordinadas adverbiais."
+],
+"c": 0,
+"k": "São independentes quanto à sintaxe.",
+"b": "Período composto"
+},
+{
+"id": "84527adb",
+"n": 1,
+"e": "Em \"Estude, pois a prova está próxima\", a conjunção \"pois\" expressa",
+"a": [
+"conclusão.",
+"condição.",
+"explicação.",
+"oposição.",
+"alternância."
+],
+"c": 2,
+"k": "Antes do verbo da oração, \"pois\" explica. Depois dele, conclui.",
+"b": "Conjunções"
+},
+{
+"id": "bade11a1",
+"n": 1,
+"e": "Em \"Ele é experiente; deve, pois, liderar a equipe\", a palavra \"pois\" expressa",
+"a": [
+"oposição.",
+"tempo.",
+"condição.",
+"conclusão.",
+"causa."
+],
+"c": 3,
+"k": "Depois do verbo e entre vírgulas, equivale a \"portanto\".",
+"b": "Conjunções"
+},
+{
+"id": "0b11c9aa",
+"n": 1,
+"e": "Em \"Caso chova, a feira será adiada\", a oração \"Caso chova\" exprime",
+"a": [
+"comparação.",
+"condição.",
+"concessão.",
+"causa.",
+"consequência."
+],
+"c": 1,
+"k": "Equivale a \"se chover\".",
+"b": "Orações subordinadas"
+},
+{
+"id": "e3c353bd",
+"n": 1,
+"e": "Em \"Ele falou baixo para que ninguém acordasse\", a oração iniciada por \"para que\" exprime",
+"a": [
+"finalidade.",
+"concessão.",
+"condição.",
+"tempo.",
+"causa."
+],
+"c": 0,
+"k": "Indica o objetivo da ação.",
+"b": "Orações subordinadas"
+},
+{
+"id": "7a0d4503",
+"n": 1,
+"e": "Em \"Como estava escuro, usou a lanterna\", a oração iniciada por \"Como\" exprime",
+"a": [
+"comparação.",
+"condição.",
+"causa.",
+"conformidade.",
+"finalidade."
+],
+"c": 2,
+"k": "\"Como\", no início, equivale a \"já que\".",
+"b": "Orações subordinadas"
+},
+{
+"id": "98ab40b7",
+"n": 1,
+"e": "Em \"Fez tudo conforme o chefe orientou\", a palavra \"conforme\" exprime",
+"a": [
+"tempo.",
+"condição.",
+"causa.",
+"finalidade.",
+"conformidade."
+],
+"c": 4,
+"k": "Equivale a \"segundo\", \"como\".",
+"b": "Orações subordinadas"
+},
+{
+"id": "8bb2fc43",
+"n": 1,
+"e": "Em \"À medida que a noite avançava, o movimento diminuía\", a locução inicial exprime",
+"a": [
+"causa.",
+"proporção.",
+"condição.",
+"concessão.",
+"finalidade."
+],
+"c": 1,
+"k": "Os fatos ocorrem de modo proporcional.",
+"b": "Orações subordinadas"
+},
+{
+"id": "03f53609",
+"n": 1,
+"e": "Assinale a frase com concordância verbal correta, conforme a norma-padrão.",
+"a": [
+"Houve muitos acidentes na estrada.",
+"Existe muitos motivos para isso.",
+"Haviam muitos carros na rua.",
+"Houveram muitos acidentes na estrada.",
+"Fazem três dias que choveu."
+],
+"c": 0,
+"k": "\"Haver\" (existir) e \"fazer\" (tempo) ficam no singular.",
+"b": "Concordância verbal"
+},
+{
+"id": "5b0de58a",
+"n": 1,
+"e": "A frase \"A maioria dos moradores ___ à reunião\" aceita, na norma-padrão,",
+"a": [
+"fui ou foi.",
+"fomos.",
+"só foram.",
+"só foi.",
+"foi ou foram."
+],
+"c": 4,
+"k": "O verbo concorda com \"maioria\" ou com \"moradores\".",
+"b": "Concordância verbal"
+},
+{
+"id": "4098aad2",
+"n": 1,
+"e": "Assinale a frase correta quanto à concordância com porcentagem.",
+"a": [
+"Dez por cento das pessoas saiu.",
+"Trinta por cento dos inscritos faltou.",
+"Um por cento da turma faltaram.",
+"Trinta por cento dos inscritos faltaram.",
+"Vinte por cento dos agentes foi."
+],
+"c": 3,
+"k": "O verbo acompanha o número e o termo que o segue, ambos no plural.",
+"b": "Concordância verbal"
+},
+{
+"id": "b31b1cca",
+"n": 1,
+"e": "Assinale a frase correta com o pronome \"quem\" ou \"que\".",
+"a": [
+"Fui eu que fez a ronda.",
+"Fui eu quem fizemos a ronda.",
+"Fui eu que fiz a ronda.",
+"Foi nós que fizemos a ronda.",
+"Fomos nós que fez a ronda."
+],
+"c": 2,
+"k": "Com \"que\", o verbo concorda com o pronome anterior.",
+"b": "Concordância verbal"
+},
+{
+"id": "4f152502",
+"n": 1,
+"e": "Assinale a frase com concordância nominal correta.",
+"a": [
+"É permitida entrada de animais.",
+"É proibida a entrada de estranhos.",
+"É necessário a presença de todos.",
+"É proibido a entrada de estranhos.",
+"É proibida entrada de estranhos."
+],
+"c": 1,
+"k": "Com artigo, o adjetivo varia. Sem artigo: \"é proibido entrada\".",
+"b": "Concordância nominal"
+},
+{
+"id": "35148623",
+"n": 1,
+"e": "Assinale a frase em que \"meio\" ou \"meia\" está correto.",
+"a": [
+"As portas estavam meias abertas.",
+"Bebeu meio garrafa de água.",
+"A agente ficou meia cansada.",
+"A agente ficou meio cansada.",
+"Era meio-dia e meio."
+],
+"c": 3,
+"k": "\"Meio\", com sentido de \"um pouco\", não varia. O certo é \"meio-dia e meia\" (hora).",
+"b": "Concordância nominal"
+},
+{
+"id": "bf770a95",
+"n": 1,
+"e": "Assinale a frase em que \"obrigado\" está de acordo com a norma-padrão.",
+"a": [
+"A moça disse: \"Muito obrigada\".",
+"O rapaz disse: \"Muito obrigada\".",
+"As moças disseram: \"Muito obrigado\".",
+"Os rapazes disseram: \"Muito obrigadas\".",
+"A moça disse: \"Muito obrigado\"."
+],
+"c": 0,
+"k": "Concorda com quem agradece.",
+"b": "Concordância nominal"
+},
+{
+"id": "33c3b644",
+"n": 1,
+"e": "Assinale a frase correta quanto à regência do verbo \"chegar\" na norma-padrão.",
+"a": [
+"Chegamos em a base cedo.",
+"Chegamos na base às sete horas.",
+"Chegamos à base às sete horas.",
+"Chegamos para a base cedo.",
+"Chegamos de base às sete horas."
+],
+"c": 2,
+"k": "Quem chega, chega a algum lugar.",
+"b": "Regência verbal"
+},
+{
+"id": "13ec5387",
+"n": 1,
+"e": "Assinale a frase correta quanto à regência do verbo \"preferir\".",
+"a": [
+"Prefiro caminhar que correr.",
+"Prefiro muito mais caminhar do que correr.",
+"Prefiro caminhar do que correr.",
+"Prefiro mais caminhar que correr.",
+"Prefiro caminhar a correr."
+],
+"c": 4,
+"k": "Prefere-se uma coisa a outra, sem \"mais\" nem \"do que\".",
+"b": "Regência verbal"
+},
+{
+"id": "e5fd42a0",
+"n": 1,
+"e": "Assinale a frase em que \"visar\" foi usado com o sentido de \"ter por objetivo\", na regência tradicional.",
+"a": [
+"O projeto visa ao bem comum.",
+"O fiscal visou a folha com carimbo.",
+"O atirador visou o alvo.",
+"O chefe visou o documento.",
+"Ele visou o cheque no banco."
+],
+"c": 0,
+"k": "No sentido de assinar ou mirar, é transitivo direto.",
+"b": "Regência verbal"
+},
+{
+"id": "0e8734a1",
+"n": 1,
+"e": "Assinale a frase correta quanto à regência nominal.",
+"a": [
+"Ele é favorável com a mudança.",
+"Estou apto com o serviço.",
+"Ele é favorável à mudança.",
+"Tenho aversão com barulho.",
+"Ele é residente à Rua do Porto."
+],
+"c": 2,
+"k": "Favorável a; aversão a; apto a ou para; residente em.",
+"b": "Regência nominal"
+},
+{
+"id": "539edcc1",
+"n": 1,
+"e": "Assinale a frase correta quanto à regência tradicional de \"implicar\", no sentido de acarretar.",
+"a": [
+"O atraso implica de multa.",
+"O atraso implica multa.",
+"O atraso implica em multa.",
+"O atraso implica com multa.",
+"O atraso implica à multa."
+],
+"c": 1,
+"k": "Na regência tradicional, é transitivo direto nesse sentido.",
+"b": "Regência verbal"
+},
+{
+"id": "db7838f8",
+"n": 1,
+"e": "Assinale a frase em que a crase está correta.",
+"a": [
+"Ficaram cara à cara.",
+"A reunião será à partir das 14 horas.",
+"Entreguei à ele o rádio.",
+"Fui à pé até a base.",
+"A reunião será às 14 horas."
+],
+"c": 4,
+"k": "Horas determinadas pedem crase. \"A partir\", \"a pé\" e \"cara a cara\" não.",
+"b": "Crase"
+},
+{
+"id": "354597fa",
+"n": 1,
+"e": "Assinale a frase correta quanto à crase com nome de lugar.",
+"a": [
+"Vou à Angra dos Reis hoje.",
+"Vou à Roma nas férias.",
+"Vou à Brasília amanhã.",
+"Vou à Bahia nas férias.",
+"Vou à Curitiba de carro."
+],
+"c": 3,
+"k": "Teste: volto da Bahia, há crase; volto de Roma, não há.",
+"b": "Crase"
+},
+{
+"id": "76ce04fa",
+"n": 1,
+"e": "Assinale a frase em que o sinal indicativo de crase está correto.",
+"a": [
+"Saiu às pressas da reunião.",
+"Refiro-me à você.",
+"Pagou à prazo.",
+"Dirigiu-se à pessoas idosas.",
+"Assistiu à uma palestra."
+],
+"c": 0,
+"k": "Locução adverbial feminina leva crase.",
+"b": "Crase"
+},
+{
+"id": "906264dc",
+"n": 1,
+"e": "Assinale a frase pontuada corretamente.",
+"a": [
+"No fim da tarde a equipe, voltou à base.",
+"No fim da tarde, a equipe voltou à base.",
+"A equipe voltou, à base no fim da tarde.",
+"No fim, da tarde a equipe voltou à base.",
+"A equipe, voltou à base no fim da tarde."
+],
+"c": 1,
+"k": "O adjunto adverbial longo e deslocado é separado por vírgula.",
+"b": "Pontuação"
+},
+{
+"id": "0377ab26",
+"n": 1,
+"e": "Em \"Comprou rádio, lanterna, colete e apito\", as vírgulas separam",
+"a": [
+"o sujeito do verbo.",
+"orações adjetivas.",
+"itens de uma enumeração.",
+"o vocativo.",
+"um aposto explicativo."
+],
+"c": 2,
+"k": "Elementos de mesma função são separados por vírgula.",
+"b": "Pontuação"
+},
+{
+"id": "69c4b134",
+"n": 1,
+"e": "As aspas, em O agente disse: \"Aguarde aqui\", indicam",
+"a": [
+"título de livro.",
+"palavra estrangeira.",
+"ironia.",
+"a fala de alguém.",
+"dúvida."
+],
+"c": 3,
+"k": "Marcam citação direta.",
+"b": "Pontuação"
+},
+{
+"id": "717bf3a4",
+"n": 1,
+"e": "As reticências, em \"Se eu tivesse chegado antes...\", sugerem",
+"a": [
+"pensamento interrompido.",
+"fim da enumeração completa.",
+"citação de lei.",
+"pergunta objetiva.",
+"ordem direta."
+],
+"c": 0,
+"k": "Deixam a ideia suspensa.",
+"b": "Pontuação"
+},
+{
+"id": "579fe4c1",
+"n": 1,
+"e": "A palavra \"banco\", em \"sentou no banco\" e \"foi ao banco sacar\", é exemplo de palavra",
+"a": [
+"formada por prefixo.",
+"estrangeira.",
+"com mais de um significado.",
+"escrita de forma errada.",
+"sem significado fixo."
+],
+"c": 2,
+"k": "O contexto define o sentido.",
+"b": "Polissemia"
+},
+{
+"id": "0a2d70ef",
+"n": 1,
+"e": "Há linguagem conotativa em",
+"a": [
+"A reunião durou uma hora.",
+"O agente anotou a placa.",
+"O barco saiu às oito.",
+"O portão foi pintado de azul.",
+"A cidade acordou de mau humor."
+],
+"c": 4,
+"k": "Cidade não tem humor: é sentido figurado.",
+"b": "Conotação"
+},
+{
+"id": "bfbeefd5",
+"n": 1,
+"e": "Em \"Chorou rios de lágrimas\", há",
+"a": [
+"oposição de ideias (antítese).",
+"exagero expressivo (hipérbole).",
+"ironia.",
+"atenuação (eufemismo).",
+"comparação com conjunção."
+],
+"c": 1,
+"k": "O exagero dá força à expressão.",
+"b": "Figuras de linguagem"
+},
+{
+"id": "b549b704",
+"n": 1,
+"e": "Em \"Ele é forte como um touro\", há",
+"a": [
+"comparação.",
+"hipérbole numérica.",
+"personificação.",
+"metáfora sem conectivo.",
+"eufemismo."
+],
+"c": 0,
+"k": "O conectivo \"como\" marca a comparação.",
+"b": "Figuras de linguagem"
+},
+{
+"id": "3b16a61e",
+"n": 1,
+"e": "A palavra \"iminente\", em \"perigo iminente\", significa",
+"a": [
+"ilustre.",
+"já encerrado.",
+"prestes a acontecer.",
+"impossível.",
+"distante."
+],
+"c": 2,
+"k": "Eminente é ilustre, elevado.",
+"b": "Parônimos"
+},
+{
+"id": "3bda08d0",
+"n": 1,
+"e": "Assinale a reescrita que mantém o sentido de \"O agente saiu sem que ninguém visse\".",
+"a": [
+"O agente saiu para que alguém visse.",
+"O agente saiu porque ninguém viu.",
+"O agente saiu quando alguém viu.",
+"O agente saiu, e ninguém viu.",
+"O agente não saiu, e todos viram."
+],
+"c": 3,
+"k": "Mantém a ideia de que a saída não foi vista.",
+"b": "Reescrita"
+},
+{
+"id": "45fd8976",
+"n": 1,
+"e": "Assinale a reescrita correta de \"Se houver chuva, a prova será adiada\".",
+"a": [
+"Havendo chuva, a prova será adiada.",
+"Apesar da chuva, a prova será adiada.",
+"A prova será adiada para que haja chuva.",
+"Houve chuva, e a prova foi adiada.",
+"Embora haja chuva, a prova será adiada."
+],
+"c": 0,
+"k": "O gerúndio mantém a ideia de condição.",
+"b": "Reescrita"
+},
+{
+"id": "c885ad97",
+"n": 1,
+"e": "Em \"Estudou muito, logo foi aprovado\", a troca que mantém o sentido é",
+"a": [
+"a menos que.",
+"porém.",
+"por isso.",
+"caso.",
+"embora."
+],
+"c": 2,
+"k": "\"Logo\", aí, é conclusivo.",
+"b": "Coesão"
+},
+{
+"id": "b0da4f1e",
+"n": 1,
+"e": "Assinale a frase sem ambiguidade.",
+"a": [
+"O chefe encontrou o agente em sua sala.",
+"O guarda viu a moça correndo.",
+"O pai disse ao filho que ele errou.",
+"Ana falou com Bia sobre seu carro.",
+"O guarda viu a moça que corria."
+],
+"c": 4,
+"k": "Nas demais, não fica claro a quem o termo se refere.",
+"b": "Clareza"
+},
+{
+"id": "9857620e",
+"n": 1,
+"e": "Assinale o par em que os elementos têm a mesma relação de sentido (oposição).",
+"a": [
+"se / todavia",
+"logo / embora",
+"porque / porém",
+"mas / contudo",
+"quando / portanto"
+],
+"c": 3,
+"k": "Mas, porém, contudo e todavia são adversativas.",
+"b": "Conjunções"
+},
+{
+"id": "81a6b937",
+"n": 1,
+"e": "A impessoalidade, na redação oficial, exige que o texto",
+"a": [
+"evite impressões pessoais de quem escreve.",
+"traga elogios ao chefe.",
+"use a primeira pessoa e emoções.",
+"omita o cargo do signatário.",
+"dispense a identificação do órgão."
+],
+"c": 0,
+"k": "Quem comunica é sempre o serviço público.",
+"b": "Manual de Redação da Presidência"
+},
+{
+"id": "39c9e776",
+"n": 1,
+"e": "O campo \"Assunto\", no padrão ofício, deve",
+"a": [
+"trazer o nome do pai do signatário.",
+"resumir em poucas palavras o conteúdo.",
+"conter saudação informal.",
+"repetir o texto completo.",
+"ficar depois da assinatura."
+],
+"c": 1,
+"k": "Deve dar ideia geral do documento.",
+"b": "Manual de Redação da Presidência"
+},
+{
+"id": "150650ac",
+"n": 1,
+"e": "Segundo o Manual de Redação (3ª edição), quanto ao texto, os parágrafos do ofício devem ser",
+"a": [
+"escritos à mão.",
+"separados por desenhos.",
+"limitados a uma palavra.",
+"escritos sempre em maiúsculas.",
+"numerados, se houver mais de um."
+],
+"c": 4,
+"k": "A numeração facilita a referência. O fecho não é numerado.",
+"b": "Manual de Redação da Presidência"
+},
+{
+"id": "15be9810",
+"n": 1,
+"e": "A concisão, na redação oficial, consiste em",
+"a": [
+"usar o maior número possível de adjetivos.",
+"escrever frases longas e repetidas.",
+"transmitir o máximo de informação com poucas palavras.",
+"utilizar termos técnicos sem explicação.",
+"cortar informações essenciais ao leitor."
+],
+"c": 2,
+"k": "Eliminam-se palavras inúteis, não o conteúdo.",
+"b": "Manual de Redação da Presidência"
+},
+{
+"id": "076595dd",
+"n": 1,
+"e": "Ao dirigir-se a ministro de Estado em comunicação oficial, o pronome previsto no Manual é",
+"a": [
+"Vossa Majestade.",
+"Vossa Excelência.",
+"Vossa Alteza.",
+"você.",
+"Vossa Santidade."
+],
+"c": 1,
+"k": "Vossa: ao falar com a pessoa. Sua: ao falar dela.",
+"b": "Pronomes de tratamento"
+},
+{
+"id": "14e75fbf",
+"n": 1,
+"e": "No boletim de ocorrência, o trecho mais adequado é",
+"a": [
+"O condutor apresentou documento vencido.",
+"O cara veio com um papelzinho velho.",
+"Tava tudo errado com o carro dele.",
+"O sujeito, feio e nervoso, me irritou.",
+"Acho que ele mentia, coitado."
+],
+"c": 0,
+"k": "Relato objetivo, impessoal e na norma-padrão.",
+"b": "Gêneros do serviço"
+},
+{
+"id": "a5265c2e",
+"n": 1,
+"e": "A diferença entre relatório e comunicado é que o relatório",
+"a": [
+"é sempre oral e sem registro.",
+"tem linguagem poética.",
+"serve só para convidar pessoas para uma festa.",
+"dispensa data, local e autor.",
+"registra fatos ou atividades realizadas, com detalhes."
+],
+"c": 4,
+"k": "O comunicado transmite aviso ou informação a um público.",
+"b": "Gêneros do serviço"
+},
+{
 "id": "009656e7",
 "n": 2,
 "e": "Mantém-se a correção gramatical ao reescrever \"serão acionadas sirenes\" na voz passiva sintética:",
@@ -617,6 +2815,268 @@
 "c": 1,
 "k": "O relatório pede precisão, impessoalidade e formalidade, sem gíria, juízo de valor, enfeite nem incerteza sobre o que se pode verificar.",
 "b": "Redação oficial; gêneros do serviço"
+},
+{
+"id": "a0705f41",
+"n": 2,
+"e": "O ponto e vírgula, em \"Quem muda de lugar perde a freguesia; quem espera perde só o dinheiro\", separa",
+"a": [
+"termos de uma enumeração de objetos.",
+"o vocativo do restante da frase.",
+"sujeito e predicado da mesma oração.",
+"orações coordenadas de ideias opostas.",
+"a oração principal de sua subordinada."
+],
+"c": 3,
+"k": "As duas partes formam um contraste. Poderia haver \"mas\" entre elas.",
+"b": "Pontuação",
+"x": "t5"
+},
+{
+"id": "ab377f08",
+"n": 2,
+"e": "No trecho \"e os operários, já de folga, voltaram com a família\", a expressão entre vírgulas",
+"a": [
+"indica a condição em que os operários estavam.",
+"enumera tarefas da obra.",
+"nomeia as pessoas com quem se fala.",
+"corrige uma informação anterior.",
+"expressa ordem aos operários."
+],
+"c": 0,
+"k": "É termo intercalado que caracteriza os operários naquele momento.",
+"b": "Pontuação",
+"x": "t5"
+},
+{
+"id": "b5fcfd02",
+"n": 2,
+"e": "Em \"raramente são surpresa\", o advérbio \"raramente\" pode ser substituído, sem mudar o sentido, por",
+"a": [
+"em segredo.",
+"muitas vezes.",
+"de repente.",
+"com certeza.",
+"poucas vezes."
+],
+"c": 4,
+"k": "Raramente indica baixa frequência.",
+"b": "Semântica",
+"x": "t6"
+},
+{
+"id": "af5af191",
+"n": 2,
+"e": "Os dois-pontos, em \"Os pescadores mais velhos sorriem: o vento sopra para todos\", introduzem",
+"a": [
+"a explicação do motivo do sorriso.",
+"a lista de nomes dos pescadores.",
+"a negação do que foi dito antes.",
+"uma pergunta feita ao leitor.",
+"uma ordem dada aos donos dos barcos."
+],
+"c": 0,
+"k": "O que vem depois mostra o pensamento dos pescadores.",
+"b": "Pontuação",
+"x": "t6"
+},
+{
+"id": "b186d61d",
+"n": 2,
+"e": "No trecho \"é repetida com tanta segurança que poucos pedem a prova\", a oração iniciada por \"que\" indica",
+"a": [
+"causa.",
+"finalidade.",
+"concessão.",
+"consequência.",
+"condição."
+],
+"c": 3,
+"k": "\"Tanta... que\" introduz consequência.",
+"b": "Orações subordinadas",
+"x": "t8"
+},
+{
+"id": "4ebf1728",
+"n": 2,
+"e": "Está pressuposta, em \"O que mudou foi o suporte\", a ideia de que",
+"a": [
+"a leitura nunca mudou.",
+"o jovem de antes não lia.",
+"antes se lia em outros meios.",
+"os livros deixaram de existir.",
+"ninguém mais lê em papel."
+],
+"c": 2,
+"k": "O verbo \"mudar\" pressupõe um estado anterior diferente.",
+"b": "Pressupostos",
+"x": "t8"
+},
+{
+"id": "f98a1c24",
+"n": 2,
+"e": "Em \"abre-se a baía\", o sujeito da oração é",
+"a": [
+"indeterminado.",
+"inexistente.",
+"a baía.",
+"a mata.",
+"a vista."
+],
+"c": 2,
+"k": "A ordem direta é \"a baía abre-se\".",
+"b": "Sujeito",
+"x": "t9"
+},
+{
+"id": "29ff4d6e",
+"n": 2,
+"e": "A mesóclise está empregada corretamente em",
+"a": [
+"Se diria que era cedo.",
+"Diria-se que era cedo.",
+"Não dir-se-ia tal coisa.",
+"Dir-se-ia que tudo estava em paz.",
+"Disse-se-ia que era tarde."
+],
+"c": 3,
+"k": "Ocorre no futuro do presente ou do pretérito, sem palavra que atraia o pronome.",
+"b": "Colocação pronominal"
+},
+{
+"id": "1bfdcc1e",
+"n": 2,
+"e": "Em \"Os agentes que chegaram cedo receberam rádio\", a oração \"que chegaram cedo\" é adjetiva",
+"a": [
+"substantiva.",
+"coordenada.",
+"explicativa.",
+"adverbial.",
+"restritiva."
+],
+"c": 4,
+"k": "Sem vírgulas, limita: só receberam os que chegaram cedo.",
+"b": "Orações adjetivas"
+},
+{
+"id": "5f9dd130",
+"n": 2,
+"e": "Em \"Espero que você volte logo\", a oração \"que você volte logo\" exerce a função de",
+"a": [
+"objeto direto.",
+"sujeito.",
+"aposto.",
+"adjunto adnominal.",
+"predicativo."
+],
+"c": 0,
+"k": "Quem espera, espera algo.",
+"b": "Orações substantivas"
+},
+{
+"id": "69d26f2b",
+"n": 2,
+"e": "Em \"É necessário que haja silêncio\", a oração \"que haja silêncio\" exerce a função de",
+"a": [
+"objeto indireto.",
+"adjunto adverbial.",
+"aposto.",
+"sujeito.",
+"objeto direto."
+],
+"c": 3,
+"k": "\"Isso é necessário\": a oração ocupa o lugar do sujeito.",
+"b": "Orações substantivas"
+},
+{
+"id": "82528862",
+"n": 2,
+"e": "Assinale a frase correta quanto à concordância de \"bastante\", \"menos\" e \"alerta\".",
+"a": [
+"Bastante pessoas ficaram alertas.",
+"Havia bastantes motivos e menas pessoas.",
+"Os guardas estavam alertas e com menas pressa.",
+"Havia bastante motivos e menas pessoas.",
+"Havia bastantes motivos e menos pessoas."
+],
+"c": 4,
+"k": "\"Menos\" nunca varia. \"Bastantes\" varia quando equivale a \"muitos\". \"Alerta\", como advérbio, não varia.",
+"b": "Concordância nominal"
+},
+{
+"id": "5d713b25",
+"n": 2,
+"e": "Assinale a alternativa que completa corretamente: \"Refiro-me ___ que ficou ___ esquerda, ___ espera de ajuda\".",
+"a": [
+"a, a, a",
+"à, à, à",
+"à, a, à",
+"a, à, a",
+"à, à, a"
+],
+"c": 1,
+"k": "Referir-se a + a (aquela); à esquerda; à espera de.",
+"b": "Crase"
+},
+{
+"id": "e6fead30",
+"n": 2,
+"e": "Compare: \"Não, espere\" e \"Não espere\". A retirada da vírgula",
+"a": [
+"cria erro de ortografia.",
+"transforma o verbo em substantivo.",
+"não altera o sentido.",
+"inverte o sentido do pedido.",
+"torna a frase uma pergunta."
+],
+"c": 3,
+"k": "Na primeira, pede-se que espere; na segunda, que não espere.",
+"b": "Pontuação"
+},
+{
+"id": "1e886a5a",
+"n": 2,
+"e": "Há erro de coerência em",
+"a": [
+"Embora chovesse, saímos.",
+"Choveu tanto que o rio secou de um dia para o outro.",
+"Como choveu, usei capa.",
+"Choveu muito, e a rua alagou.",
+"Choveu pouco; o rio não subiu."
+],
+"c": 1,
+"k": "A consequência contraria a causa apresentada.",
+"b": "Coerência"
+},
+{
+"id": "7b4f3542",
+"n": 2,
+"e": "Assinale a frase correta sobre o uso de \"Vossa\" e \"Sua\".",
+"a": [
+"Vossa Excelência, o juiz, não compareceu ontem, disse o guarda ao colega.",
+"Vossa Excelência estais convidado.",
+"Sua Excelência aceita café?, perguntou ao juiz.",
+"Sua Excelência, o juiz, não compareceu.",
+"Vossa Senhoria deveis assinar."
+],
+"c": 3,
+"k": "Fala-se do juiz: \"Sua\". Os pronomes de tratamento levam o verbo à terceira pessoa.",
+"b": "Pronomes de tratamento"
+},
+{
+"id": "3387c4b8",
+"n": 2,
+"e": "Assinale a frase adequada à redação oficial.",
+"a": [
+"Solicito o envio dos documentos até 10 de janeiro.",
+"Gostaria, se não for incômodo, de quem sabe receber algo.",
+"Manda os papéis logo, por favor!",
+"Venho por meio desta, mui respeitosamente, implorar o envio.",
+"Os documentos, tipo assim, precisam vir."
+],
+"c": 0,
+"k": "Direta, clara e educada, sem fórmulas vazias nem gíria.",
+"b": "Manual de Redação da Presidência"
 }
 ]
 }
