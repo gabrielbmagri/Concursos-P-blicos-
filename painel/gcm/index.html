@@ -371,7 +371,7 @@ function paraV(x){
   return`<p class="${c}">${esc(x)}</p>`}
 const artV=a=>`<article class="ar" id="a-${esc(a.n)}"><h3>${esc(rotuloV(a.n))}${a.r?`<small>${esc(a.r)}</small>`:""}</h3>${a.t.map(paraV).join("")}</article>`;
 function menuV(){
-  $("#vn").innerHTML=VI.map(v=>{const on=v[0]===vA;return`<button class="lei ${on?"on":""}" data-a="lei" data-k="${v[0]}" ${on?'aria-current="page"':""}><b>${esc(v[1])}</b><small>${esc(v[2])}</small></button>`+(on&&v[3].length>1?`<div class="nas ${v[3].every(n=>/^(\d|Anexo|Aviso)/.test(n))?"":"w"}">${v[3].map(n=>`<button data-a="art" data-k="${esc(n)}" aria-label="${esc(rotuloV(n))}">${esc(/^\d$/.test(n)?n+"º":n)}</button>`).join("")}</div>`:"")}).join("");
+  $("#vn").innerHTML=VI.map(v=>{const on=v[0]===vA;return`<button class="lei ${on?"on":""}" data-a="lei" data-k="${v[0]}" ${on?'aria-current="page"':""}><b>${esc(v[1])}</b><small>${esc(v[2])}</small></button>`+(on&&v[3].length>1?`<div class="nas ${v[3].every(n=>/^(\d|Anexo|Aviso|Regra|Princ)/.test(n))?"":"w"}">${v[3].map(n=>`<button data-a="art" data-k="${esc(n)}" aria-label="${esc(rotuloV(n))}">${esc(/^\d$/.test(n)?n+"º":n.replace(/^(Regra|Princípio) /,""))}</button>`).join("")}</div>`:"")}).join("");
   mostraV()}
 function mostraV(){const on=$("#vn .on");if(on)$("#vn").scrollTop=Math.max(0,on.offsetTop-$("#vn").offsetTop-60)}
 const latV=x=>{$("#lat").hidden=!x;$("#vel").hidden=!x;if(x)mostraV();if(x&&!LARGO.matches)$("#lat").focus()};
