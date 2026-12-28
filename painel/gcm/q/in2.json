@@ -1,0 +1,305 @@
+{
+"textos": {},
+"q": [
+{
+"id": "57a823ca",
+"n": 0,
+"e": "O golpe em que mensagens falsas imitam empresas ou órgãos para obter senhas e dados chama-se",
+"a": [
+"spam legítimo.",
+"backup.",
+"download.",
+"firewall.",
+"phishing."
+],
+"c": 4,
+"k": "\"Pescaria\" de dados. Desconfie de urgência, link estranho e erros no remetente.",
+"b": "Segurança da informação"
+},
+{
+"id": "f27a2cdb",
+"n": 0,
+"e": "Cópia de segurança dos arquivos, feita para recuperá-los em caso de perda, é o",
+"a": [
+"backup.",
+"login.",
+"cookie.",
+"upload de vírus.",
+"malware."
+],
+"c": 0,
+"k": "Boa prática: cópias em mídias diferentes e uma fora do local.",
+"b": "Cópia de segurança"
+},
+{
+"id": "6e0d2ef5",
+"n": 0,
+"e": "É exemplo de navegador de internet:",
+"a": [
+"Google Drive.",
+"Microsoft Edge.",
+"Outlook.",
+"Microsoft Excel.",
+"Windows Explorer de arquivos."
+],
+"c": 1,
+"k": "Chrome, Firefox e Safari também são. Google é buscador; Chrome é navegador.",
+"b": "Internet"
+},
+{
+"id": "243763c8",
+"n": 0,
+"e": "Segundo a LGPD, dado pessoal é a informação relacionada a",
+"a": [
+"pessoa jurídica de direito privado.",
+"pessoa falecida há mais de dez anos.",
+"pessoa natural identificada ou identificável.",
+"qualquer órgão da Administração Pública.",
+"empresa com registro na junta comercial."
+],
+"c": 2,
+"k": "\"Identificável\" amplia: placa ou endereço, por exemplo, podem levar à pessoa.",
+"b": "Lei 13.709/2018, art. 5º, I"
+},
+{
+"id": "db33fddc",
+"n": 0,
+"e": "A autenticação em dois fatores aumenta a segurança porque exige",
+"a": [
+"que dois usuários dividam a mesma conta.",
+"a troca do computador a cada novo acesso.",
+"que a senha seja digitada duas vezes seguidas.",
+"uma segunda prova de identidade além da senha.",
+"a presença de um técnico no momento do acesso."
+],
+"c": 3,
+"k": "Pode ser código em aplicativo, token ou biometria. Nunca informe o código a ninguém.",
+"b": "Autenticação"
+},
+{
+"id": "5fa0739b",
+"n": 1,
+"e": "É dado pessoal sensível, segundo a LGPD,",
+"a": [
+"dado referente à saúde.",
+"nome completo.",
+"número de telefone.",
+"endereço de e-mail.",
+"endereço residencial."
+],
+"c": 0,
+"k": "A lista inclui origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato, saúde, vida sexual e dado genético ou biométrico.",
+"b": "Lei 13.709/2018, art. 5º, II"
+},
+{
+"id": "b7af74de",
+"n": 1,
+"e": "Rede privada de uma organização, que usa as mesmas tecnologias da internet, mas com acesso restrito, é a",
+"a": [
+"rede social.",
+"intranet.",
+"nuvem pública.",
+"web aberta.",
+"extranet pública."
+],
+"c": 1,
+"k": "A intranet pode funcionar mesmo sem acesso à internet.",
+"b": "Internet e intranet"
+},
+{
+"id": "15e30899",
+"n": 1,
+"e": "O malware que criptografa os arquivos da vítima e exige pagamento para liberá-los é o",
+"a": [
+"worm.",
+"adware.",
+"keylogger.",
+"ransomware.",
+"spyware."
+],
+"c": 3,
+"k": "Spyware espiona; keylogger registra teclas; adware exibe anúncios; worm se espalha sozinho pela rede.",
+"b": "Malware"
+},
+{
+"id": "7f11d9a1",
+"n": 1,
+"e": "Ao enviar e-mail, o campo Cco (cópia oculta) serve para",
+"a": [
+"enviar cópia a alguém, com o endereço visível para todos os destinatários.",
+"criptografar o conteúdo da mensagem para todos os destinatários.",
+"enviar cópia a alguém sem que os demais destinatários vejam o endereço.",
+"impedir que o destinatário principal responda à mensagem enviada.",
+"agendar o envio da mensagem para outra data, sem aviso prévio."
+],
+"c": 2,
+"k": "Cc é a cópia visível. O Cco é útil para não expor endereços em envios a muitas pessoas.",
+"b": "Correio eletrônico"
+},
+{
+"id": "67de3441",
+"n": 1,
+"e": "Um homem liga para a sede, diz ser do suporte técnico e pede a senha do agente para \"corrigir o sistema\". A técnica é chamada de",
+"a": [
+"atualização remota.",
+"certificação digital.",
+"criptografia.",
+"computação em nuvem.",
+"engenharia social."
+],
+"c": 4,
+"k": "Explora a confiança, e não uma falha técnica. A resposta certa é não informar a senha e comunicar o fato.",
+"b": "Engenharia social"
+},
+{
+"id": "2e871cc1",
+"n": 1,
+"e": "Assinale a alternativa com a senha mais segura.",
+"a": [
+"senhasenha",
+"angra2027",
+"12345678",
+"Mar#7canoa!Sol29vento",
+"qwertyuiop"
+],
+"c": 3,
+"k": "Longa, com tipos variados de caracteres e sem dados óbvios. Use uma senha diferente em cada serviço.",
+"b": "Senhas"
+},
+{
+"id": "41f48506",
+"n": 1,
+"e": "São exemplos de serviços de armazenamento em nuvem:",
+"a": [
+"OneDrive e Google Drive.",
+"Word e Excel instalados localmente.",
+"teclado e mouse sem fio.",
+"pen drive e HD externo.",
+"Windows e Linux."
+],
+"c": 0,
+"k": "Na nuvem, o arquivo fica em servidores remotos e pode ser aberto em vários aparelhos.",
+"b": "Computação em nuvem"
+},
+{
+"id": "fac052d6",
+"n": 1,
+"e": "No Google, para buscar exatamente a expressão guarda municipal, nessa ordem, deve-se digitá-la",
+"a": [
+"com hífen antes.",
+"entre parênteses.",
+"entre aspas.",
+"em letras maiúsculas.",
+"com asterisco no fim."
+],
+"c": 2,
+"k": "O hífen antes de um termo exclui resultados com ele. \"site:\" restringe a um endereço.",
+"b": "Mecanismos de busca"
+},
+{
+"id": "9731ca50",
+"n": 1,
+"e": "O princípio da LGPD que limita o tratamento ao mínimo de dados necessário para a realização de suas finalidades é o da",
+"a": [
+"transparência.",
+"segurança.",
+"prevenção.",
+"livre acesso.",
+"necessidade."
+],
+"c": 4,
+"k": "Finalidade: propósito legítimo e informado. Adequação: compatível com a finalidade. Necessidade: só o mínimo.",
+"b": "Lei 13.709/2018, art. 6º, III"
+},
+{
+"id": "84bf46ed",
+"n": 2,
+"e": "Dados coletados para o cadastro de um evento são usados depois para propaganda, sem aviso ao titular. Foi violado, sobretudo, o princípio da",
+"a": [
+"prevenção.",
+"finalidade.",
+"segurança.",
+"qualidade dos dados.",
+"livre acesso."
+],
+"c": 1,
+"k": "O tratamento deve ter propósitos legítimos, específicos, explícitos e informados, sem uso posterior incompatível.",
+"b": "Lei 13.709/2018, art. 6º, I"
+},
+{
+"id": "c6515534",
+"n": 2,
+"e": "Ao diferenciar vírus e worm, é correto afirmar que o worm",
+"a": [
+"serve apenas para exibir propaganda em páginas da internet.",
+"depende de contato físico entre os computadores para se espalhar.",
+"é um programa legítimo que protege a rede contra invasões externas.",
+"se propaga sozinho pela rede, sem precisar de um arquivo hospedeiro.",
+"só se propaga quando o usuário executa o arquivo que ele infectou."
+],
+"c": 3,
+"k": "O vírus depende da execução do hospedeiro. Quem filtra o tráfego da rede é o firewall.",
+"b": "Malware"
+},
+{
+"id": "93604a77",
+"n": 2,
+"e": "Sobre o cadeado e o \"https\" no endereço de um site, é correto afirmar que indicam",
+"a": [
+"que o site está livre de vírus e de qualquer tentativa de golpe.",
+"que os dados digitados nele não ficam guardados em servidor.",
+"que o site pertence ao governo e é totalmente confiável.",
+"que o acesso é feito pela intranet da organização do usuário.",
+"conexão criptografada, o que não garante que o site seja honesto."
+],
+"c": 4,
+"k": "Páginas falsas também usam https. Confira o domínio antes de digitar dados.",
+"b": "Navegação segura"
+},
+{
+"id": "6e00b136",
+"n": 2,
+"e": "Analise as afirmativas sobre a LGPD.\nI. O dado biométrico vinculado a pessoa natural é sensível.\nII. A não discriminação proíbe o tratamento para fins discriminatórios ilícitos ou abusivos.\nIII. O princípio da transparência obriga a divulgar publicamente os dados pessoais tratados.\nEstá correto o que se afirma em",
+"a": [
+"I e III, apenas.",
+"I e II, apenas.",
+"I, II e III.",
+"II e III, apenas.",
+"II, apenas."
+],
+"c": 1,
+"k": "Transparência é dar ao titular informações claras sobre o tratamento, não expor os dados.",
+"b": "Lei 13.709/2018, arts. 5º, II, e 6º, VI e IX"
+},
+{
+"id": "cf4529a9",
+"n": 2,
+"e": "Um agente recebe e-mail do \"banco\" com anexo e prazo de uma hora para evitar o bloqueio da conta. A conduta mais adequada é",
+"a": [
+"encaminhar a mensagem aos colegas para que verifiquem o anexo.",
+"clicar no link e trocar a senha na página que for aberta.",
+"não abrir o anexo e procurar o banco pelos canais oficiais.",
+"abrir o anexo para conferir se a mensagem é verdadeira.",
+"responder ao e-mail pedindo a confirmação do remetente."
+],
+"c": 2,
+"k": "Urgência e ameaça são marcas de phishing. Responder confirma que o endereço está ativo.",
+"b": "Phishing"
+},
+{
+"id": "584b22cd",
+"n": 2,
+"e": "Em uma videoconferência com dados reservados, a medida que melhor protege a reunião é",
+"a": [
+"usar senha e sala de espera, admitindo só participantes identificados.",
+"deixar a sala aberta de forma permanente, com o mesmo link para todos.",
+"publicar o link em rede social para facilitar o acesso dos convidados.",
+"permitir que qualquer participante compartilhe a tela e grave a reunião.",
+"desligar o microfone dos convidados, mantendo o acesso livre à sala."
+],
+"c": 0,
+"k": "Controle quem entra, quem compartilha e quem grava.",
+"b": "Videoconferência"
+}
+]
+}

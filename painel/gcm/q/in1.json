@@ -1,0 +1,305 @@
+{
+"textos": {},
+"q": [
+{
+"id": "dc003a4d",
+"n": 0,
+"e": "É exemplo de dispositivo de entrada de dados:",
+"a": [
+"monitor comum.",
+"impressora comum.",
+"teclado.",
+"caixa de som.",
+"projetor."
+],
+"c": 2,
+"k": "Entrada envia dados ao computador; saída mostra o resultado. Tela sensível ao toque faz os dois.",
+"b": "Periféricos"
+},
+{
+"id": "2d125188",
+"n": 0,
+"e": "A parte física do computador é chamada de",
+"a": [
+"aplicativo.",
+"firmware.",
+"software.",
+"hardware.",
+"navegador."
+],
+"c": 3,
+"k": "Software é a parte lógica: programas e sistema operacional.",
+"b": "Conceitos básicos"
+},
+{
+"id": "5518ba82",
+"n": 0,
+"e": "No Windows, o atalho de teclado para copiar um item selecionado é",
+"a": [
+"Ctrl + X.",
+"Ctrl + C.",
+"Ctrl + V.",
+"Ctrl + P.",
+"Ctrl + Z."
+],
+"c": 1,
+"k": "V cola, X recorta, Z desfaz, P imprime.",
+"b": "Windows"
+},
+{
+"id": "4d8f2923",
+"n": 0,
+"e": "No Excel, toda fórmula começa com o sinal de",
+"a": [
+"arroba (@).",
+"cifrão ($).",
+"porcentagem (%).",
+"cerquilha (#).",
+"igual (=)."
+],
+"c": 4,
+"k": "O cifrão serve para fixar linha ou coluna na referência absoluta.",
+"b": "Excel"
+},
+{
+"id": "17578961",
+"n": 0,
+"e": "No Word, o atalho Ctrl + N, na versão em português do Brasil, aplica",
+"a": [
+"negrito.",
+"um novo documento.",
+"itálico.",
+"alinhamento centralizado.",
+"sublinhado."
+],
+"c": 0,
+"k": "Itálico é Ctrl + I e sublinhado, Ctrl + S. Novo documento é Ctrl + O. Em inglês, muda.",
+"b": "Word"
+},
+{
+"id": "8c81bf01",
+"n": 1,
+"e": "A memória RAM caracteriza-se por ser",
+"a": [
+"permanente, pois guarda os arquivos do usuário sem energia.",
+"somente de leitura, pois é gravada na fábrica.",
+"volátil, pois perde o conteúdo quando o computador é desligado.",
+"externa, pois é conectada pela porta USB.",
+"mais lenta do que o HD e o SSD em qualquer situação."
+],
+"c": 2,
+"k": "Guarda o que está em uso. Permanentes são SSD, HD e pen drive. A de leitura é a ROM.",
+"b": "Memória"
+},
+{
+"id": "2cee6670",
+"n": 1,
+"e": "Em comparação com o HD, o SSD",
+"a": [
+"não tem partes mecânicas e costuma ser mais rápido.",
+"serve só para processar cálculos, sem guardar arquivos.",
+"perde os dados sempre que o computador é desligado.",
+"depende de internet para guardar os arquivos.",
+"usa discos magnéticos giratórios e é mais lento."
+],
+"c": 0,
+"k": "O SSD usa memória flash. Os dois são armazenamento permanente.",
+"b": "Armazenamento"
+},
+{
+"id": "c61410b3",
+"n": 1,
+"e": "No Windows 10 e 11, com a configuração padrão, um arquivo do disco local excluído com a tecla Delete",
+"a": [
+"é movido para a pasta Documentos.",
+"vai para a Lixeira e pode ser restaurado.",
+"é apagado de forma definitiva e imediata.",
+"fica oculto na área de trabalho.",
+"é enviado automaticamente por e-mail ao usuário."
+],
+"c": 1,
+"k": "Com Shift + Delete, o arquivo não passa pela Lixeira.",
+"b": "Windows"
+},
+{
+"id": "21644a44",
+"n": 1,
+"e": "No Windows, um atalho na área de trabalho é",
+"a": [
+"um backup automático do programa, atualizado todos os dias.",
+"um tipo de vírus que substitui o arquivo original.",
+"uma pasta protegida por senha do administrador.",
+"um ícone que aponta para o arquivo ou programa, sem ser o próprio item.",
+"uma cópia completa do arquivo, que ocupa o mesmo espaço em disco."
+],
+"c": 3,
+"k": "Apagar o atalho não apaga o original. A setinha no ícone ajuda a reconhecê-lo.",
+"b": "Windows"
+},
+{
+"id": "d220d960",
+"n": 1,
+"e": "No Excel, a fórmula que soma os valores das células A1 até A5 é",
+"a": [
+"SOMA(A1:A5)",
+"=SOMA(A1-A5)",
+"=ADICIONAR(A1:A5)",
+"=SOMA(A1;A5)",
+"=SOMA(A1:A5)"
+],
+"c": 4,
+"k": "Dois-pontos indicam intervalo (\"até\"); ponto e vírgula indicam \"e\", somando só A1 e A5. Sem o \"=\", vira texto.",
+"b": "Excel"
+},
+{
+"id": "301e19e7",
+"n": 1,
+"e": "No Excel, com A1 = 10, A2 = 20 e A3 = 30, a fórmula =MÉDIA(A1:A3) resulta em",
+"a": [
+"15.",
+"10.",
+"20.",
+"60.",
+"30."
+],
+"c": 2,
+"k": "(10 + 20 + 30) ÷ 3 = 20.",
+"b": "Excel"
+},
+{
+"id": "fc8ffd22",
+"n": 1,
+"e": "No Explorador de Arquivos do Windows, para selecionar arquivos que NÃO estão em sequência, deve-se clicar neles mantendo pressionada a tecla",
+"a": [
+"Esc.",
+"Ctrl.",
+"Alt.",
+"Shift.",
+"Tab."
+],
+"c": 1,
+"k": "Shift seleciona um intervalo contínuo; Ctrl + A seleciona tudo.",
+"b": "Windows"
+},
+{
+"id": "c899ac83",
+"n": 1,
+"e": "No Word, o recurso adequado para substituir todas as ocorrências de uma palavra por outra é",
+"a": [
+"Localizar e Substituir.",
+"Pincel de Formatação.",
+"Controle de Zoom.",
+"Quebra de Página.",
+"Mala Direta."
+],
+"c": 0,
+"k": "O atalho em português é Ctrl + U. O pincel copia a formatação.",
+"b": "Word"
+},
+{
+"id": "51afc9c7",
+"n": 1,
+"e": "O atalho do Windows que bloqueia rapidamente a tela do computador é",
+"a": [
+"Windows + D.",
+"Ctrl + Esc.",
+"Alt + Tab.",
+"Windows + E.",
+"Windows + L."
+],
+"c": 4,
+"k": "E abre o Explorador; D mostra a área de trabalho; Alt + Tab alterna janelas; Ctrl + Esc abre o menu Iniciar.",
+"b": "Windows; segurança"
+},
+{
+"id": "f8dde9db",
+"n": 2,
+"e": "No Excel, a célula B1 contém =A1*$D$1. Ao copiar B1 para B2, a fórmula obtida será",
+"a": [
+"=B2*$D$1",
+"=A2*$D$2",
+"=A1*$D$2",
+"=A2*$D$1",
+"=A1*$D$1"
+],
+"c": 3,
+"k": "A referência relativa A1 vira A2; os cifrões travam coluna e linha de D1.",
+"b": "Excel, referências"
+},
+{
+"id": "ede3b7aa",
+"n": 2,
+"e": "No Excel, com A1 = 7, a fórmula =SE(A1>=6;\"Apto\";\"Inapto\") exibirá",
+"a": [
+"VERDADEIRO",
+"Inapto",
+"#VALOR!",
+"Apto",
+"7"
+],
+"c": 3,
+"k": "SE(teste; valor se verdadeiro; valor se falso). 7 é maior que 6.",
+"b": "Excel, função SE"
+},
+{
+"id": "db1d72ad",
+"n": 2,
+"e": "No Excel, com A1 = 2, A2 = 3 e A3 = 4, o resultado de =A1+A2*A3 é",
+"a": [
+"14.",
+"10.",
+"20.",
+"9.",
+"24."
+],
+"c": 0,
+"k": "Multiplicação vem antes da soma: 3 × 4 = 12, mais 2. Para somar antes, use parênteses.",
+"b": "Excel, precedência"
+},
+{
+"id": "b33e4701",
+"n": 2,
+"e": "No Excel, o erro #DIV/0! indica que",
+"a": [
+"o nome da função foi digitado errado.",
+"a fórmula faz referência a uma célula excluída.",
+"o arquivo foi aberto sem conexão com a internet.",
+"a coluna está estreita demais para o número.",
+"houve divisão por zero ou por célula vazia."
+],
+"c": 4,
+"k": "Coluna estreita mostra",
+"b": "###; nome errado, #NOME?; célula excluída, #REF!. ## Excel, erros"
+},
+{
+"id": "d550077c",
+"n": 2,
+"e": "Sobre o Microsoft 365, é correto afirmar que a coautoria permite",
+"a": [
+"apenas a leitura dos arquivos guardados na nuvem, sem edição.",
+"editar arquivos da nuvem apenas com o computador desligado.",
+"que várias pessoas editem o mesmo arquivo na nuvem ao mesmo tempo.",
+"que o arquivo seja editado por só uma pessoa, bloqueando as demais.",
+"enviar o arquivo somente por mensagem de texto do celular."
+],
+"c": 2,
+"k": "O arquivo precisa estar no OneDrive ou no SharePoint. O histórico de versões permite voltar atrás.",
+"b": "Microsoft 365"
+},
+{
+"id": "c8c7b411",
+"n": 2,
+"e": "Um usuário precisa liberar espaço no disco de um computador com Windows 11. A ação adequada é",
+"a": [
+"trocar o papel de parede por uma cor sólida, na opção Personalização.",
+"usar o Sensor de Armazenamento, em Configurações, para remover arquivos temporários.",
+"reduzir o brilho da tela e fechar a área de notificação, em Configurações.",
+"aumentar a quantidade de memória RAM instalada na placa-mãe do computador.",
+"excluir os atalhos da área de trabalho, que ocupam o espaço dos programas."
+],
+"c": 1,
+"k": "Fica em Sistema > Armazenamento. RAM não é espaço em disco, e atalhos ocupam quase nada.",
+"b": "Windows, configurações"
+}
+]
+}

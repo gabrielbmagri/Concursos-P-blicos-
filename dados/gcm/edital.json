@@ -1,0 +1,54 @@
+{
+  "prova": "2027-01-31",
+  "meta": 20,
+  "materias": [
+    {"id":"dh","nome":"Direitos Humanos","bloco":"Conhecimentos Específicos","topicos":[
+      ["dh1","Teoria geral, Declaração Universal e Pacto de São José"],
+      ["dh2","Tortura, Regras de Bangkok e Código de Conduta da ONU"],
+      ["dh3","Racismo, Maria da Penha e população em situação de rua"]]},
+    {"id":"dp","nome":"Direito Penal","bloco":"Conhecimentos Específicos","topicos":[
+      ["dp1","Parte geral"],
+      ["dp2","Crimes contra a pessoa"],
+      ["dp3","Crimes contra o patrimônio"],
+      ["dp4","Crimes contra a Administração Pública"]]},
+    {"id":"pp","nome":"Direito Processual Penal","bloco":"Conhecimentos Específicos","topicos":[
+      ["pp1","Inquérito, cadeia de custódia, busca, prisão e algemas"]]},
+    {"id":"le","nome":"Legislação Extravagante","bloco":"Conhecimentos Específicos","topicos":[
+      ["le1","Estatuto Geral das Guardas Municipais"],
+      ["le2","Guarda Civil Municipal de Angra dos Reis"],
+      ["le3","Uso da força"],
+      ["le4","Estatuto do Desarmamento"],
+      ["le5","Abuso de autoridade"],
+      ["le6","Juizados Especiais (Lei 9.099)"],
+      ["le7","Trânsito"],
+      ["le8","Estatuto da Criança e do Adolescente"],
+      ["le9","Crimes ambientais"]]},
+    {"id":"da","nome":"Direito Administrativo","bloco":"Administrativo e Constitucional","topicos":[
+      ["da1","Administração Pública e princípios"],
+      ["da2","Poderes e atos administrativos"],
+      ["da3","Agentes públicos"],
+      ["da4","Responsabilidade civil e bens públicos"],
+      ["da5","Improbidade administrativa"]]},
+    {"id":"dc","nome":"Direito Constitucional","bloco":"Administrativo e Constitucional","topicos":[
+      ["dc1","Princípios fundamentais e direitos individuais"],
+      ["dc2","Municípios e segurança pública"],
+      ["dc3","Meio ambiente, patrimônio cultural e setor nuclear"],
+      ["dc4","Livro Azul das Guardas Municipais"],
+      ["dc5","Sistema Único de Segurança Pública (Susp)"]]},
+    {"id":"pt","nome":"Língua Portuguesa","bloco":"Língua Portuguesa","topicos":[
+      ["pt1","Conteúdo completo, embaralhado","mist"]]},
+    {"id":"rl","nome":"Raciocínio Lógico-Matemático","bloco":"Raciocínio Lógico-Matemático","topicos":[
+      ["rl1","Lógica"],
+      ["rl2","Matemática"]]},
+    {"id":"in","nome":"Noções de Informática","bloco":"Noções de Informática","topicos":[
+      ["in1","Computador, Windows e Microsoft 365"],
+      ["in2","Internet, segurança e proteção de dados"]]}
+  ],
+  "blocos": [
+    ["Conhecimentos Específicos","20 questões · peso 2 · 40 pontos"],
+    ["Administrativo e Constitucional","20 questões · peso 1 · 20 pontos"],
+    ["Língua Portuguesa","10 questões · peso 1 · 10 pontos"],
+    ["Raciocínio Lógico-Matemático","5 questões · peso 1 · 5 pontos"],
+    ["Noções de Informática","5 questões · peso 1 · 5 pontos"]
+  ]
+}

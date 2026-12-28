@@ -1,0 +1,305 @@
+{
+"textos": {},
+"q": [
+{
+"id": "82fc1944",
+"n": 0,
+"e": "Segundo o art. 1º do Código Penal, não há crime sem",
+"a": [
+"sentença anterior que o declare.",
+"lei anterior que o defina.",
+"inquérito anterior que o apure.",
+"queixa anterior da vítima.",
+"costume anterior que o reconheça."
+],
+"c": 1,
+"k": "É o princípio da legalidade, com dois lados: reserva legal (só a lei cria crime) e anterioridade (a lei vem antes do fato).",
+"b": "CP, art. 1º"
+},
+{
+"id": "d337c191",
+"n": 0,
+"e": "Diz-se o crime tentado quando, iniciada a execução, não se consuma por",
+"a": [
+"circunstâncias alheias à vontade do agente.",
+"falta de dolo do agente.",
+"desistência voluntária do agente.",
+"arrependimento eficaz do agente.",
+"absoluta impropriedade do objeto."
+],
+"c": 0,
+"k": "Se quem impede a consumação é o próprio agente, há desistência voluntária ou arrependimento eficaz, e não tentativa.",
+"b": "CP, art. 14, II"
+},
+{
+"id": "514350f6",
+"n": 0,
+"e": "O crime é doloso quando o agente",
+"a": [
+"causou o resultado por imprudência.",
+"agiu sem prever o resultado que era previsível.",
+"causou o resultado por negligência ou imperícia.",
+"previu o resultado, mas confiou que não ocorreria.",
+"quis o resultado ou assumiu o risco de produzi-lo."
+],
+"c": 4,
+"k": "Querer é dolo direto; assumir o risco é dolo eventual. Prever e confiar que não ocorrerá é culpa consciente.",
+"b": "CP, art. 18, I"
+},
+{
+"id": "844cf0b8",
+"n": 0,
+"e": "São causas de exclusão da ilicitude previstas no art. 23 do Código Penal:",
+"a": [
+"menoridade penal, embriaguez voluntária, emoção intensa, paixão e doença mental.",
+"arrependimento eficaz, desistência voluntária e arrependimento posterior.",
+"estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito.",
+"legítima defesa, coação moral irresistível, erro de tipo e menoridade.",
+"estado de necessidade, obediência hierárquica, prescrição e perdão."
+],
+"c": 2,
+"k": "Coação moral irresistível, obediência hierárquica e menoridade atuam na culpabilidade, não na ilicitude.",
+"b": "CP, art. 23"
+},
+{
+"id": "a101b951",
+"n": 0,
+"e": "São penalmente inimputáveis, ficando sujeitos às normas da legislação especial, os menores de",
+"a": [
+"14 anos.",
+"16 anos.",
+"12 anos.",
+"18 anos.",
+"21 anos."
+],
+"c": 3,
+"k": "O art. 27 repete a regra do art. 228 da Constituição. O critério é puramente biológico: basta a idade na data do fato.",
+"b": "CP, art. 27"
+},
+{
+"id": "9be71997",
+"n": 0,
+"e": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas,",
+"a": [
+"na medida de sua culpabilidade.",
+"pela metade, se não for o executor.",
+"somente se praticar o verbo do tipo.",
+"desde que haja ajuste prévio e escrito.",
+"sempre em partes iguais."
+],
+"c": 0,
+"k": "É a regra do concurso de pessoas. Não se exige acordo prévio: basta aderir à vontade do outro.",
+"b": "CP, art. 29"
+},
+{
+"id": "7d0141b0",
+"n": 1,
+"e": "Lei nova deixa de considerar crime um fato pelo qual João cumpre pena em definitivo. Nesse caso,",
+"a": [
+"cessam os efeitos penais e também a obrigação de reparar o dano.",
+"cessa a execução, mas João continua reincidente.",
+"a pena continua, pois a sentença já transitou em julgado.",
+"a pena é reduzida de um a dois terços, conforme o caso.",
+"cessam a execução e os efeitos penais da sentença condenatória."
+],
+"c": 4,
+"k": "É a abolitio criminis. Ela apaga os efeitos penais, inclusive a reincidência, mas não os civis: o dever de indenizar permanece.",
+"b": "CP, art. 2º, caput"
+},
+{
+"id": "580c3efc",
+"n": 1,
+"e": "A lei posterior que, de qualquer modo, favorecer o agente",
+"a": [
+"aplica-se aos fatos anteriores somente se a vítima concordar.",
+"aplica-se aos fatos anteriores, ainda que decididos por sentença transitada em julgado.",
+"aplica-se aos fatos anteriores, desde que não haja sentença definitiva.",
+"aplica-se apenas aos fatos praticados depois de sua entrada em vigor.",
+"não se aplica se o condenado já tiver iniciado o cumprimento da pena."
+],
+"c": 1,
+"k": "A retroatividade benéfica alcança até a coisa julgada. O erro mais cobrado é condicioná-la à ausência de trânsito em julgado.",
+"b": "CP, art. 2º, parágrafo único"
+},
+{
+"id": "2b797602",
+"n": 1,
+"e": "Ricardo atira contra o desafeto com intenção de matar, erra o primeiro disparo e, embora tenha mais munição, decide parar e ir embora. A vítima não é atingida. Ricardo",
+"a": [
+"responde por crime impossível, com isenção de pena.",
+"responde por homicídio culposo, na forma tentada.",
+"responde só pelos atos já praticados, por desistência voluntária.",
+"tem a pena reduzida pelo arrependimento posterior.",
+"responde por tentativa de homicídio, com pena reduzida."
+],
+"c": 2,
+"k": "Ele podia prosseguir e não quis: desistência voluntária, art. 15. Regra prática: \"posso, mas não quero\" é desistência; \"quero, mas não posso\" é tentativa.",
+"b": "CP, art. 15"
+},
+{
+"id": "0e2a7e81",
+"n": 1,
+"e": "Quanto ao arrependimento posterior, é correto afirmar que a pena será reduzida de um a dois terços quando, por ato voluntário do agente, o dano for reparado",
+"a": [
+"até o recebimento da denúncia, em crime praticado com grave ameaça.",
+"até a sentença de primeiro grau, em qualquer crime contra o patrimônio.",
+"até o trânsito em julgado, em crime sem violência ou grave ameaça à pessoa.",
+"até o recebimento da denúncia ou da queixa, em crime sem violência ou grave ameaça à pessoa.",
+"até o oferecimento da denúncia, em crime cometido com ou sem violência."
+],
+"c": 3,
+"k": "São dois filtros: crime sem violência ou grave ameaça e reparação até o recebimento (não o oferecimento) da denúncia ou queixa. No roubo, portanto, não cabe.",
+"b": "CP, art. 16"
+},
+{
+"id": "984be8e9",
+"n": 1,
+"e": "Com intenção de matar, Paulo atira em pessoa que já estava morta havia horas, sem saber disso. Trata-se de",
+"a": [
+"desistência voluntária, por falta de resultado.",
+"homicídio tentado, pois houve intenção de matar.",
+"crime impossível, por ineficácia absoluta do meio.",
+"crime impossível, por absoluta impropriedade do objeto.",
+"homicídio consumado, pois a vítima está morta."
+],
+"c": 3,
+"k": "A arma (meio) era eficaz; o problema é o objeto: não há vida a tirar. Seria ineficácia do meio se a arma não tivesse condição alguma de disparar.",
+"b": "CP, art. 17"
+},
+{
+"id": "6f296df0",
+"n": 1,
+"e": "A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O dever de agir incumbe a quem",
+"a": [
+"tenha interesse econômico na evitação do dano.",
+"presenciou o fato por acaso, ainda que sem vínculo algum.",
+"tenha por lei obrigação de cuidado, proteção ou vigilância.",
+"tenha parentesco com o autor do crime, em qualquer grau.",
+"soube do fato depois de consumado o resultado."
+],
+"c": 2,
+"k": "O art. 13, § 2º, prevê três garantidores: dever legal, quem assumiu a responsabilidade de impedir o resultado e quem criou o risco. Quem apenas presencia pode responder por omissão de socorro.",
+"b": "CP, art. 13, § 2º"
+},
+{
+"id": "0347d02c",
+"n": 1,
+"e": "Um guarda municipal usa moderadamente os meios necessários para repelir agressão injusta e iminente contra terceiro. Sua conduta está amparada pela",
+"a": [
+"legítima defesa, que alcança direito próprio ou alheio.",
+"legítima defesa, desde que a agressão já tenha começado.",
+"inexigibilidade de conduta diversa, que afasta a culpabilidade.",
+"obediência hierárquica, em razão do cargo que ocupa.",
+"excludente do estado de necessidade, por haver perigo atual."
+],
+"c": 0,
+"k": "A legítima defesa cabe contra agressão atual ou iminente e protege direito seu ou de outra pessoa. O estado de necessidade pressupõe perigo, não agressão injusta.",
+"b": "CP, art. 25"
+},
+{
+"id": "32783517",
+"n": 1,
+"e": "Conforme o parágrafo único do art. 25 do Código Penal, considera-se também em legítima defesa o agente de segurança pública que",
+"a": [
+"dispara contra pessoa em fuga, desde que tenha ordenado a parada por três vezes.",
+"repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+"emprega força para obter informação urgente sobre crime em andamento.",
+"dispara contra veículo que desobedece a ordem de parada em bloqueio viário.",
+"reage a ofensa verbal feita durante o exercício da função pública."
+],
+"c": 1,
+"k": "A regra veio com o Pacote Anticrime e exige os requisitos do caput: meios necessários, moderação, agressão injusta. Não é licença geral para atirar.",
+"b": "CP, art. 25, parágrafo único"
+},
+{
+"id": "46a62f64",
+"n": 1,
+"e": "Não pode alegar estado de necessidade quem",
+"a": [
+"sacrificou bem de valor menor que o protegido.",
+"não provocou o perigo por sua vontade.",
+"agiu diante de perigo atual e inevitável.",
+"agiu para salvar direito alheio.",
+"tinha o dever legal de enfrentar o perigo."
+],
+"c": 4,
+"k": "É o art. 24, § 1º. Bombeiro e policial, por exemplo, não podem fugir do risco próprio da função sacrificando direito de terceiro.",
+"b": "CP, art. 24, § 1º"
+},
+{
+"id": "4aa1b1d2",
+"n": 2,
+"e": "Um motorista em alta velocidade percebe que pode atropelar alguém, mas acredita sinceramente que sua habilidade evitará o acidente. Ele atropela e mata um pedestre. O elemento subjetivo é",
+"a": [
+"dolo direto, pois dirigia voluntariamente em alta velocidade.",
+"dolo eventual, pois previu o resultado e aceitou sua ocorrência.",
+"culpa inconsciente, pois não previu o resultado que era previsível.",
+"caso fortuito, pois o resultado foi involuntário.",
+"culpa consciente, pois previu o resultado e confiou que não ocorreria."
+],
+"c": 4,
+"k": "A previsão existe tanto na culpa consciente quanto no dolo eventual. O que separa é a atitude: confiar que não ocorrerá (culpa) ou aceitar que ocorra (dolo).",
+"b": "CP, art. 18"
+},
+{
+"id": "983b8aca",
+"n": 2,
+"e": "Quanto ao excesso nas causas de exclusão da ilicitude, o Código Penal estabelece que o agente",
+"a": [
+"não responderá, pois a ação inicial era lícita.",
+"responderá pelo excesso doloso ou culposo.",
+"responderá apenas se causar a morte do agressor.",
+"terá a pena reduzida pela metade em qualquer caso.",
+"responderá apenas pelo excesso doloso."
+],
+"c": 1,
+"k": "O parágrafo único do art. 23 vale para todas as excludentes. A conduta começa lícita e passa a ser punível no ponto em que ultrapassa o necessário.",
+"b": "CP, art. 23, parágrafo único"
+},
+{
+"id": "a0662d4d",
+"n": 2,
+"e": "No concurso de pessoas, se algum dos concorrentes quis participar de crime menos grave,",
+"a": [
+"será aplicada a pena deste, aumentada até a metade se era previsível o resultado mais grave.",
+"será aplicada a pena deste, aumentada de dois terços em qualquer hipótese.",
+"ficará isento de pena, por não ter desejado o resultado mais grave.",
+"será aplicada a pena do crime mais grave, sem qualquer redução.",
+"será aplicada a pena do crime mais grave, reduzida de um sexto a um terço."
+],
+"c": 0,
+"k": "É a cooperação dolosamente distinta (art. 29, § 2º). A redução de 1/6 a 1/3 pertence à participação de menor importância (§ 1º).",
+"b": "CP, art. 29, §§ 1º e 2º"
+},
+{
+"id": "e625ade3",
+"n": 2,
+"e": "Assinale a alternativa correta sobre a imputabilidade penal.",
+"a": [
+"A embriaguez voluntária completa isenta de pena, por ausência de consciência no momento do fato.",
+"O menor emancipado pelo casamento passa a ser imputável a partir dos dezesseis anos.",
+"A embriaguez completa por caso fortuito, que retira toda a capacidade de entendimento, isenta de pena.",
+"A emoção e a paixão excluem a imputabilidade quando forem intensas e comprovadas por laudo.",
+"A doença mental isenta de pena, ainda que o agente entenda o caráter ilícito do fato."
+],
+"c": 2,
+"k": "O art. 28 diz que emoção, paixão e embriaguez voluntária ou culposa não excluem a imputabilidade. A doença mental só isenta se o agente era inteiramente incapaz de entender ou de se determinar. Emancipação civil não muda a idade penal.",
+"b": "CP, arts. 26 a 28"
+},
+{
+"id": "e5d1eaef",
+"n": 2,
+"e": "Analise as afirmativas sobre a relação de causalidade e o crime tentado.\nI. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.\nII. A causa superveniente relativamente independente exclui a imputação quando, por si só, produziu o resultado.\nIII. Salvo disposição em contrário, a tentativa é punida com a mesma pena do crime consumado.\nEstá correto o que se afirma em",
+"a": [
+"I e III, apenas.",
+"I, apenas.",
+"I, II e III.",
+"I e II, apenas.",
+"II e III, apenas."
+],
+"c": 3,
+"k": "III é falsa: a pena da tentativa é a do consumado diminuída de um a dois terços (art. 14, parágrafo único). I e II reproduzem o art. 13, caput e § 1º.",
+"b": "CP, arts. 13 e 14"
+}
+]
+}
