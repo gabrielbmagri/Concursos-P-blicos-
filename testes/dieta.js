@@ -40,7 +40,12 @@ const BASES={
  s1:[['banana',100]],
  s2:[['leite',300],['banana',100],['leitepo',20]],
  s3:null,s4:[['banana',100]],s5:[['azeite',5*0.92]],
- d6:[['banana',100],['leite',200]],d8:null
+ d6:[['banana',100],['leite',200]],d8:null,
+ /* semana de secar (28 a 31/12/2026) */
+ c2:[],c3:null,c4:null,c5:[['banana',100]],c6:[['azeite',5*0.92]],c3x:null,c4x:null,c5x:[['banana',100]],c6x:null,
+ /* desde 28/12/2026: whey no lugar do leite em pó e da granola (chave refeição@dia) */
+ 'm1@2027-01-04':[['banana',100],['aveia',15],['wheyps',20]],
+ 's2@2027-01-02':[['leite',250],['banana',100],['wheyps',30]]
 };
 
 (async()=>{
@@ -59,8 +64,9 @@ const BASES={
   /* 1. alimentos */
   Object.keys(F).forEach(f=>{const x=F[f];if(['nada','cerveja'].includes(f))return;const calc=4*x.p+4*x.c+9*x.g;conta('alimentos');
     ok(Math.abs(calc-x.k)<=Math.max(8,x.k*0.13), /* 13%: a TACO conta a fibra no carbo (banana: 98 kcal, conta dá 110) */`alimento ${f}: ${x.k} kcal na tabela, ${r(calc)} pela conta 4P+4C+9G`)});
-  const DIAS={semana:'2026-12-16',sabado:'2026-12-19',domingo:'2026-12-20'};
-  const FAIXA={semana:[2385,2415,180,195],sabado:[2385,2415,160,180],domingo:[2385,2415,165,185]};
+  const DIAS={semana:'2026-12-16',sabado:'2026-12-19',domingo:'2026-12-20',salada:'2026-12-28',secar:'2026-12-29',secar31:'2026-12-31',semana2:'2027-01-04',sabado2:'2027-01-02'};
+  /* semana2/sabado2: com o whey (desde 28/12/2026) a proteína subiu um pouco; secar: 2.000 kcal de 28 a 31/12 */
+  const FAIXA={semana:[2385,2415,180,195],sabado:[2385,2415,160,180],domingo:[2385,2415,165,185],salada:[1985,2015,175,195],secar:[1985,2015,180,198],secar31:[1985,2015,180,198],semana2:[2385,2415,180,198],sabado2:[2385,2415,160,182]};
   for(const [tipo,key] of Object.entries(DIAS)){
    fresh();const plan=D.planFor(key),T=D.targetFor(key),f=FAIXA[tipo];
    /* 3. metas */
@@ -69,7 +75,8 @@ const BASES={
    const P0=D.previsto(key);ok(Math.abs(P0.k-T.k)<=10&&Math.abs(P0.p-T.p)<=3,`${tipo}: sem trocas o previsto (${fmt(P0)}) difere da meta (${fmt(T)})`);
    /* 2 e 5. bases e refeições refeitas à parte */
    plan.forEach(m=>{const sl=D.slotsDe(m,key);if(!sl)return;const base=D.baseDe(m,key);
-     if(m.id in BASES){const lista=BASES[m.id];const esp=(lista||[]).reduce((a,[fd,g])=>soma(a,mac(fd,g)),z());const bb=base||z();conta('bases');
+     const bk=(m.id+'@'+key) in BASES?m.id+'@'+key:m.id;
+     if(bk in BASES){const lista=BASES[bk];const esp=(lista||[]).reduce((a,[fd,g])=>soma(a,mac(fd,g)),z());const bb=base||z();conta('bases');
        ok(Math.abs(bb.k-esp.k)<=4&&Math.abs(bb.p-esp.p)<=1.5&&Math.abs(bb.g-esp.g)<=1.5&&Math.abs(bb.c-esp.c)<=2,`${m.id}: base digitada ${fmt(bb)} ≠ alimentos listados ${fmt(esp)}`)}
      const t=soma(z(),base?{k:base.k-(D.semAzDe(key,m)&&base.az?F.azeite.k*base.az*0.92/100:0),p:base.p,g:base.g-(D.semAzDe(key,m)&&base.az?base.az*0.92:0),c:base.c}:z());
      sl.forEach(s=>{const q=D.qtyOf(key,m,s);soma(t,mac(q.food,q.g))});const mm=D.mealMac(m,key);conta('refeições');
@@ -143,7 +150,9 @@ const BASES={
   for(const [key,lista] of [['2026-12-16',[['m2','carb','arroz'],['m3','carb','arroz'],['m3','prot','ovo'],['m4','carb','arroz'],['m6','carb','arroz']]],
      ['2026-12-16',[['m2','carb','arroz'],['m3','carb','arroz'],['m4','carb','batatadoce'],['m4','prot','atum'],['m6','carb','cuscuz'],['m6','prot','tilapia']]],
      ['2026-12-19',[['s1','carb','arroz'],['s3','carb','arroz'],['s3','prot','carne'],['s5','carb','arroz']]],
-     ['2026-12-20',[['d7','_v','pizza'],['d9','_v','churrasco']]]]){
+     ['2026-12-20',[['d7','_v','pizza'],['d9','_v','churrasco']]],
+     ['2026-12-29',[['c2','carb','pao'],['c3','carb','arroz'],['c3','prot','ovo'],['c4','prot','almondega'],['c6','carb','arroz']]],
+     ['2026-12-28',[['c3x','prot','ovo'],['c4x','prot','frango'],['c6x','carb','arroz']]]]){
     fresh();lista.forEach(([mid,sid,f])=>D.setTroca(key,mid,sid,f));const T=D.targetFor(key),t=D.previsto(key);conta('flexibilidade');
     ok(Math.abs(t.k-T.k)<=25&&Math.abs(t.p-T.p)<=5,`flexibilidade ${key} ${JSON.stringify(lista)}: dia fica ${fmt(t)} (meta ${fmt(T)})`)}
   /* 12. histórico */

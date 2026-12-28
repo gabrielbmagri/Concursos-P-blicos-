@@ -418,7 +418,9 @@ var FOODS={
  docedeleite:{n:'doce de leite',k:306,p:5.5,g:6,c:59.5}, /* TACO: cremoso */
  leite:{n:'leite desnatado',k:35,p:3.4,g:0.2,c:4.9,u:'ml'},
  leitepo:{n:'leite em pó integral',k:497,p:25.4,g:26.9,c:39.2},
- whey:{n:'whey protein',k:400,p:80,g:6,c:8},
+ whey:{n:'whey protein',k:400,p:80,g:6,c:8}, /* genérico: só para dias antigos */
+ wheyps:{n:'whey',k:387.5,p:57.5,g:6.25,c:30}, /* o pote do usuário (rótulo, desde 28/12/2026): 40 g = 2 dosadores = 155 kcal, 23 g P, 12 g C, 2,5 g G (WPC + proteína de soja) */
+ saladamac:{n:'salada de macarrão com maionese, frango e presunto (sem batata palha)',k:145,p:7,g:5.5,c:17}, /* estimativa da receita caseira: macarrão, batata, cenoura, ervilha, milho, frango, presunto e maionese */
  feijao:{n:'feijão cozido',k:76,p:4.8,g:0.5,c:13.6},
  azeite:{n:'azeite',k:884,p:0,g:100,c:0},
  /* domingo: churrasco e pratos prontos (TACO quando há; senão, médias de rótulos e receitas caseiras) */
@@ -445,10 +447,10 @@ var FOODS={
 var MAC_CRU={k:371,p:10,g:1.3,c:77.9},FATOR_PADRAO=1300/500; /* 2,6: o macarrão do usuário, bem cozido */
 function fatorMac(){return FATOR_PADRAO}
 function atualizaMacarrao(){var f=fatorMac();FOODS.macarrao={n:'macarrão cozido',k:MAC_CRU.k/f,p:MAC_CRU.p/f,g:MAC_CRU.g/f,c:MAC_CRU.c/f}}
-var EXTRAS=['carnemagra','picanha','linguica','coracao','farofa','paodealho','lasanha','banana','ovo','ovofrito','atum','tilapia','pao','tapioca','batatadoce','cuscuz','queijo','aveia','granola','mel','docedeleite','leite','leitepo','whey','feijao','arroz','macarrao','frango','carne','batata','mandioca','azeite','chocolate','sorvete','brigadeiro','pizza','hamburguer','batatafrita','refri','cerveja'];
+var EXTRAS=['carnemagra','picanha','linguica','coracao','farofa','paodealho','lasanha','banana','ovo','ovofrito','atum','tilapia','pao','tapioca','batatadoce','cuscuz','queijo','aveia','granola','mel','docedeleite','leite','leitepo','wheyps','saladamac','feijao','arroz','macarrao','frango','carne','batata','mandioca','azeite','chocolate','sorvete','brigadeiro','pizza','hamburguer','batatafrita','refri','cerveja'];
 /* opções de troca: qualquer carbo troca por qualquer carbo, qualquer proteína por qualquer proteína */
 var CARB=['macarrao','arroz','batata','batatadoce','mandioca','cuscuz','tapioca','pao'],PROT=['frango','carneassada','almondega','carne','ovo','ovofrito','atum','tilapia'];
-var CURTO={ovofrito:'ovo frito',ovo:'ovo',macarrao:'macarrão',arroz:'arroz',batata:'batata',batatadoce:'batata-doce',mandioca:'mandioca',cuscuz:'cuscuz',tapioca:'tapioca',pao:'pão',frango:'frango',carne:'carne moída',carneassada:'carne assada',almondega:'almôndega/hambúrguer',atum:'atum',tilapia:'tilápia',carnemagra:'alcatra/maminha',picanha:'picanha',linguica:'linguiça',coracao:'coração',farofa:'farofa',paodealho:'pão de alho',lasanha:'lasanha',pizza:'pizza',mel:'mel',docedeleite:'doce de leite',nada:'sem',queijo:'queijo',chocolate:'chocolate',sorvete:'sorvete'};
+var CURTO={ovofrito:'ovo frito',ovo:'ovo',macarrao:'macarrão',arroz:'arroz',batata:'batata',batatadoce:'batata-doce',mandioca:'mandioca',cuscuz:'cuscuz',tapioca:'tapioca',pao:'pão',frango:'frango',carne:'carne moída',carneassada:'carne assada',almondega:'almôndega/hambúrguer',wheyps:'whey',saladamac:'salada de macarrão',atum:'atum',tilapia:'tilápia',carnemagra:'alcatra/maminha',picanha:'picanha',linguica:'linguiça',coracao:'coração',farofa:'farofa',paodealho:'pão de alho',lasanha:'lasanha',pizza:'pizza',mel:'mel',docedeleite:'doce de leite',nada:'sem',queijo:'queijo',chocolate:'chocolate',sorvete:'sorvete'};
 var r5=function(n){return Math.max(5,Math.round(n/5)*5)};
 function rq(food,g){var F=FOODS[food];return F.un?Math.max(F.un,Math.round(g/F.un)*F.un):r5(g)}
 /* piso do ajuste: 40% do planejado, arredondado para cima (nunca abaixo de 40%) */
@@ -498,8 +500,10 @@ var A30=function(food,g){return{ate:'2026-11-30',food:food,g:g}};
 var A14=function(food,g){return{ate:'2026-12-14',food:food,g:g}};
 var SEMANA=[
  {id:'m1',t:'05:30',n:'Saída de casa',slots:[doceSlot('mel',10)],
-  base:{k:237.1,p:7,g:6,c:41.6,f:[['100 g','banana amassada'],['15 g','leite em pó'],['15 g','granola']]},
-  note:'Monte na noite anterior, num potinho.'},
+  /* desde 28/12/2026 o whey entra no lugar do leite em pó e da granola */
+  base:{k:234.6,p:14.9,g:2.6,c:42,f:[['100 g','banana amassada'],['15 g','aveia em flocos'],['20 g (1 dosador)','whey, batido com água no shaker']]},
+  baseAntes:{ate:'2026-12-28',base:{k:237.1,p:7,g:6,c:41.6,f:[['100 g','banana amassada'],['15 g','leite em pó'],['15 g','granola']]}},
+  note:'Banana e aveia num potinho na noite anterior; o whey vai no shaker com água.'},
  {id:'m2',t:'07:30',n:'Café no trabalho',slots:[slot('prot','p','ovo',100,PROT),slot('carb','c','tapioca',35,CARB),doceSlot('queijo',30,['docedeleite','nada'],'Complemento (opcional)')],base:CAFE_BASE,
   fixoAntes:[{ate:'2026-11-30',k:427,p:21,g:17,c:52,f:CREPIOCA.concat([['100 g','banana (guarde para as 10h)'],['À vontade','café preto']])},
    {ate:'2026-12-15',k:329,p:20,g:17,c:26,f:CREPIOCA.concat([['À vontade','café preto']])}],
@@ -519,8 +523,9 @@ var SABADO=[
   fixoAntes:[{ate:'2026-12-15',k:473,p:21,g:17,c:65,f:CREPIOCA.concat([['100 g','banana'],['15 g','mel'],['À vontade','café preto']])}],
   note:'É o pré-treino do sábado: coma até umas 2 horas antes da academia.'},
  {id:'s2',t:'11:30',n:'Pós-treino',slots:[doceSlot('mel',10)],
-  base:{k:302.1,p:17,g:6,c:48.6,f:[['300 ml','leite desnatado'],['100 g','banana'],['20 g','leite em pó']]},
-  note:'Bata no liquidificador e tome logo depois do treino. Se usar whey, some em Alimentos extras.'},
+  base:{k:301.8,p:27.1,g:2.5,c:47.3,f:[['250 ml','leite desnatado'],['100 g','banana'],['30 g (1 dosador e meio)','whey']]},
+  baseAntes:{ate:'2026-12-28',base:{k:302.1,p:17,g:6,c:48.6,f:[['300 ml','leite desnatado'],['100 g','banana'],['20 g','leite em pó']]}},
+  note:'Bata no liquidificador e tome logo depois do treino.'},
  {id:'s3',t:'13:00',n:'Almoço',slots:[slot('carb','c','macarrao',78.9,CARB,null,[A30('macarrao',235),A14('macarrao',195),A15('macarrao',150)]),slot('prot','p','frango',150,PROT,null,A30('frango',180))],
   base:null, /* sem salada desde 15/12/2026; o macarrão subiu de 150 para 185 g para manter as calorias */
   baseAntes:[{ate:'2026-12-14',base:{k:90,p:0.5,g:9,c:2,f:[['À vontade','salada (alface e tomate)'],['10 ml','azeite (2 colheres de chá)']]}},
@@ -576,7 +581,32 @@ var ATIPICOS={
   {id:'a5',t:'20:30',n:'Janta',slots:[slot('carb','c','macarrao',54,CARB),slot('prot','p','frango',150,PROT)],base:JANTA_BASE}
  ]}
 };
-var ATIPM=[];Object.keys(ATIPICOS).forEach(function(k){ATIPICOS[k].plan.forEach(function(m){if(/^a/.test(m.id))ATIPM.push(m)})});
+/* semana de secar (28 a 31/12/2026, viagem para a praia em 01/01): 2.000 kcal, proteína mantida, pouca gordura,
+   carbo perto do Hyrox. Seg e qua Hyrox 19:30, ter 20:30, qui (31) sem trabalho. No dia 28 os dois almoços são a salada de macarrão. */
+var MAC=function(cozido){return cozido/FATOR_PADRAO}; /* o slot de macarrão guarda o peso cru */
+var SECA_C1={id:'c1',t:'05:30',n:'Saída de casa',k:175.5,p:12.8,g:1.35,c:32,f:[['100 g','banana'],['20 g (1 dosador)','whey com água no shaker']]};
+var SECA_C2={id:'c2',t:'07:30',n:'Café no trabalho',slots:[slot('prot','p','ovo',100,PROT),slot('carb','c','tapioca',35,CARB),doceSlot('queijo',30,['nada'],'Complemento (opcional)')],base:CAFE_BASE,note:'Ovos cozidos ou crepioca sem óleo.'};
+var SECA_C2X={id:'c2',t:'07:30',n:'Café no trabalho',slots:[slot('prot','p','ovo',100,PROT),slot('carb','c','tapioca',35,CARB),doceSlot('nada',1,['queijo'],'Complemento (opcional)',{queijo:30})],base:CAFE_BASE,note:'Hoje sem queijo: a maionese da salada já traz a gordura do dia.'};
+var SECA_C3={id:'c3',t:'12:00',n:'Almoço no trabalho',slots:[slot('carb','c','macarrao',MAC(90),CARB),slot('prot','p','frango',130,PROT)],base:null,note:''};
+var SECA_C3X={id:'c3x',t:'12:00',n:'Almoço no trabalho',slots:[slot('carb','c','saladamac',200,[]),slot('prot','p','wheyps',40,['ovo','frango','atum'])],base:null,
+  note:'Salada pesada sem a batata palha. O whey (2 dosadores com água) completa a proteína que a salada não tem.'};
+var SECA_C4={id:'c4',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','macarrao',MAC(90),CARB),slot('prot','p','frango',120,PROT)],base:null,note:''};
+var SECA_C4X={id:'c4x',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','saladamac',110,[]),slot('prot','p','ovo',150,PROT)],base:null,note:'Ovos cozidos (não fritos).'};
+var SECA_C5={id:'c5',t:'17:45',n:'Pré-treino',slots:[slot('prot','p','ovo',100,PROT),(function(){var c=slot('carb','c','pao',50,CARB);c.fixa=true;return c})(),doceSlot('mel',10)],base:LANCHE_BASE2,note:'Ovos cozidos, sem óleo.'};
+var SECA_C5X={id:'c5x',t:'17:45',n:'Pré-treino',slots:[slot('prot','p','wheyps',40,['ovo','frango']),(function(){var c=slot('carb','c','pao',50,CARB);c.fixa=true;return c})()],base:LANCHE_BASE2,note:'Whey com água e o pão com a banana.'};
+var SECA_C6={id:'c6',t:'21:15',n:'Janta (pós-treino)',slots:[slot('carb','c','macarrao',MAC(110),CARB),slot('prot','p','frango',150,PROT)],base:JANTA_BASE,note:''};
+var SECA_C6X={id:'c6x',t:'21:15',n:'Janta (pós-treino)',slots:[slot('carb','c','macarrao',MAC(80),CARB),slot('prot','p','frango',180,PROT)],base:null,note:'Sem azeite hoje.'};
+function hora(m,t,n){var x={};for(var k in m)x[k]=m[k];x.t=t;if(n)x.n=n;return x}
+var SECA_NOTA='Semana de secar (28 a 31/12): 2.000 kcal. Beba 3,5 a 4 litros de água por dia. Nada de sobras da ceia, embutidos, refrigerante ou álcool.';
+ATIPICOS['2026-12-28']={nota:SECA_NOTA+' Hoje os dois almoços são a salada de macarrão: pese a porção, sem a batata palha. Hyrox às 19:30.',
+  plan:[SECA_C1,SECA_C2X,SECA_C3X,SECA_C4X,SECA_C5X,SECA_C6X]};
+ATIPICOS['2026-12-29']={nota:SECA_NOTA+' Hyrox às 20:30: pré-treino lá pelas 18:45 e janta depois do treino.',
+  plan:[SECA_C1,SECA_C2,SECA_C3,SECA_C4,hora(SECA_C5,'18:45'),hora(SECA_C6,'22:00')]};
+ATIPICOS['2026-12-30']={nota:SECA_NOTA+' Hyrox às 19:30. Hoje e amanhã, menos coisas que estufam (refrigerante, chiclete, muita fibra de uma vez).',
+  plan:[SECA_C1,SECA_C2,SECA_C3,SECA_C4,SECA_C5,SECA_C6]};
+ATIPICOS['2026-12-31']={nota:SECA_NOTA+' Sem trabalho. Hyrox ou academia: o pré-treino vai umas 2 horas antes. Janta leve e cedo.',
+  plan:[hora(SECA_C1,'08:00','Café da manhã'),hora(SECA_C2,'10:30','Lanche da manhã'),hora(SECA_C3,'12:30','Almoço'),hora(SECA_C4,'15:30','Lanche da tarde'),hora(SECA_C5,'17:30'),hora(SECA_C6,'20:30')]};
+var ATIPM=[];Object.keys(ATIPICOS).forEach(function(k){ATIPICOS[k].plan.forEach(function(m){if(/^[ac]/.test(m.id))ATIPM.push(m)})});
 var ALLM=SEMANA.concat(SABADO,DOMINGO,DOMINGO2,ATIPM),ALLIDS=ALLM.map(function(m){return m.id});
 var MACROS=[['p','Prot'],['g','Gord'],['c','Carb']];
 var DOW=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'];
@@ -916,7 +946,7 @@ function streakCount(){
 /* ---------- ações ---------- */
 var hojeKey=keyOf(new Date()),curKey=hojeKey,view='hoje',openDays={},lastUndo=null,toastTimer=0;
 function setMeal(key,id,on){
-  var m=mealOf(id),Q=(state.q=state.q||{});
+  var m=mealOf(id,key),Q=(state.q=state.q||{});
   if(on&&m&&slotsDe(m,key)){var lk=travada(key,m),c={};slotsDe(m,key).forEach(function(s){var o=qtyOf(key,m,s);c[s.id]={f:o.food,g:o.g}});if(semAzDe(key,m))c._az=1;if(lk)c._lk=1;(Q[key]=Q[key]||{})[id]=c}
   if(!on&&Q[key]&&Q[key][id]&&!Q[key][id]._lk){delete Q[key][id];if(!Object.keys(Q[key]).length)delete Q[key]}
   var d=state.days[key]||(state.days[key]={});
@@ -924,10 +954,10 @@ function setMeal(key,id,on){
   if(!Object.keys(d).length)delete state.days[key];
   writeLocal();scheduleFlush();
 }
-function mealOf(id){return ALLM.filter(function(m){return m.id===id})[0]}
+function mealOf(id,key){var f=function(m){return m.id===id};return(key?planFor(key).filter(f)[0]:null)||ALLM.filter(f)[0]}
 /* "Já preparei": congela as quantidades de agora sem marcar como comida */
 function travar(key,id,on){
-  var m=mealOf(id),Q=(state.q=state.q||{});if(!m||!slotsDe(m,key))return;
+  var m=mealOf(id,key),Q=(state.q=state.q||{});if(!m||!slotsDe(m,key))return;
   if(on){var c={};slotsDe(m,key).forEach(function(s){var o=qtyOf(key,m,s);c[s.id]={f:o.food,g:o.g}});if(semAzDe(key,m))c._az=1;c._lk=1;(Q[key]=Q[key]||{})[id]=c}
   else if(Q[key]&&Q[key][id]){if(feito(key,m))delete Q[key][id]._lk;else delete Q[key][id];if(!Object.keys(Q[key]).length)delete Q[key]}
   writeLocal();scheduleFlush();
@@ -936,7 +966,7 @@ function travar(key,id,on){
 function toggle(key,id){
   var was=!!(state.days[key]&&state.days[key][id]);
   setMeal(key,id,!was);
-  var m=mealOf(id);
+  var m=mealOf(id,key);
   showToast((was?'Desmarcado: ':'Concluído: ')+m.n,function(){setMeal(key,id,was);hideToast();refresh()});
   refresh(id);
 }
@@ -1146,7 +1176,7 @@ function updateToday(popId){
 /* aplica a troca no estado (sem salvar nem redesenhar) */
 function aplicaTroca(key,mid,sid,food){
   var t=(state.tr=state.tr||{}),d=(t[key]=t[key]||{}),m=(d[mid]=d[mid]||{});
-  var ml=mealOf(mid);
+  var ml=mealOf(mid,key);
   if(sid==='_v'){Object.keys(m).forEach(function(k){delete m[k]});if(food!==ml.vars[0].id)m._v=food;
     var cv=((state.q||{})[key]||{})[mid];if(cv){var c={};slotsDe(ml,key).forEach(function(s){var o=escolha(key,ml,s);c[s.id]={f:o.food,g:o.g}});state.q[key][mid]=c}}
   else{var sl=slotsDe(ml,key).filter(function(x){return x.id===sid})[0];
