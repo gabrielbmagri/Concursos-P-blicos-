@@ -730,7 +730,8 @@ function ajuste(key){
       /* o carbo do pré-treino não diminui: se for preciso tirar carbo, sai das outras refeições */
       if(r.a<1&&abs.some(function(x){return x.sl.some(function(s){return s.protege})})){var r2=resolve(semAz,true);if(!r2.flag.a&&!r2.flag.b&&r2.a>=0.6)r=r2}
       var temGordo=abs.some(function(x){return x.sl.some(function(s){return s.key==='p'&&gordo(res.q[x.m.id][s.id].food)})});
-      if(r.bb>1.05&&temGordo){var r3=resolve(semAz,false,true);if(r3.np||!r.flag.b)r=r3}
+      /* proteína gordurosa nunca aumenta, mesmo que a proteína do dia fique abaixo (aí o painel avisa) */
+      if(r.bb>1.05&&temGordo)r=resolve(semAz,false,true);
       if(!r.flag.a&&!r.flag.b)break;
     }
     res.semAz=semAz||{};abs.forEach(function(x){res.abs[x.m.id]=true});
