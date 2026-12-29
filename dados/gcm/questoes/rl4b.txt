@@ -1,0 +1,40 @@
+F|No lançamento de uma moeda comum, a probabilidade de sair cara é|1/2.;;1/4.;;1/3.;;1.;;2/3.|Um caso favorável em dois possíveis. ## Matemática, probabilidade
+F|No lançamento de um dado comum, a probabilidade de sair número par é|1/2.;;1/3.;;1/6.;;2/3.;;1/4.|2, 4 e 6: três em seis. ## Matemática, probabilidade
+F|Um guarda tem 5 camisas e 2 bonés. As combinações com uma camisa e um boné são|10.;;7.;;5.;;12.;;20.|Princípio multiplicativo: 5 × 2. ## Matemática, contagem
+F|O valor de 5! é|120.;;25.;;60.;;20.;;15.|5 × 4 × 3 × 2 × 1. ## Matemática, fatorial
+F|De quantas maneiras 4 pessoas podem formar uma fila?|24.;;16.;;12.;;8.;;4.|4! = 24. ## Matemática, permutação
+F|A probabilidade de um evento impossível é|0.;;1.;;1/2.;;100%.;;-1.|A do evento certo é 1. ## Matemática, probabilidade
+F|A probabilidade de chover é 30%. A de não chover é|70%.;;30%.;;60%.;;100%.;;50%.|Eventos complementares somam 100%. ## Matemática, probabilidade
+F|Entre 1 e 10, sorteia-se um número inteiro (incluindo 1 e 10). A probabilidade de ser múltiplo de 5 é|1/5.;;1/2.;;1/10.;;2/5.;;3/10.|5 e 10: dois em dez. ## Matemática, probabilidade
+F|Para ir da base ao centro há 3 caminhos, e do centro à praia, 4. O total de trajetos da base à praia, passando pelo centro, é|12.;;7.;;1.;;24.;;9.|3 × 4. ## Matemática, contagem
+F|Em uma turma com 12 homens e 18 mulheres, a probabilidade de sortear um homem é|2/5.;;2/3.;;3/5.;;1/2.;;1/12.|12/30 = 2/5. A fração 12/18 compara com as mulheres, não com o total. ## Matemática, probabilidade
+F|Quantos números de 2 algarismos podem ser formados com 1, 2 e 3, podendo repetir?|9.;;6.;;8.;;3.;;12.|3 × 3. ## Matemática, contagem
+F|Quantos números de 2 algarismos distintos podem ser formados com 1, 2 e 3?|6.;;9.;;3.;;8.;;12.|3 × 2. ## Matemática, contagem
+M|Quantas comissões de 3 pessoas podem ser formadas com 6 agentes?|20.;;120.;;18.;;15.;;30.|C(6,3) = 6×5×4 ÷ 6. A ordem não importa. ## Matemática, combinação
+M|Em uma corrida com 5 atletas, os pódios possíveis (1º, 2º e 3º) são|60.;;10.;;15.;;125.;;20.|5 × 4 × 3. A ordem importa. ## Matemática, arranjo
+M|O que diferencia arranjo de combinação é que, na combinação,|a ordem dos elementos não importa.;;os elementos podem se repetir sempre.;;todos os elementos são usados.;;o resultado é sempre maior.;;há apenas dois elementos.|Comissão é combinação; pódio e senha são arranjo. ## Matemática, contagem
+M|Quantos anagramas tem a palavra MURO?|24.;;12.;;16.;;8.;;20.|4 letras diferentes: 4! ## Matemática, permutação
+M|Quantos anagramas tem a palavra CASA?|12.;;24.;;6.;;8.;;16.|4! ÷ 2!, porque o A se repete. ## Matemática, permutação com repetição
+M|Em uma reunião, 10 pessoas se cumprimentaram, cada uma com todas as outras, uma vez. O total de apertos de mão foi|45.;;90.;;100.;;20.;;50.|C(10,2) = 10 × 9 ÷ 2. ## Matemática, combinação
+M|No lançamento de duas moedas, a probabilidade de sair duas caras é|1/4.;;1/2.;;1/3.;;3/4.;;1/8.|1/2 × 1/2. ## Matemática, probabilidade
+M|No lançamento de duas moedas, a probabilidade de sair ao menos uma cara é|3/4.;;1/2.;;1/4.;;2/3.;;1/3.|1 menos a chance de nenhuma cara (1/4). ## Matemática, probabilidade complementar
+M|No lançamento de dois dados comuns, a probabilidade de a soma ser 7 é|1/6.;;1/12.;;7/36.;;1/7.;;5/36.|Há 6 pares em 36: (1,6), (2,5), (3,4) e os inversos. ## Matemática, probabilidade
+M|Uma caixa tem 4 canetas azuis e 6 pretas. Retiram-se duas, com reposição. A probabilidade de ambas serem azuis é|4/25.;;2/15.;;2/5.;;4/10.;;8/25.|4/10 × 4/10 = 16/100. ## Matemática, probabilidade
+M|Uma caixa tem 4 canetas azuis e 6 pretas. Retiram-se duas, sem reposição. A probabilidade de ambas serem azuis é|2/15.;;4/25.;;1/5.;;2/5.;;1/3.|4/10 × 3/9 = 12/90. ## Matemática, probabilidade
+M|Sorteia-se um número de 1 a 20. A probabilidade de ser par ou múltiplo de 5 é|3/5.;;1/2.;;7/10.;;2/5.;;4/5.|10 pares + 4 múltiplos de 5 − 2 (10 e 20) = 12 em 20. ## Matemática, união de eventos
+M|Uma senha tem 2 letras (26 opções) seguidas de 1 algarismo (10 opções), com repetição permitida. O total de senhas é|6.760.;;6.500.;;520.;;2.600.;;62.|26 × 26 × 10. ## Matemática, contagem
+M|Quantos números pares de 3 algarismos podem ser formados com 1, 2, 3, 4 e 5, com repetição?|50.;;125.;;60.;;48.;;24.|Último: 2 ou 4. 5 × 5 × 2 = 50. ## Matemática, contagem
+M|De um grupo de 7 agentes, um deles, o líder, deve estar na equipe de 3. O número de equipes possíveis é|15.;;35.;;21.;;20.;;30.|Fixado o líder, escolhem-se 2 entre 6: C(6,2) = 15. ## Matemática, combinação
+M|Dois sistemas de alarme funcionam de modo independente, com chances de 90% e 80%. A probabilidade de os dois funcionarem é|72%.;;85%.;;98%.;;70%.;;90%.|0,9 × 0,8. ## Matemática, eventos independentes
+M|Uma urna tem 3 fichas brancas e 7 pretas. A probabilidade de NÃO sair branca em uma retirada é|7/10.;;3/10.;;3/7.;;1/2.;;4/10.|São 7 pretas em 10. ## Matemática, probabilidade
+M|Em um baralho de 52 cartas, a probabilidade de tirar um rei é|1/13.;;1/52.;;1/4.;;4/13.;;1/12.|4 reis em 52. ## Matemática, probabilidade
+M|De 5 rotas, um supervisor escolhe 2 para patrulhar no mesmo turno, sem importar a ordem. O número de escolhas é|10.;;20.;;25.;;7.;;5.|C(5,2) = 5 × 4 ÷ 2. ## Matemática, combinação
+D|Dois alarmes independentes funcionam com chances de 90% e 80%. A probabilidade de ao menos um funcionar é|98%.;;72%.;;85%.;;95%.;;100%.|1 − 0,1 × 0,2 = 0,98. ## Matemática, probabilidade complementar
+D|De quantas maneiras 5 pessoas podem formar uma fila com duas delas, Ana e Bia, sempre juntas?|48.;;24.;;120.;;60.;;12.|Ana e Bia viram um bloco: 4! × 2! ## Matemática, permutação
+D|De um grupo de 6 homens e 4 mulheres, formam-se equipes de 3 com pelo menos uma mulher. O número de equipes é|100.;;120.;;60.;;80.;;96.|C(10,3) − C(6,3) = 120 − 20. ## Matemática, combinação
+D|Quantos números ímpares de 3 algarismos distintos podem ser formados com 1, 2, 3, 4 e 5?|36.;;60.;;24.;;48.;;30.|Último: 1, 3 ou 5 (3 opções); depois 4 × 3. ## Matemática, contagem
+D|No lançamento de três moedas, a probabilidade de sair exatamente duas caras é|3/8.;;1/8.;;1/4.;;1/2.;;2/3.|3 casos (CCK, CKC, KCC) em 8. ## Matemática, probabilidade
+D|De 40 agentes, 25 dirigem carro, 20 pilotam moto e 10 fazem ambos. Sorteado um que dirige carro, a probabilidade de também pilotar moto é|2/5.;;1/4.;;1/2.;;5/8.;;2/3.|Condicional: 10 entre 25. ## Matemática, probabilidade condicional
+D|Uma equipe de 4 será formada com 2 entre 5 homens e 2 entre 4 mulheres. O número de equipes é|60.;;16.;;126.;;120.;;40.|C(5,2) × C(4,2) = 10 × 6. ## Matemática, combinação
+D|Quantos anagramas da palavra PRAIA começam por consoante?|24.;;60.;;12.;;48.;;20.|PRAIA tem 5 letras, com dois A. Consoantes: P e R. Fixada uma, restam 4 letras com dois A: 4! ÷ 2! = 12. Total 2 × 12. ## Matemática, permutação com repetição
+D|Retiram-se duas bolas, sem reposição, de uma urna com 5 vermelhas e 3 verdes. A probabilidade de serem de cores diferentes é|15/28.;;15/56.;;13/28.;;15/64.;;1/2.|5/8 × 3/7 + 3/8 × 5/7 = 30/56. ## Matemática, probabilidade

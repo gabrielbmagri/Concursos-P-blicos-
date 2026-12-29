@@ -1,0 +1,7 @@
+F|No Excel, toda fórmula começa com o sinal de|igual (=).;;cerquilha (#).;;porcentagem (%).;;arroba (@).;;cifrão ($).|O cifrão serve para fixar linha ou coluna na referência absoluta. ## Excel
+M|No Excel, a fórmula que soma os valores das células A1 até A5 é|=SOMA(A1:A5);;=SOMA(A1;A5);;=SOMA(A1-A5);;=ADICIONAR(A1:A5);;SOMA(A1:A5)|Dois-pontos indicam intervalo ("até"); ponto e vírgula indicam "e", somando só A1 e A5. Sem o "=", vira texto. ## Excel
+M|No Excel, com A1 = 10, A2 = 20 e A3 = 30, a fórmula =MÉDIA(A1:A3) resulta em|20.;;60.;;30.;;10.;;15.|(10 + 20 + 30) ÷ 3 = 20. ## Excel
+D|No Excel, a célula B1 contém =A1*$D$1. Ao copiar B1 para B2, a fórmula obtida será|=A2*$D$1;;=A1*$D$1;;=A2*$D$2;;=B2*$D$1;;=A1*$D$2|A referência relativa A1 vira A2; os cifrões travam coluna e linha de D1. ## Excel, referências
+D|No Excel, com A1 = 7, a fórmula =SE(A1>=6;"Apto";"Inapto") exibirá|Apto;;Inapto;;VERDADEIRO;;7;;#VALOR!|SE(teste; valor se verdadeiro; valor se falso). 7 é maior que 6. ## Excel, função SE
+D|No Excel, com A1 = 2, A2 = 3 e A3 = 4, o resultado de =A1+A2*A3 é|14.;;20.;;24.;;9.;;10.|Multiplicação vem antes da soma: 3 × 4 = 12, mais 2. Para somar antes, use parênteses. ## Excel, precedência
+D|No Excel, o erro #DIV/0! indica que|houve divisão por zero ou por célula vazia.;;a coluna está estreita demais para o número.;;o nome da função foi digitado errado.;;a fórmula faz referência a uma célula excluída.;;o arquivo foi aberto sem conexão com a internet.|Coluna estreita mostra #####; nome errado, #NOME?; célula excluída, #REF!. ## Excel, erros

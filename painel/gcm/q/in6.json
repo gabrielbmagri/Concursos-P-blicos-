@@ -1,0 +1,1505 @@
+{
+"textos": {},
+"q": [
+{
+"id": "57a823ca",
+"n": 0,
+"e": "O golpe em que mensagens falsas imitam empresas ou órgãos para obter senhas e dados chama-se",
+"a": [
+"spam legítimo.",
+"backup.",
+"download.",
+"firewall.",
+"phishing."
+],
+"c": 4,
+"k": "\"Pescaria\" de dados. Desconfie de urgência, link estranho e erros no remetente.",
+"b": "Segurança da informação"
+},
+{
+"id": "f27a2cdb",
+"n": 0,
+"e": "Cópia de segurança dos arquivos, feita para recuperá-los em caso de perda, é o",
+"a": [
+"backup.",
+"login.",
+"cookie.",
+"upload de vírus.",
+"malware."
+],
+"c": 0,
+"k": "Boa prática: cópias em mídias diferentes e uma fora do local.",
+"b": "Cópia de segurança"
+},
+{
+"id": "243763c8",
+"n": 0,
+"e": "Segundo a LGPD, dado pessoal é a informação relacionada a",
+"a": [
+"pessoa jurídica de direito privado.",
+"pessoa natural identificada ou identificável.",
+"pessoa falecida há mais de dez anos.",
+"qualquer órgão da Administração Pública.",
+"empresa com registro na junta comercial."
+],
+"c": 1,
+"k": "\"Identificável\" amplia: placa ou endereço, por exemplo, podem levar à pessoa.",
+"b": "Lei 13.709/2018, art. 5º, I"
+},
+{
+"id": "db33fddc",
+"n": 0,
+"e": "A autenticação em dois fatores aumenta a segurança porque exige",
+"a": [
+"que dois usuários dividam a mesma conta.",
+"a troca do computador a cada novo acesso.",
+"uma segunda prova de identidade além da senha.",
+"que a senha seja digitada duas vezes seguidas.",
+"a presença de um técnico no momento do acesso."
+],
+"c": 2,
+"k": "Pode ser código em aplicativo, token ou biometria. Nunca informe o código a ninguém.",
+"b": "Autenticação"
+},
+{
+"id": "d9c08681",
+"n": 0,
+"e": "Programa criado para causar dano ou obter vantagem no computador da vítima é chamado, de forma geral, de",
+"a": [
+"hardware.",
+"malware.",
+"firmware.",
+"freeware.",
+"software livre."
+],
+"c": 1,
+"k": "Vírus, worm, trojan e ransomware são espécies de malware.",
+"b": "Segurança, malware"
+},
+{
+"id": "62517367",
+"n": 0,
+"e": "O programa que detecta e remove códigos maliciosos é o",
+"a": [
+"antivírus.",
+"navegador.",
+"editor de texto.",
+"compactador.",
+"buscador."
+],
+"c": 0,
+"k": "Precisa estar atualizado para reconhecer novas ameaças.",
+"b": "Segurança, proteção"
+},
+{
+"id": "9be8cac5",
+"n": 0,
+"e": "O malware que registra o que é digitado no teclado chama-se",
+"a": [
+"backup.",
+"keylogger.",
+"worm.",
+"adware.",
+"ransomware."
+],
+"c": 1,
+"k": "Key é tecla. Serve para roubar senhas.",
+"b": "Segurança, malware"
+},
+{
+"id": "3d7a232b",
+"n": 0,
+"e": "O malware que exibe propagandas indesejadas é o",
+"a": [
+"ransomware.",
+"rootkit.",
+"adware.",
+"keylogger.",
+"firewall."
+],
+"c": 2,
+"k": "Ad vem de anúncio.",
+"b": "Segurança, malware"
+},
+{
+"id": "a6494ec6",
+"n": 0,
+"e": "O programa que parece útil, mas esconde função maliciosa, é o",
+"a": [
+"backup.",
+"antivírus.",
+"cookie.",
+"cavalo de Troia.",
+"firewall."
+],
+"c": 3,
+"k": "Trojan: o próprio usuário o instala, enganado.",
+"b": "Segurança, malware"
+},
+{
+"id": "83716ec2",
+"n": 0,
+"e": "O sistema que filtra o tráfego entre o computador e a rede, bloqueando acessos não autorizados, é o",
+"a": [
+"firewall.",
+"phishing.",
+"cache.",
+"spyware.",
+"backup."
+],
+"c": 0,
+"k": "Funciona como uma porteira. Não substitui o antivírus.",
+"b": "Segurança, firewall"
+},
+{
+"id": "f2afb9a0",
+"n": 0,
+"e": "Quanto às senhas, é boa prática",
+"a": [
+"anotar a senha no monitor.",
+"compartilhar a senha com colegas.",
+"repetir a mesma senha em tudo.",
+"usar a data de nascimento.",
+"usar uma senha diferente para cada serviço."
+],
+"c": 4,
+"k": "Se um serviço vaza, os outros continuam protegidos. Um gerenciador de senhas ajuda.",
+"b": "Segurança, senhas"
+},
+{
+"id": "f1817c21",
+"n": 0,
+"e": "A impressão digital usada para desbloquear o celular é exemplo de",
+"a": [
+"backup.",
+"phishing.",
+"token.",
+"biometria.",
+"criptografia."
+],
+"c": 3,
+"k": "É algo que o usuário \"é\". A senha é algo que ele \"sabe\".",
+"b": "Segurança, autenticação"
+},
+{
+"id": "ff6e7b90",
+"n": 0,
+"e": "Mensagem que promete prêmio e pede dados bancários é, provavelmente, tentativa de",
+"a": [
+"criptografia.",
+"phishing.",
+"autenticação.",
+"atualização.",
+"backup."
+],
+"c": 1,
+"k": "Urgência, prêmio e pedido de dados são sinais típicos.",
+"b": "Segurança, phishing"
+},
+{
+"id": "02050fa0",
+"n": 0,
+"e": "Segundo a LGPD, a informação sobre convicção religiosa vinculada a uma pessoa natural é dado",
+"a": [
+"anônimo.",
+"estatístico.",
+"empresarial.",
+"público.",
+"pessoal sensível."
+],
+"c": 4,
+"k": "O art. 5º, II, lista origem racial, religião, opinião política, filiação sindical, saúde, vida sexual, genética e biometria.",
+"b": "LGPD, art. 5º, II"
+},
+{
+"id": "0bca52ad",
+"n": 0,
+"e": "São exemplos de dado pessoal comum, não sensível,",
+"a": [
+"nome e CPF.",
+"filiação sindical e telefone.",
+"origem racial e endereço.",
+"impressão digital e CPF.",
+"exame de saúde e nome."
+],
+"c": 0,
+"k": "Nas outras alternativas há sempre um dado sensível.",
+"b": "LGPD, art. 5º, I e II"
+},
+{
+"id": "c0755259",
+"n": 0,
+"e": "A LGPD protege os dados pessoais relativos a",
+"a": [
+"objetos.",
+"órgão público.",
+"pessoa natural.",
+"pessoa jurídica.",
+"animais."
+],
+"c": 2,
+"k": "Dado de empresa não é dado pessoal.",
+"b": "LGPD, art. 5º, I"
+},
+{
+"id": "4ff36b64",
+"n": 0,
+"e": "A transformação de uma mensagem em código que só pode ser lido por quem tem a chave é a",
+"a": [
+"digitalização.",
+"compactação.",
+"criptografia.",
+"fragmentação.",
+"formatação."
+],
+"c": 2,
+"k": "Protege o sigilo, em trânsito ou guardado.",
+"b": "Segurança, criptografia"
+},
+{
+"id": "2a28889f",
+"n": 0,
+"e": "A melhor atitude diante de link suspeito recebido por mensagem é",
+"a": [
+"não clicar e verificar por canal oficial.",
+"informar a senha.",
+"responder com o CPF.",
+"clicar para conferir.",
+"encaminhar aos amigos e perguntar se é verdade."
+],
+"c": 0,
+"k": "A pressa e a curiosidade são exploradas pelos golpistas.",
+"b": "Phishing"
+},
+{
+"id": "6f6bdb16",
+"n": 0,
+"e": "O golpe de phishing aplicado por mensagem de SMS é chamado de",
+"a": [
+"firewall.",
+"adware.",
+"backup.",
+"cookie.",
+"smishing."
+],
+"c": 4,
+"k": "Por ligação de voz, chama-se vishing.",
+"b": "Phishing"
+},
+{
+"id": "67a27e6a",
+"n": 0,
+"e": "O golpe por ligação telefônica para obter dados da vítima é chamado de",
+"a": [
+"keylogger.",
+"vishing.",
+"criptografia.",
+"smishing.",
+"backup."
+],
+"c": 1,
+"k": "\"V\" de voz.",
+"b": "Phishing"
+},
+{
+"id": "c85c4560",
+"n": 0,
+"e": "Antivírus deve ser mantido",
+"a": [
+"em papel.",
+"desligado.",
+"atualizado.",
+"só no celular.",
+"sem uso."
+],
+"c": 2,
+"k": "Novas ameaças surgem todos os dias.",
+"b": "Antivírus"
+},
+{
+"id": "9a3b27f9",
+"n": 0,
+"e": "Atualizar o sistema e os programas ajuda na segurança porque",
+"a": [
+"elimina a internet.",
+"aumenta o tamanho da tela.",
+"corrige falhas conhecidas.",
+"dispensa o uso de senha.",
+"apaga todos os arquivos."
+],
+"c": 2,
+"k": "Criminosos exploram falhas já divulgadas em sistemas antigos.",
+"b": "Boas práticas"
+},
+{
+"id": "af13b7e8",
+"n": 0,
+"e": "A senha deve ser",
+"a": [
+"escrita no monitor.",
+"o próprio nome.",
+"igual para toda a equipe.",
+"pessoal e não compartilhada.",
+"a data de nascimento."
+],
+"c": 3,
+"k": "Quem usa sua senha age em seu nome no sistema.",
+"b": "Senhas"
+},
+{
+"id": "13c640e1",
+"n": 0,
+"e": "É exemplo de senha fraca",
+"a": [
+"Rio&9Lua!verde72.",
+"123456.",
+"T7#mar$Casa81.",
+"P3dra@Sol!frio6.",
+"Nuvem*42!Barco."
+],
+"c": 1,
+"k": "Sequências simples são as primeiras testadas em ataques.",
+"b": "Senhas"
+},
+{
+"id": "53cc27c3",
+"n": 0,
+"e": "A sigla 2FA refere-se à autenticação em",
+"a": [
+"duas senhas iguais.",
+"dois computadores.",
+"duas redes.",
+"dois minutos.",
+"dois fatores."
+],
+"c": 4,
+"k": "Exige duas provas de tipos diferentes.",
+"b": "Autenticação"
+},
+{
+"id": "58f9fe02",
+"n": 0,
+"e": "O programa que guarda senhas de forma criptografada é o",
+"a": [
+"gerenciador de senhas.",
+"editor de planilhas.",
+"navegador anônimo.",
+"Bloco de Notas.",
+"gerenciador de tarefas."
+],
+"c": 0,
+"k": "O usuário memoriza só a senha principal.",
+"b": "Senhas"
+},
+{
+"id": "008fe31b",
+"n": 0,
+"e": "A sigla LGPD significa Lei Geral de",
+"a": [
+"Pesquisa e Documentos.",
+"Proteção de Dados Pessoais.",
+"Processos Digitais.",
+"Programas de Distribuição.",
+"Prevenção de Desastres."
+],
+"c": 1,
+"k": "É a Lei nº 13.709/2018.",
+"b": "LGPD"
+},
+{
+"id": "c9a833c0",
+"n": 0,
+"e": "O endereço residencial de uma pessoa é, segundo a LGPD, dado",
+"a": [
+"público por natureza.",
+"anônimo.",
+"de pessoa jurídica.",
+"pessoal.",
+"sensível, sempre."
+],
+"c": 3,
+"k": "Identifica ou ajuda a identificar pessoa natural.",
+"b": "LGPD, art. 5º, I"
+},
+{
+"id": "00318ae4",
+"n": 0,
+"e": "A opinião política de uma pessoa é, segundo a LGPD, dado pessoal",
+"a": [
+"sensível.",
+"irrelevante.",
+"anônimo.",
+"empresarial.",
+"comum."
+],
+"c": 0,
+"k": "Está na lista do art. 5º, II.",
+"b": "LGPD, art. 5º, II"
+},
+{
+"id": "3ff009b6",
+"n": 0,
+"e": "A origem racial ou étnica é, segundo a LGPD, dado pessoal",
+"a": [
+"sem proteção.",
+"anonimizado.",
+"comum.",
+"comercial.",
+"sensível."
+],
+"c": 4,
+"k": "O dado sensível tem proteção reforçada.",
+"b": "LGPD, art. 5º, II"
+},
+{
+"id": "89b78df3",
+"n": 0,
+"e": "O CNPJ de uma empresa, por si só,",
+"a": [
+"é dado pessoal comum.",
+"é dado sensível.",
+"não é dado pessoal.",
+"é dado biométrico.",
+"é dado genético."
+],
+"c": 2,
+"k": "A LGPD protege pessoa natural, não pessoa jurídica.",
+"b": "LGPD, art. 5º, I"
+},
+{
+"id": "146ad4ba",
+"n": 0,
+"e": "A placa de veículo ligada ao cadastro do proprietário pode ser considerada dado",
+"a": [
+"pessoal.",
+"sem relação com pessoas.",
+"sensível.",
+"de saúde.",
+"anônimo."
+],
+"c": 0,
+"k": "Permite identificar a pessoa, ainda que de modo indireto.",
+"b": "LGPD, art. 5º, I"
+},
+{
+"id": "da8e6fbf",
+"n": 0,
+"e": "A cópia dos arquivos em HD externo guardado em outro local é exemplo de",
+"a": [
+"spam.",
+"firewall.",
+"backup.",
+"phishing.",
+"login."
+],
+"c": 2,
+"k": "Protege contra falha, furto, incêndio e ransomware.",
+"b": "Backup"
+},
+{
+"id": "bfa165f2",
+"n": 0,
+"e": "Mensagem eletrônica não solicitada, enviada a muitas pessoas, chama-se",
+"a": [
+"backup.",
+"login.",
+"cookie.",
+"download.",
+"spam."
+],
+"c": 4,
+"k": "Pode ser só propaganda ou trazer golpe.",
+"b": "Correio eletrônico"
+},
+{
+"id": "bc3a14be",
+"n": 0,
+"e": "O termo \"hacker mal-intencionado\", que invade para causar dano, corresponde a",
+"a": [
+"titular.",
+"provedor.",
+"administrador.",
+"cracker.",
+"usuário."
+],
+"c": 3,
+"k": "O vocabulário comum usa hacker para ambos, mas a prova pode diferenciar.",
+"b": "Segurança"
+},
+{
+"id": "d1c343f0",
+"n": 0,
+"e": "Ao sair da mesa e deixar o computador ligado, deve-se",
+"a": [
+"retirar o teclado.",
+"bloquear a tela.",
+"anotar a senha no papel.",
+"deixar o sistema aberto.",
+"aumentar o brilho."
+],
+"c": 1,
+"k": "O atalho é Windows + L.",
+"b": "Boas práticas"
+},
+{
+"id": "f0a89bcb",
+"n": 0,
+"e": "O código recebido por SMS para confirmar o acesso a uma conta deve ser",
+"a": [
+"publicado em rede social.",
+"informado ao suporte por telefone.",
+"usado como senha fixa.",
+"mantido em segredo.",
+"enviado a quem pedir."
+],
+"c": 3,
+"k": "Nenhum suporte sério pede o código.",
+"b": "Autenticação"
+},
+{
+"id": "5fa0739b",
+"n": 1,
+"e": "É dado pessoal sensível, segundo a LGPD,",
+"a": [
+"nome completo.",
+"número de telefone.",
+"endereço de e-mail.",
+"dado referente à saúde.",
+"endereço residencial."
+],
+"c": 3,
+"k": "A lista inclui origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato, saúde, vida sexual e dado genético ou biométrico.",
+"b": "Lei 13.709/2018, art. 5º, II"
+},
+{
+"id": "15e30899",
+"n": 1,
+"e": "O malware que criptografa os arquivos da vítima e exige pagamento para liberá-los é o",
+"a": [
+"worm.",
+"adware.",
+"keylogger.",
+"ransomware.",
+"spyware."
+],
+"c": 3,
+"k": "Spyware espiona; keylogger registra teclas; adware exibe anúncios; worm se espalha sozinho pela rede.",
+"b": "Malware"
+},
+{
+"id": "67de3441",
+"n": 1,
+"e": "Um homem liga para a sede, diz ser do suporte técnico e pede a senha do agente para \"corrigir o sistema\". A técnica é chamada de",
+"a": [
+"atualização remota.",
+"certificação digital.",
+"criptografia.",
+"computação em nuvem.",
+"engenharia social."
+],
+"c": 4,
+"k": "Explora a confiança, e não uma falha técnica. A resposta certa é não informar a senha e comunicar o fato.",
+"b": "Engenharia social"
+},
+{
+"id": "2e871cc1",
+"n": 1,
+"e": "Assinale a alternativa com a senha mais segura.",
+"a": [
+"senhasenha",
+"Mar#7canoa!Sol29vento",
+"angra2027",
+"12345678",
+"qwertyuiop"
+],
+"c": 1,
+"k": "Longa, com tipos variados de caracteres e sem dados óbvios. Use uma senha diferente em cada serviço.",
+"b": "Senhas"
+},
+{
+"id": "9731ca50",
+"n": 1,
+"e": "O princípio da LGPD que limita o tratamento ao mínimo de dados necessário para a realização de suas finalidades é o da",
+"a": [
+"transparência.",
+"segurança.",
+"necessidade.",
+"prevenção.",
+"livre acesso."
+],
+"c": 2,
+"k": "Finalidade: propósito legítimo e informado. Adequação: compatível com a finalidade. Necessidade: só o mínimo.",
+"b": "Lei 13.709/2018, art. 6º, III"
+},
+{
+"id": "0c26040f",
+"n": 1,
+"e": "O malware que se instala no computador e coleta informações do usuário sem que ele saiba é o",
+"a": [
+"worm.",
+"spyware.",
+"antivírus.",
+"cookie de sessão.",
+"firewall."
+],
+"c": 1,
+"k": "Spy é espião. O keylogger é uma espécie de spyware.",
+"b": "Segurança, malware"
+},
+{
+"id": "1f242c1e",
+"n": 1,
+"e": "Para se espalhar, o vírus de computador precisa",
+"a": [
+"que um arquivo ou programa infectado seja executado.",
+"que o antivírus esteja atualizado.",
+"que o computador esteja sem impressora.",
+"apenas de que o computador esteja ligado à rede.",
+"que o usuário tenha senha fraca no e-mail."
+],
+"c": 0,
+"k": "O worm, ao contrário, se propaga sozinho pela rede.",
+"b": "Segurança, vírus"
+},
+{
+"id": "d34d2233",
+"n": 1,
+"e": "Uma rede de computadores infectados e controlados à distância por criminosos é chamada de",
+"a": [
+"ethernet.",
+"backup.",
+"intranet.",
+"botnet.",
+"extranet."
+],
+"c": 3,
+"k": "As máquinas \"zumbis\" são usadas em ataques e envio de spam.",
+"b": "Segurança, botnet"
+},
+{
+"id": "29001759",
+"n": 1,
+"e": "O ataque que sobrecarrega um site com acessos até deixá-lo fora do ar é o de",
+"a": [
+"phishing.",
+"força bruta.",
+"engenharia social.",
+"keylogger.",
+"negação de serviço."
+],
+"c": 4,
+"k": "DoS, ou DDoS quando parte de muitas máquinas. Atinge a disponibilidade.",
+"b": "Segurança, ataques"
+},
+{
+"id": "45825a9f",
+"n": 1,
+"e": "O ataque que tenta descobrir a senha testando muitas combinações é o de",
+"a": [
+"adware.",
+"negação de serviço.",
+"sequestro de dados.",
+"phishing.",
+"força bruta."
+],
+"c": 4,
+"k": "Senhas longas e bloqueio após tentativas dificultam o ataque.",
+"b": "Segurança, ataques"
+},
+{
+"id": "39bec77d",
+"n": 1,
+"e": "O backup que copia somente o que mudou desde o último backup de qualquer tipo é o",
+"a": [
+"integral diário.",
+"incremental.",
+"completo.",
+"diferencial.",
+"espelhado manual."
+],
+"c": 1,
+"k": "O diferencial copia o que mudou desde o último completo.",
+"b": "Segurança, backup"
+},
+{
+"id": "5251f828",
+"n": 1,
+"e": "O backup que copia tudo o que mudou desde o último backup completo é o",
+"a": [
+"diferencial.",
+"automático.",
+"completo.",
+"parcial aleatório.",
+"incremental."
+],
+"c": 0,
+"k": "Para restaurar, bastam o completo e o último diferencial.",
+"b": "Segurança, backup"
+},
+{
+"id": "2ae0af7b",
+"n": 1,
+"e": "A regra 3-2-1 do backup recomenda",
+"a": [
+"três cópias na mesma pasta, com dois nomes e uma data.",
+"três antivírus, dois firewalls e uma rede sem fio.",
+"três cópias, em dois tipos de mídia, uma delas fora do local.",
+"três senhas, dois usuários e um administrador no sistema.",
+"três backups por dia, dois por semana e um por mês."
+],
+"c": 2,
+"k": "A cópia fora do local protege contra incêndio, furto e ransomware.",
+"b": "Segurança, backup"
+},
+{
+"id": "d519fdfe",
+"n": 1,
+"e": "Guardar o backup no mesmo disco dos arquivos originais é prática ruim porque",
+"a": [
+"os arquivos originais perdem a formatação.",
+"a cópia ocupa espaço na memória RAM.",
+"o Windows apaga a cópia ao reiniciar.",
+"a falha do disco atinge os originais e a cópia.",
+"o backup fica mais lento que o original."
+],
+"c": 3,
+"k": "O ideal é outro dispositivo ou a nuvem.",
+"b": "Segurança, backup"
+},
+{
+"id": "f38c1050",
+"n": 1,
+"e": "São fatores de autenticação de tipos diferentes",
+"a": [
+"duas senhas diferentes.",
+"senha e código gerado no celular.",
+"senha e resposta a pergunta secreta.",
+"impressão digital e rosto.",
+"PIN e senha."
+],
+"c": 1,
+"k": "Dois fatores exigem categorias distintas: algo que sabe, algo que tem, algo que é.",
+"b": "Segurança, autenticação"
+},
+{
+"id": "5320a224",
+"n": 1,
+"e": "O princípio da segurança da informação que garante que só pessoas autorizadas acessem o conteúdo é a",
+"a": [
+"disponibilidade.",
+"irretratabilidade.",
+"confidencialidade.",
+"integridade.",
+"velocidade."
+],
+"c": 2,
+"k": "Integridade: não ser alterado. Disponibilidade: estar acessível quando necessário.",
+"b": "Segurança, princípios"
+},
+{
+"id": "1437d112",
+"n": 1,
+"e": "A alteração indevida de um relatório por invasor atinge, sobretudo, a",
+"a": [
+"integridade.",
+"velocidade.",
+"disponibilidade.",
+"portabilidade.",
+"compatibilidade."
+],
+"c": 0,
+"k": "O conteúdo deixou de ser exato e confiável.",
+"b": "Segurança, princípios"
+},
+{
+"id": "791fac52",
+"n": 1,
+"e": "Sobre redes Wi-Fi públicas, é recomendável",
+"a": [
+"compartilhar pastas com os demais usuários.",
+"desativar as atualizações do sistema.",
+"desligar o antivírus para navegar melhor.",
+"usar a mesma senha do e-mail para conectar.",
+"evitar operações bancárias e envio de dados sensíveis."
+],
+"c": 4,
+"k": "A rede pode ser monitorada ou falsa. Prefira os dados móveis ou uma VPN.",
+"b": "Segurança, redes"
+},
+{
+"id": "9a5521c3",
+"n": 1,
+"e": "A VPN tem como função",
+"a": [
+"bloquear a instalação de programas.",
+"aumentar a memória do computador.",
+"eliminar vírus já instalados no computador.",
+"criar conexão criptografada entre o usuário e a rede.",
+"fazer cópia de segurança dos arquivos."
+],
+"c": 3,
+"k": "É muito usada para acessar a rede da organização à distância.",
+"b": "Segurança, VPN"
+},
+{
+"id": "141c0807",
+"n": 1,
+"e": "O princípio da LGPD que garante ao titular consulta facilitada e gratuita sobre a forma e a duração do tratamento é o",
+"a": [
+"da segurança.",
+"livre acesso.",
+"da finalidade.",
+"da prevenção.",
+"da necessidade."
+],
+"c": 1,
+"k": "Não confunda com transparência, que trata de informações claras sobre o tratamento e os agentes.",
+"b": "LGPD, art. 6º, IV"
+},
+{
+"id": "794840cd",
+"n": 1,
+"e": "A adoção de medidas para evitar danos em razão do tratamento de dados corresponde, na LGPD, ao princípio da",
+"a": [
+"prevenção.",
+"transparência.",
+"qualidade dos dados.",
+"adequação.",
+"finalidade."
+],
+"c": 0,
+"k": "Segurança trata das medidas técnicas contra acesso não autorizado; prevenção, de evitar danos.",
+"b": "LGPD, art. 6º, VIII"
+},
+{
+"id": "325bae28",
+"n": 1,
+"e": "O princípio da LGPD que proíbe o tratamento de dados para fins ilícitos ou abusivos contra pessoas é o da",
+"a": [
+"finalidade.",
+"qualidade dos dados.",
+"necessidade.",
+"não discriminação.",
+"adequação."
+],
+"c": 3,
+"k": "O texto fala em fins discriminatórios ilícitos ou abusivos.",
+"b": "LGPD, art. 6º, IX"
+},
+{
+"id": "c76869f7",
+"n": 1,
+"e": "O princípio da qualidade dos dados, na LGPD, garante ao titular",
+"a": [
+"exclusão automática dos dados após trinta dias.",
+"acesso aos dados de outros titulares.",
+"venda dos dados mediante autorização verbal.",
+"sigilo dos dados até do próprio titular.",
+"exatidão, clareza, relevância e atualização dos dados."
+],
+"c": 4,
+"k": "Um cadastro errado ou desatualizado contraria esse princípio.",
+"b": "LGPD, art. 6º, V"
+},
+{
+"id": "eb522d8e",
+"n": 1,
+"e": "Demonstrar que adotou medidas eficazes de cumprimento da lei corresponde, na LGPD, ao princípio da",
+"a": [
+"não discriminação e igualdade.",
+"livre acesso e gratuidade da consulta.",
+"responsabilização e prestação de contas.",
+"finalidade e adequação do tratamento.",
+"necessidade e minimização dos dados."
+],
+"c": 2,
+"k": "Não basta cumprir: é preciso provar que cumpre.",
+"b": "LGPD, art. 6º, X"
+},
+{
+"id": "fab87fc0",
+"n": 1,
+"e": "Os três pilares clássicos da segurança da informação são confidencialidade, integridade e",
+"a": [
+"publicidade.",
+"economia.",
+"disponibilidade.",
+"velocidade.",
+"popularidade."
+],
+"c": 2,
+"k": "Sigla CID. Muitas provas somam autenticidade e irretratabilidade.",
+"b": "Segurança da informação"
+},
+{
+"id": "f31b8b10",
+"n": 1,
+"e": "Sistema da guarda fica fora do ar, e ninguém consegue registrar ocorrência. Foi atingida, principalmente, a",
+"a": [
+"confidencialidade.",
+"autenticidade.",
+"privacidade.",
+"integridade.",
+"disponibilidade."
+],
+"c": 4,
+"k": "A informação deve estar acessível quando necessária.",
+"b": "Segurança da informação"
+},
+{
+"id": "cfd9dd20",
+"n": 1,
+"e": "Pessoa sem autorização leu relatório sigiloso, sem alterá-lo. Foi violada a",
+"a": [
+"confidencialidade.",
+"publicidade.",
+"integridade.",
+"disponibilidade.",
+"velocidade."
+],
+"c": 0,
+"k": "Leitura indevida: confidencialidade. Alteração indevida: integridade.",
+"b": "Segurança da informação"
+},
+{
+"id": "031ab870",
+"n": 1,
+"e": "A garantia de que a mensagem veio mesmo de quem diz tê-la enviado chama-se",
+"a": [
+"redundância.",
+"autenticidade.",
+"disponibilidade.",
+"elasticidade.",
+"compactação."
+],
+"c": 1,
+"k": "A assinatura digital ajuda a comprová-la.",
+"b": "Segurança da informação"
+},
+{
+"id": "9ba9400a",
+"n": 1,
+"e": "O princípio que impede o autor de negar que praticou o ato no sistema é",
+"a": [
+"a compressão.",
+"a irretratabilidade.",
+"a portabilidade.",
+"a disponibilidade.",
+"a anonimização."
+],
+"c": 1,
+"k": "Também chamado de não repúdio.",
+"b": "Segurança da informação"
+},
+{
+"id": "19cb0255",
+"n": 1,
+"e": "São dois fatores de tipos diferentes",
+"a": [
+"a senha e a impressão digital.",
+"duas senhas distintas.",
+"o rosto e a digital.",
+"a senha e a pergunta secreta.",
+"o PIN e a senha."
+],
+"c": 0,
+"k": "Tipos: algo que se sabe, algo que se tem e algo que se é.",
+"b": "Autenticação"
+},
+{
+"id": "bd08da8d",
+"n": 1,
+"e": "O rootkit é um malware que",
+"a": [
+"faz cópias de segurança dos arquivos.",
+"melhora a velocidade da internet.",
+"esconde a presença do invasor no sistema.",
+"corrige erros do Windows.",
+"só mostra propagandas na tela."
+],
+"c": 2,
+"k": "É difícil de detectar.",
+"b": "Malware"
+},
+{
+"id": "19b5859f",
+"n": 1,
+"e": "O backdoor é",
+"a": [
+"uma cópia de segurança semanal dos arquivos.",
+"uma senha muito forte.",
+"um filtro contra spam.",
+"uma rede sem fio pública.",
+"uma passagem oculta para acesso ao sistema."
+],
+"c": 4,
+"k": "\"Porta dos fundos\", em tradução livre.",
+"b": "Malware"
+},
+{
+"id": "5e673856",
+"n": 1,
+"e": "Computador com arquivos bloqueados por ransomware. A atitude inicial mais adequada é",
+"a": [
+"copiar os arquivos para o pen drive da equipe.",
+"pagar logo o resgate exigido.",
+"apagar o aviso e continuar o trabalho.",
+"desligá-lo da rede e avisar o setor de TI.",
+"ligar outros computadores à mesma rede."
+],
+"c": 3,
+"k": "Isolar evita que a infecção se espalhe. Pagar não garante a recuperação.",
+"b": "Malware"
+},
+{
+"id": "04b1de71",
+"n": 1,
+"e": "Um pen drive é achado no pátio da base. A conduta correta é",
+"a": [
+"formatá-lo em seu computador.",
+"conectá-lo ao computador do colega, por segurança.",
+"conectá-lo para descobrir o dono.",
+"não conectá-lo e entregá-lo ao setor responsável.",
+"levá-lo para uso pessoal."
+],
+"c": 3,
+"k": "Pode ser isca com malware, técnica de engenharia social.",
+"b": "Engenharia social"
+},
+{
+"id": "71ca0ef1",
+"n": 1,
+"e": "Segundo a LGPD, \"tratamento\" de dados inclui",
+"a": [
+"coleta, uso, guarda e eliminação.",
+"somente a publicação.",
+"somente a venda.",
+"somente a coleta.",
+"somente a destruição."
+],
+"c": 0,
+"k": "O conceito é amplo e abrange toda operação com dados pessoais.",
+"b": "LGPD, art. 5º, X"
+},
+{
+"id": "0c662792",
+"n": 1,
+"e": "A quem os dados pessoais se referem é, na LGPD, o",
+"a": [
+"controlador.",
+"encarregado.",
+"titular.",
+"operador.",
+"fiscal."
+],
+"c": 2,
+"k": "Controlador decide; operador trata em nome dele.",
+"b": "LGPD, art. 5º, V"
+},
+{
+"id": "d5342568",
+"n": 1,
+"e": "Quem toma as decisões sobre o tratamento dos dados pessoais é, na LGPD, o",
+"a": [
+"provedor.",
+"titular.",
+"usuário comum.",
+"operador.",
+"controlador."
+],
+"c": 4,
+"k": "O operador realiza o tratamento em nome do controlador.",
+"b": "LGPD, art. 5º, VI"
+},
+{
+"id": "7e12e1c9",
+"n": 1,
+"e": "O princípio da adequação, na LGPD, exige que o tratamento seja",
+"a": [
+"gratuito para o controlador dos dados.",
+"compatível com as finalidades informadas ao titular.",
+"realizado apenas por empresas privadas.",
+"autorizado por juiz em cada caso.",
+"feito sempre em papel, com cópia em cartório."
+],
+"c": 1,
+"k": "Finalidade: propósito legítimo e informado. Adequação: compatibilidade com ele.",
+"b": "LGPD, art. 6º, II"
+},
+{
+"id": "ae0b74fb",
+"n": 1,
+"e": "O princípio da transparência, na LGPD, garante ao titular informações",
+"a": [
+"sobre dados de outras pessoas.",
+"claras, precisas e de fácil acesso.",
+"somente em língua estrangeira.",
+"que revelem segredos comerciais.",
+"apenas após processo judicial."
+],
+"c": 1,
+"k": "São observados os segredos comercial e industrial.",
+"b": "LGPD, art. 6º, VI"
+},
+{
+"id": "da5fa4dc",
+"n": 1,
+"e": "O princípio da segurança, na LGPD, manda usar medidas técnicas e administrativas para",
+"a": [
+"proteger os dados de acessos não autorizados.",
+"reduzir o número de servidores.",
+"aumentar a coleta de dados dos cidadãos.",
+"vender os dados com desconto.",
+"divulgar os dados com mais rapidez."
+],
+"c": 0,
+"k": "Protege também contra destruição, perda e alteração acidentais ou ilícitas.",
+"b": "LGPD, art. 6º, VII"
+},
+{
+"id": "88439ad4",
+"n": 1,
+"e": "O guarda fotografa a tela com dados de uma vítima e envia a grupo de amigos. A conduta",
+"a": [
+"é permitida, se a vítima for conhecida.",
+"só seria errada se houvesse venda.",
+"é permitida, pois ele é servidor.",
+"é permitida, pois o grupo é fechado.",
+"viola a finalidade e a segurança dos dados."
+],
+"c": 4,
+"k": "Os dados foram coletados para o serviço, não para divulgação.",
+"b": "LGPD, art. 6º, I e VII"
+},
+{
+"id": "a3d1e6cc",
+"n": 1,
+"e": "A filiação a sindicato é, segundo a LGPD, dado",
+"a": [
+"sem proteção legal.",
+"pessoal comum.",
+"pessoal sensível.",
+"anonimizado.",
+"de pessoa jurídica."
+],
+"c": 2,
+"k": "Também são sensíveis a saúde, a vida sexual, a genética e a biometria.",
+"b": "LGPD, art. 5º, II"
+},
+{
+"id": "84bf46ed",
+"n": 2,
+"e": "Dados coletados para o cadastro de um evento são usados depois para propaganda, sem aviso ao titular. Foi violado, sobretudo, o princípio da",
+"a": [
+"finalidade.",
+"prevenção.",
+"segurança.",
+"qualidade dos dados.",
+"livre acesso."
+],
+"c": 0,
+"k": "O tratamento deve ter propósitos legítimos, específicos, explícitos e informados, sem uso posterior incompatível.",
+"b": "Lei 13.709/2018, art. 6º, I"
+},
+{
+"id": "c6515534",
+"n": 2,
+"e": "Ao diferenciar vírus e worm, é correto afirmar que o worm",
+"a": [
+"serve apenas para exibir propaganda em páginas da internet.",
+"depende de contato físico entre os computadores para se espalhar.",
+"é um programa legítimo que protege a rede contra invasões externas.",
+"se propaga sozinho pela rede, sem precisar de um arquivo hospedeiro.",
+"só se propaga quando o usuário executa o arquivo que ele infectou."
+],
+"c": 3,
+"k": "O vírus depende da execução do hospedeiro. Quem filtra o tráfego da rede é o firewall.",
+"b": "Malware"
+},
+{
+"id": "6e00b136",
+"n": 2,
+"e": "Analise as afirmativas sobre a LGPD.\nI. O dado biométrico vinculado a pessoa natural é sensível.\nII. A não discriminação proíbe o tratamento para fins discriminatórios ilícitos ou abusivos.\nIII. O princípio da transparência obriga a divulgar publicamente os dados pessoais tratados.\nEstá correto o que se afirma em",
+"a": [
+"I e III, apenas.",
+"I, II e III.",
+"II e III, apenas.",
+"II, apenas.",
+"I e II, apenas."
+],
+"c": 4,
+"k": "Transparência é dar ao titular informações claras sobre o tratamento, não expor os dados.",
+"b": "Lei 13.709/2018, arts. 5º, II, e 6º, VI e IX"
+},
+{
+"id": "cf4529a9",
+"n": 2,
+"e": "Um agente recebe e-mail do \"banco\" com anexo e prazo de uma hora para evitar o bloqueio da conta. A conduta mais adequada é",
+"a": [
+"encaminhar a mensagem aos colegas para que verifiquem o anexo.",
+"clicar no link e trocar a senha na página que for aberta.",
+"não abrir o anexo e procurar o banco pelos canais oficiais.",
+"abrir o anexo para conferir se a mensagem é verdadeira.",
+"responder ao e-mail pedindo a confirmação do remetente."
+],
+"c": 2,
+"k": "Urgência e ameaça são marcas de phishing. Responder confirma que o endereço está ativo.",
+"b": "Phishing"
+},
+{
+"id": "30d335b4",
+"n": 2,
+"e": "Um hospital usa dados de saúde de pacientes para vender planos funerários, sem avisar. O princípio mais diretamente violado é o da",
+"a": [
+"gratuidade.",
+"qualidade dos dados.",
+"finalidade.",
+"prevenção.",
+"livre acesso."
+],
+"c": 2,
+"k": "A finalidade exige propósito legítimo, específico e informado ao titular, sem uso posterior incompatível.",
+"b": "LGPD, art. 6º, I"
+},
+{
+"id": "eb8063e0",
+"n": 2,
+"e": "Para inscrever crianças em um torneio, a organização pede a filiação sindical dos pais. O princípio violado é o da",
+"a": [
+"livre acesso.",
+"qualidade dos dados.",
+"prestação de contas.",
+"necessidade.",
+"transparência."
+],
+"c": 3,
+"k": "O dado é excessivo para a finalidade, e ainda é sensível.",
+"b": "LGPD, arts. 5º, II, e 6º, III"
+},
+{
+"id": "4b1a7125",
+"n": 2,
+"e": "Analise as afirmativas.\nI. O antivírus dispensa o cuidado com anexos suspeitos.\nII. Atualizar o sistema corrige falhas de segurança.\nIII. O backup ajuda a recuperar arquivos após ransomware.\nEstá correto o que se afirma em",
+"a": [
+"III, apenas.",
+"I, II e III.",
+"I e III, apenas.",
+"I e II, apenas.",
+"II e III, apenas."
+],
+"c": 4,
+"k": "Nenhuma ferramenta substitui a atenção do usuário.",
+"b": "Segurança, boas práticas"
+},
+{
+"id": "0dc02dcc",
+"n": 2,
+"e": "Um site falso, com endereço parecido com o do banco, tem \"https\" e cadeado. Sobre ele, é correto afirmar que",
+"a": [
+"a conexão é criptografada, mas isso não prova que o dono é confiável.",
+"o cadeado garante que o site pertence de fato ao banco.",
+"o cadeado indica que o computador está livre de vírus.",
+"o site não pode ser falso, pois tem certificado digital.",
+"a página é segura, desde que aberta em janela anônima."
+],
+"c": 0,
+"k": "Confira o endereço letra por letra.",
+"b": "Segurança, phishing"
+},
+{
+"id": "430ff943",
+"n": 2,
+"e": "O colega pede sua senha para \"adiantar\" um registro no sistema durante sua folga. A conduta correta é",
+"a": [
+"anotar a senha em papel e pedir que ele destrua depois.",
+"recusar e orientar o uso do acesso próprio do colega.",
+"enviar a senha por e-mail, com cópia ao chefe.",
+"informar a senha, pois o colega também é servidor.",
+"informar a senha e trocá-la na semana seguinte."
+],
+"c": 1,
+"k": "Senha é pessoal: o que for feito com ela fica registrado em seu nome.",
+"b": "Segurança, senhas"
+},
+{
+"id": "1efc51ad",
+"n": 2,
+"e": "O golpista clona o perfil de um servidor no aplicativo de mensagens e pede dinheiro aos contatos dele. Trata-se de",
+"a": [
+"adware, que exibe anúncios na tela dos contatos.",
+"ataque de força bruta, que testa combinações de senha.",
+"backup indevido, que copia as mensagens da vítima.",
+"engenharia social, que explora a confiança das pessoas.",
+"negação de serviço, que tira o aplicativo do ar."
+],
+"c": 3,
+"k": "Confirme por ligação antes de transferir valores.",
+"b": "Segurança, engenharia social"
+},
+{
+"id": "a3691638",
+"n": 2,
+"e": "Relacione o princípio da LGPD à ideia.\n1. Finalidade\n2. Necessidade\n3. Livre acesso\n( ) consulta facilitada e gratuita\n( ) mínimo de dados\n( ) propósito legítimo e informado\nA sequência correta é",
+"a": [
+"2, 1, 3.",
+"2, 3, 1.",
+"1, 2, 3.",
+"3, 2, 1.",
+"3, 1, 2."
+],
+"c": 3,
+"k": "São incisos do art. 6º.",
+"b": "LGPD, art. 6º, I, III e IV"
+},
+{
+"id": "40b7dae6",
+"n": 2,
+"e": "Relacione o malware ao efeito.\n1. Ransomware\n2. Spyware\n3. Adware\n( ) espiona o usuário\n( ) sequestra arquivos\n( ) mostra propaganda\nA sequência correta é",
+"a": [
+"1, 3, 2.",
+"1, 2, 3.",
+"2, 3, 1.",
+"2, 1, 3.",
+"3, 2, 1."
+],
+"c": 3,
+"k": "Ransom é resgate; spy é espião; ad é anúncio.",
+"b": "Malware"
+},
+{
+"id": "4034e165",
+"n": 2,
+"e": "Analise as afirmativas sobre cópias de segurança.\nI. A sincronização em nuvem substitui, sempre, o backup.\nII. É preciso testar a recuperação dos arquivos.\nIII. Uma cópia deve ficar em local diferente.\nEstá correto o que se afirma em",
+"a": [
+"II e III, apenas.",
+"I e II, apenas.",
+"I, II e III.",
+"III, apenas.",
+"I e III, apenas."
+],
+"c": 0,
+"k": "I está errada: a exclusão ou o ataque podem ser sincronizados também.",
+"b": "Backup"
+},
+{
+"id": "02f14bcc",
+"n": 2,
+"e": "Assinale a alternativa INCORRETA sobre segurança da informação.",
+"a": [
+"A atualização corrige falhas.",
+"A senha deve ser diferente em cada serviço.",
+"O cadeado do navegador prova que o site é honesto.",
+"O firewall controla o tráfego de rede.",
+"O backup ajuda contra ransomware."
+],
+"c": 2,
+"k": "O cadeado indica conexão criptografada, e golpistas também o usam.",
+"b": "Boas práticas"
+},
+{
+"id": "310d5150",
+"n": 2,
+"e": "Backup completo no domingo e incremental de segunda a quinta. O disco falha na sexta de manhã. Para restaurar, são necessários",
+"a": [
+"o completo e só o de quinta.",
+"o completo e todos os incrementais.",
+"só o completo de domingo.",
+"só os incrementais.",
+"só o incremental de quinta."
+],
+"c": 1,
+"k": "No diferencial, bastariam o completo e o último diferencial.",
+"b": "Backup"
+},
+{
+"id": "43db7fd5",
+"n": 2,
+"e": "Dado anonimizado, segundo a LGPD, em regra,",
+"a": [
+"é proibido em pesquisas.",
+"permite identificar o titular com facilidade.",
+"pertence ao encarregado.",
+"é sempre dado sensível.",
+"não é considerado dado pessoal."
+],
+"c": 4,
+"k": "Se a anonimização puder ser revertida com esforços razoáveis, volta a ser dado pessoal.",
+"b": "LGPD, arts. 5º, III, e 12"
+},
+{
+"id": "72560c23",
+"n": 2,
+"e": "Um cadastro para retirar crachá de visitante pede nome, documento e religião. O problema é que o último item",
+"a": [
+"é permitido, por ser informação pública.",
+"só poderia ser pedido por telefone.",
+"é dado comum, mas exige foto.",
+"é dado sensível e desnecessário à finalidade.",
+"deveria ser pedido apenas a estrangeiros."
+],
+"c": 3,
+"k": "Fere o princípio da necessidade e envolve dado sensível.",
+"b": "LGPD, arts. 5º, II, e 6º, III"
+},
+{
+"id": "b16cc4e2",
+"n": 2,
+"e": "A assinatura digital com certificado garante, em regra,",
+"a": [
+"velocidade, economia e beleza.",
+"só a confidencialidade do texto.",
+"recuperação de arquivos apagados.",
+"anonimato completo do autor.",
+"autenticidade, integridade e não repúdio."
+],
+"c": 4,
+"k": "Para sigilo, é preciso também cifrar o conteúdo.",
+"b": "Criptografia"
+},
+{
+"id": "83fbc28e",
+"n": 2,
+"e": "A criptografia assimétrica utiliza",
+"a": [
+"um par de chaves, pública e privada.",
+"uma única chave para cifrar e decifrar.",
+"nenhuma chave.",
+"só a senha do Wi-Fi.",
+"três chaves públicas iguais."
+],
+"c": 0,
+"k": "A simétrica usa a mesma chave nas duas pontas.",
+"b": "Criptografia"
+},
+{
+"id": "251d8d33",
+"n": 2,
+"e": "O e-mail falso é feito sob medida para o comandante, com dados reais de sua rotina. Esse ataque direcionado é o",
+"a": [
+"adware.",
+"firewall reverso.",
+"spear phishing.",
+"ataque de força bruta.",
+"backup diferencial."
+],
+"c": 2,
+"k": "\"Spear\" é lança: o golpe tem alvo específico.",
+"b": "Phishing"
+},
+{
+"id": "51c2516f",
+"n": 2,
+"e": "A LGPD lista entre seus princípios a não discriminação. Uma situação que a viola é",
+"a": [
+"pedir o nome para agendar o atendimento.",
+"recusar atendimento por dado de saúde do cidadão.",
+"corrigir endereço desatualizado do cadastro.",
+"apagar dado que não é mais necessário.",
+"informar ao titular o uso dos seus dados."
+],
+"c": 1,
+"k": "O tratamento não pode ter fins discriminatórios ilícitos ou abusivos.",
+"b": "LGPD, art. 6º, IX"
+}
+]
+}

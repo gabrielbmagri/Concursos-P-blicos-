@@ -1,0 +1,9 @@
+F|Um agente tem 4 camisas e 3 calças de uniforme. O número de combinações com uma camisa e uma calça é|12.;;7.;;24.;;64.;;1.|Princípio fundamental da contagem: 4 × 3. ## Contagem
+F|No lançamento de um dado comum, a probabilidade de sair número maior que 4 é|1/3.;;1/2.;;1/6.;;2/3.;;1/4.|Casos favoráveis: 5 e 6. 2/6 = 1/3. ## Probabilidade
+M|O número de duplas diferentes que podem ser formadas com 8 agentes é|28.;;56.;;16.;;64.;;36.|A ordem não importa: C(8,2) = 8 × 7 ÷ 2 = 28. O 56 é o arranjo. ## Combinação
+M|Entre 6 candidatos serão escolhidos um comandante e um subcomandante. O número de escolhas possíveis é|30.;;15.;;12.;;36.;;11.|Os cargos são diferentes, então a ordem importa: 6 × 5 = 30. ## Arranjo
+M|Uma urna tem 5 bolas azuis, 3 verdes e 2 brancas. Retirada uma bola ao acaso, a probabilidade de NÃO ser azul é|50%.;;30%.;;20%.;;60%.;;25%.|3 + 2 = 5 em 10. Outro caminho: 1 − 5/10. ## Probabilidade
+M|O número de anagramas da palavra GUARDA que se pode formar com suas 6 letras, sabendo que há duas letras A, é|360.;;720.;;120.;;180.;;30.|6! ÷ 2! = 720 ÷ 2. ## Contagem com repetição
+D|Uma equipe de 3 pessoas será formada a partir de 5 homens e 4 mulheres, com exatamente 2 mulheres. O número de equipes possíveis é|30.;;84.;;20.;;60.;;40.|C(4,2) × C(5,1) = 6 × 5 = 30. ## Combinação
+D|Dois agentes são sorteados, sem reposição, de um grupo com 4 homens e 6 mulheres. A probabilidade de serem duas mulheres é|1/3.;;9/25.;;3/5.;;2/5.;;1/6.|6/10 × 5/9 = 30/90 = 1/3. Com reposição daria 9/25. ## Probabilidade
+D|Quantas senhas de 3 algarismos distintos podem ser formadas com os algarismos de 0 a 9, podendo começar por zero?|720.;;1.000.;;648.;;120.;;504.|10 × 9 × 8 = 720. Se fosse um número de três algarismos, não começaria por zero, e seriam 648. ## Arranjo
