@@ -521,6 +521,16 @@ var SEMANA=[
  {id:'m5',t:'17:45',n:'Pré-treino',slots:lancheSlots(),base:LANCHE_BASE2,baseAntes:LANCHE_ANTES,note:''},
  {id:'m6',t:'21:00',n:'Janta',slots:[slot('carb','c','macarrao',65.4,CARB,null,[A30('macarrao',180),A15('macarrao',140)]),slot('prot','p','frango',120,PROT,null,A30('frango',150))],base:JANTA_BASE,baseAntes:JANTA_ANTES,note:''}
 ];
+/* dia de semana desde 01/01/2027: 2 dosadores de whey fixos logo depois do Hyrox. Para manter as metas, o frango dos dois almoços
+   e da janta caiu de 120 para 95 g e o macarrão da janta de 170 para 145 g (menos comida para mastigar, mesma proteína). */
+var SEM2='2027-01-01';
+function clona(m,o){var x={};for(var k in m)x[k]=m[k];for(var k2 in o)x[k2]=o[k2];return x}
+var WHEY_POS={id:'m7',t:'20:30',n:'Pós-treino',k:155,p:23,g:2.5,c:12,f:[['40 g (2 dosadores)','whey com água, logo depois do Hyrox']]};
+var SEMANA2=[SEMANA[0],SEMANA[1],
+ clona(SEMANA[2],{slots:[SEMANA[2].slots[0],slot('prot','p','frango',95,PROT)]}),
+ clona(SEMANA[3],{slots:[SEMANA[3].slots[0],slot('prot','p','frango',95,PROT)]}),
+ SEMANA[4],WHEY_POS,
+ clona(SEMANA[5],{t:'21:15',slots:[slot('carb','c','macarrao',145/FATOR_PADRAO,CARB),slot('prot','p','frango',95,PROT)]})];
 /* sábado: acorda por volta das 8h e treina por volta das 10h; um almoço só, maior.
    Desde 30/11/2026 o café (pré-treino), o pós-treino e o lanche ficam intactos; almoço e janta diminuíram na mesma proporção (cerca de 17%). */
 var SABADO=[
@@ -609,17 +619,24 @@ var SECA_C3R={id:'c3',t:'12:30',n:'Almoço',slots:[slot('carb','c','macarrao',MA
 var SECA_C4R={id:'c4',t:'15:30',n:'Lanche da tarde',slots:[slot('carb','c','macarrao',MAC(60),CARB),slot('prot','p','frango',140,PROT)],base:null,note:''};
 var SECA_C5R={id:'c5',t:'17:30',n:'Pré-treino',slots:[slot('prot','p','ovo',100,PRE),(function(){var c=slot('carb','c','pao',50,CARB);c.fixa=true;return c})()],base:LANCHE_BASE2,note:'Ovos cozidos, sem óleo. Hoje sem o mel.'};
 function hora(m,t,n){var x={};for(var k in m)x[k]=m[k];x.t=t;if(n)x.n=n;return x}
+/* desde 29/12: 2 dosadores de whey fixos depois do treino; o frango das refeições caiu 25 g cada e o macarrão da janta 25 g */
+var SECA_C3W=clona(SECA_C3,{slots:[SECA_C3.slots[0],slot('prot','p','frango',105,PROT)]});
+var SECA_C4W=clona(SECA_C4,{slots:[SECA_C4.slots[0],slot('prot','p','frango',95,PROT)]});
+var SECA_C6W=clona(SECA_C6,{slots:[slot('carb','c','macarrao',MAC(85),CARB),slot('prot','p','frango',125,PROT)]});
+var SECA_C8={id:'c8',t:'20:45',n:'Pós-treino',k:155,p:23,g:2.5,c:12,f:[['40 g (2 dosadores)','whey com água, logo depois do treino']]};
+var SECA_C3RW=clona(SECA_C3R,{slots:[slot('carb','c','macarrao',MAC(65),CARB),slot('prot','p','frango',95,PROT)]});
+var SECA_C4RW=clona(SECA_C4R,{slots:[slot('carb','c','macarrao',MAC(50),CARB),slot('prot','p','frango',90,PROT)]});
 var SECA_NOTA='Semana de secar (28 a 31/12): 2.000 kcal. Beba 3,5 a 4 litros de água por dia. Nada de sobras da ceia, embutidos, refrigerante ou álcool.';
 ATIPICOS['2026-12-28']={nota:SECA_NOTA+' Hoje os dois almoços são a salada de macarrão: pese a porção, sem a batata palha. Hyrox às 19:30.',
   plan:[SECA_C1,SECA_C2X,SECA_C3X,SECA_C4X,SECA_C5X,SECA_C6X]};
 ATIPICOS['2026-12-29']={nota:SECA_NOTA+' Hyrox às 20:30: pré-treino lá pelas 18:45 e janta depois do treino.',
-  plan:[SECA_C1,SECA_C2,SECA_C3,SECA_C4,hora(SECA_C5,'18:45'),hora(SECA_C6,'22:00')]};
+  plan:[SECA_C1,SECA_C2,SECA_C3W,SECA_C4W,hora(SECA_C5,'18:45'),hora(SECA_C8,'21:45'),hora(SECA_C6W,'22:15')]};
 ATIPICOS['2026-12-30']={nota:SECA_NOTA+' Hyrox às 19:30. Hoje e amanhã, menos coisas que estufam (refrigerante, chiclete, muita fibra de uma vez).',
-  plan:[SECA_C1,SECA_C2,SECA_C3,SECA_C4,SECA_C5,SECA_C6]};
+  plan:[SECA_C1,SECA_C2,SECA_C3W,SECA_C4W,SECA_C5,SECA_C8,SECA_C6W]};
 ATIPICOS['2026-12-31']={nota:SECA_NOTA+' Sem trabalho. Hyrox ou academia: o pré-treino vai umas 2 horas antes. A janta é a ceia: bacalhau com batata e 4 bolinhos. O resto do dia já está mais leve para caber.',
-  plan:[hora(SECA_C1,'08:00','Café da manhã'),hora(SECA_C2X,'10:30','Lanche da manhã'),SECA_C3R,SECA_C4R,SECA_C5R,SECA_C7]};
+  plan:[hora(SECA_C1,'08:00','Café da manhã'),hora(SECA_C2X,'10:30','Lanche da manhã'),SECA_C3RW,SECA_C4RW,SECA_C5R,hora(SECA_C8,'20:00'),SECA_C7]};
 var ATIPM=[];Object.keys(ATIPICOS).forEach(function(k){ATIPICOS[k].plan.forEach(function(m){if(/^[ac]/.test(m.id))ATIPM.push(m)})});
-var ALLM=SEMANA.concat(SABADO,DOMINGO,DOMINGO2,ATIPM),ALLIDS=ALLM.map(function(m){return m.id});
+var ALLM=SEMANA.concat(SEMANA2,SABADO,DOMINGO,DOMINGO2,ATIPM),ALLIDS=ALLM.map(function(m){return m.id});
 var MACROS=[['p','Prot'],['g','Gord'],['c','Carb']];
 var DOW=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'];
 var DOWF=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
@@ -636,7 +653,7 @@ var dateOf=function(k){var p=k.split('-').map(Number);return new Date(p[0],p[1]-
 var fmtN=function(n){return Math.round(n).toLocaleString('pt-BR')};
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 var KEYRE=/^\d{4}-\d{2}-\d{2}$/;
-function planFor(key){if(ATIPICOS[key])return ATIPICOS[key].plan;var w=dateOf(key).getDay();return w===6?SABADO:w===0?(key<DOM2?DOMINGO:DOMINGO2):SEMANA}
+function planFor(key){if(ATIPICOS[key])return ATIPICOS[key].plan;var w=dateOf(key).getDay();return w===6?SABADO:w===0?(key<DOM2?DOMINGO:DOMINGO2):(key<SEM2?SEMANA:SEMANA2)}
 function domLivre(key){return dateOf(key).getDay()===0&&key<DOM_DESDE} /* domingos antes do plano continuam livres no histórico */
 /* ---------- quantidades do dia e ajuste automático ----------
  A refeição em que você troca o alimento fica com a quantidade equivalente (mesmo carbo ou mesma proteína).
