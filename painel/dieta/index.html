@@ -486,7 +486,9 @@ var LANCHE_BASE2={k:98,p:1.3,g:0.1,c:26,f:[['100 g','banana']]};
 /* dias anteriores: a mesma base antiga, sem o mel (o mel agora é o slot de doce, com 10 g, então a soma é a mesma) */
 var LANCHE_ANTES={ate:'2026-12-15',base:{k:151.6,p:3.3,g:4.65,c:26.65,f:[['30 g','creme de ricota light (1 colher de sopa cheia)'],['100 g','banana']]}};
 var A15=function(food,g){return{ate:'2026-12-15',food:food,g:g}};
-function lancheSlot(){return slot('prot','p','ovofrito',150,PROT,null,{ate:'2026-11-28',food:'frango',g:60})}
+/* pré-treino: o whey também entra como troca da proteína (mais fácil de bater que ovo frito) */
+var PRE=PROT.concat(['wheyps']);
+function lancheSlot(){return slot('prot','p','ovofrito',150,PRE,null,{ate:'2026-11-28',food:'frango',g:60})}
 /* pão do lanche: 50 g fixos (troca pelo mesmo carbo, mas o ajuste automático não mexe nele) */
 function lancheSlots(){var c=slot('carb','c','pao',50,CARB);c.fixa=true;return[lancheSlot(),c,doceSlot('mel',10)]}
 /* az = ml de azeite da base: é o que sai primeiro quando a gordura do dia passa da meta */
@@ -595,7 +597,7 @@ var SECA_C3X={id:'c3x',t:'12:00',n:'Almoço no trabalho',slots:[slot('carb','c',
   note:'Salada pesada sem a batata palha. O whey (2 dosadores com água) completa a proteína que a salada não tem.'};
 var SECA_C4={id:'c4',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','macarrao',MAC(90),CARB),slot('prot','p','frango',120,PROT)],base:null,note:''};
 var SECA_C4X={id:'c4x',t:'14:30',n:'Almoço em casa',slots:[slot('carb','c','saladamac',110,[]),slot('prot','p','ovo',150,PROT)],base:null,note:'Ovos cozidos (não fritos).'};
-var SECA_C5={id:'c5',t:'17:45',n:'Pré-treino',slots:[slot('prot','p','ovo',100,PROT),(function(){var c=slot('carb','c','pao',50,CARB);c.fixa=true;return c})(),doceSlot('mel',10)],base:LANCHE_BASE2,note:'Ovos cozidos, sem óleo.'};
+var SECA_C5={id:'c5',t:'17:45',n:'Pré-treino',slots:[slot('prot','p','ovo',100,PRE),(function(){var c=slot('carb','c','pao',50,CARB);c.fixa=true;return c})(),doceSlot('mel',10)],base:LANCHE_BASE2,note:'Ovos cozidos, sem óleo.'};
 var SECA_C5X={id:'c5x',t:'17:45',n:'Pré-treino',slots:[slot('prot','p','wheyps',40,['ovo','frango']),(function(){var c=slot('carb','c','pao',50,CARB);c.fixa=true;return c})()],base:LANCHE_BASE2,note:'Whey com água e o pão com a banana.'};
 var SECA_C6={id:'c6',t:'21:15',n:'Janta (pós-treino)',slots:[slot('carb','c','macarrao',MAC(110),CARB),slot('prot','p','frango',150,PROT)],base:JANTA_BASE,note:''};
 var SECA_C6X={id:'c6x',t:'21:15',n:'Janta (pós-treino)',slots:[slot('carb','c','macarrao',MAC(80),CARB),slot('prot','p','frango',180,PROT)],base:null,note:'Sem azeite hoje.'};
@@ -605,7 +607,7 @@ var SECA_C7={id:'c7',t:'22:00',n:'Ceia de Réveillon',slots:[slot('prot','p','ba
   note:'Bacalhau e batata no prato, 4 bolinhos. Sobremesa, suco ou bebida alcoólica: lance em Alimentos extras.'};
 var SECA_C3R={id:'c3',t:'12:30',n:'Almoço',slots:[slot('carb','c','macarrao',MAC(70),CARB),slot('prot','p','frango',130,PROT)],base:null,note:''};
 var SECA_C4R={id:'c4',t:'15:30',n:'Lanche da tarde',slots:[slot('carb','c','macarrao',MAC(60),CARB),slot('prot','p','frango',140,PROT)],base:null,note:''};
-var SECA_C5R={id:'c5',t:'17:30',n:'Pré-treino',slots:[slot('prot','p','ovo',100,PROT),(function(){var c=slot('carb','c','pao',50,CARB);c.fixa=true;return c})()],base:LANCHE_BASE2,note:'Ovos cozidos, sem óleo. Hoje sem o mel.'};
+var SECA_C5R={id:'c5',t:'17:30',n:'Pré-treino',slots:[slot('prot','p','ovo',100,PRE),(function(){var c=slot('carb','c','pao',50,CARB);c.fixa=true;return c})()],base:LANCHE_BASE2,note:'Ovos cozidos, sem óleo. Hoje sem o mel.'};
 function hora(m,t,n){var x={};for(var k in m)x[k]=m[k];x.t=t;if(n)x.n=n;return x}
 var SECA_NOTA='Semana de secar (28 a 31/12): 2.000 kcal. Beba 3,5 a 4 litros de água por dia. Nada de sobras da ceia, embutidos, refrigerante ou álcool.';
 ATIPICOS['2026-12-28']={nota:SECA_NOTA+' Hoje os dois almoços são a salada de macarrão: pese a porção, sem a batata palha. Hyrox às 19:30.',
