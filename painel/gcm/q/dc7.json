@@ -79,13 +79,13 @@
 "o patrulhamento das rodovias estaduais."
 ],
 "c": 1,
-"k": "O nome ajuda: penal, estabelecimento penal. É a polícia dos presídios.",
+"k": "\"Penal\" vem de pena. Quem cumpre pena está no presídio, e a polícia penal cuida da segurança dali.",
 "w": [
-"É da Polícia Civil.",
+"Apurar crime comum nos Estados é da Polícia Civil.",
 "",
-"É dos bombeiros.",
-"É da guarda.",
-"É da PM."
+"Defesa civil é com os Bombeiros.",
+"Bens municipais são protegidos pela guarda.",
+"Rodovia estadual é patrulhada pela Polícia Militar."
 ],
 "b": "CF, art. 144, § 5º-A"
 },
@@ -101,13 +101,13 @@
 "das bases militares."
 ],
 "c": 1,
-"k": "O trio de sempre: bens, serviços e instalações do Município.",
+"k": "Decore o trio \"bens, serviços e instalações\", sempre do Município. É a letra do § 8º.",
 "w": [
-"É da Polícia Federal.",
+"Fronteira é da Polícia Federal.",
 "",
-"É da PRF.",
-"É da Polícia Penal.",
-"É das Forças Armadas."
+"Rodovia federal é da PRF.",
+"Presídio é da polícia penal.",
+"Base militar é das Forças Armadas."
 ],
 "b": "CF, art. 144, § 8º"
 },
@@ -123,12 +123,12 @@
 "civis."
 ],
 "c": 4,
-"k": "Investigar crime comum no Estado é trabalho da Polícia Civil.",
+"k": "Crime comum aconteceu, quem investiga no Estado é a Civil.",
 "w": [
-"A PM previne.",
-"A guarda não investiga.",
-"Cuida de rodovias.",
-"A Penal guarda presídios.",
+"A PM age antes e durante, na rua, fardada.",
+"A guarda não investiga crime.",
+"A rodoviária patrulha estradas.",
+"A penal cuida dos presídios.",
 ""
 ],
 "b": "CF, art. 144, § 4º"
@@ -145,13 +145,13 @@
 "juízes de direito."
 ],
 "c": 0,
-"k": "Polícia Civil tem chefe de carreira: o delegado concursado.",
+"k": "Cada polícia com o seu chefe. Na Civil é o delegado, que entrou por concurso na carreira.",
 "w": [
 "",
-"Promotor acusa.",
-"Prefeito comanda a guarda.",
-"Oficial comanda a PM.",
-"Juiz julga."
+"O promotor acusa e fiscaliza, mas não dirige a polícia.",
+"O prefeito comanda a guarda, não a Civil.",
+"Oficial militar comanda a PM.",
+"O juiz julga."
 ],
 "b": "CF, art. 144, § 4º"
 },
@@ -167,13 +167,13 @@
 "ferroviárias."
 ],
 "c": 2,
-"k": "Presídio é da Polícia Penal, criada em 2019.",
+"k": "Estabelecimento penal é presídio. A polícia que leva \"penal\" no nome é a dona dele.",
 "w": [
-"Cuida de estradas.",
-"Previne na rua.",
+"A rodoviária cuida das estradas.",
+"A PM faz o policiamento de rua.",
 "",
-"Investiga.",
-"Cuida de ferrovias."
+"A Civil investiga crimes.",
+"A ferroviária cuida dos trilhos."
 ],
 "b": "CF, art. 144, § 5º-A"
 },
@@ -189,13 +189,13 @@
 "penal."
 ],
 "c": 3,
-"k": "Rodovia federal, Polícia Rodoviária Federal. O nome entrega.",
+"k": "O nome entrega: rodovia federal, Polícia Rodoviária Federal.",
 "w": [
-"Investiga.",
-"Investiga.",
-"Cuida das ruas e estradas estaduais.",
+"A Civil investiga, não patrulha estrada.",
+"Judiciária investiga, e aqui se fala de patrulha.",
+"A PM cuida das ruas e das rodovias estaduais.",
 "",
-"Cuida de presídios."
+"A penal cuida de presídio."
 ],
 "b": "CF, art. 144, § 2º"
 },
@@ -211,13 +211,13 @@
 "às polícias civis."
 ],
 "c": 2,
-"k": "Defesa civil é com os bombeiros.",
+"k": "Desastre, enchente, deslizamento: chama o bombeiro. É ele quem executa a defesa civil.",
 "w": [
-"Fiscaliza a lei.",
-"Investiga crimes federais.",
+"O MP é fiscal da lei, não socorrista.",
+"A Federal investiga crimes da União.",
 "",
-"Cuida de presídios.",
-"Investiga."
+"A penal cuida de presídio.",
+"A Civil tem o nome parecido, mas investiga crimes. É a pegadinha."
 ],
 "b": "CF, art. 144, § 5º"
 },
@@ -255,13 +255,13 @@
 "da moeda nacional."
 ],
 "c": 0,
-"k": "Incolumidade é ficar inteiro, sem dano. Protege gente e coisas.",
+"k": "Incolumidade é ficar ileso, sem dano. A lei protege a gente e o que é nosso.",
 "w": [
 "",
-"Também não.",
-"Também não.",
-"Não está no texto.",
-"Também não."
+"Eleição é da Justiça Eleitoral.",
+"Relações exteriores são da diplomacia.",
+"Partido não é alvo da segurança pública.",
+"Moeda é com o Banco Central."
 ],
 "b": "CF, art. 144"
 },
@@ -277,13 +277,13 @@
 "civil."
 ],
 "c": 3,
-"k": "Mar, aeroporto e fronteira ligam o Brasil ao mundo: Polícia Federal.",
+"k": "Mar, aeroporto e fronteira são as portas do país. Assunto do país, polícia do país: a Federal.",
 "w": [
-"Atua em rodovias.",
-"Atua em presídios.",
-"Atua no Estado.",
+"A PRF também é federal, mas só cuida de rodovia.",
+"A penal fica no presídio.",
+"A PM atua dentro do Estado.",
 "",
-"Atua no Estado."
+"A Civil investiga crime comum no Estado."
 ],
 "b": "CF, art. 144, § 1º, III"
 },
@@ -299,12 +299,12 @@
 "aos Governadores."
 ],
 "c": 4,
-"k": "Polícia estadual, chefe estadual: governador.",
+"k": "Órgão do Estado, chefe do Estado: o governador.",
 "w": [
-"Juiz julga.",
-"Cuida das Forças Armadas.",
-"Senador faz lei.",
-"Prefeito é da cidade.",
+"Juiz julga, não comanda tropa.",
+"Ministro da Defesa chefia as Forças Armadas.",
+"Senador faz lei, não comanda polícia.",
+"O prefeito só comanda a guarda.",
 ""
 ],
 "b": "CF, art. 144, § 6º"
@@ -321,13 +321,13 @@
 "apenas a construção de estradas."
 ],
 "c": 2,
-"k": "Ensinar, projetar e fiscalizar. Tudo para a cidade andar.",
+"k": "Trânsito seguro se faz com três pernas: ensinar, construir bem e fiscalizar.",
 "w": [
-"Isso é da União.",
-"É mais que multar.",
+"Porto e aeroporto são da Polícia Federal.",
+"Multa é só parte da fiscalização.",
 "",
-"Isso é polícia judiciária.",
-"É mais que obra."
+"Isso descreve a polícia judiciária.",
+"Estrada é só parte da engenharia."
 ],
 "b": "CF, art. 144, § 10, I"
 },
@@ -343,12 +343,12 @@
 "patrimônio."
 ],
 "c": 4,
-"k": "Pessoas e patrimônio, os dois.",
+"k": "A dupla é sempre a mesma: pessoas e patrimônio.",
 "w": [
-"Também não.",
-"Também não.",
-"Não está no texto.",
-"Também não.",
+"Clima não tem relação com o tema.",
+"Protege-se o cidadão, não o governante.",
+"O comércio ganha com isso, mas não é o que o texto diz.",
+"Turismo não está no artigo.",
 ""
 ],
 "b": "CF, art. 144"
@@ -387,12 +387,12 @@
 "pela União."
 ],
 "c": 4,
-"k": "Federal é da União.",
+"k": "Federal é da União, e quem é dono paga a conta.",
 "w": [
-"Polícia é pública.",
-"É do Executivo.",
-"Mantêm as guardas.",
-"Mantêm as estaduais.",
+"Polícia pública não é bancada por empresa.",
+"É órgão do Executivo, embora ajude a Justiça.",
+"Os Municípios mantêm a guarda.",
+"Os Estados mantêm a Civil e a PM.",
 ""
 ],
 "b": "CF, art. 144, § 1º"
@@ -409,13 +409,13 @@
 "penal."
 ],
 "c": 2,
-"k": "Matou alguém? Quem investiga é a Civil.",
+"k": "Homicídio comum é crime estadual em regra, e a investigação é da Civil.",
 "w": [
-"Cuida de ferrovias.",
-"Cuida de rodovias.",
+"A ferroviária cuida dos trilhos.",
+"A PRF cuida da rodovia federal.",
 "",
-"Só crimes militares.",
-"Cuida de presídios."
+"A PM chega primeiro e isola o local, mas não investiga.",
+"A penal cuida do preso."
 ],
 "b": "CF, art. 144, § 4º"
 },
@@ -431,13 +431,13 @@
 "ferroviária."
 ],
 "c": 1,
-"k": "Farda visível na rua: PM.",
+"k": "Ostensivo é o que se vê: farda e viatura na rua. É a PM.",
 "w": [
-"Cuida de presídios.",
+"A penal fica nos presídios.",
 "",
-"Investiga, em geral sem farda.",
-"Cuida da União.",
-"Cuida de ferrovias."
+"A Civil trabalha na investigação, em geral sem farda.",
+"A Federal investiga crimes da União.",
+"A ferroviária cuida só das ferrovias."
 ],
 "b": "CF, art. 144, § 5º"
 },
@@ -453,13 +453,13 @@
 "delegados de polícia."
 ],
 "c": 0,
-"k": "Fogo e desastre: bombeiro.",
+"k": "Fogo e desastre, Corpo de Bombeiros.",
 "w": [
 "",
-"Guarda presídios.",
-"Investiga crimes federais.",
-"Cumpre ordens do juiz.",
-"Investiga."
+"Policial penal cuida de presídio.",
+"Policial federal investiga crimes da União.",
+"Oficial de justiça cumpre ordem do juiz.",
+"Delegado dirige investigação."
 ],
 "b": "CF, art. 144, § 5º"
 },
@@ -475,13 +475,13 @@
 "rodoviária federal."
 ],
 "c": 3,
-"k": "Ferrovia, ferroviária. O nome entrega.",
+"k": "Trilho federal, polícia ferroviária federal. Basta ler o nome.",
 "w": [
-"É de presídio.",
-"Investiga.",
-"É de rua.",
+"A penal cuida de presídio.",
+"A Civil investiga.",
+"A PM faz policiamento nos Estados.",
 "",
-"É de rodovia."
+"Rodoviária é de rodovia, não de ferrovia. Leia com calma."
 ],
 "b": "CF, art. 144, § 3º"
 },
@@ -497,12 +497,12 @@
 "penal."
 ],
 "c": 4,
-"k": "Presídio é com a Polícia Penal.",
+"k": "Presídio é com a polícia penal, criada em 2019.",
 "w": [
-"Cuida da União.",
-"Investiga.",
-"Atua na rua.",
-"Atua em estradas.",
+"A Federal não cuida de presídio estadual.",
+"A Civil investiga o crime, antes da pena.",
+"A PM não é a titular dessa tarefa na Constituição.",
+"A rodoviária cuida da estrada.",
 ""
 ],
 "b": "CF, art. 144, § 5º-A"
@@ -519,13 +519,13 @@
 "o sistema penitenciário."
 ],
 "c": 0,
-"k": "Viária vem de via: rua, trânsito.",
+"k": "\"Viária\" vem de via, rua. Logo, trânsito.",
 "w": [
 "",
-"É da Federal.",
-"É outra coisa.",
-"É de tecnologia.",
-"É da Polícia Penal."
+"Fronteira é da Polícia Federal.",
+"Banco tem vigilância própria.",
+"Informação é tema de informática.",
+"Prisão é tema da polícia penal."
 ],
 "b": "CF, art. 144, § 10"
 },
@@ -563,13 +563,13 @@
 "uma proibição."
 ],
 "c": 2,
-"k": "\"Poderão\" dá escolha: é faculdade.",
+"k": "\"Poderão constituir\": quem pode, escolhe. É faculdade.",
 "w": [
-"É decisão do Município.",
-"A União não manda.",
+"Quem decide é a cidade, não o Estado.",
+"A União não manda criar guarda.",
 "",
-"Não obriga.",
-"Permite."
+"Se fosse obrigação, estaria escrito \"deverão\".",
+"A Constituição autoriza, não proíbe."
 ],
 "b": "CF, art. 144, § 8º"
 },
@@ -585,13 +585,13 @@
 "do Estado."
 ],
 "c": 2,
-"k": "Guarda municipal protege o que é municipal.",
+"k": "A guarda é municipal, e os bens do texto também são.",
 "w": [
-"São particulares.",
-"A União tem suas polícias.",
+"Empresa de vigilância cuida dos próprios contratos.",
+"Bem da União é tema da Polícia Federal.",
 "",
-"Segurança não é privilégio.",
-"O Estado também."
+"A guarda serve a todos, sem olhar renda.",
+"Bem do Estado fica com as polícias estaduais."
 ],
 "b": "CF, art. 144, § 8º"
 },
@@ -607,13 +607,13 @@
 "os bombeiros militares."
 ],
 "c": 0,
-"k": "A guarda ficou no § 8º, fora da lista dos incisos. É a exceção pedida.",
+"k": "A pergunta quer quem ficou fora da lista. A guarda está no § 8º, não nos incisos. Mesmo assim, o STF a considera do sistema.",
 "w": [
 "",
-"Está na lista.",
-"Está no inciso I.",
-"Está, desde 2019.",
-"Está, com as PMs."
+"As civis estão na lista.",
+"É o primeiro da lista.",
+"As penais entraram na lista em 2019.",
+"Os bombeiros dividem o inciso com a PM."
 ],
 "b": "CF, art. 144; STF, ADPF 995"
 },
@@ -629,13 +629,13 @@
 "ministro da Defesa."
 ],
 "c": 1,
-"k": "Polícia do Estado, chefe do Estado.",
+"k": "Polícia Civil é do Estado, e o Estado tem governador.",
 "w": [
-"Comanda a guarda.",
+"Prefeito comanda a guarda.",
 "",
-"Faz leis.",
-"Comanda a Federal.",
-"Cuida das Forças Armadas."
+"Câmara faz lei, não comanda polícia.",
+"O presidente comanda as polícias federais.",
+"Defesa é com as Forças Armadas."
 ],
 "b": "CF, art. 144, § 6º"
 },
@@ -651,12 +651,12 @@
 "delegados de polícia de carreira."
 ],
 "c": 4,
-"k": "Delegado é o chefe da Polícia Civil.",
+"k": "Delegado, e de carreira, ou seja, concursado. É a palavra que a banca gosta de tirar.",
 "w": [
-"É da cidade.",
-"É militar.",
-"É de outra instituição.",
-"Acusa.",
+"Prefeito não dirige a polícia do Estado.",
+"Coronel é da PM.",
+"Guarda é outra instituição.",
+"Promotor é do Ministério Público.",
 ""
 ],
 "b": "CF, art. 144, § 4º"
@@ -673,13 +673,13 @@
 "de bairro voluntária."
 ],
 "c": 2,
-"k": "A PRF está na lista da Constituição.",
+"k": "Só vale quem está na lista da Constituição. A PRF está.",
 "w": [
-"Particular não é órgão.",
-"Não está na lista.",
+"Segurança particular é empresa, não órgão público.",
+"Não há polícia parlamentar estadual no art. 144.",
 "",
-"Também não.",
-"Também não existe na lista."
+"Vigilância de universidade também não está lá.",
+"Voluntário não é polícia."
 ],
 "b": "CF, art. 144, II"
 },
@@ -695,12 +695,12 @@
 "não é órgão de segurança pública."
 ],
 "c": 4,
-"k": "É empresa particular, contratada pelo shopping.",
+"k": "Shopping é particular, e o vigilante também. Ele cuida do local, sem ser polícia.",
 "w": [
-"Não faz parte.",
-"Responde ao patrão.",
-"Isso é da PM e bombeiros.",
-"Não está na lista.",
+"O vigilante trabalha para uma empresa.",
+"O patrão dele é a empresa, não o prefeito.",
+"Auxiliar do Exército é a PM.",
+"A lista do art. 144 só tem órgão público.",
 ""
 ],
 "b": "CF, art. 144"
@@ -717,13 +717,13 @@
 "só dos prefeitos."
 ],
 "c": 3,
-"k": "\"Responsabilidade de todos\": eu, você e o Estado.",
+"k": "O Estado tem o dever, e a sociedade também tem a sua parte. É de todos.",
 "w": [
-"Também.",
-"Também.",
-"É mais amplo.",
+"O juiz também não responde sozinho.",
+"A vítima merece proteção, não a culpa.",
+"O \"só\" erra: a polícia não resolve sozinha.",
 "",
-"Também."
+"O prefeito é um entre vários."
 ],
 "b": "CF, art. 144"
 },
@@ -739,13 +739,13 @@
 "privado."
 ],
 "c": 1,
-"k": "Está no nome: Guarda Civil. Civil, uniformizada e armada na forma da lei.",
+"k": "Guarda Civil Municipal: está no nome.",
 "w": [
-"É do Município.",
+"É municipal, não federal.",
 "",
-"Tem hierarquia, mas não é militar.",
+"Uniforme e arma não a tornam militar.",
 "O Estado é laico.",
-"É pública."
+"É pública, criada por lei."
 ],
 "b": "Lei 13.022/2014, art. 2º; CF, art. 144, § 8º"
 },
@@ -761,13 +761,13 @@
 "postos de saúde."
 ],
 "c": 0,
-"k": "Penal é presídio.",
+"k": "O local de trabalho é o presídio. Antes o nome era agente penitenciário.",
 "w": [
 "",
-"É da Federal.",
-"É da PRF.",
-"É da guarda.",
-"É da guarda."
+"Porto e aeroporto são da PF.",
+"Rodovia federal é da PRF.",
+"Escola municipal é da guarda.",
+"Posto de saúde municipal também é da guarda."
 ],
 "b": "CF, art. 144, § 5º-A"
 },
@@ -783,12 +783,12 @@
 "Federal."
 ],
 "c": 4,
-"k": "Entrada e saída do país: Federal.",
+"k": "As três portas do país ficam com a Polícia Federal: mar, ar e fronteira.",
 "w": [
-"É de rodovia.",
-"É de presídio.",
-"É estadual.",
-"É estadual.",
+"Também é federal, mas só cuida de rodovia.",
+"A penal fica no presídio.",
+"A PM faz policiamento ostensivo no Estado.",
+"A Civil investiga crime comum.",
 ""
 ],
 "b": "CF, art. 144, § 1º, III"
@@ -893,12 +893,12 @@
 "subsídio."
 ],
 "c": 4,
-"k": "Subsídio é valor único, sem penduricalho. É a regra para policiais.",
+"k": "Subsídio é um pagamento em parcela única, sem penduricalho.",
 "w": [
-"Pagar por apreensão seria perigoso.",
-"Valor que muda não é subsídio.",
-"É para repor gasto.",
-"É ajuda de viagem.",
+"Ganhar por apreensão criaria interesse em apreender.",
+"Gratificação é o adicional que o subsídio quer evitar.",
+"Indenização devolve gasto, não paga trabalho.",
+"Diária cobre viagem, não é salário.",
 ""
 ],
 "b": "CF, art. 144, § 9º"
@@ -915,13 +915,13 @@
 "civil."
 ],
 "c": 3,
-"k": "Mexeu com a União, é Polícia Federal.",
+"k": "Bateu no que é da União, quem apura é a Polícia Federal.",
 "w": [
-"Previne.",
-"Protege bens da cidade.",
-"Cuida de presídios.",
+"A PM não investiga crime comum.",
+"A guarda cuida dos bens da cidade e não investiga.",
+"A penal cuida de presídio.",
 "",
-"É para crime estadual."
+"A Civil apura o que não é da União."
 ],
 "b": "CF, art. 144, § 1º, I"
 },
@@ -937,13 +937,13 @@
 "guarda municipal, por delegação do prefeito."
 ],
 "c": 1,
-"k": "A Federal puxa a fila contra tráfico e contrabando, mas os outros também podem agir.",
+"k": "Tráfico, contrabando e descaminho são com a PF. \"Sem prejuízo\" quer dizer que os outros também podem ajudar.",
 "w": [
-"Atua no mar, e não é polícia de tráfico.",
+"A Marinha não tem essa tarefa na Constituição.",
 "",
-"Não é exclusiva.",
-"Cuida de presídios.",
-"Prefeito não delega isso."
+"A Civil também combate o tráfico, mas sem exclusividade.",
+"A penal atua no presídio.",
+"Prefeito não delega função da Polícia Federal."
 ],
 "b": "CF, art. 144, § 1º, II"
 },
@@ -959,13 +959,13 @@
 "polícia do Senado."
 ],
 "c": 2,
-"k": "Exclusividade e polícia judiciária da União: Polícia Federal.",
+"k": "A palavra-chave é \"exclusividade\". Na lista da PF, ela aparece só na polícia judiciária da União.",
 "w": [
-"Acusa, não é polícia.",
-"É distrital.",
+"A Procuradoria acusa, não é polícia.",
+"A Civil do DF investiga crimes do DF, não da União.",
 "",
-"Patrulha rodovias.",
-"Cuida do Senado."
+"A PRF patrulha rodovia, não é polícia judiciária.",
+"A polícia do Senado cuida da Casa."
 ],
 "b": "CF, art. 144, § 1º, IV"
 },
@@ -981,13 +981,13 @@
 "órgãos municipais de defesa."
 ],
 "c": 0,
-"k": "Em caso de necessidade, reforçam o Exército.",
+"k": "PM e Bombeiro são militares, então podem reforçar o Exército. No dia a dia, quem manda é o governador.",
 "w": [
 "",
-"Não são reserva dela.",
-"São do Executivo.",
-"É do Exército.",
-"São estaduais."
+"A PF é civil e não tem reserva militar.",
+"São do Executivo, não julgam.",
+"A ligação é com o Exército, não com a Marinha.",
+"São do Estado, não do Município."
 ],
 "b": "CF, art. 144, § 6º"
 },
@@ -1025,13 +1025,13 @@
 "dependente de decreto presidencial."
 ],
 "c": 1,
-"k": "\"Poderão\" é pode, não deve. O Município escolhe.",
+"k": "O verbo resolve: \"poderão\". Pode, não é obrigado.",
 "w": [
-"PM e guarda convivem.",
+"Ter batalhão da PM não impede a guarda.",
 "",
-"Não há obrigação.",
-"A lei é municipal.",
-"O Presidente não decide."
+"\"Deverão\" seria obrigatório, e o texto não diz isso.",
+"Quem cria é lei da própria cidade.",
+"O presidente não autoriza guarda municipal."
 ],
 "b": "CF, art. 144, § 8º"
 },
@@ -1047,13 +1047,13 @@
 "portaria do delegado."
 ],
 "c": 3,
-"k": "A Constituição manda uma lei organizar. Daí veio a Lei do Susp.",
+"k": "Organizar polícia é assunto sério, pede lei. Dessa regra veio a Lei do Susp.",
 "w": [
-"Não trata disso.",
-"Tem alcance só local.",
-"Costume não organiza órgão.",
+"Resolução do Senado não é a forma prevista.",
+"Decreto da cidade não alcança os outros órgãos.",
+"Costume não organiza órgão público.",
 "",
-"Portaria é interna."
+"O delegado não organiza todo o sistema."
 ],
 "b": "CF, art. 144, § 7º; Lei 13.675/2018"
 },
@@ -1113,13 +1113,13 @@
 "Exército Brasileiro."
 ],
 "c": 1,
-"k": "Quem vigia a polícia é o Ministério Público. Vale para a guarda.",
+"k": "Quem vigia a polícia de fora é o Ministério Público. Vale também para a guarda.",
 "w": [
-"Fiscaliza dinheiro.",
+"O Tribunal de Contas olha o dinheiro.",
 "",
-"Faz leis.",
-"Cuida de crianças.",
-"Não vigia polícia."
+"A Assembleia fiscaliza o governo, mas não exerce esse controle.",
+"O Conselho Tutelar cuida de criança e adolescente.",
+"O Exército não controla polícia."
 ],
 "b": "CF, art. 129, VII; STF, Tema 656"
 },
@@ -1157,13 +1157,13 @@
 "penal."
 ],
 "c": 3,
-"k": "Correios são empresa pública da União. Crime contra a União vai para a Federal.",
+"k": "Correios é empresa pública da União, e o que é da União é da PF.",
 "w": [
-"Previne.",
-"Cuida de rodovias.",
-"Cuida de ferrovias.",
+"A PM pode atender na hora, mas não investiga.",
+"Não houve nada em rodovia federal.",
+"Não houve nada em ferrovia.",
 "",
-"Cuida de presídios."
+"A penal cuida de presídio."
 ],
 "b": "CF, art. 144, § 1º, I"
 },
@@ -1179,13 +1179,13 @@
 "rodoviária federal."
 ],
 "c": 0,
-"k": "Pegadinha: Banco do Brasil é sociedade de economia mista, e ela ficou fora da lista da Federal. Sobra para a Civil.",
+"k": "Pegadinha clássica! O Banco do Brasil é sociedade de economia mista, e ela não está na lista da PF. Vai para a Civil.",
 "w": [
 "",
-"Previne.",
-"Cuida de presídios.",
-"A lista fala em empresa pública, como a Caixa.",
-"Cuida de rodovias."
+"A PM atende a ocorrência, sem investigar.",
+"Furto em banco não é tema de presídio.",
+"Seria dela se fosse empresa pública, como os Correios ou a Caixa.",
+"Não foi em rodovia."
 ],
 "b": "CF, art. 144, § 1º, I"
 },
@@ -1201,11 +1201,11 @@
 "julgar os acusados."
 ],
 "c": 3,
-"k": "Judiciária porque ajuda a Justiça: junta provas para o processo.",
+"k": "É a polícia que investiga e entrega o resultado para a Justiça decidir.",
 "w": [
-"É polícia ostensiva.",
-"Isso é segurança do prédio.",
-"Não cobra nada.",
+"Rua e uniforme é polícia ostensiva.",
+"Segurança do prédio é outra tarefa.",
+"Custas são cobradas pelo próprio Judiciário.",
 "",
 "Julgar é do juiz."
 ],
@@ -1223,13 +1223,13 @@
 "ostensiva dos Estados."
 ],
 "c": 2,
-"k": "A palavra \"exclusividade\" anda com polícia judiciária da União.",
+"k": "Exclusiva da PF, só a polícia judiciária da União.",
 "w": [
-"É dividida entre vários órgãos.",
-"É da fiscalização da cidade.",
+"Ambiente é dever de vários órgãos.",
+"A administrativa municipal é da prefeitura.",
 "",
-"É da Polícia Penal.",
-"É das PMs."
+"A penal é da polícia penal.",
+"A ostensiva dos Estados é da PM."
 ],
 "b": "CF, art. 144, § 1º, IV"
 },
@@ -1245,12 +1245,12 @@
 "Polícia Rodoviária Federal."
 ],
 "c": 4,
-"k": "BR é rodovia federal, então PRF. A guarda ajuda e avisa.",
+"k": "BR é rodovia federal, então patrulha é da PRF. A guarda pode ajudar e chamar.",
 "w": [
-"Não é dela.",
-"Cuida de presídios.",
-"Cuida de ferrovias.",
-"Investiga.",
+"Ajudar pode, exclusividade não tem.",
+"Presídio não está em jogo.",
+"É rodovia, não ferrovia.",
+"A Civil não patrulha.",
 ""
 ],
 "b": "CF, art. 144, § 2º"
@@ -1267,13 +1267,13 @@
 "cabe à Polícia Penal."
 ],
 "c": 1,
-"k": "Crime militar fica com a própria estrutura militar. A Civil não entra.",
+"k": "Crime militar tem apuração própria, dentro da estrutura militar. A Civil fica de fora.",
 "w": [
-"Guarda não investiga.",
+"A guarda não investiga crime nenhum.",
 "",
-"Cabe, sim: à polícia judiciária militar.",
-"Também não.",
-"Também não."
+"Alguém apura, sim: a autoridade militar.",
+"A Câmara faz leis.",
+"A penal cuida de presídio."
 ],
 "b": "CF, art. 144, § 4º"
 },
@@ -1311,13 +1311,13 @@
 "da Polícia Federal."
 ],
 "c": 1,
-"k": "Auxiliares do Exército.",
+"k": "Militar estadual reforça militar federal: o Exército.",
 "w": [
-"Guarda é civil.",
+"A guarda também é civil e não tem reserva.",
 "",
-"Não é ela.",
-"Também não.",
-"Também não."
+"O texto fala só do Exército.",
+"O Judiciário não tem tropa.",
+"A PF é civil."
 ],
 "b": "CF, art. 144, § 6º"
 },
@@ -1355,13 +1355,13 @@
 "as guardas municipais."
 ],
 "c": 3,
-"k": "2019 trouxe as polícias penais.",
+"k": "2019 é o ano da polícia penal. Antes eram agentes penitenciários.",
 "w": [
-"Também desde 1988.",
-"Também desde 1988.",
-"Veio em 2014.",
+"A PF também é de 1988.",
+"Os bombeiros também são de 1988.",
+"Essa veio em 2014, com a EC 82.",
 "",
-"Estão desde 1988."
+"As guardas estão na Constituição desde 1988."
 ],
 "b": "CF, art. 144, VI"
 },
@@ -1377,12 +1377,12 @@
 "excluíam as guardas do sistema de segurança pública."
 ],
 "c": 4,
-"k": "Havia quem dissesse que guarda não era segurança pública. O STF disse que é.",
+"k": "Havia quem dissesse que guarda não era segurança pública. O STF encerrou a conversa: é, sim.",
 "w": [
-"Foi a EC 104.",
-"Não foi discutido.",
-"Porte foi outra ação.",
-"Uniforme não foi o tema.",
+"A polícia penal nasceu por emenda, não por decisão.",
+"Concurso nunca esteve em discussão ali.",
+"A ação não tratou de tirar arma da guarda.",
+"Uniforme é assunto da Lei 13.022.",
 ""
 ],
 "b": "STF, ADPF 995"
@@ -1399,13 +1399,13 @@
 "usar uniforme e viatura."
 ],
 "c": 0,
-"k": "Pode rondar, não pode investigar. É a linha que o STF traçou.",
+"k": "Pode patrulhar, não pode investigar. É o resumo do Tema 656.",
 "w": [
 "",
-"Pode.",
-"Pode prender.",
-"Pode, se a lei der.",
-"Pode usar."
+"Escola é uma das suas tarefas.",
+"Prender em flagrante qualquer pessoa pode.",
+"Trânsito ela pode fiscalizar, segundo o STF.",
+"O uniforme até é próprio da guarda."
 ],
 "b": "STF, Tema 656"
 },
@@ -1421,13 +1421,13 @@
 "portaria de partido."
 ],
 "c": 2,
-"k": "Órgão público se organiza por lei.",
+"k": "Organizar órgão de segurança exige regra votada no Legislativo: lei.",
 "w": [
-"Costume não basta.",
-"Também não.",
+"Costume não cria estrutura pública.",
+"O que é verbal não dá segurança.",
 "",
-"Também não.",
-"Também não."
+"Enquete não vira lei.",
+"Partido não edita norma pública."
 ],
 "b": "CF, art. 144, § 7º"
 },
@@ -1443,12 +1443,12 @@
 "parcela única, em regra."
 ],
 "c": 4,
-"k": "Um valor só, fechado.",
+"k": "Subsídio é um valor só, tudo junto. Por isso, parcela única.",
 "w": [
-"É pagamento à parte.",
-"É ajuda de viagem.",
-"Seria proibido.",
-"Também não.",
+"Hora extra é um adicional, não o subsídio.",
+"Diária cobre despesa de viagem.",
+"Policial não ganha parte de multa.",
+"Pagar por prisão estimularia abuso.",
 ""
 ],
 "b": "CF, arts. 39, § 4º, e 144, § 9º"
@@ -1509,13 +1509,13 @@
 "Defensoria Pública."
 ],
 "c": 2,
-"k": "Contrabando é da Federal. A guarda pode prender em flagrante e entregar.",
+"k": "Contrabando é trazer o proibido para dentro do país. É assunto da União, da PF. A guarda pode prender em flagrante e levar.",
 "w": [
-"Cuida de ferrovias.",
-"Faz leis.",
+"Foi no mar, não no trilho.",
+"A Câmara faz leis.",
 "",
-"Cuida de presídios.",
-"Defende quem precisa."
+"Presídio não está em jogo.",
+"A Defensoria defende quem precisa."
 ],
 "b": "CF, art. 144, § 1º, II"
 },
@@ -1531,13 +1531,13 @@
 "Lei nº 9.605/1998."
 ],
 "c": 0,
-"k": "O Estatuto Geral das Guardas é a 13.022.",
+"k": "A Constituição pediu uma lei, e ela veio em 2014: o Estatuto das Guardas.",
 "w": [
 "",
-"Juizados Especiais.",
-"ECA.",
-"Lei Maria da Penha.",
-"Crimes ambientais."
+"É a lei dos Juizados Especiais.",
+"É o Estatuto da Criança e do Adolescente.",
+"É a Lei Maria da Penha.",
+"É a Lei de Crimes Ambientais."
 ],
 "b": "CF, art. 144, § 8º; Lei 13.022/2014, art. 1º"
 },
@@ -1553,12 +1553,12 @@
 "o poder de polícia de trânsito pode ser atribuído a ela por lei."
 ],
 "c": 4,
-"k": "Multar é poder de polícia administrativa, e a lei pode dar isso à guarda.",
+"k": "Multa de trânsito é punição administrativa. A cidade pode entregar essa tarefa à guarda, por lei.",
 "w": [
-"Contran faz norma nacional.",
-"Guarda não é PM.",
-"É administrativa.",
-"Envolve, sim: multa.",
+"Infração nova só vem de lei federal.",
+"A guarda é civil e não faz parte da PM.",
+"É administrativa: ninguém vira criminoso por ser multado.",
+"Multa é sanção, e a guarda pode aplicar.",
 ""
 ],
 "b": "STF, Tema 472"
@@ -1597,13 +1597,13 @@
 "Polícia Militar."
 ],
 "c": 1,
-"k": "Porto e mar são da Federal, mesmo em Angra.",
+"k": "O mar é porta do país, mesmo em Angra. Polícia marítima é da PF.",
 "w": [
-"Ajuda na proteção, mas não assume.",
+"A guarda protege bens e ambiente da cidade, sem virar polícia marítima.",
 "",
-"Cuida de presídios.",
-"Investiga crime comum.",
-"Previne na rua."
+"A penal cuida de presídio.",
+"A Civil investiga crime comum.",
+"A PM atua no Estado, sem essa função."
 ],
 "b": "CF, art. 144, § 1º, III"
 },
@@ -1641,13 +1641,13 @@
 "apurar todas as infrações penais, inclusive as militares e as estaduais."
 ],
 "c": 2,
-"k": "\"Com exclusividade\" só aparece aqui: polícia judiciária da União é da Federal.",
+"k": "A PF é a polícia que investiga para a Justiça Federal. Nisso ela não divide com ninguém.",
 "w": [
-"É das PMs.",
-"A guarda responde ao prefeito.",
+"Policiamento ostensivo nos Estados é da PM.",
+"Guarda é subordinada ao prefeito, com ou sem usina na cidade.",
 "",
-"É da PRF.",
-"\"Todas\" exagera: há a Civil e a militar."
+"Rodovia federal é da PRF.",
+"Crime comum estadual é da Civil, e crime militar tem apuração própria."
 ],
 "b": "CF, art. 144, § 1º"
 },
@@ -1663,13 +1663,13 @@
 "polícia judiciária."
 ],
 "c": 0,
-"k": "Enchente, deslizamento, incêndio: é defesa civil, e o bombeiro executa.",
+"k": "Bombeiro não só apaga fogo: enchente, deslizamento e desastre também. Isso é defesa civil.",
 "w": [
 "",
-"É da Federal.",
-"É dos órgãos de trânsito.",
-"Cuida de presídios.",
-"É das Polícias Civil e Federal."
+"Fronteira é da Polícia Federal.",
+"Segurança viária é dos órgãos de trânsito.",
+"Presídio é da polícia penal.",
+"Investigar é da Civil ou da Federal."
 ],
 "b": "CF, art. 144, § 5º"
 },
@@ -1685,12 +1685,12 @@
 "I e II, apenas."
 ],
 "c": 4,
-"k": "A III erra: guarda não investiga nem substitui ninguém. A I e a II são decisões do STF.",
+"k": "A III é falsa: a guarda patrulha, mas não investiga nem substitui a Civil. As duas primeiras são decisões do STF.",
 "w": [
-"A III é falsa.",
-"A III é falsa.",
+"Inclui a III, que é falsa, e esquece a I.",
+"Não podem ser as três, porque a III é falsa.",
 "A I está certa, mas a II também está.",
-"A III é falsa.",
+"A III é falsa: investigar é polícia judiciária.",
 ""
 ],
 "b": "ADPF 995; RE 608.588 (Tema 656)"
@@ -1729,13 +1729,13 @@
 "I, II e III."
 ],
 "c": 1,
-"k": "A I erra: a guarda está no § 8º. A III erra: Força Nacional é programa de cooperação. Só a II está certa.",
+"k": "A I é falsa: a guarda está num parágrafo, não nos incisos. A III também: a Força Nacional não está na lista. Sobra a II.",
 "w": [
-"A III é falsa.",
+"A III é falsa: a Força Nacional é cooperação entre entes.",
 "",
-"A I é falsa.",
-"A III é falsa e a II é certa.",
-"A I e a III são falsas."
+"A I é falsa: guarda fica no § 8º.",
+"A III é justamente uma das falsas.",
+"Só a II se salva."
 ],
 "b": "CF, art. 144, caput e §§ 5º-A e 8º"
 },
@@ -1751,13 +1751,13 @@
 "é garantido às guardas, se avisarem com 72 horas."
 ],
 "c": 0,
-"k": "Se a segurança para, o povo fica exposto. Por isso o STF proibiu a greve.",
+"k": "Se a polícia para, a população fica sem proteção. Por isso o STF proibiu a greve de quem atua direto na segurança.",
 "w": [
 "",
-"Governador não pode autorizar.",
-"Também não podem.",
-"Vai além dos militares.",
-"Aviso não libera."
+"O governador não pode autorizar o que é vedado.",
+"O STF incluiu as polícias civis na proibição.",
+"Vai além dos militares e vale em tempo de paz.",
+"Avisar antes não libera."
 ],
 "b": "STF, ARE 654.432 (Tema 541)"
 },
@@ -1817,13 +1817,13 @@
 "2, 1, 3."
 ],
 "c": 1,
-"k": "Investigar no Estado é Civil (3). Fronteira é Federal (1). Ordem pública é PM (2). Fica 3, 1, 2.",
+"k": "Crime comum: Civil (3). Fronteira: Federal (1). Ordem pública: Militar (2). Sequência: 3, 1, 2.",
 "w": [
-"Investigação comum não é da Federal.",
+"Começa dando o crime comum à PF.",
 "",
-"Começa errado.",
-"Trocou as duas últimas.",
-"Nem da PM."
+"Começa dando o crime comum à PF.",
+"Acerta a primeira, mas dá a fronteira à PM.",
+"Começa dando o crime comum à PM."
 ],
 "b": "CF, art. 144"
 },
@@ -1839,12 +1839,12 @@
 "III, apenas."
 ],
 "c": 0,
-"k": "A II erra: guarda responde ao prefeito. A I e a III estão certas.",
+"k": "A II é falsa: guarda responde ao prefeito. A I e a III estão certas.",
 "w": [
 "",
-"A II é falsa.",
-"A II é falsa.",
-"A II é falsa.",
+"A II é falsa: a guarda é do Município.",
+"Não podem ser as três, porque a II é falsa.",
+"Inclui a II, que é falsa, e esquece a I.",
 "A III está certa, mas a I também está."
 ],
 "b": "CF, art. 144, VI, §§ 8º e 10; Lei 13.022/2014, art. 6º"
@@ -1861,13 +1861,13 @@
 "I e III, apenas."
 ],
 "c": 3,
-"k": "A I erra: no tráfico, outros também agem. A exclusividade é só na polícia judiciária da União, como diz a II. A III também está certa.",
+"k": "A I é falsa pela palavra \"exclusividade\": no tráfico, a PF divide com outros. A II e a III estão certas.",
 "w": [
-"A I é falsa.",
+"Não podem ser as três, porque a I é falsa.",
 "A II está certa, mas a III também está.",
-"A I é falsa.",
+"A I é falsa: tráfico não é só da PF.",
 "",
-"A I é falsa."
+"Inclui a I, que é falsa, e esquece a II."
 ],
 "b": "CF, art. 144, §§ 1º, II e IV, e 4º"
 },
@@ -1883,12 +1883,12 @@
 "A segurança pública é dever exclusivo dos Municípios."
 ],
 "c": 4,
-"k": "O comando pede a INCORRETA. Segurança não é só do Município: é do Estado e de todos.",
+"k": "O comando pede a INCORRETA. \"Exclusivo\" derruba a frase: segurança é dever do poder público todo e responsabilidade de todos.",
 "w": [
-"Está correta.",
-"Está correta.",
-"Está correta.",
-"Está correta.",
+"Está correta: é o § 7º.",
+"Está correta: penal cuida de presídio.",
+"Está correta: é o § 8º.",
+"Está correta: bombeiro faz defesa civil.",
 ""
 ],
 "b": "CF, art. 144"
@@ -1949,13 +1949,13 @@
 "legítima, só em dias de evento."
 ],
 "c": 3,
-"k": "Presença na praça previne crime, e o STF permitiu.",
+"k": "Estar presente para o crime nem acontecer é prevenção, e o STF diz que a guarda pode.",
 "w": [
-"Não é só a PM.",
-"Prevenir é agir antes da denúncia.",
-"Ronda não precisa de juiz.",
+"A PM não tem exclusividade na ronda.",
+"Prevenção se faz antes da denúncia.",
+"Passear pela praça em ronda não pede juiz.",
 "",
-"Vale todo dia."
+"Vale todo dia, não só em festa."
 ],
 "b": "STF, Tema 656"
 },
@@ -1993,13 +1993,13 @@
 "Tribunal de Justiça."
 ],
 "c": 1,
-"k": "É polícia do Estado do Rio, então responde ao governador.",
+"k": "Polícia penal do Estado, chefe do Estado: governador.",
 "w": [
-"É outra corporação.",
+"PM e polícia penal são instituições diferentes.",
 "",
-"Chefia a federal.",
-"Comanda só a guarda.",
-"Julga."
+"O presidente responde pela polícia penal federal.",
+"Prefeito não comanda polícia estadual.",
+"O Tribunal julga e acompanha a pena, mas não comanda."
 ],
 "b": "CF, art. 144, §§ 5º-A e 6º"
 },
@@ -2037,13 +2037,13 @@
 "vedada, sem qualquer canal de negociação."
 ],
 "c": 0,
-"k": "Não pode parar, mas tem que ser ouvida: o poder público é obrigado a negociar em mediação.",
+"k": "Greve, não. Mas o poder público é obrigado a sentar e negociar: é a compensação dada pelo STF.",
 "w": [
 "",
-"Percentual não libera.",
-"Não é livre na segurança.",
-"Aviso também não.",
-"Há a mediação."
+"Manter parte do pessoal não libera.",
+"O direito existe para os outros, mas a segurança é exceção.",
+"Avisar antes também não.",
+"Acertou a proibição, mas canal de negociação existe: a mediação."
 ],
 "b": "STF, Tema 541"
 },
@@ -2059,13 +2059,13 @@
 "serem subordinados ao governador."
 ],
 "c": 1,
-"k": "Os dois estão em parágrafos do 144: guarda no 8º, trânsito no 10.",
+"k": "Os dois estão em parágrafos do art. 144: a guarda no § 8º, o trânsito no § 10.",
 "w": [
-"Não investigam.",
+"Nenhum investiga crime.",
 "",
-"Não são da PM.",
-"São municipais.",
-"Respondem ao prefeito."
+"Nenhum dos dois é da PM.",
+"Aqui os dois são municipais.",
+"Os dois respondem ao prefeito."
 ],
 "b": "CF, art. 144, §§ 8º e 10"
 },
@@ -2125,13 +2125,13 @@
 "EC 104/2019: guardas municipais; EC 19/1998: PRF."
 ],
 "c": 2,
-"k": "2014 trânsito, 2019 presídio.",
+"k": "Primeiro a rua, depois a prisão: 2014, segurança viária. 2019, polícia penal.",
 "w": [
-"Já existiam em 1988.",
-"As guardas são de 1988.",
+"PF e Civil também são de 1988.",
+"Guarda e bombeiros já estavam no texto de 1988.",
 "",
-"Está trocado.",
-"Também são de 1988."
+"Está invertido, e é o erro que a banca espera.",
+"As guardas não vieram em 2019. Vieram as penais."
 ],
 "b": "CF, art. 144, § 10 e VI"
 },
@@ -2191,13 +2191,13 @@
 "Polícia Civil e prefeito."
 ],
 "c": 2,
-"k": "Bombeiro é do Estado, governador.",
+"k": "Bombeiro é do Estado: governador. Olhe sempre de quem é o órgão.",
 "w": [
-"PM é do governador.",
-"Guarda é do prefeito.",
+"A PM é do Estado: governador.",
+"A guarda é do Município: prefeito.",
 "",
-"Federal é da União.",
-"Civil é do governador."
+"A PF é da União: presidente.",
+"A Civil é do Estado: governador."
 ],
 "b": "CF, art. 144, §§ 6º e 8º"
 }
