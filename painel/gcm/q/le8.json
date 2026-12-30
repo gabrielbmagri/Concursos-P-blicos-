@@ -13,7 +13,14 @@
 "até doze anos de idade completos."
 ],
 "c": 0,
-"k": "Quem completa 12 anos já é adolescente. Adolescente: entre 12 e 18 anos de idade.",
+"k": "\"Incompletos\" é a palavra-chave. No dia em que faz 12, deixa de ser criança.",
+"w": [
+"",
+"10 anos deixaria de fora quem tem 11.",
+"16 não é idade de criança no ECA.",
+"14 não é o corte do ECA.",
+"Com 12 completos já é adolescente."
+],
 "b": "ECA, art. 2º"
 },
 {
@@ -28,7 +35,14 @@
 "crime, apenas."
 ],
 "c": 1,
-"k": "É o art. 103. A contravenção também entra.",
+"k": "Se um adulto faz, é crime ou contravenção. Se o menor faz, a mesma conduta é ato infracional.",
+"w": [
+"Infração administrativa é outra esfera, como multa de trânsito.",
+"",
+"Falta na escola se resolve na escola.",
+"Faltou o crime, que também conta.",
+"Faltou a contravenção, que também conta."
+],
 "b": "ECA, art. 103"
 },
 {
@@ -43,7 +57,14 @@
 "as medidas de proteção previstas no art. 101."
 ],
 "c": 4,
-"k": "Medida socioeducativa é para adolescente. A criança recebe somente medida de proteção e deve ser encaminhada ao Conselho Tutelar.",
+"k": "Criança é para cuidar, não para punir. Por isso só recebe medida de proteção.",
+"w": [
+"Internação provisória é só para adolescente.",
+"Socioeducativa é só para adolescente.",
+"Menor de 18 não recebe pena.",
+"Semiliberdade também é só para adolescente.",
+""
+],
 "b": "ECA, art. 105"
 },
 {
@@ -58,7 +79,14 @@
 "somente aos pais ou responsável."
 ],
 "c": 3,
-"k": "Basta a suspeita. A comunicação não exclui outras providências legais.",
+"k": "Desconfiou de maus-tratos, avise o Conselho Tutelar. É o plantão de proteção da criança.",
+"w": [
+"O Tribunal de Contas fiscaliza dinheiro.",
+"A Câmara Municipal faz leis.",
+"O CNJ fiscaliza juízes.",
+"",
+"Os pais podem ser os próprios agressores."
+],
 "b": "ECA, art. 13"
 },
 {
@@ -73,7 +101,14 @@
 "sem a presença de seus pais, em qualquer situação de apreensão."
 ],
 "c": 2,
-"k": "O art. 178 veda o \"camburão\" e condições que atentem contra a dignidade ou tragam risco à integridade física ou mental, sob pena de responsabilidade.",
+"k": "Nada de camburão. Adolescente vai com dignidade, no banco, nunca trancado atrás.",
+"w": [
+"O horário não impede a condução.",
+"O guarda também pode conduzir em flagrante.",
+"",
+"No banco e acompanhado é o jeito certo.",
+"O transporte não depende da presença dos pais."
+],
 "b": "ECA, art. 178"
 },
 {
@@ -88,7 +123,14 @@
 "quatorze e dezoito anos de idade."
 ],
 "c": 2,
-"k": "Aos doze anos completos já é adolescente; ao completar dezoito, adulto.",
+"k": "De 12 a 18: adolescente. É a faixa entre a criança e o adulto.",
+"w": [
+"21 é o limite excepcional, não a definição.",
+"Aos 10 e 11 ainda é criança.",
+"",
+"Cortou um ano de cada lado.",
+"Aos 12 já é adolescente."
+],
 "b": "Lei 8.069/1990, art. 2º"
 },
 {
@@ -103,7 +145,14 @@
 "dezesseis anos."
 ],
 "c": 0,
-"k": "Ficam sujeitos às medidas do ECA. A CF traz a mesma regra no art. 228.",
+"k": "Antes dos 18, não há crime nem pena. Vale o ECA.",
+"w": [
+"",
+"21 é o limite de cumprimento da medida.",
+"12 separa criança de adolescente.",
+"14 não é o corte da lei penal.",
+"16 é a idade para votar, se quiser."
+],
 "b": "Lei 8.069/1990, art. 104"
 },
 {
@@ -118,7 +167,14 @@
 "judiciária."
 ],
 "c": 4,
-"k": "Ordem judicial: juiz. Flagrante: autoridade policial.",
+"k": "Quem mandou apreender é quem recebe: o juiz.",
+"w": [
+"Militar não tem papel aqui.",
+"Município não recebe apreendido.",
+"Escola não recebe apreendido.",
+"A polícia recebe no caso de flagrante.",
+""
+],
 "b": "Lei 8.069/1990, arts. 171 e 172"
 },
 {
@@ -133,7 +189,14 @@
 "da pena que cumprirá."
 ],
 "c": 1,
-"k": "É o art. 106, parágrafo único.",
+"k": "Ele tem de saber por que está ali e o que pode fazer. São os seus direitos.",
+"w": [
+"O nome da vítima não é o que a lei exige informar.",
+"",
+"Não há fiança no ECA.",
+"Basta saber quem o apreendeu, não a ficha.",
+"Adolescente não cumpre pena."
+],
 "b": "Lei 8.069/1990, art. 106, parágrafo único"
 },
 {
@@ -148,7 +211,14 @@
 "comete ato infracional e fica sujeita a internação."
 ],
 "c": 3,
-"k": "Criança também comete ato infracional, mas nunca recebe medida socioeducativa.",
+"k": "Criança também comete ato infracional. A diferença é a resposta: só proteção.",
+"w": [
+"Menor de 18 não comete crime.",
+"O ECA trata do caso, não o ignora.",
+"Não há contravenção nem multa para criança.",
+"",
+"Internação é só para adolescente."
+],
 "b": "Lei 8.069/1990, arts. 103 e 105"
 },
 {
@@ -163,7 +233,14 @@
 "por descumprimento de medida."
 ],
 "c": 2,
-"k": "É a internação provisória.",
+"k": "45 dias é a internação provisória, enquanto o juiz não decide.",
+"w": [
+"A definitiva pode chegar a 3 anos.",
+"Hospital psiquiátrico não é internação do ECA.",
+"",
+"Criança abandonada vai para acolhimento.",
+"Por descumprir medida o limite é 3 meses."
+],
 "b": "Lei 8.069/1990, art. 108"
 },
 {
@@ -178,7 +255,14 @@
 "suspeita ou confirmação de maus-tratos."
 ],
 "c": 4,
-"k": "Basta a suspeita. Outras providências legais seguem em paralelo.",
+"k": "Desconfiar já basta. Esperar a certeza pode custar caro para a criança.",
+"w": [
+"Criança não assina denúncia.",
+"Não precisa haver lesão grave.",
+"Exigir confirmação deixaria a criança sem proteção.",
+"Condenação viria tarde demais.",
+""
+],
 "b": "Lei 8.069/1990, art. 13"
 },
 {
@@ -193,7 +277,14 @@
 "é permitido em ato infracional grave."
 ],
 "c": 0,
-"k": "A vedação do art. 178 não tem exceção para a gravidade do ato.",
+"k": "Camburão fechado é proibido, e quem usa responde por isso.",
+"w": [
+"",
+"Trajeto curto também conta.",
+"Ordem do comandante não vale contra a lei.",
+"É o oposto: traz risco ao adolescente.",
+"A gravidade do ato não abre exceção."
+],
 "b": "Lei 8.069/1990, art. 178"
 },
 {
@@ -208,7 +299,14 @@
 "à delegacia de polícia, para registro."
 ],
 "c": 1,
-"k": "Entregar legalmente para adoção não é crime nem falta.",
+"k": "Ela está agindo dentro da lei. Vai à Justiça da Infância, e ninguém pode julgá-la.",
+"w": [
+"A família não decide no lugar dela.",
+"",
+"Não há o que advertir.",
+"O cartório não cuida de adoção.",
+"Não é caso de polícia."
+],
 "b": "Lei 8.069/1990, art. 13, § 1º"
 },
 {
@@ -223,7 +321,14 @@
 "infração administrativa."
 ],
 "c": 3,
-"k": "O conceito abrange crime e contravenção.",
+"k": "Contravenção feita por adolescente também é ato infracional.",
+"w": [
+"O ECA inclui a contravenção.",
+"Menor de 18 não comete crime.",
+"É mais que indisciplina.",
+"",
+"Não é assunto de multa administrativa."
+],
 "b": "Lei 8.069/1990, art. 103"
 },
 {
@@ -238,7 +343,14 @@
 "adolescente."
 ],
 "c": 4,
-"k": "Criança é quem tem até 12 anos incompletos. Ao completar 12, passa a ser adolescente.",
+"k": "Fez 12, virou adolescente no mesmo dia.",
+"w": [
+"Criança vai só até a véspera dos 12.",
+"Esse termo é do Direito Civil.",
+"Jovem adulto começa aos 18.",
+"Maioridade penal é aos 18.",
+""
+],
 "b": "ECA, art. 2º"
 },
 {
@@ -253,7 +365,14 @@
 "vinte e um anos."
 ],
 "c": 0,
-"k": "Adolescente é a pessoa entre 12 e 18 anos. A aplicação até 21 anos é excepcional.",
+"k": "Aos 18 acaba a adolescência na lei.",
+"w": [
+"",
+"Aos 16 ainda é adolescente.",
+"Aos 12 é quando começa.",
+"Aos 14 ainda é adolescente.",
+"21 é o limite excepcional."
+],
 "b": "ECA, art. 2º"
 },
 {
@@ -268,7 +387,14 @@
 "ao regime semiaberto."
 ],
 "c": 1,
-"k": "O art. 104 afasta a pena criminal e submete o menor de 18 às medidas do Estatuto.",
+"k": "Não vai para a prisão, mas também não fica sem resposta. Vale o ECA.",
+"w": [
+"Pena pela metade não existe para menor de 18.",
+"",
+"Prisão simples é para adulto em contravenção.",
+"Justiça Militar não julga adolescente.",
+"Semiaberto é regime de adulto."
+],
 "b": "ECA, art. 104"
 },
 {
@@ -283,7 +409,14 @@
 "a Câmara Municipal."
 ],
 "c": 3,
-"k": "Basta a suspeita. A comunicação é ao Conselho Tutelar da localidade, sem prejuízo de outras providências.",
+"k": "Maus-tratos, mesmo na dúvida: Conselho Tutelar.",
+"w": [
+"Junta Comercial registra empresas.",
+"O Tribunal de Contas olha gastos.",
+"Cartório registra nascimento e casamento.",
+"",
+"A Câmara faz leis."
+],
 "b": "ECA, art. 13"
 },
 {
@@ -298,7 +431,14 @@
 "verbal do comandante da guarda."
 ],
 "c": 2,
-"k": "Só há duas hipóteses: flagrante de ato infracional ou ordem escrita e fundamentada do juiz.",
+"k": "Sem flagrante, só o juiz pode mandar, por escrito e explicando o motivo.",
+"w": [
+"Delegado não substitui o juiz.",
+"Pais não autorizam apreensão.",
+"",
+"Conselho Tutelar não manda apreender.",
+"Comandante também não."
+],
 "b": "ECA, art. 106"
 },
 {
@@ -313,7 +453,14 @@
 "ser liberado sem a presença de responsável."
 ],
 "c": 1,
-"k": "O parágrafo único do art. 106 garante a identificação dos responsáveis e a informação sobre os direitos.",
+"k": "Ele pode perguntar \"quem é você?\" e tem de ter resposta.",
+"w": [
+"A delegacia é definida pela lei.",
+"",
+"Nunca pode ficar com adultos.",
+"A apresentação ao MP é obrigatória.",
+"Precisa de responsável para sair."
+],
 "b": "ECA, art. 106, parágrafo único"
 },
 {
@@ -328,7 +475,14 @@
 "diretor da escola."
 ],
 "c": 0,
-"k": "O responsável se compromete a apresentá-lo no mesmo dia ou no primeiro dia útil imediato.",
+"k": "O caminho depois da delegacia é o Ministério Público.",
+"w": [
+"",
+"O prefeito não participa.",
+"Conselho de Saúde não cuida disso.",
+"A guarda não recebe o adolescente depois.",
+"A escola não recebe o caso."
+],
 "b": "ECA, art. 174"
 },
 {
@@ -343,7 +497,14 @@
 "120 dias."
 ],
 "c": 3,
-"k": "O art. 108 fixa o prazo máximo de quarenta e cinco dias.",
+"k": "45 é o número da internação provisória.",
+"w": [
+"60 passa do limite.",
+"30 fica abaixo do limite.",
+"90 é o dobro.",
+"",
+"120 não existe no ECA para isso."
+],
 "b": "ECA, art. 108"
 },
 {
@@ -358,7 +519,14 @@
 "ao Conselho Tutelar."
 ],
 "c": 2,
-"k": "Ordem judicial: ao juiz (art. 171). Flagrante: à autoridade policial (art. 172).",
+"k": "A ordem saiu do juiz, então ele volta ao juiz.",
+"w": [
+"Escola não recebe apreendido.",
+"Acolhimento é para quem está sem família.",
+"",
+"Polícia é no flagrante.",
+"O Conselho recebe a criança."
+],
 "b": "ECA, arts. 171 e 172"
 },
 {
@@ -373,7 +541,14 @@
 "cumpre o ECA."
 ],
 "c": 4,
-"k": "O art. 178 proíbe o transporte em compartimento fechado em condições que atentem contra a dignidade ou tragam risco.",
+"k": "Banco de trás e respeito: é assim que se faz.",
+"w": [
+"Vale também em ato grave.",
+"O que viola é o compartimento fechado.",
+"No flagrante não precisa de ordem.",
+"Vale para qualquer adolescente.",
+""
+],
 "b": "ECA, art. 178"
 },
 {
@@ -388,7 +563,14 @@
 "contravenção penal, com multa."
 ],
 "c": 3,
-"k": "Ato infracional é a conduta descrita como crime ou contravenção penal.",
+"k": "Contravenção também entra no conceito de ato infracional.",
+"w": [
+"Não é infração administrativa.",
+"O ECA inclui contravenções.",
+"Adolescente não comete crime.",
+"",
+"O nome muda, e não há multa."
+],
 "b": "ECA, art. 103"
 },
 {
@@ -403,7 +585,14 @@
 "de prisão domiciliar."
 ],
 "c": 0,
-"k": "O art. 105 remete às medidas de proteção do art. 101. As socioeducativas são para adolescentes.",
+"k": "Criança: proteção. Adolescente: socioeducativa, e proteção também se precisar.",
+"w": [
+"",
+"Advertência é medida do juiz para adolescente.",
+"Internação é para adolescente.",
+"Semiliberdade é para adolescente.",
+"Prisão domiciliar é para adulto."
+],
 "b": "ECA, art. 105"
 },
 {
@@ -418,7 +607,14 @@
 "para averiguação, quando estiver em local público à noite, desacompanhado dos pais ou responsável."
 ],
 "c": 1,
-"k": "São só duas hipóteses, iguais às da CF. O Conselho Tutelar e o MP não determinam apreensão.",
+"k": "Só duas portas levam à apreensão: flagrante ou ordem escrita do juiz.",
+"w": [
+"O MP pede, quem ordena é o juiz.",
+"",
+"Conselho Tutelar protege, não manda apreender.",
+"Ordem verbal não vale.",
+"Averiguação não é motivo de apreensão."
+],
 "b": "ECA, art. 106"
 },
 {
@@ -433,7 +629,14 @@
 "judiciária competente."
 ],
 "c": 0,
-"k": "Compare: por ordem judicial, vai à autoridade judiciária (art. 171); em flagrante, à autoridade policial (art. 172).",
+"k": "Foi flagrante? Delegado. Foi ordem do juiz? Juiz.",
+"w": [
+"",
+"O MP vem depois, se não houver liberação.",
+"Autoridade do Município não recebe apreendido.",
+"O Conselho Tutelar recebe a criança.",
+"O juiz recebe quem foi apreendido por ordem dele."
+],
 "b": "ECA, arts. 171 e 172"
 },
 {
@@ -448,7 +651,14 @@
 "incontinenti à autoridade judiciária competente e à família do apreendido ou à pessoa por ele indicada."
 ],
 "c": 4,
-"k": "Incontinenti quer dizer imediatamente. A possibilidade de liberação imediata também deve ser examinada desde logo, sob pena de responsabilidade.",
+"k": "\"Incontinenti\" é na hora. Avisa o juiz e a família, ou quem o adolescente indicar.",
+"w": [
+"Imprensa não pode receber dados de adolescente.",
+"É na hora, e não é à escola.",
+"Cinco dias é tempo demais.",
+"A família é avisada sem passar pelo Conselho.",
+""
+],
 "b": "ECA, art. 107"
 },
 {
@@ -463,7 +673,14 @@
 "90 dias."
 ],
 "c": 3,
-"k": "A decisão deve ser fundamentada e basear-se em indícios suficientes de autoria e materialidade, demonstrada a necessidade imperiosa da medida.",
+"k": "Antes da sentença, no máximo 45 dias. Nem um a mais.",
+"w": [
+"30 dias não é o prazo do ECA.",
+"60 dias passa do limite.",
+"6 meses é o intervalo de reavaliação da internação.",
+"",
+"90 dias é o dobro."
+],
 "b": "ECA, art. 108"
 },
 {
@@ -478,7 +695,14 @@
 "à data do julgamento do recurso."
 ],
 "c": 2,
-"k": "Se o ato foi praticado aos 17 anos e descoberto depois dos 18, segue-se o ECA, cuja medida pode ser aplicada excepcionalmente até os 21 anos.",
+"k": "Tire uma foto do dia do fato. É aquela idade que vale para sempre naquele caso.",
+"w": [
+"A apreensão pode vir bem depois.",
+"O início da medida também vem depois.",
+"",
+"A sentença pode demorar anos.",
+"O recurso não muda a idade do fato."
+],
 "b": "ECA, arts. 2º, parágrafo único, e 104, parágrafo único"
 },
 {
@@ -493,7 +717,14 @@
 "salvo se estiver sem a presença dos pais."
 ],
 "c": 2,
-"k": "A exceção exige dúvida fundada. O art. 109 inclui os órgãos de proteção e judiciais.",
+"k": "Tem documento, não precisa de digitais. Só se houver dúvida séria se ele é quem diz ser.",
+"w": [
+"O Conselho Tutelar não decide isso.",
+"O horário do ato não importa.",
+"",
+"Existe exceção: a dúvida fundada.",
+"A falta dos pais não autoriza."
+],
 "b": "ECA, art. 109"
 },
 {
@@ -508,7 +739,14 @@
 "liberá-la no local, pois criança não pratica ato infracional."
 ],
 "c": 0,
-"k": "A criança pratica ato infracional (art. 105), mas não está sujeita a apreensão nem a medida socioeducativa.",
+"k": "Dez anos é criança. Criança vai ao Conselho Tutelar, não à delegacia.",
+"w": [
+"",
+"Semiliberdade é para adolescente.",
+"Criança não pode ser internada.",
+"Auto de apreensão é para adolescente.",
+"Ela pratica ato infracional, sim, e precisa de proteção."
+],
 "b": "ECA, arts. 101, 105 e 136, I"
 },
 {
@@ -523,7 +761,14 @@
 "aplicar desde logo a medida socioeducativa de internação."
 ],
 "c": 1,
-"k": "Nos demais flagrantes (sem violência), a lavratura do auto pode ser substituída por boletim de ocorrência circunstanciada (parágrafo único).",
+"k": "Houve violência? O papel é o completo: auto de apreensão, ouvindo quem viu e o adolescente.",
+"w": [
+"Boletim só serve quando não há violência.",
+"",
+"Prisão e cadeia são para adulto.",
+"Não existe fiança no ECA.",
+"Quem aplica internação é o juiz."
+],
 "b": "ECA, art. 173"
 },
 {
@@ -538,7 +783,14 @@
 "é ilegal apenas quando feito pela guarda municipal."
 ],
 "c": 3,
-"k": "O art. 106 é taxativo: flagrante de ato infracional ou ordem escrita e fundamentada do juiz. O ECA prevê crime para quem descumpre (art. 230).",
+"k": "Averiguação não existe para adolescente. Ou é flagrante, ou é ordem do juiz.",
+"w": [
+"Uma hora já é privação de liberdade.",
+"Suspeita dos vizinhos não autoriza.",
+"Avisar os pais não conserta a ilegalidade.",
+"",
+"Vale para qualquer agente."
+],
 "b": "Lei 8.069/1990, art. 106"
 },
 {
@@ -553,7 +805,14 @@
 "confissão do adolescente."
 ],
 "c": 1,
-"k": "É preciso demonstrar também a necessidade imperiosa da medida.",
+"k": "Para tirar a liberdade antes da sentença, é preciso ter bons sinais de que houve o fato e de quem foi.",
+"w": [
+"Laudo pode ajudar, mas não é obrigatório.",
+"",
+"A família não está sendo julgada.",
+"A vítima não decide sobre internação.",
+"Ele não é obrigado a confessar."
+],
 "b": "Lei 8.069/1990, art. 108, parágrafo único"
 },
 {
@@ -568,7 +827,14 @@
 "declaração do Conselho Tutelar."
 ],
 "c": 2,
-"k": "Com violência ou grave ameaça, o auto de apreensão é obrigatório.",
+"k": "Sem violência, o papel é mais simples: boletim circunstanciado.",
+"w": [
+"Sentença vem no fim.",
+"Relatório da guarda não substitui o auto.",
+"",
+"O termo de compromisso é dos pais.",
+"O Conselho Tutelar não lavra esse documento."
+],
 "b": "Lei 8.069/1990, art. 173, parágrafo único"
 },
 {
@@ -583,7 +849,14 @@
 "em até quarenta e cinco dias, com advogado."
 ],
 "c": 0,
-"k": "É a regra do art. 174.",
+"k": "Os pais levam o filho para casa e prometem apresentá-lo ao MP no mesmo dia ou no próximo dia útil.",
+"w": [
+"",
+"30 dias é tempo demais.",
+"A família não escolhe o prazo.",
+"O compromisso não espera intimação.",
+"45 dias é a internação provisória."
+],
 "b": "Lei 8.069/1990, art. 174"
 },
 {
@@ -598,7 +871,14 @@
 "24 horas."
 ],
 "c": 4,
-"k": "Também é o limite para a espera em repartição policial, em dependência separada dos adultos.",
+"k": "O prazo da entidade também é 24 horas.",
+"w": [
+"Cinco dias passa muito do limite.",
+"A lei dá 24, não 12.",
+"48 horas é o dobro do permitido.",
+"72 horas é o triplo.",
+""
+],
 "b": "Lei 8.069/1990, art. 175, §§ 1º e 2º"
 },
 {
@@ -613,7 +893,14 @@
 "em dependência separada da destinada a maiores."
 ],
 "c": 4,
-"k": "E por no máximo 24 horas, em qualquer hipótese.",
+"k": "Sem lugar próprio, fica na delegacia, mas longe dos adultos.",
+"w": [
+"Hospital é para quem precisa de tratamento.",
+"Junto com adultos é proibido sempre.",
+"Algemado em casa não existe na lei.",
+"O Conselho Tutelar não guarda apreendido.",
+""
+],
 "b": "Lei 8.069/1990, art. 175, § 2º"
 },
 {
@@ -628,7 +915,14 @@
 "enviará o adolescente à entidade de atendimento."
 ],
 "c": 0,
-"k": "A liberação não encerra o caso.",
+"k": "Foi para casa, mas o caso anda. O MP recebe a cópia dos papéis.",
+"w": [
+"",
+"A Câmara Municipal não tem relação.",
+"Quem aplica advertência é o juiz.",
+"Liberar não é arquivar.",
+"Ele já foi para casa."
+],
 "b": "Lei 8.069/1990, art. 176"
 },
 {
@@ -643,7 +937,14 @@
 "auto de prisão em flagrante."
 ],
 "c": 3,
-"k": "Sem flagrante e sem ordem judicial, não há apreensão.",
+"k": "Sem flagrante ninguém é apreendido. A polícia reúne tudo e manda ao MP.",
+"w": [
+"Prisão preventiva é para adulto.",
+"Conduzir à força seria ilegal.",
+"A vítima não faz a acusação.",
+"",
+"Não há flagrante, e auto de prisão é para adulto."
+],
 "b": "Lei 8.069/1990, art. 177"
 },
 {
@@ -658,7 +959,14 @@
 "os documentos das testemunhas."
 ],
 "c": 2,
-"k": "E requisitar os exames ou perícias para comprovar materialidade e autoria.",
+"k": "O que foi levado e o que foi usado no ato servem de prova.",
+"w": [
+"O carro é da vítima, que já sofreu o dano.",
+"A família não responde com seus bens.",
+"",
+"Salário não prova nada.",
+"Testemunha não perde documento."
+],
 "b": "Lei 8.069/1990, art. 173"
 },
 {
@@ -673,7 +981,14 @@
 "qualquer ato infracional grave."
 ],
 "c": 1,
-"k": "A regra vale para órgãos policiais, de proteção e judiciais.",
+"k": "Só para comparar e tirar uma dúvida real de identidade.",
+"w": [
+"Estatística não justifica constranger.",
+"",
+"Escola não tem relação com isso.",
+"A vítima não pode exigir.",
+"A gravidade do ato não basta."
+],
 "b": "Lei 8.069/1990, art. 109"
 },
 {
@@ -688,7 +1003,14 @@
 "a aplicação de multa aos pais."
 ],
 "c": 2,
-"k": "É o art. 107, parágrafo único.",
+"k": "A primeira pergunta é: dá para liberar já? A liberdade é a regra.",
+"w": [
+"Escola não é providência da apreensão.",
+"Poder familiar só se perde em processo próprio.",
+"",
+"Presídio é para adulto.",
+"Não há essa multa aqui."
+],
 "b": "Lei 8.069/1990, art. 107, parágrafo único"
 },
 {
@@ -703,7 +1025,14 @@
 "a escola e a família, somente."
 ],
 "c": 0,
-"k": "\"Incontinenti\" quer dizer imediatamente. O local do recolhimento também deve ser informado.",
+"k": "Dois avisos na hora: ao juiz e à família, ou a quem ele escolher.",
+"w": [
+"",
+"A identidade dele não pode ir à imprensa.",
+"Faltaram o juiz e a família.",
+"O prefeito não tem relação com isso.",
+"Faltou o juiz, e a escola não entra."
+],
 "b": "Lei 8.069/1990, art. 107"
 },
 {
@@ -718,7 +1047,14 @@
 "data da morte, aplicando-se o Código Penal."
 ],
 "c": 3,
-"k": "Conta o momento da ação (atividade), e não o do resultado.",
+"k": "Vale o dia do tiro, não o da morte. No tiro ele tinha 17.",
+"w": [
+"A sentença não define a idade.",
+"A apreensão também não.",
+"O registro também não.",
+"",
+"A morte veio depois, mas a ação foi antes."
+],
 "b": "Lei 8.069/1990, art. 104, parágrafo único; CP, art. 4º"
 },
 {
@@ -733,7 +1069,14 @@
 "conferir máxima prioridade ao atendimento."
 ],
 "c": 4,
-"k": "A lei prevê projeto terapêutico singular, com intervenção em rede e acompanhamento domiciliar, se necessário.",
+"k": "Criança pequena com suspeita de violência passa na frente de todo mundo.",
+"w": [
+"Esperar o inquérito pode agravar o dano.",
+"Atendimento de saúde não precisa de juiz.",
+"A primeira infância vem antes.",
+"A escola sozinha não resolve.",
+""
+],
 "b": "Lei 8.069/1990, art. 13, § 2º"
 },
 {
@@ -748,7 +1091,14 @@
 "resolvido com os pais, sem registro."
 ],
 "c": 1,
-"k": "A suspeita já obriga à comunicação, sem prejuízo de outras providências.",
+"k": "Ele viu marcas. A suspeita já obriga a avisar o Conselho Tutelar.",
+"w": [
+"A direção pode ajudar, mas o aviso é ao Conselho.",
+"",
+"Esse ministério cuida de emprego.",
+"Esperar prova pode custar caro.",
+"Os pais podem ser os agressores."
+],
 "b": "Lei 8.069/1990, art. 13"
 },
 {
@@ -763,7 +1113,14 @@
 "a concordância da vítima."
 ],
 "c": 0,
-"k": "Além dos indícios suficientes de autoria e materialidade.",
+"k": "Não basta ser útil, tem de ser muito necessária. É o que \"imperiosa\" quer dizer.",
+"w": [
+"",
+"Os pais não pedem internação provisória.",
+"Não precisa de condenação antes.",
+"Pode caber mesmo no primeiro ato.",
+"A vítima não decide."
+],
 "b": "Lei 8.069/1990, art. 108, parágrafo único"
 },
 {
@@ -778,7 +1135,14 @@
 "descumpre a lei apenas se houver lesão."
 ],
 "c": 3,
-"k": "A regra do art. 178 protege a dignidade e a integridade física e mental.",
+"k": "Fechado e sem ar é justamente o que o ECA proíbe.",
+"w": [
+"Ordem ilegal não protege o guarda.",
+"Risco de fuga se resolve com escolta.",
+"Trajeto curto não libera.",
+"",
+"O risco já basta, não precisa ferir."
+],
 "b": "Lei 8.069/1990, art. 178"
 },
 {
@@ -793,7 +1157,14 @@
 "prisão."
 ],
 "c": 4,
-"k": "Adolescente é apreendido; adulto é preso. Também se diz ato infracional, não crime, e medida socioeducativa, não pena.",
+"k": "Muda o nome para não tratar o jovem como criminoso. Prisão vira apreensão.",
+"w": [
+"Busca é procurar algo.",
+"Aqui se fala de pessoa, não de bens.",
+"Interdição é fechar um local ou limitar direitos.",
+"Condenação corresponde à aplicação da medida.",
+""
+],
 "b": "Lei 8.069/1990, arts. 103, 106 e 112"
 },
 {
@@ -808,7 +1179,14 @@
 "do domicílio do agressor, somente."
 ],
 "c": 2,
-"k": "A lei fala em \"respectiva localidade\", sem prejuízo de outras providências legais.",
+"k": "O Conselho de perto age mais rápido.",
+"w": [
+"A família não escolhe.",
+"Ser mais antigo não importa.",
+"",
+"A capital pode estar longe.",
+"O foco é a criança, não o agressor."
+],
 "b": "Lei 8.069/1990, art. 13"
 },
 {
@@ -823,7 +1201,14 @@
 "legal, pois a fama justifica a condução."
 ],
 "c": 1,
-"k": "O art. 106 não prevê apreensão para averiguação.",
+"k": "Fama não é flagrante. Sem nada nas mãos e sem ordem, ele segue livre.",
+"w": [
+"Mesmo por pouco tempo é ilegal.",
+"",
+"Avisar não torna legal.",
+"Nenhuma polícia pode apreender para averiguar.",
+"Reputação não é prova."
+],
 "b": "ECA, art. 106"
 },
 {
@@ -838,7 +1223,14 @@
 "depende de autorização do juiz."
 ],
 "c": 2,
-"k": "O art. 107 manda comunicar o juiz e a família \"ou a pessoa por ele indicada\".",
+"k": "Ele escolheu a madrinha. A lei respeita.",
+"w": [
+"A lei aceita outra pessoa indicada.",
+"É obrigatória, o guarda não escolhe.",
+"",
+"É na hora da apreensão.",
+"Não precisa de licença do juiz."
+],
 "b": "ECA, art. 107"
 },
 {
@@ -853,7 +1245,14 @@
 "imediatamente."
 ],
 "c": 4,
-"k": "A palavra quer dizer sem demora, na hora. É termo que a banca costuma trocar por prazos.",
+"k": "Parece \"incontinente\", mas quer dizer na hora, sem demora.",
+"w": [
+"45 dias é da internação.",
+"Cinco dias é a troca que a banca gosta.",
+"O inquérito demora, o aviso não.",
+"Não espera dia útil.",
+""
+],
 "b": "ECA, art. 107"
 },
 {
@@ -868,7 +1267,14 @@
 "guia de acolhimento familiar."
 ],
 "c": 2,
-"k": "O auto é obrigatório quando há violência ou grave ameaça. Nos demais casos, admite-se o boletim circunstanciado.",
+"k": "Furto sem violência: basta o boletim circunstanciado.",
+"w": [
+"Internação é decisão do juiz.",
+"Carta não registra o fato.",
+"",
+"Mandado serve para procurar algo.",
+"Acolhimento é proteção, não registro."
+],
 "b": "ECA, art. 173, parágrafo único"
 },
 {
@@ -883,7 +1289,14 @@
 "somente os pais."
 ],
 "c": 1,
-"k": "É a primeira providência do art. 173. Também se apreendem produto e instrumentos e se requisitam perícias.",
+"k": "Roubo com arma tem ameaça: auto completo, ouvindo todos.",
+"w": [
+"Faltam o adolescente e as testemunhas.",
+"",
+"O Conselho não é ouvido nesse ato.",
+"Faltam as testemunhas.",
+"Os pais não presenciaram o fato."
+],
 "b": "ECA, art. 173, I"
 },
 {
@@ -898,7 +1311,14 @@
 "somente após o inquérito."
 ],
 "c": 3,
-"k": "A regra é no mesmo dia; sendo impossível, no primeiro dia útil seguinte.",
+"k": "Fim de semana sem expediente? Vai na segunda.",
+"w": [
+"Quinze dias é demais.",
+"45 dias é de internação.",
+"Próximo mês é tarde demais.",
+"",
+"Não espera o fim da investigação."
+],
 "b": "ECA, art. 174"
 },
 {
@@ -913,7 +1333,14 @@
 "à casa de um policial."
 ],
 "c": 0,
-"k": "A entidade o apresenta ao MP em 24 horas.",
+"k": "Há um lugar próprio para adolescente: a entidade de atendimento.",
+"w": [
+"",
+"Presídio é para adulto.",
+"Escola não guarda apreendido.",
+"Cela comum é proibida.",
+"Casa de policial não é lugar oficial."
+],
 "b": "ECA, art. 175, § 1º"
 },
 {
@@ -928,7 +1355,14 @@
 "24 horas."
 ],
 "c": 4,
-"k": "O prazo do § 1º do art. 175 não pode ser excedido \"em qualquer hipótese\".",
+"k": "24 horas e nem um minuto a mais, em qualquer hipótese.",
+"w": [
+"72 horas é o triplo.",
+"5 dias é muito acima.",
+"48 horas é o dobro.",
+"45 dias é da internação provisória.",
+""
+],
 "b": "ECA, art. 175, § 2º"
 },
 {
@@ -943,7 +1377,14 @@
 "pedido da vítima."
 ],
 "c": 1,
-"k": "A regra é não submeter o civilmente identificado. A exceção é a confrontação, havendo dúvida fundada.",
+"k": "Precisa haver uma dúvida séria. Vontade do agente não serve.",
+"w": [
+"O tipo de ato não importa.",
+"",
+"A lei quer motivo, não vontade.",
+"A ausência dos pais não autoriza.",
+"A vítima não pode exigir."
+],
 "b": "ECA, art. 109"
 },
 {
@@ -958,7 +1399,14 @@
 "à família extensa, que deve decidir por ela."
 ],
 "c": 0,
-"k": "O art. 13, § 1º, garante o encaminhamento obrigatório e sem constrangimento. Entregar direto a casal contorna a Justiça.",
+"k": "Entregar pela Justiça é legal e protege a mãe e o bebê.",
+"w": [
+"",
+"Cartório não recebe essa entrega.",
+"Abandono é largar, e ela quer entregar.",
+"Entregar direto fura a fila e é irregular.",
+"A decisão é dela."
+],
 "b": "ECA, art. 13, § 1º"
 },
 {
@@ -973,7 +1421,14 @@
 "concordância dos pais."
 ],
 "c": 2,
-"k": "São requisitos do parágrafo único do art. 108, em decisão fundamentada.",
+"k": "Três peças: sinais do fato, sinais do autor e muita necessidade.",
+"w": [
+"Pode ser o primeiro ato.",
+"A vítima não decide.",
+"",
+"Confessar não é exigido.",
+"Os pais não precisam concordar."
+],
 "b": "ECA, art. 108, parágrafo único"
 },
 {
@@ -988,7 +1443,14 @@
 "crime ou contravenção e prisão."
 ],
 "c": 4,
-"k": "O ECA usa vocabulário próprio para o adolescente, e a banca costuma trocar os termos.",
+"k": "É a tradução: ato infracional é o crime ou contravenção do adulto, e apreensão é a prisão.",
+"w": [
+"Isso é linguagem de trânsito.",
+"Multa é só dinheiro.",
+"Pena corresponde à medida socioeducativa.",
+"Isso é linguagem do Direito Civil.",
+""
+],
 "b": "ECA, arts. 103 e 106"
 },
 {
@@ -1003,7 +1465,14 @@
 "depende de autorização dos pais."
 ],
 "c": 3,
-"k": "A Súmula Vinculante 11 só admite algemas em resistência, fundado receio de fuga ou perigo à integridade, com justificativa escrita.",
+"k": "Ele está calmo e parado. Sem resistência, fuga ou perigo, não há algema.",
+"w": [
+"O tipo de ato não decide.",
+"A súmula vale também para ele.",
+"Flagrante sozinho não obriga.",
+"",
+"Os pais não decidem."
+],
 "b": "Súmula Vinculante 11 do STF"
 },
 {
@@ -1018,7 +1487,14 @@
 "em trinta dias."
 ],
 "c": 2,
-"k": "O art. 176 manda encaminhar imediatamente a cópia do auto de apreensão ou do boletim.",
+"k": "A palavra é \"imediatamente\". O MP precisa saber logo.",
+"w": [
+"A sentença vem muito depois.",
+"Um ano perderia o sentido.",
+"",
+"Os pais não precisam pedir.",
+"30 dias é tarde demais."
+],
 "b": "ECA, art. 176"
 },
 {
@@ -1033,7 +1509,14 @@
 "laudo de culpa dos pais."
 ],
 "c": 0,
-"k": "O projeto inclui intervenção em rede e, se necessário, acompanhamento domiciliar.",
+"k": "É um plano de cuidado feito sob medida para aquela criança.",
+"w": [
+"",
+"Termo circunstanciado é do Juizado.",
+"Inquérito é da polícia.",
+"Apreensão não é para vítima.",
+"Saúde cuida, não culpa."
+],
 "b": "ECA, art. 13, § 2º"
 },
 {
@@ -1048,7 +1531,14 @@
 "pela gravidade do ato infracional e sua repercussão social, deva permanecer sob internação para garantia de sua segurança pessoal ou da ordem pública."
 ],
 "c": 4,
-"k": "O art. 174 combina gravidade do ato e repercussão social com a segurança pessoal ou a ordem pública. Os pais se comprometem a apresentá-lo ao Ministério Público.",
+"k": "A regra é voltar para casa com os pais. A exceção: ato grave, de repercussão, com risco para ele ou para a ordem.",
+"w": [
+"Só ter registro anterior não basta.",
+"Pobreza nunca é motivo para manter preso.",
+"O Conselho Tutelar não decide sobre a liberação.",
+"A vontade da vítima não decide.",
+""
+],
 "b": "ECA, art. 174"
 },
 {
@@ -1063,7 +1553,14 @@
 "12 horas."
 ],
 "c": 3,
-"k": "Onde não houver entidade de atendimento, o adolescente aguarda em dependência separada da destinada a maiores, também por no máximo 24 horas.",
+"k": "24 horas para chegar ao Ministério Público. O relógio é curto.",
+"w": [
+"5 dias não aparece aqui.",
+"48 horas é o dobro do permitido.",
+"72 horas é o triplo.",
+"",
+"12 horas é menos do que a lei dá."
+],
 "b": "ECA, art. 175"
 },
 {
@@ -1078,7 +1575,14 @@
 "o adulto e o adolescente são ouvidos pelo Conselho Tutelar, que define qual repartição fará a apuração do fato."
 ],
 "c": 3,
-"k": "É o parágrafo único do art. 172. A especializada atende primeiro porque o adolescente é prioridade.",
+"k": "Os dois vão primeiro à delegacia de adolescentes. Depois o adulto segue para a comum.",
+"w": [
+"É o contrário: a especializada tem preferência.",
+"Eles passam, sim, pela delegacia.",
+"A idade de 16 anos não muda a regra.",
+"",
+"O Conselho Tutelar não escolhe delegacia."
+],
 "b": "ECA, art. 172, parágrafo único"
 },
 {
@@ -1093,7 +1597,14 @@
 "vinte e um e vinte e quatro anos de idade."
 ],
 "c": 1,
-"k": "Exemplo: cumprimento de medida socioeducativa por ato cometido antes dos 18, com liberação compulsória aos 21 anos. A faixa até 29 é do Estatuto da Juventude.",
+"k": "Dos 18 aos 21 o ECA ainda pode valer, para ato feito antes dos 18.",
+"w": [
+"Até 29 anos é o Estatuto da Juventude.",
+"",
+"De 16 a 18 é a regra, não a exceção.",
+"De 12 a 16 também é regra comum.",
+"Aos 21 a liberação é obrigatória."
+],
 "b": "ECA, art. 2º, parágrafo único"
 },
 {
@@ -1108,7 +1619,14 @@
 "é excepcional, admitido nos casos da Súmula Vinculante 11, com justificativa escrita e respeito à condição do adolescente."
 ],
 "c": 4,
-"k": "O ECA não traz proibição expressa de algemas; proíbe compartimento fechado e condições indignas. Vale a regra geral da excepcionalidade.",
+"k": "Algema é exceção. Só com resistência, fuga ou perigo, e com justificativa escrita.",
+"w": [
+"O ECA não proíbe em termos absolutos.",
+"Usar sempre contraria a súmula do STF.",
+"O Conselho Tutelar não autoriza algema.",
+"Os pais também não autorizam.",
+""
+],
 "b": "ECA, art. 178; Súmula Vinculante 11"
 },
 {
@@ -1123,7 +1641,14 @@
 "II e III, apenas."
 ],
 "c": 2,
-"k": "I e II estão no parágrafo único do art. 106. III é falsa: exige-se dependência separada da destinada a maiores (art. 175, § 2º), em nenhuma hipótese junto com adultos.",
+"k": "A III é falsa: adolescente nunca fica com adulto na cela. Saber quem o apreendeu e quais são seus direitos, sim.",
+"w": [
+"Não podem ser as três, porque a III é falsa.",
+"Inclui a III, que é falsa, e esquece a II.",
+"",
+"A II está certa, mas a I também está.",
+"Inclui a III, que é falsa, e esquece a I."
+],
 "b": "ECA, arts. 106 e 175"
 },
 {
@@ -1138,7 +1663,14 @@
 "não se aplica sanção alguma, pois a maioridade extingue a pretensão estatal."
 ],
 "c": 0,
-"k": "Vale a idade à data do fato. A Súmula 605 do STJ confirma que a maioridade posterior não impede a apuração nem a medida em curso.",
+"k": "Fez aos 17, vale o ECA, mesmo descoberto aos 19. A medida pode ir até os 21.",
+"w": [
+"",
+"Menoridade relativa é para quem tinha de 18 a 20 no fato.",
+"Adolescente também recebe medida socioeducativa.",
+"O que conta é a idade no dia do fato.",
+"Fazer 18 anos não apaga o que ele fez."
+],
 "b": "ECA, arts. 2º e 104; Súmula 605 do STJ"
 },
 {
@@ -1153,7 +1685,14 @@
 "o de 11 ao Conselho Tutelar e o de 15 à autoridade policial."
 ],
 "c": 4,
-"k": "Criança recebe medida de proteção; adolescente em flagrante vai à autoridade policial competente.",
+"k": "11 é criança: Conselho Tutelar. 15 é adolescente: delegacia.",
+"w": [
+"Adolescente em flagrante vai à polícia.",
+"Criança não tem auto de apreensão.",
+"O fato precisa ser registrado.",
+"Está trocado.",
+""
+],
 "b": "Lei 8.069/1990, arts. 105, 136 e 172"
 },
 {
@@ -1168,7 +1707,14 @@
 "levar cada um a uma repartição, sem comunicação entre elas."
 ],
 "c": 2,
-"k": "Prevalece a atribuição da repartição especializada (art. 172, parágrafo único).",
+"k": "A delegacia de adolescentes recebe os dois. Depois o adulto segue para a dele.",
+"w": [
+"Adolescente não vai para presídio.",
+"O de 16 vai à polícia, não ao Conselho.",
+"",
+"Antes do fórum vem a delegacia.",
+"A especializada cuida do começo dos dois."
+],
 "b": "Lei 8.069/1990, art. 172, parágrafo único"
 },
 {
@@ -1183,7 +1729,14 @@
 "I e II, apenas."
 ],
 "c": 0,
-"k": "II contraria o art. 178.",
+"k": "A II é falsa: camburão fechado é proibido até em ato grave.",
+"w": [
+"",
+"Não podem ser as três, porque a II é falsa.",
+"A I está certa, mas a III também está.",
+"Inclui a II, que é falsa, e esquece a I.",
+"Inclui a II, que é falsa, e esquece a III."
+],
 "b": "Lei 8.069/1990, arts. 106, 107 e 178"
 },
 {
@@ -1198,7 +1751,14 @@
 "deve liberá-lo sempre que os pais comparecerem."
 ],
 "c": 3,
-"k": "A exceção do art. 174 depende da gravidade do ato e de sua repercussão social. Não há fiança no ECA.",
+"k": "Em regra ele iria para casa. Mas o ato grave e a revolta na rua podem pôr ele mesmo em risco.",
+"w": [
+"O próximo destino é o MP, não o Conselho.",
+"ECA não tem fiança.",
+"Nunca pode ficar com adultos.",
+"",
+"A regra tem exceção, e este é o caso."
+],
 "b": "Lei 8.069/1990, art. 174"
 },
 {
@@ -1213,7 +1773,14 @@
 "regular, pois o limite é de 48 horas."
 ],
 "c": 1,
-"k": "A separação é exigida, mas o prazo de 24 horas não pode ser excedido \"em qualquer hipótese\".",
+"k": "A sala estava certa, mas o tempo não. Passou de 24 horas.",
+"w": [
+"A distância não estica o prazo.",
+"",
+"Separar não basta, há limite de tempo.",
+"Cela comum seria pior ainda.",
+"O limite é 24, não 48."
+],
 "b": "Lei 8.069/1990, art. 175, § 2º"
 },
 {
@@ -1228,7 +1795,14 @@
 "O delegado aplica medida socioeducativa provisória."
 ],
 "c": 1,
-"k": "É a combinação dos arts. 106 e 177.",
+"k": "Sem flagrante ele fica solto. O MP recebe o relatório e decide.",
+"w": [
+"Prender só para ouvir é ilegal.",
+"",
+"A investigação continua sem flagrante.",
+"O Conselho Tutelar não investiga crime.",
+"Medida socioeducativa é o juiz quem aplica."
+],
 "b": "Lei 8.069/1990, arts. 106 e 177"
 },
 {
@@ -1243,7 +1817,14 @@
 "responde pelo ECA até completar 21 anos."
 ],
 "c": 0,
-"k": "A maioridade penal começa no primeiro minuto do dia do aniversário, na posição dominante.",
+"k": "No dia do aniversário ele já tem 18, desde a meia-noite. Responde como adulto.",
+"w": [
+"",
+"Nunca se aplicam os dois juntos.",
+"O dia do aniversário já conta como 18.",
+"A hora do nascimento não importa.",
+"A extensão até 21 é para ato feito antes dos 18."
+],
 "b": "Lei 8.069/1990, art. 104; CP, art. 27"
 },
 {
@@ -1258,7 +1839,14 @@
 "transferido para prisão comum."
 ],
 "c": 3,
-"k": "O prazo de 45 dias é máximo e improrrogável. O art. 183 repete esse limite para concluir o procedimento.",
+"k": "46 passou de 45. A porta se abre, seja qual for o ato.",
+"w": [
+"A gravidade não aumenta o prazo.",
+"Júri é para adulto.",
+"O prazo não pode ser esticado.",
+"",
+"Adolescente não vai para prisão comum."
+],
 "b": "Lei 8.069/1990, arts. 108 e 183"
 },
 {
@@ -1273,7 +1861,14 @@
 "Não liberado pela polícia: Conselho Tutelar."
 ],
 "c": 2,
-"k": "Flagrante leva à autoridade policial; o não liberado vai ao Ministério Público.",
+"k": "Regra de bolso: ordem do juiz, juiz. Flagrante, delegado. Não liberou, MP.",
+"w": [
+"Sem flagrante ninguém é conduzido.",
+"Flagrante vai ao delegado.",
+"",
+"Liberado aos pais vai para casa.",
+"Quem não é liberado vai ao MP."
+],
 "b": "Lei 8.069/1990, arts. 171 a 177"
 },
 {
@@ -1288,7 +1883,14 @@
 "o cumprimento de internação iniciada por ato anterior aos 18 anos."
 ],
 "c": 4,
-"k": "A liberação é compulsória aos 21 anos (art. 121, § 5º). O fato precisa ser anterior à maioridade.",
+"k": "O ato foi antes dos 18, a medida continua até os 21. Essa é a exceção.",
+"w": [
+"Habilitação é assunto do CTB.",
+"Aos 20 já responde como adulto.",
+"Trabalho aos 20 é assunto da CLT.",
+"Aos 19 já responde como adulto.",
+""
+],
 "b": "Lei 8.069/1990, arts. 2º, parágrafo único, e 121, § 5º"
 },
 {
@@ -1303,7 +1905,14 @@
 "deve aguardar ordem do juiz."
 ],
 "c": 1,
-"k": "O art. 107 admite a família ou a pessoa indicada pelo apreendido. O juiz também é comunicado.",
+"k": "A lei deixa o adolescente escolher a quem avisar. A avó serve.",
+"w": [
+"A escola não substitui a família.",
+"",
+"A comunicação é sempre obrigatória.",
+"A lei aceita outra pessoa indicada.",
+"É imediata, não espera ordem."
+],
 "b": "Lei 8.069/1990, art. 107"
 },
 {
@@ -1318,7 +1927,14 @@
 "é ilegal, pois o ato deve ser julgado pelo Código Penal."
 ],
 "c": 1,
-"k": "Vale a idade na data do fato (art. 104), e o art. 2º admite a aplicação excepcional entre 18 e 21 anos.",
+"k": "Fez aos 17, paga pelo ECA, mesmo com 19.",
+"w": [
+"O teto é 21, não 25.",
+"",
+"Não depende de ele concordar.",
+"Fazer 18 não encerra a medida.",
+"Vale a idade no fato: 17."
+],
 "b": "ECA, arts. 2º, parágrafo único, e 104"
 },
 {
@@ -1333,7 +1949,14 @@
 "pelo Código Penal, com pena reduzida."
 ],
 "c": 3,
-"k": "Considera-se a idade à data do fato, isto é, no momento da ação.",
+"k": "Dez minutos antes do aniversário ele ainda tinha 17. Vale a hora do tiro.",
+"w": [
+"A morte veio depois da ação.",
+"Não há dúvida: ele tinha 17.",
+"Não se soma ECA com Código Penal.",
+"",
+"O Código Penal nem se aplica."
+],
 "b": "ECA, art. 104, parágrafo único; CP, art. 4º"
 },
 {
@@ -1348,7 +1971,14 @@
 "levar ambos à especializada, que depois encaminha o adulto."
 ],
 "c": 4,
-"k": "Prevalece a atribuição da especializada, que encaminha o adulto à repartição própria.",
+"k": "Primeiro a especializada, para os dois. Depois o adulto vai para a dele.",
+"w": [
+"Presídio não recebe adolescente.",
+"Antes do MP vem a delegacia.",
+"Vizinho não pode recebê-lo.",
+"É o contrário.",
+""
+],
 "b": "ECA, art. 172, parágrafo único"
 },
 {
@@ -1363,7 +1993,14 @@
 "I, apenas."
 ],
 "c": 0,
-"k": "III está errada: a própria autoridade policial libera o adolescente ao responsável, sob termo de compromisso.",
+"k": "A III é falsa: o próprio delegado libera, com os pais assinando.",
+"w": [
+"",
+"Inclui a III, que é falsa, e esquece a I.",
+"Não podem ser as três, porque a III é falsa.",
+"A III é justamente a falsa.",
+"A I está certa, mas a II também está."
+],
 "b": "ECA, art. 174"
 },
 {
@@ -1378,7 +2015,14 @@
 "I e III, apenas."
 ],
 "c": 3,
-"k": "Os três destinos estão nos arts. 171, 172 e 175.",
+"k": "As três estão certas. Juiz para ordem, delegado para flagrante, MP para quem não foi liberado.",
+"w": [
+"A I também está certa.",
+"A I está certa, mas as outras duas também.",
+"A III também está certa.",
+"",
+"A II também está certa."
+],
 "b": "ECA, arts. 171, 172 e 175"
 },
 {
@@ -1393,7 +2037,14 @@
 "O civilmente identificado, em regra, não passa por identificação compulsória."
 ],
 "c": 2,
-"k": "A comunicação ao juiz e à família é imediata, qualquer que seja o tempo da apreensão.",
+"k": "O comando pede a INCORRETA. O aviso ao juiz é na hora, não depois de 24 horas.",
+"w": [
+"Está correta: a liberdade é a regra.",
+"Está correta: o juiz tem de explicar.",
+"",
+"Está correta: ele precisa conhecer seus direitos.",
+"Está correta: só com dúvida fundada."
+],
 "b": "ECA, arts. 106 a 109"
 },
 {
@@ -1408,7 +2059,14 @@
 "está certa, pois só os parentes podem denunciar."
 ],
 "c": 1,
-"k": "O art. 13 fala em \"suspeita ou confirmação\".",
+"k": "\"Talvez\" já é suspeita, e suspeita obriga. O Conselho vai verificar.",
+"w": [
+"Não se espera atestado médico.",
+"",
+"O aviso é ao Conselho Tutelar.",
+"Proteger criança não é assunto só da família.",
+"Qualquer pessoa pode comunicar."
+],
 "b": "ECA, art. 13"
 },
 {
@@ -1423,7 +2081,14 @@
 "ela recebe medida de proteção, e ele pode receber medida socioeducativa."
 ],
 "c": 4,
-"k": "Criança também pratica ato infracional, mas recebe só medidas de proteção (arts. 103 e 105).",
+"k": "Mesma cena, respostas diferentes: ela é protegida, ele pode ser responsabilizado.",
+"w": [
+"Criança não recebe internação.",
+"Ninguém responde pelo ato do outro.",
+"Ele, com 16, pode receber socioeducativa.",
+"Ela pratica ato infracional, e ele não vai a júri.",
+""
+],
 "b": "ECA, arts. 2º, 103 e 105"
 },
 {
@@ -1438,7 +2103,14 @@
 "é regular, pois o prazo é de 60 dias."
 ],
 "c": 3,
-"k": "De 1º de março a 20 de abril passam 50 dias. O limite de 45 dias é máximo, sem prorrogação.",
+"k": "Conte os dias: são 50. O máximo era 45.",
+"w": [
+"O juiz não pode esticar.",
+"A gravidade não muda o prazo.",
+"O prazo é 45, não 30.",
+"",
+"60 não é o prazo do ECA."
+],
 "b": "ECA, art. 108"
 },
 {
@@ -1453,7 +2125,14 @@
 "interná-lo por 24 horas para interrogatório."
 ],
 "c": 0,
-"k": "Sem flagrante e sem ordem judicial, não se apreende. O caminho é o relatório ao MP.",
+"k": "Sem flagrante, trabalha-se no papel: relatório ao MP.",
+"w": [
+"",
+"O Conselho não é o destino, e nada se arquiva assim.",
+"Apreender e depois pedir ordem é ilegal.",
+"Termo circunstanciado é para adulto.",
+"Internar para interrogar é ilegal."
+],
 "b": "ECA, art. 177"
 },
 {
@@ -1468,7 +2147,14 @@
 "é acompanhada por outro agente da equipe."
 ],
 "c": 1,
-"k": "O art. 178 veda a condução que atente contra a dignidade ou traga risco à integridade física ou mental.",
+"k": "O erro está em trancar o jovem num espaço fechado e indigno.",
+"w": [
+"Avisar a central é boa prática.",
+"",
+"A especializada é o destino certo.",
+"Banco e cinto é o jeito certo.",
+"Ter outro agente dá mais segurança."
+],
 "b": "ECA, art. 178"
 },
 {
@@ -1483,7 +2169,14 @@
 "3, 2, 1."
 ],
 "c": 4,
-"k": "Comunicação incontinenti (art. 107), apresentação em 24 horas (art. 175, § 1º) e internação de até 45 dias (art. 108).",
+"k": "Avisar a família é na hora (3). Levar ao MP é em 24 horas (2). Internação vai até 45 dias (1). Fica 3, 2, 1.",
+"w": [
+"A família é avisada na hora, não em 45 dias.",
+"A apresentação tem 24 horas, não é imediata.",
+"A internação não é imediata.",
+"Trocou os dois últimos.",
+""
+],
 "b": "ECA, arts. 107, 108 e 175"
 },
 {
@@ -1498,7 +2191,14 @@
 "exigir fiança para liberá-lo."
 ],
 "c": 2,
-"k": "Comparecendo o responsável, a regra é a liberação pronta. Não há fiança para adolescente.",
+"k": "A mãe veio e o ato é simples. Assina o compromisso e leva o filho.",
+"w": [
+"O próprio delegado libera.",
+"Internação não cabe num ato tão simples.",
+"",
+"Ele não precisa esperar a sentença.",
+"ECA não tem fiança."
+],
 "b": "ECA, art. 174"
 }
 ]
