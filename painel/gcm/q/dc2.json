@@ -13,7 +13,14 @@
 "lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias."
 ],
 "c": 4,
-"k": "É aprovada por dois terços dos membros da Câmara Municipal, que a promulgará.",
+"k": "A Lei Orgânica é a \"constituição da cidade\". Guarde a conta 2-10-2/3: dois turnos, dez dias entre eles, dois terços dos votos.",
+"w": [
+"São dois turnos e dois terços.",
+"Município não tem constituição, tem Lei Orgânica, e são dois turnos.",
+"Quem vota é a Câmara, não o Estado.",
+"Decreto do prefeito não organiza o Município.",
+""
+],
 "b": "CF, art. 29"
 },
 {
@@ -28,7 +35,14 @@
 "emitir moeda e fiscalizar o câmbio."
 ],
 "c": 1,
-"k": "Trânsito e transporte são competência privativa da União para legislar (art. 22, XI). O Município organiza o transporte coletivo local.",
+"k": "Assunto da cidade, lei da cidade. \"Interesse local\" é a expressão-chave do Município.",
+"w": [
+"Crime e processo são da União.",
+"",
+"Polícias Civil e Militar são do Estado.",
+"Trânsito é da União. O Município só cuida das vias e do ônibus local.",
+"Moeda é da União."
+],
 "b": "CF, art. 30, I"
 },
 {
@@ -43,7 +57,14 @@
 "Lei Complementar Federal."
 ],
 "c": 1,
-"k": "É aprovada pela própria Câmara Municipal.",
+"k": "É a lei maior da cidade, abaixo só das Constituições.",
+"w": [
+"Trata de compras.",
+"",
+"É ato do Executivo por delegação.",
+"Trata do dinheiro do ano.",
+"É da União."
+],
 "b": "CF, art. 29"
 },
 {
@@ -58,7 +79,14 @@
 "plebiscito."
 ],
 "c": 3,
-"k": "Com intervalo mínimo de dez dias entre eles.",
+"k": "São duas votações, para dar tempo de pensar.",
+"w": [
+"Três é demais.",
+"Quatro também.",
+"Uma só é pouco para lei tão importante.",
+"",
+"O povo não vota direto."
+],
 "b": "CF, art. 29"
 },
 {
@@ -73,7 +101,14 @@
 "todos os vereadores."
 ],
 "c": 0,
-"k": "É quórum qualificado.",
+"k": "Lei importante pede maioria forte: dois terços.",
+"w": [
+"",
+"Metade dos presentes é maioria simples.",
+"Um terço é pouco.",
+"Congresso não vota lei de cidade, e três quintos é da emenda.",
+"Não precisa de todos."
+],
 "b": "CF, art. 29"
 },
 {
@@ -88,7 +123,14 @@
 "trinta dias."
 ],
 "c": 2,
-"k": "A palavra usada no texto é \"interstício\".",
+"k": "Dez dias entre um turno e outro. \"Interstício\" é só intervalo.",
+"w": [
+"Um dia não dá tempo de refletir.",
+"Quinze é mais que o mínimo.",
+"",
+"Cinco é pouco.",
+"Trinta também."
+],
 "b": "CF, art. 29"
 },
 {
@@ -103,7 +145,14 @@
 "quatro anos."
 ],
 "c": 4,
-"k": "O dos vereadores também.",
+"k": "Quatro anos, igual ao do vereador e ao do Presidente.",
+"w": [
+"Dois não existe.",
+"Seis também não.",
+"Oito é de senador.",
+"Cinco também não.",
+""
+],
 "b": "CF, art. 29, I"
 },
 {
@@ -118,7 +167,14 @@
 "1º de janeiro do ano seguinte ao da eleição."
 ],
 "c": 4,
-"k": "Junto com o vice-prefeito.",
+"k": "Ano novo, prefeito novo: 1º de janeiro.",
+"w": [
+"Fevereiro é início dos trabalhos legislativos.",
+"Data da Proclamação da República.",
+"Ainda é o mandato antigo.",
+"Dia 5 é a posse do Presidente a partir de 2027.",
+""
+],
 "b": "CF, art. 29, III"
 },
 {
@@ -133,7 +189,14 @@
 "à União."
 ],
 "c": 3,
-"k": "Exemplo: horário do comércio.",
+"k": "Interesse local é do Município. Pense no horário do comércio.",
+"w": [
+"O Estado cuida do que sobra e do regional.",
+"O Tribunal só fiscaliza.",
+"O Senado é parte da União.",
+"",
+"A União cuida do interesse nacional."
+],
 "b": "CF, art. 30, I"
 },
 {
@@ -148,7 +211,14 @@
 "militar."
 ],
 "c": 1,
-"k": "É serviço público de interesse local.",
+"k": "Sem ônibus, a cidade para. Por isso a Constituição chama de essencial.",
+"w": [
+"Serve a quem mora ali.",
+"",
+"Não é opcional.",
+"É permanente.",
+"Nada tem de militar."
+],
 "b": "CF, art. 30, V"
 },
 {
@@ -163,7 +233,14 @@
 "o Rio de Janeiro."
 ],
 "c": 2,
-"k": "Art. 18, § 1º.",
+"k": "Brasília, no Distrito Federal.",
+"w": [
+"É capital de Goiás.",
+"Foi a primeira capital.",
+"",
+"Nunca foi capital do país.",
+"Foi capital até 1960."
+],
 "b": "CF, art. 18, § 1º"
 },
 {
@@ -178,7 +255,14 @@
 "soberanos."
 ],
 "c": 0,
-"k": "Soberania é da República Federativa. Os entes têm autonomia.",
+"k": "Cada um cuida da sua parte, sem chefe. Isso é autonomia.",
+"w": [
+"",
+"Fazem parte dele.",
+"Ninguém obedece a ninguém.",
+"Não há hierarquia.",
+"Soberano é o Brasil."
+],
 "b": "CF, art. 18"
 },
 {
@@ -193,7 +277,14 @@
 "pela guarda municipal."
 ],
 "c": 3,
-"k": "Com auxílio do Tribunal de Contas.",
+"k": "Externo é de fora da Prefeitura: a Câmara.",
+"w": [
+"Cuida de crimes.",
+"Ele é o fiscalizado.",
+"Cuida da União.",
+"",
+"A Guarda protege bens."
+],
 "b": "CF, art. 31, § 1º"
 },
 {
@@ -208,7 +299,14 @@
 "subordinado à União."
 ],
 "c": 1,
-"k": "Autonomia têm todos os entes. Soberania é da República.",
+"k": "Angra se governa, dentro da Constituição.",
+"w": [
+"Tem personalidade própria.",
+"",
+"Soberano é o Brasil.",
+"Não há chefe.",
+"Também não."
+],
 "b": "CF, art. 18"
 },
 {
@@ -223,7 +321,14 @@
 "ao Distrito Federal."
 ],
 "c": 0,
-"k": "Os entes federados têm só autonomia.",
+"k": "Soberania é uma só: a do país.",
+"w": [
+"",
+"Só autonomia.",
+"É órgão, nem ente é.",
+"Só autonomia.",
+"Só autonomia."
+],
 "b": "CF, arts. 1º e 18"
 },
 {
@@ -238,7 +343,14 @@
 "pelo prefeito."
 ],
 "c": 3,
-"k": "Não há sanção nem veto do prefeito à Lei Orgânica.",
+"k": "Quem fez, promulga: a Câmara. O prefeito não sanciona nem veta.",
+"w": [
+"Não faz lei.",
+"É do Estado.",
+"Não trata de lei municipal.",
+"",
+"Pegadinha comum: ele não participa."
+],
 "b": "CF, art. 29"
 },
 {
@@ -253,7 +365,14 @@
 "oito anos."
 ],
 "c": 2,
-"k": "O mesmo prazo vale para prefeito e vice.",
+"k": "Quatro anos, junto com o prefeito.",
+"w": [
+"Não existe.",
+"Também não.",
+"",
+"Também não.",
+"É de senador."
+],
 "b": "CF, art. 29, I"
 },
 {
@@ -268,7 +387,14 @@
 "em pleito direto e simultâneo em todo o País."
 ],
 "c": 4,
-"k": "Prefeito, vice e vereadores são eleitos no mesmo dia, em todo o Brasil.",
+"k": "Mesmo dia no país inteiro, e o povo vota direto.",
+"w": [
+"A data é nacional.",
+"Quem vota é o povo.",
+"É a cada quatro.",
+"Não há indicação.",
+""
+],
 "b": "CF, art. 29, I"
 },
 {
@@ -283,7 +409,14 @@
 "novembro."
 ],
 "c": 2,
-"k": "É no ano anterior ao término do mandato.",
+"k": "Primeiro domingo de outubro.",
+"w": [
+"Também não.",
+"Não há eleição.",
+"",
+"É o mês da posse.",
+"Não é a data do texto."
+],
 "b": "CF, art. 29, II"
 },
 {
@@ -298,7 +431,14 @@
 "senador."
 ],
 "c": 0,
-"k": "O prefeito chefia o Poder Executivo municipal.",
+"k": "Prefeito na cidade, governador no Estado, Presidente no país.",
+"w": [
+"",
+"Julga.",
+"Investiga.",
+"Governa o Estado.",
+"Faz lei federal."
+],
 "b": "CF, art. 29"
 },
 {
@@ -313,7 +453,14 @@
 "a Guarda Municipal."
 ],
 "c": 3,
-"k": "Os vereadores votam as leis, e o prefeito sanciona ou veta.",
+"k": "Vereador faz lei municipal, e o lugar dele é a Câmara.",
+"w": [
+"Faz lei federal.",
+"Julga.",
+"Faz lei estadual.",
+"",
+"Protege e fiscaliza."
+],
 "b": "CF, arts. 29 e 30"
 },
 {
@@ -328,7 +475,14 @@
 "municipal, observada a lei estadual."
 ],
 "c": 4,
-"k": "É o inciso IV do art. 30.",
+"k": "O Município divide o próprio território, seguindo a lei do Estado.",
+"w": [
+"Só fiscaliza contas.",
+"Só fiscaliza.",
+"Só pode pedir.",
+"A União não entra.",
+""
+],
 "b": "CF, art. 30, IV"
 },
 {
@@ -343,7 +497,14 @@
 "do Estado."
 ],
 "c": 1,
-"k": "É serviço público de interesse local, de caráter essencial.",
+"k": "Rodou só dentro da cidade? É do Município.",
+"w": [
+"Cuida de aviação.",
+"",
+"Não cuida disso.",
+"Cuida do interestadual.",
+"Cuida do intermunicipal."
+],
 "b": "CF, art. 30, V"
 },
 {
@@ -358,7 +519,14 @@
 "doação ou empréstimo."
 ],
 "c": 0,
-"k": "É o que prevê o inciso V do art. 30.",
+"k": "Ou faz ele mesmo, ou passa para uma empresa por concessão ou permissão.",
+"w": [
+"",
+"É ganhar bem pelo tempo.",
+"Não tem relação.",
+"É proteger bem histórico.",
+"Serviço não se doa."
+],
 "b": "CF, art. 30, V"
 },
 {
@@ -373,7 +541,14 @@
 "militar."
 ],
 "c": 1,
-"k": "É o inciso VI do art. 30.",
+"k": "O Município cuida da creche até o 9º ano.",
+"w": [
+"É das universidades.",
+"",
+"É mais da União.",
+"O nome diz: federal.",
+"É das Forças Armadas."
+],
 "b": "CF, art. 30, VI"
 },
 {
@@ -388,7 +563,14 @@
 "controle de fronteiras."
 ],
 "c": 3,
-"k": "É o inciso VIII do art. 30.",
+"k": "É organizar o espaço da cidade.",
+"w": [
+"É dos cartórios.",
+"É da União.",
+"É da União.",
+"",
+"É da União."
+],
 "b": "CF, art. 30, VIII"
 },
 {
@@ -403,7 +585,14 @@
 "a cada quatro anos."
 ],
 "c": 2,
-"k": "O § 2º do art. 31 fala nas contas que o prefeito deve anualmente prestar.",
+"k": "Conta se presta todo ano, como em condomínio.",
+"w": [
+"É obrigação sempre.",
+"Também seria tarde.",
+"",
+"Também.",
+"Seria tarde demais."
+],
 "b": "CF, art. 31, § 2º"
 },
 {
@@ -418,7 +607,14 @@
 "questionar sua legitimidade."
 ],
 "c": 4,
-"k": "É direito previsto no § 3º do art. 31.",
+"k": "Ele olha e, se achar algo estranho, questiona.",
+"w": [
+"Orçamento é lei.",
+"Anular não é com ele.",
+"Também não.",
+"Também não.",
+""
+],
 "b": "CF, art. 31, § 3º"
 },
 {
@@ -433,7 +629,14 @@
 "do Espírito Santo."
 ],
 "c": 1,
-"k": "Sua Lei Orgânica respeita a Constituição Federal e a do Estado do Rio de Janeiro.",
+"k": "Angra fica no litoral sul do Rio de Janeiro.",
+"w": [
+"Não.",
+"",
+"Faz divisa ali perto, mas é outro Estado.",
+"Não tem mar.",
+"Não."
+],
 "b": "CF, art. 29"
 },
 {
@@ -448,7 +651,14 @@
 "organizar a Polícia Civil."
 ],
 "c": 1,
-"k": "É o inciso III do art. 30, com o dever de prestar contas.",
+"k": "IPTU é imposto da cidade. O Município cria e cobra os seus.",
+"w": [
+"É da União.",
+"",
+"É da União.",
+"É da União.",
+"É do Estado."
+],
 "b": "CF, arts. 30, III, e 156"
 },
 {
@@ -463,7 +673,14 @@
 "repassar tudo à União."
 ],
 "c": 3,
-"k": "É a parte final do inciso III.",
+"k": "Pegou dinheiro do povo, mostre onde gastou.",
+"w": [
+"Há saúde, educação e mais.",
+"É autônomo.",
+"É para usar em serviços.",
+"",
+"O dinheiro é do Município."
+],
 "b": "CF, art. 30, III"
 },
 {
@@ -478,7 +695,14 @@
 "dos partidos."
 ],
 "c": 2,
-"k": "É o inciso VII do art. 30.",
+"k": "Saúde se faz a três: Município, Estado e União.",
+"w": [
+"Também não.",
+"Também não.",
+"",
+"Não são o apoio previsto.",
+"Também não."
+],
 "b": "CF, art. 30, VII"
 },
 {
@@ -493,7 +717,14 @@
 "a Capital Federal."
 ],
 "c": 4,
-"k": "O Distrito Federal não pode ser dividido em Municípios.",
+"k": "Brasília é a Capital Federal.",
+"w": [
+"Já houve capital no Rio, até 1960.",
+"O DF não tem Municípios.",
+"É Goiânia.",
+"Território é outra coisa.",
+""
+],
 "b": "CF, arts. 18, § 1º, e 32"
 },
 {
@@ -508,7 +739,14 @@
 "direto."
 ],
 "c": 4,
-"k": "A eleição municipal é direta e simultânea em todo o País.",
+"k": "O povo vota direto na pessoa.",
+"w": [
+"Prefeito não escolhe vereador.",
+"O eleitor decide.",
+"Censitário exigia renda, no Império.",
+"Indireto seria por representantes.",
+""
+],
 "b": "CF, art. 29, I"
 },
 {
@@ -523,7 +761,14 @@
 "pelo Poder Executivo estadual, mediante controle externo, e pela Câmara Municipal, mediante controle interno."
 ],
 "c": 3,
-"k": "A Câmara tem o auxílio do Tribunal de Contas. É vedada a criação de tribunais, conselhos ou órgãos de contas municipais.",
+"k": "De fora, quem fiscaliza a Prefeitura é a Câmara. De dentro, a própria Prefeitura tem seu controle.",
+"w": [
+"A Constituição proíbe criar tribunal de contas municipal.",
+"A Assembleia cuida do Estado.",
+"Judiciário e Ministério Público atuam em casos, não são esses controles.",
+"",
+"O Estado não fiscaliza assim, e a Câmara é controle externo."
+],
 "b": "CF, art. 31, caput, §§ 1º e 4º"
 },
 {
@@ -538,7 +783,14 @@
 "maioria simples dos membros da Câmara Municipal."
 ],
 "c": 0,
-"k": "O parecer prevalece, salvo rejeição por 2/3 dos membros.",
+"k": "O Tribunal de Contas opina, e a Câmara julga. Para contrariar o parecer, precisa de maioria forte: dois terços.",
+"w": [
+"",
+"Desembargador é do Judiciário.",
+"Um terço é ainda menos.",
+"A Assembleia não entra.",
+"Maioria simples é pouco."
+],
 "b": "CF, art. 31, § 2º"
 },
 {
@@ -553,7 +805,14 @@
 "trinta dias, anualmente."
 ],
 "c": 2,
-"k": "O contribuinte pode questionar a legitimidade das contas, nos termos da lei.",
+"k": "O dinheiro é do povo, então o povo pode olhar as contas: sessenta dias por ano.",
+"w": [
+"Quinze também não.",
+"Noventa não, e é todo ano.",
+"",
+"Cento e vinte é o dobro.",
+"Trinta é metade."
+],
 "b": "CF, art. 31, § 3º"
 },
 {
@@ -568,7 +827,14 @@
 "a União, soberana, e os Estados, autônomos, aos quais os Municípios se subordinam."
 ],
 "c": 3,
-"k": "Autonomia não é soberania: soberana é a República. Territórios integram a União.",
+"k": "Quatro entes, todos autônomos, nenhum manda no outro. Soberano é só o Brasil.",
+"w": [
+"São autônomos, não soberanos.",
+"Territórios não são autônomos, e faltaram DF e Municípios.",
+"Região metropolitana não é ente.",
+"",
+"União não é soberana, e Município não é subordinado."
+],
 "b": "CF, art. 18"
 },
 {
@@ -583,7 +849,14 @@
 "serviços públicos municipais sob regime de concessão."
 ],
 "c": 2,
-"k": "Os que já existiam em 1988 continuam (Rio e São Paulo capital). Distritos podem ser criados pelo Município, observada a lei estadual.",
+"k": "Não se cria tribunal de contas de cidade. Os antigos, do Rio e de São Paulo, continuam.",
+"w": [
+"Guarda pode em qualquer cidade.",
+"Distrito o Município cria, seguindo a lei do Estado.",
+"",
+"Controle interno é obrigatório.",
+"Concessão é permitida."
+],
 "b": "CF, arts. 30, IV e V, e 31, § 4º"
 },
 {
@@ -598,7 +871,14 @@
 "dependência."
 ],
 "c": 2,
-"k": "Lei Orgânica própria, eleição própria e serviços próprios.",
+"k": "Fazer a própria lei, eleger o próprio prefeito e cuidar dos próprios serviços: isso é autonomia.",
+"w": [
+"Soberania é do país.",
+"Município não responde por crime comum.",
+"",
+"Não há hierarquia entre entes.",
+"É o oposto."
+],
 "b": "CF, arts. 18, 29 e 30"
 },
 {
@@ -613,7 +893,14 @@
 "trinta dias por ano."
 ],
 "c": 0,
-"k": "Qualquer contribuinte pode questionar a legitimidade.",
+"k": "Sessenta dias por ano para qualquer contribuinte olhar.",
+"w": [
+"",
+"Cento e vinte é o dobro.",
+"Noventa passa.",
+"Dez é pouco.",
+"Trinta é metade."
+],
 "b": "CF, art. 31, § 3º"
 },
 {
@@ -628,7 +915,14 @@
 "completar a norma geral, sem contrariá-la."
 ],
 "c": 4,
-"k": "É o art. 30, II.",
+"k": "Completa, não briga. Detalha a regra geral para a cidade.",
+"w": [
+"Não revoga lei federal.",
+"Precisa respeitar o Estado.",
+"Penal e civil são da União.",
+"Crime é da União.",
+""
+],
 "b": "CF, art. 30, II"
 },
 {
@@ -643,7 +937,14 @@
 "internacional."
 ],
 "c": 1,
-"k": "Distrito é divisão interna do Município.",
+"k": "O Município cria o distrito, mas seguindo a regra do Estado.",
+"w": [
+"O vizinho não manda.",
+"",
+"A lei citada é a estadual.",
+"Também não.",
+"Não tem relação."
+],
 "b": "CF, art. 30, IV"
 },
 {
@@ -658,7 +959,14 @@
 "orgânica."
 ],
 "c": 0,
-"k": "Dentro do período fixado por lei complementar federal, com estudos de viabilidade e plebiscito.",
+"k": "Quem cria Município é o Estado, por lei. Depois de estudo e plebiscito.",
+"w": [
+"",
+"Não se usa aqui.",
+"Município não cria outro.",
+"A federal só fixa o período, e é complementar.",
+"A Lei Orgânica vem depois."
+],
 "b": "CF, art. 18, § 4º"
 },
 {
@@ -673,7 +981,14 @@
 "abaixo-assinado."
 ],
 "c": 3,
-"k": "Plebiscito é antes; referendo é depois.",
+"k": "Pré é antes: plebiscito.",
+"w": [
+"Referendo é depois.",
+"Audiência não substitui o voto.",
+"Também não.",
+"",
+"Também não."
+],
 "b": "CF, art. 18, § 4º"
 },
 {
@@ -688,7 +1003,14 @@
 "com cooperação técnica e financeira da União e do Estado."
 ],
 "c": 4,
-"k": "Art. 30, VI. O mesmo vale para a saúde, no inciso VII.",
+"k": "O Município cuida das crianças pequenas e do fundamental, com ajuda da União e do Estado.",
+"w": [
+"Não há essa autorização.",
+"Há cooperação.",
+"Vale para todos.",
+"Não depende disso.",
+""
+],
 "b": "CF, art. 30, VI"
 },
 {
@@ -703,7 +1025,14 @@
 "venda de todos os terrenos públicos sem uso aos moradores."
 ],
 "c": 2,
-"k": "Art. 30, VIII.",
+"k": "É dizer onde pode morar, comerciar, construir. Isso é ordenar o solo.",
+"w": [
+"Se cada um fizer o que quer, vira bagunça.",
+"Não precisa da União.",
+"",
+"Sorteio não é planejamento.",
+"Vender tudo não é planejar."
+],
 "b": "CF, art. 30, VIII"
 },
 {
@@ -718,7 +1047,14 @@
 "somente a lei do Município vizinho."
 ],
 "c": 1,
-"k": "Art. 30, IX.",
+"k": "Cuida-se junto: o Município segue as regras federais e estaduais.",
+"w": [
+"Não é só tratado.",
+"",
+"Nem o prefeito.",
+"O dono não decide sozinho.",
+"O vizinho não interfere."
+],
 "b": "CF, art. 30, IX"
 },
 {
@@ -733,7 +1069,14 @@
 "Poder Judiciário."
 ],
 "c": 2,
-"k": "O externo é da Câmara; o interno, do Executivo.",
+"k": "Interno é da casa: da própria Prefeitura.",
+"w": [
+"Ajuda no controle externo.",
+"Fiscaliza a lei, de fora.",
+"",
+"É da União.",
+"Judiciário julga."
+],
 "b": "CF, art. 31"
 },
 {
@@ -748,7 +1091,14 @@
 "dois terços dos seus membros."
 ],
 "c": 4,
-"k": "Sem esse quórum, prevalece o parecer.",
+"k": "Derrubar o parecer é difícil de propósito: dois terços.",
+"w": [
+"É quórum de emenda à Constituição.",
+"Ainda é pouco.",
+"Pouco para isso.",
+"Não precisa de todos.",
+""
+],
 "b": "CF, art. 31, § 2º"
 },
 {
@@ -763,7 +1113,14 @@
 "cem mil eleitores."
 ],
 "c": 0,
-"k": "O critério é número de eleitores, não de habitantes.",
+"k": "Conte eleitores, não moradores: mais de duzentos mil.",
+"w": [
+"",
+"A pegadinha é \"habitantes\".",
+"Também é pouco.",
+"Errou o número e o critério.",
+"Cem mil é pouco."
+],
 "b": "CF, art. 29, II"
 },
 {
@@ -778,7 +1135,14 @@
 "são entes autônomos."
 ],
 "c": 3,
-"k": "Hoje não existe nenhum, mas a Constituição permite criá-los por lei complementar.",
+"k": "Território é parte da União, sem vida própria.",
+"w": [
+"Não são dos Estados.",
+"Não são Municípios.",
+"Podem ser criados.",
+"",
+"Não têm autonomia."
+],
 "b": "CF, art. 18, § 2º"
 },
 {
@@ -793,7 +1157,14 @@
 "inválida, por limitar o comércio."
 ],
 "c": 2,
-"k": "A União legisla sobre trânsito em geral; o Município ordena o uso das vias locais.",
+"k": "Não é criar regra geral de trânsito. É organizar as ruas da própria cidade.",
+"w": [
+"Não precisa pedir.",
+"Não depende.",
+"",
+"A União faz a norma geral, mas a via é local.",
+"Limite razoável é permitido."
+],
 "b": "CF, arts. 22, XI, e 30, I"
 },
 {
@@ -808,7 +1179,14 @@
 "inconstitucional, pois o tema é estadual."
 ],
 "c": 0,
-"k": "Legislar sobre trânsito e transporte é privativo da União.",
+"k": "Habilitação vale no país todo. Só a União legisla.",
+"w": [
+"",
+"Nem para a Guarda.",
+"Não é assunto local.",
+"Quórum não cria competência.",
+"É da União."
+],
 "b": "CF, art. 22, XI"
 },
 {
@@ -823,7 +1201,14 @@
 "válida, por ser assunto de interesse local."
 ],
 "c": 4,
-"k": "A lei trata do atendimento ao público, não da atividade financeira.",
+"k": "A lei cuida do conforto de quem espera, não do dinheiro. É assunto local.",
+"w": [
+"Vale para todos.",
+"Federal é a atividade financeira e o horário.",
+"Não precisa.",
+"Não cria crime.",
+""
+],
 "b": "CF, art. 30, I; STF"
 },
 {
@@ -838,7 +1223,14 @@
 "da União."
 ],
 "c": 3,
-"k": "O horário bancário, porém, é da União.",
+"k": "Comércio abre e fecha conforme a lei da cidade.",
+"w": [
+"Só registra empresas.",
+"Não é dele.",
+"Só negocia trabalho.",
+"",
+"Dela é o horário de banco."
+],
 "b": "Súmula Vinculante 38 do STF"
 },
 {
@@ -853,7 +1245,14 @@
 "é competência obrigatória do Município."
 ],
 "c": 1,
-"k": "O Município não pode impedir estabelecimentos do mesmo ramo na mesma área.",
+"k": "Impedir uma farmácia perto da outra é proteger a que já existe. Fere a concorrência.",
+"w": [
+"Interesse local não vence aqui.",
+"",
+"Mais farmácias não prejudicam a saúde.",
+"Lei Orgânica também não poderia.",
+"Não é obrigação."
+],
 "b": "Súmula Vinculante 49 do STF"
 },
 {
@@ -868,7 +1267,14 @@
 "13."
 ],
 "c": 2,
-"k": "Mais de 160 mil até 300 mil habitantes: até 21 vereadores.",
+"k": "De 160 mil a 300 mil moradores, o teto é 21. É a faixa de Angra.",
+"w": [
+"É da maior faixa, acima de 8 milhões.",
+"É o teto da menor faixa.",
+"",
+"Também é de cidade menor.",
+"É de cidade menor."
+],
 "b": "CF, art. 29, IV, \"g\""
 },
 {
@@ -883,7 +1289,14 @@
 "facultativo para os Estados."
 ],
 "c": 3,
-"k": "A Lei Orgânica fixa o número, respeitando o teto da faixa.",
+"k": "É teto. A cidade pode ter menos, nunca mais.",
+"w": [
+"Não é piso.",
+"É permanente.",
+"Não precisa bater certo.",
+"",
+"Não é assunto do Estado."
+],
 "b": "CF, art. 29, IV"
 },
 {
@@ -898,7 +1311,14 @@
 "o ano da eleição presidencial."
 ],
 "c": 0,
-"k": "A regra impede que legislem em causa própria.",
+"k": "Quem está no cargo não aumenta o próprio salário. Decide para os próximos.",
+"w": [
+"",
+"Seria em causa própria.",
+"Também seria em causa própria.",
+"Já acabou.",
+"Não tem relação."
+],
 "b": "CF, art. 29, VI"
 },
 {
@@ -913,7 +1333,14 @@
 "da Câmara Municipal."
 ],
 "c": 4,
-"k": "É o inciso V do art. 29.",
+"k": "Quem fixa é quem não recebe aquele salário: a Câmara.",
+"w": [
+"Só fiscaliza.",
+"Não depende do povo propor.",
+"Seria escolher o próprio ganho.",
+"Não manda na cidade.",
+""
+],
 "b": "CF, art. 29, V"
 },
 {
@@ -928,7 +1355,14 @@
 "Tribunal de Contas do Estado."
 ],
 "c": 4,
-"k": "Só os Municípios que já tinham tribunal próprio, como a capital do Rio, o mantêm.",
+"k": "Angra não tem tribunal de contas próprio, então usa o do Estado.",
+"w": [
+"Julga militares.",
+"Julga causas da União.",
+"Julga crimes contra a vida.",
+"Cuida de crianças.",
+""
+],
 "b": "CF, art. 31, §§ 1º e 4º"
 },
 {
@@ -943,7 +1377,14 @@
 "15 votos."
 ],
 "c": 0,
-"k": "Dois terços de 15 são 10.",
+"k": "Faça a conta: 15 dividido por 3 é 5, vezes 2 é 10.",
+"w": [
+"",
+"Cinco é um terço.",
+"Oito é maioria absoluta.",
+"Passa do mínimo.",
+"São todos."
+],
 "b": "CF, art. 31, § 2º"
 },
 {
@@ -958,7 +1399,14 @@
 "12 votos."
 ],
 "c": 3,
-"k": "Dois terços de 21 são 14, em dois turnos com pelo menos dez dias de intervalo.",
+"k": "21 dividido por 3 é 7, vezes 2 é 14.",
+"w": [
+"Passa do mínimo.",
+"Onze é maioria absoluta.",
+"São todos.",
+"",
+"Falta para dois terços."
+],
 "b": "CF, art. 29"
 },
 {
@@ -973,7 +1421,14 @@
 "irregular, pois são exigidos três turnos."
 ],
 "c": 1,
-"k": "O interstício mínimo é de dez dias.",
+"k": "Do dia 1º ao dia 8 são só sete dias. O mínimo é dez.",
+"w": [
+"Dois turnos, mas perto demais.",
+"",
+"Sete não chega a dez.",
+"Unanimidade não dispensa o prazo.",
+"São dois turnos."
+],
 "b": "CF, art. 29"
 },
 {
@@ -988,7 +1443,14 @@
 "o parecer vale só como notícia."
 ],
 "c": 2,
-"k": "O STF confirma que o julgamento das contas do prefeito cabe à Câmara.",
+"k": "O Tribunal dá o parecer técnico, e a Câmara bate o martelo.",
+"w": [
+"O governador não julga.",
+"Ninguém julga a si mesmo.",
+"",
+"Tribunal de Contas não é do Judiciário.",
+"Vale bastante: só cai com dois terços."
+],
 "b": "CF, art. 31; STF, Tema 835"
 },
 {
@@ -1003,7 +1465,14 @@
 "vale como rejeição definitiva."
 ],
 "c": 2,
-"k": "Tema 157: o parecer é opinativo e não prevalece por decurso de prazo.",
+"k": "Ficar parada não é julgar. Sem votação da Câmara, não há rejeição.",
+"w": [
+"Também não.",
+"Não passa.",
+"",
+"Precisa do julgamento.",
+"Ele só opina."
+],
 "b": "STF, Tema 157"
 },
 {
@@ -1018,7 +1487,14 @@
 "Ministério Público Federal."
 ],
 "c": 1,
-"k": "Controle externo: Câmara, com auxílio do Tribunal de Contas.",
+"k": "Interno é da própria Prefeitura.",
+"w": [
+"Julga.",
+"",
+"É da União.",
+"É do Estado.",
+"É da União."
+],
 "b": "CF, art. 31"
 },
 {
@@ -1033,7 +1509,14 @@
 "não pode ser interrompido sem justificativa."
 ],
 "c": 4,
-"k": "A essencialidade liga-se à continuidade do serviço público.",
+"k": "Se é essencial, não pode parar do nada.",
+"w": [
+"Pode ser concedido a empresa.",
+"Tem muitas regras.",
+"É do Município.",
+"Pode ser cobrado.",
+""
+],
 "b": "CF, art. 30, V"
 },
 {
@@ -1048,7 +1531,14 @@
 "detalhar a norma geral."
 ],
 "c": 0,
-"k": "Suplementar é completar.",
+"k": "Completar, sim. Contrariar, não.",
+"w": [
+"",
+"Pode.",
+"Pode.",
+"Pode.",
+"Pode, é a função."
+],
 "b": "CF, art. 30, II"
 },
 {
@@ -1063,7 +1553,14 @@
 "apenas a vontade dos proprietários dos imóveis."
 ],
 "c": 3,
-"k": "Une o art. 23, III, ao art. 30, IX.",
+"k": "Todos cuidam juntos, e o Município segue as regras de cima.",
+"w": [
+"Não participam.",
+"O Congresso não vê caso a caso.",
+"Não é só isso.",
+"",
+"O dono não decide sozinho."
+],
 "b": "CF, arts. 23, III, e 30, IX"
 },
 {
@@ -1078,7 +1575,14 @@
 "lei do Estado, em cada caso."
 ],
 "c": 3,
-"k": "A Constituição faculta aos Municípios constituir guardas.",
+"k": "A cidade decide se quer Guarda e cria por lei própria.",
+"w": [
+"Contran cuida de trânsito.",
+"Guarda não é da PM.",
+"Presidente não cria.",
+"",
+"Estado não cria."
+],
 "b": "CF, arts. 30, I, e 144, § 8º"
 },
 {
@@ -1093,7 +1597,14 @@
 "em três turnos."
 ],
 "c": 1,
-"k": "O segundo turno só existe em Municípios com mais de 200 mil eleitores.",
+"k": "Tem menos de 200 mil eleitores: ganha quem tiver mais votos, de primeira.",
+"w": [
+"No empate, vence o mais idoso.",
+"",
+"Só acima de 200 mil.",
+"Quem vota é o povo.",
+"Não existe."
+],
 "b": "CF, art. 29, II"
 },
 {
@@ -1108,7 +1619,14 @@
 "apenas com autorização do presidente da Câmara."
 ],
 "c": 2,
-"k": "É o inciso VIII do art. 29.",
+"k": "O vereador é protegido para falar no trabalho e na cidade dele. Fora disso, responde como qualquer um.",
+"w": [
+"Isso lembra a proteção de deputado e senador.",
+"Não é o lugar.",
+"",
+"Vale no mandato inteiro.",
+"Não precisa de licença."
+],
 "b": "CF, art. 29, VIII"
 },
 {
@@ -1123,7 +1641,14 @@
 "integra a União, como Território."
 ],
 "c": 3,
-"k": "Ele acumula competências estaduais e municipais.",
+"k": "O DF faz papel de Estado e de Município ao mesmo tempo, por isso não se divide.",
+"w": [
+"Tem governador.",
+"Elege deputados.",
+"É autônomo.",
+"",
+"Território é outra figura."
+],
 "b": "CF, art. 32"
 },
 {
@@ -1138,7 +1663,14 @@
 "decisão do Supremo Tribunal Federal."
 ],
 "c": 1,
-"k": "Compare: Município é criado por lei estadual; Estado, por lei complementar federal.",
+"k": "Estado novo mexe com o país: plebiscito e lei complementar do Congresso.",
+"w": [
+"Lei Orgânica é da cidade.",
+"",
+"Isso é para Município.",
+"Decreto não basta.",
+"O STF não cria Estado."
+],
 "b": "CF, art. 18, § 3º"
 },
 {
@@ -1153,7 +1685,14 @@
 "possível, em caso de crise."
 ],
 "c": 0,
-"k": "Não há hierarquia entre os entes.",
+"k": "O secretário é do prefeito. O governador não manda em Angra.",
+"w": [
+"",
+"Não é superior.",
+"A Assembleia não muda isso.",
+"Secretário é nomeado.",
+"Crise também não."
+],
 "b": "CF, art. 18"
 },
 {
@@ -1168,7 +1707,14 @@
 "à Câmara dos Deputados."
 ],
 "c": 2,
-"k": "O imposto sobre a propriedade predial e territorial urbana é municipal.",
+"k": "IPTU é da cidade, fica na cidade.",
+"w": [
+"O da União é o imposto de renda.",
+"O do Estado é IPVA, por exemplo.",
+"",
+"Só fiscaliza.",
+"Câmara não arrecada."
+],
 "b": "CF, art. 156, I"
 },
 {
@@ -1183,7 +1729,14 @@
 "promover a proteção do patrimônio histórico-cultural local, observada a legislação e a fiscalização federal e estadual."
 ],
 "c": 4,
-"k": "É o inciso IX. Educação infantil e ensino fundamental são mantidos com cooperação técnica e financeira da União e do Estado (VI).",
+"k": "O Município protege o patrimônio da cidade, mas de mãos dadas com União e Estado.",
+"w": [
+"\"Com exclusão\" erra: os outros também fiscalizam.",
+"Só os tributos dele, e com prestação de contas.",
+"Distrito depende da lei estadual.",
+"Ele cuida do infantil e do fundamental, com ajuda.",
+""
+],
 "b": "CF, art. 30, III, IV, VI e IX"
 },
 {
@@ -1198,7 +1751,14 @@
 "Ao Município é vedado tratar por lei da organização da sua guarda municipal."
 ],
 "c": 1,
-"k": "Suplementar é completar, sem contrariar. Uso e ocupação do solo é competência municipal (inciso VIII).",
+"k": "Suplementar é completar. O Município preenche o que a lei maior deixou em aberto.",
+"w": [
+"Município não revoga lei estadual.",
+"",
+"Uso do solo é justamente assunto dele.",
+"Direito civil é da União.",
+"A lei da Guarda é municipal."
+],
 "b": "CF, art. 30, II e VIII"
 },
 {
@@ -1213,7 +1773,14 @@
 "decreto do Governador, após parecer favorável do Tribunal de Contas."
 ],
 "c": 0,
-"k": "Exige lei estadual, dentro do período de lei complementar federal, Estudos de Viabilidade Municipal divulgados e plebiscito.",
+"k": "Vai dividir a cidade? Antes, pergunta-se ao povo. Plebiscito vem antes, referendo vem depois.",
+"w": [
+"",
+"Câmaras vizinhas não votam.",
+"O Presidente não participa.",
+"A consulta é prévia, e só dos Municípios envolvidos.",
+"É lei estadual, não decreto."
+],
 "b": "CF, art. 18, § 4º"
 },
 {
@@ -1228,7 +1795,14 @@
 "inconstitucional, por ferir a livre iniciativa."
 ],
 "c": 1,
-"k": "Súmula Vinculante 38. O horário de bancos, porém, é da União.",
+"k": "Horário da farmácia é assunto da cidade. Já o do banco é da União.",
+"w": [
+"É local.",
+"",
+"Não precisa de licença.",
+"Também não é do Estado.",
+"Regular horário é permitido."
+],
 "b": "STF, Súmula Vinculante 38; CF, art. 30, I"
 },
 {
@@ -1243,7 +1817,14 @@
 "constitucional, pois a praça é bem do Município."
 ],
 "c": 2,
-"k": "O Município pode prever sanção administrativa, não crime.",
+"k": "Crime só a União cria. O Município pode aplicar multa administrativa, não inventar crime.",
+"w": [
+"É da União, não do Estado.",
+"Quórum não resolve.",
+"",
+"Continua sendo crime.",
+"Ser dono da praça não dá esse poder."
+],
 "b": "CF, arts. 22, I, e 30, I"
 },
 {
@@ -1258,7 +1839,14 @@
 "I e III, apenas."
 ],
 "c": 1,
-"k": "O art. 31, § 4º, veda criar órgãos de contas municipais.",
+"k": "A I erra: é proibido criar tribunal de contas municipal. A II e a III estão certas.",
+"w": [
+"A I é falsa.",
+"",
+"A I é falsa.",
+"A III está certa, mas a II também está.",
+"A I é falsa."
+],
 "b": "CF, art. 31"
 },
 {
@@ -1273,7 +1861,14 @@
 "autorizar a produção de material bélico."
 ],
 "c": 4,
-"k": "Material bélico é competência da União.",
+"k": "A pergunta quer o que NÃO é do Município. Arma e munição são assunto da União.",
+"w": [
+"É: completar a lei maior.",
+"É do Município: IPTU, por exemplo.",
+"É: uso do solo.",
+"É: ônibus, limpeza.",
+""
+],
 "b": "CF, arts. 21, VI, e 30"
 },
 {
@@ -1288,7 +1883,14 @@
 "apenas da Constituição Federal, pois não há vínculo com o Estado."
 ],
 "c": 0,
-"k": "O art. 29 cita as duas.",
+"k": "A cidade fica dentro do Estado, que fica dentro do Brasil. Respeita as duas Constituições.",
+"w": [
+"",
+"Faltou a federal.",
+"Lei ordinária não é o parâmetro.",
+"Regimento é regra interna.",
+"Há a estadual também."
+],
 "b": "CF, art. 29"
 },
 {
@@ -1303,7 +1905,14 @@
 "Não; as guardas dependem de emenda à Constituição do Estado."
 ],
 "c": 3,
-"k": "O Supremo julgou constitucional o Estatuto Geral, sem afastar a competência local.",
+"k": "A União faz a regra geral, e cada cidade faz a sua. O STF aprovou.",
+"w": [
+"Guarda não é do Estado.",
+"Não é exclusivo.",
+"Vale para todos.",
+"",
+"Não depende de emenda."
+],
 "b": "STF, ADI 5.780; Lei 13.022/2014"
 },
 {
@@ -1318,7 +1927,14 @@
 "2, 1, 3."
 ],
 "c": 0,
-"k": "Arts. 23, VII; 22, I; e 30, V.",
+"k": "Florestas é de todos (3). Direito penal é da União (1). Ônibus é do Município (2). Fica 3, 1, 2.",
+"w": [
+"",
+"Trocou as duas últimas.",
+"Florestas não é só da União.",
+"Começa errado.",
+"Nem só do Município."
+],
 "b": "CF, arts. 22, 23 e 30"
 },
 {
@@ -1333,7 +1949,14 @@
 "I e III, apenas."
 ],
 "c": 4,
-"k": "II está errada: exige dois terços dos membros.",
+"k": "A II erra: maioria simples não basta, são dois terços. A I e a III estão certas.",
+"w": [
+"A I está certa, mas a III também está.",
+"A II é falsa.",
+"A II é falsa.",
+"A II é falsa.",
+""
+],
 "b": "CF, art. 31"
 },
 {
@@ -1348,7 +1971,14 @@
 "III, apenas."
 ],
 "c": 0,
-"k": "II está errada: a consulta é prévia, por plebiscito.",
+"k": "A II erra: a consulta vem antes, por plebiscito. A I e a III estão certas.",
+"w": [
+"",
+"A II é falsa.",
+"A II é falsa.",
+"A II é falsa.",
+"A III está certa, mas a I também está."
+],
 "b": "CF, art. 18, § 4º"
 },
 {
@@ -1363,7 +1993,14 @@
 "É aprovada por dois terços."
 ],
 "c": 3,
-"k": "Quem promulga é a própria Câmara.",
+"k": "O comando pede a INCORRETA. O prefeito não sanciona a Lei Orgânica; a Câmara promulga.",
+"w": [
+"Está correta.",
+"Está correta.",
+"Está correta.",
+"",
+"Está correta."
+],
 "b": "CF, art. 29"
 },
 {
@@ -1378,7 +2015,14 @@
 "válida, se houver turismo na região."
 ],
 "c": 1,
-"k": "Na matéria ambiental, o Município pode ser mais protetivo no interesse local e em harmonia com as demais normas. O conflito direto, sem justificativa local, leva à invalidade.",
+"k": "O Município pode completar, até proteger mais, mas aqui bateu de frente com a norma federal sem razão local.",
+"w": [
+"Mar e baía têm regras federais.",
+"",
+"\"Sempre\" erra.",
+"Protege, sim: é competência comum.",
+"Turismo não resolve o conflito."
+],
 "b": "CF, arts. 24, VI, e 30, I e II; STF, Tema 145"
 },
 {
@@ -1393,7 +2037,14 @@
 "livremente, mesmo contra a norma federal de proteção."
 ],
 "c": 2,
-"k": "A harmonia com a disciplina dos demais entes é parte da tese.",
+"k": "Pode legislar, desde que seja assunto da cidade e combine com as regras dos outros.",
+"w": [
+"Não é exclusivo.",
+"Não precisa de autorização.",
+"",
+"Vai além de praças.",
+"Não pode contrariar."
+],
 "b": "STF, Tema 145"
 },
 {
@@ -1408,7 +2059,14 @@
 "inconstitucional, pois a criação desses órgãos é vedada."
 ],
 "c": 4,
-"k": "O art. 31, § 4º, proíbe Tribunais, Conselhos ou órgãos de Contas Municipais.",
+"k": "Mudou o nome, mas continua proibido: nem Tribunal, nem Conselho, nem órgão de contas.",
+"w": [
+"Vale para todas.",
+"Concordância não resolve.",
+"Interesse local não vence a proibição.",
+"Turnos não resolvem.",
+""
+],
 "b": "CF, art. 31, § 4º"
 },
 {
@@ -1423,7 +2081,14 @@
 "de todos os Municípios envolvidos."
 ],
 "c": 4,
-"k": "O art. 18, § 4º, exige consulta às populações dos Municípios envolvidos, e não só da área que se separa.",
+"k": "A separação muda a vida de quem sai e de quem fica. Todos votam.",
+"w": [
+"Nem o país.",
+"Faltou ouvir quem fica.",
+"É o povo, não os vereadores.",
+"A capital não é afetada.",
+""
+],
 "b": "CF, art. 18, § 4º"
 },
 {
@@ -1438,7 +2103,14 @@
 "é proibido, por ferir a autonomia."
 ],
 "c": 2,
-"k": "O CTB e a Lei 13.022/2014 admitem convênios entre os órgãos de trânsito.",
+"k": "Entes podem se ajudar, e convênio é o papel dessa ajuda.",
+"w": [
+"A via continua do Estado.",
+"Guarda segue guarda.",
+"",
+"A lei municipal continua necessária.",
+"Cooperar não fere autonomia."
+],
 "b": "CTB, art. 25; Lei 13.022/2014, art. 5º, VI"
 },
 {
@@ -1453,7 +2125,14 @@
 "lei municipal."
 ],
 "c": 0,
-"k": "É a regra do art. 71, § 3º, aplicada aos Tribunais de Contas estaduais.",
+"k": "É como um cheque: já pode ser cobrado na Justiça, sem discutir de novo se deve.",
+"w": [
+"",
+"Não há crime julgado.",
+"Não houve acordo.",
+"Obriga, sim.",
+"Tribunal não faz lei."
+],
 "b": "CF, arts. 71, § 3º, e 75"
 },
 {
@@ -1468,7 +2147,14 @@
 "cobrar tributos."
 ],
 "c": 1,
-"k": "Também é vedado estabelecer cultos religiosos e criar distinções entre brasileiros.",
+"k": "Documento público vale em todo o Brasil. Um ente não pode recusar o do outro.",
+"w": [
+"Pode criar.",
+"",
+"Deve publicar.",
+"Pode firmar.",
+"Pode cobrar."
+],
 "b": "CF, art. 19, II"
 },
 {
@@ -1483,7 +2169,14 @@
 "válida, se a preferência for só para desempate."
 ],
 "c": 0,
-"k": "O art. 19, III, proíbe distinções entre brasileiros ou preferências entre si.",
+"k": "Brasileiro é brasileiro em qualquer cidade. Não se dá vantagem por lugar de nascimento.",
+"w": [
+"",
+"Vale para qualquer cargo.",
+"Não é interesse legítimo.",
+"Quantidade não muda.",
+"Nem no desempate."
+],
 "b": "CF, art. 19, III"
 },
 {
@@ -1498,7 +2191,14 @@
 "aumenta o número de praças."
 ],
 "c": 3,
-"k": "A intervenção é excepcional, e suas hipóteses estão no art. 35.",
+"k": "É remédio extremo, para falhas graves, como não prestar contas.",
+"w": [
+"É competência dele.",
+"É direito dele.",
+"É democracia.",
+"",
+"Não há problema."
+],
 "b": "CF, art. 35, II"
 }
 ]
