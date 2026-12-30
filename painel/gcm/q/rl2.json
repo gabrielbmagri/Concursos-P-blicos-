@@ -13,7 +13,14 @@
 "35."
 ],
 "c": 1,
-"k": "25% de 40 = 10 de férias; 40 − 10 = 30.",
+"k": "25% é um quarto: 40 ÷ 4 = 10 de férias. A pergunta quer quem ficou: 40 − 10 = 30.",
+"w": [
+"25 só repetiu o número da porcentagem.",
+"",
+"10 é quem está de férias, não quem trabalha.",
+"15 fez 40 − 25, tratando % como pessoas.",
+"35 tirou 5, mas um quarto de 40 é 10."
+],
 "b": "Porcentagem"
 },
 {
@@ -28,7 +35,14 @@
 "250 km."
 ],
 "c": 2,
-"k": "180 ÷ 15 = 12 km por litro; 12 × 25 = 300.",
+"k": "Descubra quanto rende 1 litro: 180 ÷ 15 = 12 km. Depois, 25 × 12 = 300 km.",
+"w": [
+"270 seria com 22,5 litros.",
+"280 daria 11,2 km por litro, e são 12.",
+"",
+"320 daria 12,8 km por litro, acima do consumo dado.",
+"250 usou 10 km por litro."
+],
 "b": "Regra de três simples"
 },
 {
@@ -43,7 +57,14 @@
 "45."
 ],
 "c": 0,
-"k": "30/M = 3/2, logo M = 20.",
+"k": "São 3 homens para cada 2 mulheres. 30 homens são 10 grupos de 3; então 10 × 2 = 20 mulheres.",
+"w": [
+"",
+"12 usou 2/5 de 30, como se 30 fosse a turma toda.",
+"15 é a metade de 30, razão de 2 para 1.",
+"25 não mantém 3 para 2: 30/25 dá 6/5.",
+"45 inverteu a razão: fez 30 × 3/2."
+],
 "b": "Razão e proporção"
 },
 {
@@ -58,7 +79,14 @@
 "70."
 ],
 "c": 4,
-"k": "10% é 35; o dobro é 70.",
+"k": "Ache 10% andando a vírgula: 35. Dobre: 70.",
+"w": [
+"75 é 20% de 375.",
+"170 é quase a metade de 350.",
+"60 é 20% de 300.",
+"35 é só 10%.",
+""
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -73,7 +101,14 @@
 "43%."
 ],
 "c": 0,
-"k": "3 ÷ 4 = 0,75.",
+"k": "Pense em dinheiro: 3 moedas de 25 centavos são 75 de 100.",
+"w": [
+"",
+"80% é 4/5.",
+"70% é 7/10.",
+"34 só encostou os números 3 e 4.",
+"43 encostou os números ao contrário."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -88,7 +123,14 @@
 "16 km."
 ],
 "c": 1,
-"k": "São 4 km por hora.",
+"k": "Em 1 hora faz 4 km. Em 5 horas, 5 × 4 = 20 km.",
+"w": [
+"24 é o que faria em 6 horas.",
+"",
+"18 daria 3,6 km por hora, e são 4.",
+"15 usou 3 km por hora.",
+"16 é o que faria em 4 horas."
+],
 "b": "Matemática, regra de três"
 },
 {
@@ -103,7 +145,14 @@
 "15%."
 ],
 "c": 2,
-"k": "50 ÷ 200 = 0,25.",
+"k": "50 é a quarta parte de 200, e um quarto é 25%.",
+"w": [
+"40% de 200 são 80.",
+"50 é o número de multas, não a porcentagem.",
+"",
+"20% de 200 são 40.",
+"15% de 200 são 30."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -118,7 +167,14 @@
 "1/3."
 ],
 "c": 4,
-"k": "Divide os dois por 15.",
+"k": "Quantas vezes o 15 cabe no 45? Três. Então 15 é um terço de 45.",
+"w": [
+"2/3 de 45 é 30.",
+"3 é a razão invertida, 45 por 15.",
+"1/5 de 45 é 9, não 15.",
+"15/4 perdeu um algarismo do 45.",
+""
+],
 "b": "Matemática, razão"
 },
 {
@@ -133,7 +189,14 @@
 "12."
 ],
 "c": 0,
-"k": "4x = 60, logo x = 15.",
+"k": "Multiplique em cruz: 4 × x = 6 × 10. 60 ÷ 4 = 15.",
+"w": [
+"",
+"Com 14, a cruz daria 56, não 60.",
+"Com 16, a cruz daria 64, não 60.",
+"Com 20, a cruz daria 80, não 60.",
+"12 só somou 2, como de 4 para 6 e 10 para 12."
+],
 "b": "Matemática, proporção"
 },
 {
@@ -148,7 +211,14 @@
 "R$ 275,00."
 ],
 "c": 3,
-"k": "10% de 250 é 25.",
+"k": "10% de 250 são 25. Tirando, sobram 225.",
+"w": [
+"240 tirou R$ 10, e não 10%.",
+"220 tirou 30, mais do que 10%.",
+"230 tirou 20, menos do que 10%.",
+"",
+"275 somou os 10% em vez de tirar."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -163,7 +233,14 @@
 "R$ 1.240,00."
 ],
 "c": 1,
-"k": "Cada um custa 180. 180 × 7 = 1.260.",
+"k": "Um rádio: 540 ÷ 3 = 180. Sete rádios: 7 × 180 = 1.260.",
+"w": [
+"1.080 é o preço de 6 rádios.",
+"",
+"1.620 é o preço de 9 rádios.",
+"1.180 daria menos de 169 por rádio.",
+"1.240 daria cerca de 177 por rádio."
+],
 "b": "Matemática, regra de três"
 },
 {
@@ -178,7 +255,14 @@
 "130."
 ],
 "c": 2,
-"k": "2 × 60 + 30.",
+"k": "Cada hora tem 60: 2 × 60 = 120, mais 30 = 150.",
+"w": [
+"120 esqueceu os 30 minutos.",
+"230 juntou o 2 e o 30 como se a hora tivesse 100.",
+"",
+"180 são 3 horas.",
+"130 deixou de contar 20 minutos."
+],
 "b": "Matemática, medidas"
 },
 {
@@ -193,7 +277,14 @@
 "8%."
 ],
 "c": 4,
-"k": "Multiplica por 100.",
+"k": "0,08 são 8 centavos de 1 real: 8 em 100.",
+"w": [
+"Só colocou o sinal, sem multiplicar por 100.",
+"18% seria 0,18.",
+"80% seria 0,80.",
+"0,8% seria 0,008.",
+""
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -208,7 +299,14 @@
 "32 agentes."
 ],
 "c": 2,
-"k": "9 × 4.",
+"k": "Cada viatura leva 4. Nove viaturas: 9 × 4 = 36.",
+"w": [
+"13 somou 9 + 4.",
+"27 usou 3 agentes por viatura.",
+"",
+"45 usou 5 agentes por viatura.",
+"32 é para 8 viaturas."
+],
 "b": "Matemática, razão"
 },
 {
@@ -223,7 +321,14 @@
 "iguais."
 ],
 "c": 0,
-"k": "Exemplo: quantidade e preço.",
+"k": "Mais pão, mais dinheiro: as duas sobem juntas. É direta.",
+"w": [
+"",
+"Na inversa, uma sobe e a outra desce.",
+"Constante não muda, e essas mudam.",
+"Independente não liga uma à outra.",
+"Andar junto não é ter o mesmo valor."
+],
 "b": "Matemática, grandezas"
 },
 {
@@ -238,7 +343,14 @@
 "somadas."
 ],
 "c": 1,
-"k": "Dobrou a velocidade, o tempo cai à metade.",
+"k": "Pé no acelerador, menos tempo de viagem. Uma sobe, a outra desce: inversa.",
+"w": [
+"Uma é em km/h e a outra em horas.",
+"",
+"Elas têm relação clara: uma muda a outra.",
+"Na direta, mais velocidade daria mais tempo.",
+"Elas se multiplicam para dar a distância."
+],
 "b": "Matemática, grandezas"
 },
 {
@@ -253,7 +365,14 @@
 "4,5."
 ],
 "c": 0,
-"k": "Para achar 10%, divida por 10.",
+"k": "10% é andar a vírgula uma casa: 450 vira 45.",
+"w": [
+"",
+"50 é 10% de 500.",
+"90 é 20%.",
+"40 é 10% de 400.",
+"4,5 é 1%."
+],
 "b": "Porcentagem"
 },
 {
@@ -268,7 +387,14 @@
 "43."
 ],
 "c": 4,
-"k": "50% é a metade.",
+"k": "50% é meia pizza: metade de 86 é 43.",
+"w": [
+"40 é metade de 80.",
+"36 fez 86 − 50.",
+"46 é metade de 92.",
+"53 é metade de 106.",
+""
+],
 "b": "Porcentagem"
 },
 {
@@ -283,7 +409,14 @@
 "80."
 ],
 "c": 2,
-"k": "25% é um quarto: 160 ÷ 4.",
+"k": "25% é um quarto. Metade de 160 é 80; metade de novo, 40.",
+"w": [
+"64 é 40%.",
+"25 só repetiu a porcentagem.",
+"",
+"32 é 20%.",
+"80 é 50%."
+],
 "b": "Porcentagem"
 },
 {
@@ -298,7 +431,14 @@
 "5."
 ],
 "c": 3,
-"k": "10% é 30; metade disso é 15.",
+"k": "10% é 30; 5% é a metade: 15.",
+"w": [
+"30 é 10%.",
+"60 é 20%.",
+"150 é 50%.",
+"",
+"5 só repetiu a porcentagem."
+],
 "b": "Porcentagem"
 },
 {
@@ -313,7 +453,14 @@
 "R$ 150,00."
 ],
 "c": 3,
-"k": "Dividir por 100.",
+"k": "1% é dividir por 100: corte dois zeros. Sobram 15.",
+"w": [
+"1,50 dividiu por 1.000.",
+"10 é 1% de 1.000.",
+"50 é 1% de 5.000.",
+"",
+"150 é 10%."
+],
 "b": "Porcentagem"
 },
 {
@@ -328,7 +475,14 @@
 "20%."
 ],
 "c": 4,
-"k": "1 ÷ 5 = 0,20.",
+"k": "1 real dividido por 5 pessoas: 20 centavos para cada. 20%.",
+"w": [
+"25% é 1/4.",
+"50% é 1/2.",
+"5 é o de baixo da fração, não a porcentagem.",
+"15% é 3/20.",
+""
+],
 "b": "Porcentagem"
 },
 {
@@ -343,7 +497,14 @@
 "7%."
 ],
 "c": 0,
-"k": "7 ÷ 10 = 0,70.",
+"k": "7 de cada 10 é 70 de cada 100.",
+"w": [
+"",
+"17 só somou 7 e 10.",
+"30% é o que falta.",
+"10 é o de baixo da fração.",
+"7% é 7 de cada 100."
+],
 "b": "Porcentagem"
 },
 {
@@ -358,7 +519,14 @@
 "4,5%."
 ],
 "c": 1,
-"k": "Multiplique por 100.",
+"k": "0,45 é 45 centavos de 1 real: 45%.",
+"w": [
+"Só pôs o sinal, sem multiplicar por 100.",
+"",
+"450% seria 4,5.",
+"54 trocou os algarismos.",
+"4,5% seria 0,045."
+],
 "b": "Porcentagem"
 },
 {
@@ -373,7 +541,14 @@
 "4/5."
 ],
 "c": 2,
-"k": "Divida os dois por 10.",
+"k": "Corte um zero de cada: 2 e 5. Fica 2/5.",
+"w": [
+"5/2 inverteu a ordem, seria 50 por 20.",
+"2/3 é 20 para 30.",
+"",
+"1/5 é 10 para 50.",
+"4/5 é 40 para 50."
+],
 "b": "Razão"
 },
 {
@@ -388,7 +563,14 @@
 "8."
 ],
 "c": 3,
-"k": "5 × 4 = 20, então 3 × 4 = 12.",
+"k": "O 5 virou 20: multiplicou por 4. Faça igual em cima: 3 × 4 = 12.",
+"w": [
+"10/20 é metade, não 3/5.",
+"18 só somou 15, como de 5 para 20.",
+"15/20 é 3/4.",
+"",
+"8/20 é 2/5."
+],
 "b": "Proporção"
 },
 {
@@ -403,7 +585,14 @@
 "R$ 42,00."
 ],
 "c": 2,
-"k": "210 ÷ 6.",
+"k": "Divida o preço pela quantidade: 210 ÷ 6 = 35.",
+"w": [
+"6 × 36 dá 216, passa.",
+"6 × 25 dá 150, faltam 60.",
+"",
+"6 × 30 dá 180, faltam 30.",
+"42 dividiu por 5."
+],
 "b": "Razão"
 },
 {
@@ -418,7 +607,14 @@
 "18."
 ],
 "c": 0,
-"k": "Cada agente atende 4: 5 × 4.",
+"k": "Cada um atende 4. Cinco atendem 20.",
+"w": [
+"",
+"40 fez 5 × 8, como se cada um atendesse 8.",
+"24 é para 6 agentes.",
+"16 é para 4 agentes.",
+"18 não é múltiplo de 4 por agente."
+],
 "b": "Regra de três simples"
 },
 {
@@ -433,7 +629,14 @@
 "70."
 ],
 "c": 1,
-"k": "60 + 15.",
+"k": "A hora tem 60 minutos: 60 + 15 = 75.",
+"w": [
+"115 contou a hora com 100 minutos.",
+"",
+"85 somou 25 minutos.",
+"65 somou só 5 minutos.",
+"70 somou só 10 minutos."
+],
 "b": "Unidades de tempo"
 },
 {
@@ -448,7 +651,14 @@
 "60 km/h."
 ],
 "c": 4,
-"k": "240 ÷ 4.",
+"k": "Velocidade é caminho dividido por tempo: 240 ÷ 4 = 60.",
+"w": [
+"A 40, rodaria 160 km.",
+"A 80, faria em 3 horas.",
+"A 96, rodaria 384 km.",
+"A 50, rodaria 200 km.",
+""
+],
 "b": "Razão"
 },
 {
@@ -463,7 +673,14 @@
 "10%."
 ],
 "c": 4,
-"k": "5 ÷ 50 = 0,10.",
+"k": "5 em 50 é o mesmo que 10 em 100.",
+"w": [
+"5 é a quantidade, não a porcentagem.",
+"50 é o total de câmeras.",
+"15% de 50 são 7,5.",
+"20% de 50 são 10.",
+""
+],
 "b": "Porcentagem"
 },
 {
@@ -478,7 +695,14 @@
 "R$ 110,00."
 ],
 "c": 0,
-"k": "60 + 30.",
+"k": "Metade de 60 é 30. Somando, 90.",
+"w": [
+"",
+"80 somou só 20, um terço.",
+"65 somou só R$ 5.",
+"120 dobrou, que seria 100%.",
+"110 somou R$ 50, e não 50%."
+],
 "b": "Porcentagem"
 },
 {
@@ -493,7 +717,14 @@
 "100."
 ],
 "c": 1,
-"k": "0,40 × 300.",
+"k": "10% de 300 são 30. Quatro vezes isso: 120.",
+"w": [
+"140 seria cerca de 47%.",
+"",
+"180 é o número de meninas.",
+"40 só repetiu a porcentagem.",
+"100 é um terço da escola."
+],
 "b": "Porcentagem"
 },
 {
@@ -508,7 +739,14 @@
 "25."
 ],
 "c": 2,
-"k": "100 ÷ 5.",
+"k": "Cabem 20 grupos de 5 em 100, e cada grupo tem 1 irregular: 20.",
+"w": [
+"5 é o tamanho do grupo.",
+"50 seria 1 em cada 2.",
+"",
+"10 seria 1 em cada 10.",
+"25 seria 1 em cada 4."
+],
 "b": "Proporção"
 },
 {
@@ -523,7 +761,14 @@
 "2 horas."
 ],
 "c": 3,
-"k": "Grandezas inversas: 6 × 4 = 24; 24 ÷ 8 = 3.",
+"k": "Mais gente, menos tempo. O serviço todo vale 6 × 4 = 24 horas de trabalho; dividido por 8 dá 3.",
+"w": [
+"2h40 é o tempo de 9 agentes.",
+"Aumentou o tempo com mais gente; usou regra direta.",
+"3h30 só valeria com menos de 7 agentes.",
+"",
+"2 horas pediria 12 agentes."
+],
 "b": "Regra de três inversa"
 },
 {
@@ -538,7 +783,14 @@
 "R$ 920,00."
 ],
 "c": 4,
-"k": "800 × 1,15 = 920.",
+"k": "15% de 800: 10% é 80, 5% é 40, total 120. Então 800 + 120 = 920.",
+"w": [
+"815 somou R$ 15, e não 15%.",
+"680 tirou os 15% em vez de somar.",
+"950 somou 150, mais que os 15%.",
+"900 é aumento de 12,5%.",
+""
+],
 "b": "Porcentagem"
 },
 {
@@ -553,7 +805,14 @@
 "R$ 260,00."
 ],
 "c": 1,
-"k": "240 é 80% do preço: 240 ÷ 0,8 = 300. Somar 20% sobre 240 é a armadilha.",
+"k": "Tirou 20%, sobraram 80%. Se 80% são 240, então 10% são 30 e 100% são 300.",
+"w": [
+"280 com 20% de desconto daria 224.",
+"",
+"320 com 20% de desconto daria 256.",
+"288 é a armadilha: somou 20% de 240, mas a base era o preço antigo.",
+"260 só somou R$ 20."
+],
 "b": "Porcentagem"
 },
 {
@@ -568,7 +827,14 @@
 "R$ 400,00."
 ],
 "c": 4,
-"k": "A soma é 9; cada parte vale 100; 4 × 100 = 400.",
+"k": "2 + 3 + 4 = 9 fatias. Cada uma vale 900 ÷ 9 = 100. A maior tem 4: R$ 400.",
+"w": [
+"300 é a parte do meio, a de 3 fatias.",
+"360 seria 4 em 10, mas são 9 fatias.",
+"200 é a menor parte, a de 2 fatias.",
+"450 é a metade do total, e 4 em 9 é menos que isso.",
+""
+],
 "b": "Divisão proporcional"
 },
 {
@@ -583,7 +849,14 @@
 "12 km."
 ],
 "c": 2,
-"k": "6 × 50.000 = 300.000 cm = 3.000 m = 3 km.",
+"k": "Cada 1 cm no mapa são 50.000 cm, ou seja, 500 metros. 6 × 500 = 3.000 m = 3 km.",
+"w": [
+"30 km errou uma casa na conversão.",
+"300 m errou uma casa para menos.",
+"",
+"5 km corresponderia a 10 cm.",
+"12 km corresponderia a 24 cm."
+],
 "b": "Razão e escala"
 },
 {
@@ -598,7 +871,14 @@
 "R$ 3.420,00."
 ],
 "c": 3,
-"k": "7,5% de 3.200 = 240.",
+"k": "7,5% de 3.200: 5% é 160, 2,5% é 80, total 240. Soma: 3.440.",
+"w": [
+"3.240 somou só 40.",
+"3.560 é aumento de 11,25%.",
+"3.275 somou R$ 75, e não 7,5%.",
+"",
+"3.420 somou 220, menos que 7,5%."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -613,7 +893,14 @@
 "80%."
 ],
 "c": 3,
-"k": "Aumento de 20 sobre 80. Dividir por 100 daria 20%, que é o erro comum.",
+"k": "Subiu 20. Compare com o valor de antes, 80: 20 ÷ 80 = 25%.",
+"w": [
+"15% de 80 seria 12.",
+"20% comparou com 100, que é o preço novo.",
+"30% de 80 seria 24.",
+"",
+"80 é o preço antigo, não a porcentagem."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -628,7 +915,14 @@
 "15%."
 ],
 "c": 2,
-"k": "20 sobre 100: a base agora é 100.",
+"k": "Caiu 20. O valor de antes era 100: 20 em 100 é 20%.",
+"w": [
+"25% comparou com 80, que é o preço novo.",
+"80% é o que sobrou.",
+"",
+"18% levaria a R$ 82.",
+"15% levaria a R$ 85."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -643,7 +937,14 @@
 "2 horas."
 ],
 "c": 4,
-"k": "Inversa: 6 ÷ 3.",
+"k": "Três ajudando fazem no terço do tempo: 6 ÷ 3 = 2.",
+"w": [
+"3 horas é com 2 torneiras.",
+"18 multiplicou: mais torneiras não demoram mais.",
+"1h30 é com 4 torneiras.",
+"4 horas seria com uma e meia.",
+""
+],
 "b": "Matemática, regra de três inversa"
 },
 {
@@ -658,7 +959,14 @@
 "5 horas e 20 minutos."
 ],
 "c": 0,
-"k": "Distância: 240 km. 240 ÷ 80 = 3.",
+"k": "A estrada tem 60 × 4 = 240 km. A 80 por hora: 240 ÷ 80 = 3.",
+"w": [
+"",
+"3h30 é o tempo a cerca de 69 km/h.",
+"2h30 é o tempo a 96 km/h.",
+"3h20 é o tempo a 72 km/h.",
+"Mais rápido não pode demorar mais."
+],
 "b": "Matemática, regra de três inversa"
 },
 {
@@ -673,7 +981,14 @@
 "6 dias."
 ],
 "c": 1,
-"k": "20 × 12 = 240; 240 ÷ 30 = 8.",
+"k": "Mais gente, acaba antes. 12 × 20 = 240 porções; 240 ÷ 30 = 8 dias.",
+"w": [
+"18 aumentou: com mais gente dura menos.",
+"",
+"9 dias não fecha: 9 × 30 daria 270 porções.",
+"10 dias seria para 24 pessoas.",
+"6 dias seria para 40 pessoas."
+],
 "b": "Matemática, regra de três inversa"
 },
 {
@@ -688,7 +1003,14 @@
 "R$ 350,00."
 ],
 "c": 2,
-"k": "600 ÷ 5 = 120. 3 × 120 = 360.",
+"k": "2 + 3 = 5 fatias de 120. O maior fica com 3: R$ 360.",
+"w": [
+"240 é o do irmão menor.",
+"400 é dois terços, e o maior tem 3 em 5.",
+"",
+"300 dividiria igual.",
+"350 deixaria 250 para o outro, e não é 2 para 3."
+],
 "b": "Matemática, divisão proporcional"
 },
 {
@@ -703,7 +1025,14 @@
 "18%."
 ],
 "c": 1,
-"k": "6 em 24 é 1/4.",
+"k": "A pergunta é quem TEVE ocorrência: 24 − 18 = 6. Seis em 24 é um quarto, 25%.",
+"w": [
+"30% de 24 é 7,2, não 6.",
+"",
+"20% de 24 é 4,8, não 6.",
+"75% são os que não tiveram.",
+"18 é número de abordagens, não porcentagem."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -718,7 +1047,14 @@
 "R$ 5,95."
 ],
 "c": 0,
-"k": "5 × 1,1 × 1,1 = 6,05. O aumento total é 21%, não 20%.",
+"k": "Sobe para 5,50. O segundo aumento pega esse valor: mais 0,55. Fica 6,05.",
+"w": [
+"",
+"6,10 passou 5 centavos do certo.",
+"6,50 é aumento de 30%.",
+"6,00 somou 20% de uma vez sobre o preço inicial.",
+"5,95 esqueceu parte do segundo aumento."
+],
 "b": "Matemática, aumentos sucessivos"
 },
 {
@@ -733,7 +1069,14 @@
 "28%."
 ],
 "c": 4,
-"k": "0,9 × 0,8 = 0,72.",
+"k": "Teste com 100: vai a 90; depois tira 20% de 90, que é 18. Sobram 72, então saíram 28.",
+"w": [
+"27% deixaria 73, e sobraram 72.",
+"32% deixaria 68, e sobraram 72.",
+"25% deixaria 75, e sobraram 72.",
+"30% só somou, mas o segundo pega um valor menor.",
+""
+],
 "b": "Matemática, descontos sucessivos"
 },
 {
@@ -748,7 +1091,14 @@
 "150."
 ],
 "c": 3,
-"k": "48 ÷ 0,3 = 160.",
+"k": "30% são 48, então 10% são 16. E 100% são 160.",
+"w": [
+"14,4 calculou 30% de 48, o caminho contrário.",
+"30% de 144 é 43,2.",
+"30% de 180 é 54.",
+"",
+"30% de 150 é 45."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -763,7 +1113,14 @@
 "20%."
 ],
 "c": 0,
-"k": "0,4 × 0,25 = 0,10.",
+"k": "\"De\" é vezes: 0,4 × 0,25 = 0,10, ou 10%. Ou: 40% de 25 é 10.",
+"w": [
+"",
+"65% somou as duas.",
+"15% subtraiu uma da outra.",
+"1% errou a vírgula.",
+"20% seria 80% de 25%."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -778,7 +1135,14 @@
 "1,5 cm."
 ],
 "c": 1,
-"k": "3.000 cm ÷ 200 = 15 cm.",
+"k": "Passe para cm: 30 m = 3.000 cm. No desenho fica 200 vezes menor: 15 cm.",
+"w": [
+"30 cm seria na escala 1:100.",
+"",
+"6 cm dividiria por 500, não por 200.",
+"10 cm é o lado menor, o de 20 m.",
+"1,5 cm errou uma casa na conversão."
+],
 "b": "Matemática, escala"
 },
 {
@@ -793,7 +1157,14 @@
 "16 minutos."
 ],
 "c": 4,
-"k": "São 15 páginas por minuto. 240 ÷ 15 = 16.",
+"k": "Em 1 minuto: 90 ÷ 6 = 15 páginas. 240 ÷ 15 = 16 minutos.",
+"w": [
+"Em 18 minutos saem 270 páginas.",
+"Em 15 minutos saem 225 páginas.",
+"Em 14 minutos saem 210 páginas.",
+"Em 24 minutos saem 360 páginas.",
+""
+],
 "b": "Matemática, regra de três"
 },
 {
@@ -808,7 +1179,14 @@
 "R$ 800,00."
 ],
 "c": 2,
-"k": "3 em 10 partes: 0,3 × 4.000.",
+"k": "O bolo de investimento é 10 mil, e ele pôs 3 mil: três décimos. 3/10 de 4.000 = 1.200.",
+"w": [
+"1.500 é metade do que ele investiu, não a parte do lucro.",
+"1.333 dividiu igual entre os três.",
+"",
+"1.000 é um quarto do lucro.",
+"800 é de quem investiu 2.000."
+],
 "b": "Matemática, divisão proporcional"
 },
 {
@@ -823,7 +1201,14 @@
 "90."
 ],
 "c": 3,
-"k": "180 ÷ 9 = 20; 2 × 20 = 40.",
+"k": "7 + 2 = 9 partes. Cada parte: 180 ÷ 9 = 20. Prédios são 2 partes: 40.",
+"w": [
+"140 é o número de casas.",
+"20 é só uma parte.",
+"45 é um quarto de 180, e prédio é 2 em 9.",
+"",
+"90 dividiu ao meio."
+],
 "b": "Matemática, razão"
 },
 {
@@ -838,7 +1223,14 @@
 "R$ 156,18."
 ],
 "c": 4,
-"k": "195,23 × 0,8 = 156,184.",
+"k": "Pagou 80%: 195,23 × 0,8. Arredonde para conferir: 80% de 195 é 156.",
+"w": [
+"175,23 tirou R$ 20, e não 20%.",
+"165,95 é desconto de 15%.",
+"146,42 é desconto de 25%.",
+"159,20 é 80% de 199, valor errado.",
+""
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -853,7 +1245,14 @@
 "180 litros."
 ],
 "c": 1,
-"k": "1.800 ÷ 9 = 200.",
+"k": "Total rodado: 450 × 4 = 1.800 km. A cada 9 km, 1 litro: 1.800 ÷ 9 = 200.",
+"w": [
+"50 é só um dia.",
+"",
+"150 é o gasto de 3 dias.",
+"250 daria para 2.250 km.",
+"180 daria para 1.620 km."
+],
 "b": "Matemática, razão"
 },
 {
@@ -868,7 +1267,14 @@
 "20%."
 ],
 "c": 3,
-"k": "20 ÷ 80 = 0,25. A base é o valor inicial.",
+"k": "Entraram 20. Compare com os 80 de antes: um quarto, 25%.",
+"w": [
+"80 é o número antigo.",
+"30% de 80 são 24.",
+"12,5% de 80 são 10.",
+"",
+"20% comparou com 100, o número novo."
+],
 "b": "Variação percentual"
 },
 {
@@ -883,7 +1289,14 @@
 "20%."
 ],
 "c": 4,
-"k": "30 ÷ 150.",
+"k": "Caiu 30. Em relação aos 150 de antes: 30 ÷ 150 = 20%.",
+"w": [
+"12% de 150 são 18.",
+"25% comparou com 120, o número novo.",
+"15% de 150 são 22,5.",
+"30 é a quantidade, não a porcentagem.",
+""
+],
 "b": "Variação percentual"
 },
 {
@@ -898,7 +1311,14 @@
 "52%."
 ],
 "c": 3,
-"k": "12 ÷ 40 = 0,30.",
+"k": "Subiu 12. Sobre os 40 de antes: 12 ÷ 40 = 30%.",
+"w": [
+"23% comparou com 52, o número novo.",
+"12 é a quantidade, não a porcentagem.",
+"25% de 40 são 10.",
+"",
+"52 é o número novo de rondas."
+],
 "b": "Variação percentual"
 },
 {
@@ -913,7 +1333,14 @@
 "R$ 550,00."
 ],
 "c": 1,
-"k": "440 corresponde a 88%: 440 ÷ 0,88 = 500.",
+"k": "Tirou 12%, sobraram 88%. 440 ÷ 0,88 = 500. Confira: 12% de 500 é 60.",
+"w": [
+"480 com 12% de desconto daria 422,40.",
+"",
+"452 só somou R$ 12.",
+"492,80 somou 12% de 440, a base errada.",
+"550 com 12% de desconto daria 484."
+],
 "b": "Porcentagem"
 },
 {
@@ -928,7 +1355,14 @@
 "R$ 2.592,00."
 ],
 "c": 2,
-"k": "2.700 ÷ 1,08. Não se tira 8% do valor final.",
+"k": "2.700 é 108% do antigo. 2.700 ÷ 1,08 = 2.500. Confira: 8% de 2.500 é 200.",
+"w": [
+"2.550 com 8% daria 2.754.",
+"2.400 com 8% daria 2.592.",
+"",
+"2.484 tirou 8% de 2.700, a base errada.",
+"2.592 com 8% passaria de 2.799."
+],
 "b": "Porcentagem"
 },
 {
@@ -943,7 +1377,14 @@
 "144."
 ],
 "c": 0,
-"k": "65% de 240.",
+"k": "Se 35% faltaram, 65% foram: 0,65 × 240 = 156.",
+"w": [
+"",
+"160 seria cerca de 67%.",
+"205 fez 240 − 35, tratando % como pessoas.",
+"84 é quem faltou.",
+"144 é 60%."
+],
 "b": "Porcentagem"
 },
 {
@@ -958,7 +1399,14 @@
 "1.200."
 ],
 "c": 0,
-"k": "85% de 8.000.",
+"k": "15% de 8.000 são 1.200 lojas. O resto: 6.800.",
+"w": [
+"",
+"6.500 é tirar 1.500, mais do que 15%.",
+"7.850 tirou 150, dez vezes menos que o mínimo certo.",
+"7.200 é tirar 10%.",
+"1.200 são os comerciais."
+],
 "b": "Porcentagem"
 },
 {
@@ -973,7 +1421,14 @@
 "R$ 132,60."
 ],
 "c": 4,
-"k": "2% de 130 é 2,60.",
+"k": "1% de 130 é 1,30; 2% são 2,60. Soma: 132,60.",
+"w": [
+"132 somou R$ 2, e não 2%.",
+"156 somou 20%.",
+"133 somou R$ 3, um pouco mais que 2%.",
+"131,30 somou só 1%.",
+""
+],
 "b": "Porcentagem"
 },
 {
@@ -988,7 +1443,14 @@
 "20% menor que o inicial."
 ],
 "c": 2,
-"k": "1,10 × 0,90 = 0,99.",
+"k": "Teste com 100: vai a 110, e 10% de 110 é 11. Sobram 99: perdeu 1%.",
+"w": [
+"Esqueceu que antes houve aumento de 10%.",
+"Não empata: a queda pega o valor maior.",
+"",
+"Terminou abaixo, não acima.",
+"Não houve duas quedas."
+],
 "b": "Porcentagens sucessivas"
 },
 {
@@ -1003,7 +1465,14 @@
 "48%."
 ],
 "c": 1,
-"k": "1,2 × 1,2 = 1,44.",
+"k": "100 vira 120; 20% de 120 são 24. Chega a 144: subiu 44%.",
+"w": [
+"40% só somou, sem contar aumento sobre aumento.",
+"",
+"22% não chega nem a dois aumentos.",
+"42% levaria a 142, e foi a 144.",
+"48% levaria a 148, e foi a 144."
+],
 "b": "Porcentagens sucessivas"
 },
 {
@@ -1018,7 +1487,14 @@
 "60%."
 ],
 "c": 3,
-"k": "0,5 × 0,9 = 0,45; o desconto é 55%.",
+"k": "100 cai para 50; 10% de 50 são 5. Sobram 45, então saíram 55.",
+"w": [
+"45% é o que sobrou.",
+"40% é o segundo tirado do primeiro.",
+"50% é só o primeiro desconto.",
+"",
+"60% só somou os dois."
+],
 "b": "Porcentagens sucessivas"
 },
 {
@@ -1033,7 +1509,14 @@
 "3 horas."
 ],
 "c": 0,
-"k": "Grandezas inversas: 8 ÷ 4.",
+"k": "Quatro bombas fazem na quarta parte do tempo: 8 ÷ 4 = 2.",
+"w": [
+"",
+"6 horas não chega nem a 2 bombas.",
+"32 multiplicou: mais bombas não demoram mais.",
+"4 horas é com 2 bombas.",
+"Em 3 horas, 4 bombas já teriam terminado."
+],
 "b": "Regra de três inversa"
 },
 {
@@ -1048,7 +1531,14 @@
 "11 horas."
 ],
 "c": 2,
-"k": "5 × 12 = 60; 60 ÷ 6 = 10.",
+"k": "O serviço tem 5 × 12 = 60 horas. Dividido por 6: 10.",
+"w": [
+"Em 8 horas fariam só 48.",
+"Em 9 horas fariam só 54.",
+"",
+"14,4 aumentou, e com mais gente tem de cair.",
+"Em 11 horas fariam 66, mais do que o preciso."
+],
 "b": "Regra de três inversa"
 },
 {
@@ -1063,7 +1553,14 @@
 "16 dias."
 ],
 "c": 1,
-"k": "9 × 20 ÷ 12.",
+"k": "9 × 20 = 180 porções. Com 12 cães: 180 ÷ 12 = 15 dias.",
+"w": [
+"26 aumentou: mais cães, acaba antes.",
+"",
+"18 dias seria para 10 cães.",
+"12 dias seria para 15 cães.",
+"16 dias pediria 192 porções."
+],
 "b": "Regra de três inversa"
 },
 {
@@ -1078,7 +1575,14 @@
 "53 minutos."
 ],
 "c": 3,
-"k": "6 × 40 ÷ 8. Velocidade maior, tempo menor.",
+"k": "Mais rápido, menos tempo. 6 × 40 = 240; 240 ÷ 8 = 30.",
+"w": [
+"20 minutos seria a 12 km/h.",
+"35 minutos seria a cerca de 6,9 km/h.",
+"32 minutos seria a 7,5 km/h.",
+"",
+"53 aumentou o tempo; mais rápido demora menos."
+],
 "b": "Regra de três inversa"
 },
 {
@@ -1093,7 +1597,14 @@
 "45 litros."
 ],
 "c": 4,
-"k": "216 ÷ 24 = 9 km por litro; 405 ÷ 9 = 45.",
+"k": "Um litro faz 216 ÷ 24 = 9 km. 405 ÷ 9 = 45 litros.",
+"w": [
+"Com 42 litros faria 378 km.",
+"Com 40 litros faria 360 km.",
+"Com 50 litros faria 450 km.",
+"Com 36 litros faria 324 km.",
+""
+],
 "b": "Regra de três simples"
 },
 {
@@ -1108,7 +1619,14 @@
 "200 m."
 ],
 "c": 2,
-"k": "8 × 25.000 = 200.000 cm = 2 km.",
+"k": "1 cm são 25.000 cm, ou 250 m. 8 × 250 = 2.000 m = 2 km.",
+"w": [
+"4 km seria na escala 1:50.000.",
+"3,2 km seria na escala 1:40.000.",
+"",
+"20 km errou uma casa para mais.",
+"200 m errou uma casa para menos."
+],
 "b": "Escala"
 },
 {
@@ -1123,7 +1641,14 @@
 "1 : 30.000."
 ],
 "c": 4,
-"k": "150.000 cm ÷ 5 cm = 30.000.",
+"k": "Passe tudo para cm: 1,5 km = 150.000 cm. Dividido por 5: 30.000.",
+"w": [
+"1:15.000 daria 10 cm no mapa.",
+"1:75.000 daria 2 cm no mapa.",
+"1:300.000 errou uma casa para mais.",
+"1:3.000 errou uma casa para menos.",
+""
+],
 "b": "Escala"
 },
 {
@@ -1138,7 +1663,14 @@
 "45."
 ],
 "c": 3,
-"k": "Motos: 14. Total: 14 + 35.",
+"k": "35 carros são 7 grupos de 5. Então 7 × 2 = 14 motos. Total: 49.",
+"w": [
+"42 seriam 6 grupos completos.",
+"70 só dobrou os carros.",
+"14 são só as motos.",
+"",
+"45 seriam 10 motos, e são 14."
+],
 "b": "Razão"
 },
 {
@@ -1153,7 +1685,14 @@
 "35."
 ],
 "c": 1,
-"k": "63 ÷ 9 = 7; 7 × 4 = 28.",
+"k": "4 + 5 = 9 partes; 63 ÷ 9 = 7. Mulheres: 4 × 7 = 28.",
+"w": [
+"27 não é múltiplo de 7, o valor da parte.",
+"",
+"21 seriam 3 partes.",
+"36 passaria da metade, e elas são minoria.",
+"35 são os homens."
+],
 "b": "Razão"
 },
 {
@@ -1168,7 +1707,14 @@
 "R$ 900,00."
 ],
 "c": 0,
-"k": "7.200 ÷ 9 = 800.",
+"k": "1 + 3 + 5 = 9 partes de 800. A menor fica com uma: 800.",
+"w": [
+"",
+"2.400 é a base do meio.",
+"720 dividiria em 10 partes.",
+"1.200 dividiria em 6 partes.",
+"900 dividiria em 8 partes."
+],
 "b": "Divisão proporcional"
 },
 {
@@ -1183,7 +1729,14 @@
 "30."
 ],
 "c": 1,
-"k": "45 ÷ 15 = 3; 3 × 8.",
+"k": "7 + 8 = 15 partes; 45 ÷ 15 = 3. O que mais trabalhou: 8 × 3 = 24.",
+"w": [
+"23 deixaria 22 para o outro, e não é 7 para 8.",
+"",
+"25 deixaria 20, que dá 4 para 5.",
+"21 é o do outro agente.",
+"30 deixaria 15, o dobro."
+],
 "b": "Divisão proporcional"
 },
 {
@@ -1198,7 +1751,14 @@
 "48 litros."
 ],
 "c": 2,
-"k": "36 ÷ 3 = 12; 12 × 5.",
+"k": "3 fatias são 36, então cada uma é 12. O tanque tem 5: 60.",
+"w": [
+"3/5 de 54 é 32,4.",
+"72 só dobrou.",
+"",
+"3/5 de 90 é 54.",
+"3/5 de 48 é 28,8."
+],
 "b": "Fração"
 },
 {
@@ -1213,7 +1773,14 @@
 "1/2."
 ],
 "c": 0,
-"k": "1/4 + 1/3 = 7/12; sobra 5/12.",
+"k": "Ponha na mesma base: 3/12 + 4/12 = 7/12 gastos. Sobram 5/12.",
+"w": [
+"",
+"2/7 somou os de cima e os de baixo, o que não pode.",
+"7/12 é o que gastou.",
+"5/7 veio dessa mesma soma errada.",
+"1/2 é um pouco mais que 5/12."
+],
 "b": "Fração"
 },
 {
@@ -1228,7 +1795,14 @@
 "120 veículos."
 ],
 "c": 0,
-"k": "60 ÷ (5 × 4) = 3 veículos por agente por hora. 3 × 8 × 6 = 144.",
+"k": "Ache quanto 1 agente faz em 1 hora: 60 ÷ 20 = 3. Agora 8 × 6 × 3 = 144.",
+"w": [
+"",
+"96 aumentou só os agentes e esqueceu as horas.",
+"108 não usa a taxa de 3 por agente-hora: daria 2,25.",
+"160 usaria mais de 3 por agente-hora.",
+"120 só dobrou, sem fazer as duas regras."
+],
 "b": "Regra de três composta"
 },
 {
@@ -1243,7 +1817,14 @@
 "2% menor."
 ],
 "c": 3,
-"k": "1,20 × 0,80 = 0,96. O desconto incide sobre um valor maior.",
+"k": "Teste com 100: sobe para 120. Agora 20% de 120 são 24, e fica 96. Perdeu 4%.",
+"w": [
+"Não volta, porque o desconto pega o valor maior.",
+"Terminou menor, não maior.",
+"20% ignora que antes houve aumento.",
+"",
+"A perda é de 4 em cada 100, não 2."
+],
 "b": "Porcentagens sucessivas"
 },
 {
@@ -1258,7 +1839,14 @@
 "300."
 ],
 "c": 3,
-"k": "0,6 × 0,4 = 0,24. 120 ÷ 0,24 = 500.",
+"k": "40% de 60% é 24%. Se 24% são 120 pessoas, 1% são 5, e 100% são 500.",
+"w": [
+"480 × 24% daria cerca de 115.",
+"200 é 120 ÷ 0,6, esqueceu os 40%.",
+"600 × 24% daria 144.",
+"",
+"300 é só quem usa a praça: 120 ÷ 0,4."
+],
 "b": "Porcentagem de porcentagem"
 },
 {
@@ -1273,7 +1861,14 @@
 "10 dias."
 ],
 "c": 0,
-"k": "Cada pedreiro faz 1,5 m por dia. Seis fazem 9 m por dia. 72 ÷ 9 = 8.",
+"k": "Um pedreiro faz 30 ÷ 20 = 1,5 m por dia. Seis fazem 9 m. 72 ÷ 9 = 8 dias.",
+"w": [
+"",
+"12 dias é o tempo de só 4 pedreiros.",
+"Em 6 dias fariam 54 m.",
+"Em 9 dias fariam 81 m.",
+"Em 10 dias fariam 90 m."
+],
 "b": "Matemática, regra de três composta"
 },
 {
@@ -1288,7 +1883,14 @@
 "9 dias."
 ],
 "c": 2,
-"k": "10 × 6 × 12 = 720. 720 ÷ (9 × 8) = 10.",
+"k": "Conte as horas totais: 10 × 6 × 12 = 720. Agora são 9 × 8 = 72 por dia: 720 ÷ 72 = 10.",
+"w": [
+"Em 11 dias fariam 792, mais do que o preciso.",
+"Em 12 dias fariam 864, mais do que o preciso.",
+"",
+"15 dias dariam 1.080 horas.",
+"Em 9 dias fariam só 648 horas."
+],
 "b": "Matemática, regra de três composta"
 },
 {
@@ -1303,7 +1905,14 @@
 "90."
 ],
 "c": 3,
-"k": "Usa 1/2, 1/3 e 1/4, ou 6, 4 e 3. Soma 13; 390 ÷ 13 = 30; 6 × 30 = 180.",
+"k": "Inversa: quem tem o menor número leva mais. 1/2, 1/3 e 1/4 viram 6, 4 e 3. Total 13; 390 ÷ 13 = 30; 6 × 30 = 180.",
+"w": [
+"130 dividiu em partes iguais.",
+"173 dividiu direto: 4 em 9.",
+"120 é a parte do meio, de peso 4.",
+"",
+"90 é a menor parte, de peso 3."
+],
 "b": "Matemática, divisão inversamente proporcional"
 },
 {
@@ -1318,7 +1927,14 @@
 "20%."
 ],
 "c": 0,
-"k": "De 100 para 80; voltar exige 20 sobre 80 = 25%.",
+"k": "De 100 cai para 80. Para voltar, faltam 20, e 20 é um quarto de 80: 25%.",
+"w": [
+"",
+"30% levaria a 104.",
+"22% de 80 é 17,60, ainda não chega.",
+"80% levaria a 144.",
+"20% de 80 é só 16, chegaria a 96."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -1333,7 +1949,14 @@
 "30%, exatamente."
 ],
 "c": 3,
-"k": "Havia 10 litros de álcool. Agora 20 em 60 litros, um terço.",
+"k": "Havia 10 litros de álcool em 50. Entraram 10: agora 20 em 60, um terço. Atenção: o total também cresceu.",
+"w": [
+"40% esqueceu que o total subiu: 20 em 50.",
+"25% seriam 15 litros em 60.",
+"36,7% seriam 22 litros em 60.",
+"",
+"30% de 60 seriam 18 litros, e há 20."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -1348,7 +1971,14 @@
 "15%."
 ],
 "c": 1,
-"k": "10% de 60 = 6; 20% de 40 = 8; total 14 em 100.",
+"k": "Imagine 100 pessoas: 60 homens, faltam 6; 40 mulheres, faltam 8. Total 14.",
+"w": [
+"12% daria 12 faltosos, e são 14.",
+"",
+"30% somou as duas porcentagens.",
+"18% daria 18 faltosos, e são 14.",
+"15% é a média de 10 e 20, mas há mais homens."
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -1363,7 +1993,14 @@
 "2 horas e 30 minutos."
 ],
 "c": 2,
-"k": "Em 1 hora: 1/6 + 1/3 = 1/2 do trabalho.",
+"k": "Em 1 hora, A faz 1/6 e B faz 1/3. Juntos, metade. Então o serviço todo leva 2 horas.",
+"w": [
+"3 horas é B sozinho, sem ajuda.",
+"4h30 é a média; juntos têm de ser mais rápidos que B sozinho.",
+"",
+"Em 1h30 fariam só três quartos.",
+"Em 2h30 já teria sobrado tempo."
+],
 "b": "Matemática, trabalho conjunto"
 },
 {
@@ -1378,7 +2015,14 @@
 "R$ 240,00."
 ],
 "c": 4,
-"k": "276 ÷ 1,15 = 240. Tirar 15% de 276 é o erro comum.",
+"k": "276 é 115% do preço. 276 ÷ 1,15 = 240. Confira: 240 + 36 = 276.",
+"w": [
+"235 + 15% daria 270,25.",
+"234,60 tirou 15% de 276, a base errada.",
+"245 + 15% daria 281,75.",
+"261 só tirou R$ 15.",
+""
+],
 "b": "Matemática, porcentagem"
 },
 {
@@ -1393,7 +2037,14 @@
 "10 anos."
 ],
 "c": 1,
-"k": "72 ÷ 12 = 6. Idades 30 e 42.",
+"k": "5 + 7 = 12 partes; 72 ÷ 12 = 6. A diferença é de 2 partes: 12 anos.",
+"w": [
+"6 é só uma parte, e a diferença são duas.",
+"",
+"18 seriam 3 partes.",
+"14 pediria que cada parte fosse 7.",
+"10 pediria que cada parte fosse 5."
+],
 "b": "Matemática, razão"
 },
 {
@@ -1408,7 +2059,14 @@
 "10 horas."
 ],
 "c": 4,
-"k": "96 ÷ (6 × 8) = 2 vagas por agente-hora; 80 ÷ (4 × 2) = 10.",
+"k": "Um agente, em 1 hora, faz 96 ÷ 48 = 2 vagas. Quatro fazem 8 por hora. 80 ÷ 8 = 10.",
+"w": [
+"Em 8 horas fariam 64 vagas.",
+"Em 9 horas fariam 72 vagas.",
+"Em 12 horas fariam 96 vagas.",
+"Em 6 horas fariam 48 vagas.",
+""
+],
 "b": "Regra de três composta"
 },
 {
@@ -1423,7 +2081,14 @@
 "2.700 placas."
 ],
 "c": 3,
-"k": "1.800 ÷ 90 = 20 por máquina-dia; 10 × 9 × 20 = 1.800.",
+"k": "15 × 6 = 90 e 10 × 9 = 90: o mesmo trabalho. Então a mesma produção: 1.800.",
+"w": [
+"1.600 seria com 80 máquinas-dia, e são 90.",
+"1.200 diminuiu as máquinas e esqueceu os dias.",
+"2.000 seria com 100 máquinas-dia, e são 90.",
+"",
+"2.700 aumentou os dias e esqueceu as máquinas."
+],
 "b": "Regra de três composta"
 },
 {
@@ -1438,7 +2103,14 @@
 "18 dias."
 ],
 "c": 2,
-"k": "Faltavam 12 × 15 = 180 operários-dia; 180 ÷ 9 = 20.",
+"k": "Faltavam 15 dias para 12 pessoas: 180. Com 9 pessoas: 180 ÷ 9 = 20.",
+"w": [
+"16 dias dariam só 144.",
+"25 dias dariam 225, mais do que falta.",
+"",
+"15 é o tempo com os 12; com menos gente, demora mais.",
+"18 dias dariam só 162."
+],
 "b": "Regra de três composta"
 },
 {
@@ -1453,7 +2125,14 @@
 "8 horas."
 ],
 "c": 1,
-"k": "1/4 − 1/12 = 2/12 = 1/6 por hora.",
+"k": "Por hora, entra 1/4 e sai 1/12: sobra 3/12 − 1/12 = 2/12, ou 1/6. Seis horas.",
+"w": [
+"3 horas somou em vez de subtrair: o ralo tira água.",
+"",
+"16 horas só somou 12 + 4.",
+"Em 5 horas teria enchido 5/6.",
+"8 horas só fez 12 − 4."
+],
 "b": "Problemas de taxa"
 },
 {
@@ -1468,7 +2147,14 @@
 "45,0%."
 ],
 "c": 3,
-"k": "Mulheres: 54 − 6 = 48. Total: 114. 48 ÷ 114 ≈ 0,421.",
+"k": "Eram 54 mulheres; ficaram 48. O total também caiu, para 114. 48 ÷ 114 dá 42,1%.",
+"w": [
+"40% esqueceu que o total também diminuiu.",
+"43,9% de 114 dá cerca de 50 mulheres.",
+"39% de 114 dá cerca de 44 mulheres.",
+"",
+"45% era antes da saída."
+],
 "b": "Porcentagem"
 },
 {
@@ -1483,7 +2169,14 @@
 "20%."
 ],
 "c": 4,
-"k": "1 ÷ 1,25 = 0,80; desconto de 20%.",
+"k": "100 foi a 125. Para voltar, tira 25 de 125: um quinto, 20%.",
+"w": [
+"30% de 125 é 37,50, passaria do ponto.",
+"12,5% de 125 é cerca de 15,60, não chega.",
+"25% de 125 é 31,25, passaria do ponto.",
+"15% de 125 é 18,75, não chega.",
+""
+],
 "b": "Porcentagens sucessivas"
 },
 {
@@ -1498,7 +2191,14 @@
 "600."
 ],
 "c": 0,
-"k": "Válidos: 240 ÷ 0,6 = 400. Total: 400 ÷ 0,8 = 500.",
+"k": "Volte por etapas: 240 é 60% dos válidos, então válidos são 400. E 400 é 80% do total: 500.",
+"w": [
+"",
+"480 daria 384 válidos e cerca de 230 votos ao vencedor.",
+"320 daria 256 válidos e cerca de 154 votos.",
+"400 são só os votos válidos.",
+"600 daria 480 válidos e 288 votos ao vencedor."
+],
 "b": "Porcentagem"
 }
 ]
