@@ -123,13 +123,13 @@
 "de uso comum do povo."
 ],
 "c": 3,
-"k": "A viatura trabalha para um serviço público, então é de uso especial.",
+"k": "A viatura serve a um trabalho da Administração: uso especial. Pergunte sempre \"para que serve?\".",
 "w": [
-"É do Município.",
-"Ela tem função definida.",
-"Está em uso.",
+"O dono é o Município, ente público.",
+"Dominical está parado, sem função. A viatura trabalha.",
+"Está em uso todos os dias.",
 "",
-"A população não usa a viatura livremente."
+"Uso comum é o que todos usam livremente, como a rua."
 ],
 "b": "Código Civil, art. 99, II"
 },
@@ -211,12 +211,12 @@
 "de uso especial."
 ],
 "c": 4,
-"k": "Na escola funciona o serviço de educação. Uso especial.",
+"k": "Na escola funciona um serviço público. Prédio com serviço é uso especial.",
 "w": [
-"Não é aberta como a praça.",
-"Tem destinação.",
-"Toda propriedade pública tem classe.",
-"É do Município.",
+"Ninguém entra na escola quando quer, como numa praça.",
+"Dominical seria um prédio sem destino.",
+"Todo bem público tem sua classe.",
+"Pertence ao Município.",
 ""
 ],
 "b": "Código Civil, art. 99, II"
@@ -299,13 +299,13 @@
 "Seis."
 ],
 "c": 1,
-"k": "Três: do povo, do serviço e sem uso.",
+"k": "Conte nos dedos: comum, especial e dominical. Três.",
 "w": [
-"Faltaria uma.",
+"Com duas, faltaria uma.",
 "",
-"Sobraria uma.",
-"Não são cinco.",
-"Não são seis."
+"A quarta não existe no Código.",
+"Cinco é mais do que o Código traz.",
+"Seis é o dobro do correto."
 ],
 "b": "Código Civil, art. 99"
 },
@@ -321,12 +321,12 @@
 "uso especial."
 ],
 "c": 4,
-"k": "Os dois abrigam um serviço organizado pelo Município. Uso especial.",
+"k": "Os dois têm função organizada pela prefeitura, com horário e regra. Uso especial.",
 "w": [
-"Têm regras e administração próprias.",
-"Têm destinação.",
-"São públicos.",
-"Isso é herança sem herdeiro.",
+"Uso comum é livre, como a calçada.",
+"Dominical não tem função, e eles têm.",
+"O dono é o Município.",
+"Herança vacante é bem de quem morreu sem herdeiros.",
 ""
 ],
 "b": "Código Civil, art. 99, II"
@@ -343,13 +343,13 @@
 "natureza dominical."
 ],
 "c": 0,
-"k": "Rio está na lista do Código, ao lado de mares, ruas e praças.",
+"k": "Rio, mar, rua, estrada e praça: a natureza e o caminho são de todos.",
 "w": [
 "",
-"Quem mora na margem não é dono do rio.",
-"Não abriga serviço.",
-"A Guarda protege, não é dona.",
-"Tem uso de todos."
+"Quem mora na margem usa como todo mundo.",
+"Uso especial é onde funciona serviço.",
+"A guarda protege, mas não é dona.",
+"Dominical é bem sem destino."
 ],
 "b": "Código Civil, art. 99, I"
 },
@@ -365,13 +365,13 @@
 "a troca de imóveis."
 ],
 "c": 2,
-"k": "É virar dono pelo tempo de posse. Vale entre particulares, nunca contra bem público.",
+"k": "Usucapião é ganhar a propriedade por cuidar e ficar por muito tempo. Só não vale com bem público.",
 "w": [
-"Aluguel não transfere propriedade.",
-"É venda.",
+"Aluguel não dá propriedade.",
+"Leilão é forma de venda.",
 "",
-"É sanção.",
-"É permuta."
+"Multa é punição.",
+"Troca é permuta."
 ],
 "b": "Código Civil, arts. 102 e 1.238"
 },
@@ -409,12 +409,12 @@
 "vendido ou transferido."
 ],
 "c": 4,
-"k": "Alienar é passar para outro. Inalienável é o que não pode ser passado.",
+"k": "Alienar é passar para outro. Inalienável não passa.",
 "w": [
-"Pode ser usado, sim.",
-"Também não.",
-"Não tem relação.",
-"Também não.",
+"Usar pode. O que não pode é vender.",
+"Limpeza não muda o dono.",
+"Fotografar a praça é livre.",
+"Visitar também pode.",
 ""
 ],
 "b": "Código Civil, art. 100"
@@ -453,13 +453,13 @@
 "o Corpo de Bombeiros."
 ],
 "c": 1,
-"k": "É do Município? A Guarda protege. É a função principal dela no Estatuto.",
+"k": "Bem do Município, guarda do Município. É a primeira tarefa dela.",
 "w": [
-"Cuida de presídios.",
+"A penal cuida de presídio.",
 "",
-"Atua em interesses da União.",
-"Cuida do mar.",
-"Atua em incêndio e salvamento."
+"A Federal cuida do que é da União.",
+"A Marinha cuida do mar.",
+"O Bombeiro cuida de incêndio e desastre."
 ],
 "b": "Lei 13.022/2014, art. 4º"
 },
@@ -475,13 +475,13 @@
 "uso privado do prefeito."
 ],
 "c": 2,
-"k": "O carro serve ao trabalho da Prefeitura. O prefeito passa, o carro fica.",
+"k": "O carro serve ao trabalho do gabinete, não ao passeio do prefeito. Uso especial.",
 "w": [
-"O povo não usa livremente.",
-"Partido não tem nada com isso.",
+"O povo não dirige o carro oficial.",
+"Partido não tem nada a ver com o bem público.",
 "",
-"Tem função.",
-"Não é dele."
+"Está em serviço, então não é dominical.",
+"Se usar para si, pode ser improbidade."
 ],
 "b": "Código Civil, art. 99, II"
 },
@@ -519,13 +519,13 @@
 "permissão."
 ],
 "c": 0,
-"k": "Concessão tem duas partes assinando. As outras são atos só da Administração.",
+"k": "ConCessão é ContratO, com os dois lados assinando. As outras são ato só da Administração.",
 "w": [
 "",
-"Cobrar não vira contrato.",
-"Ser gratuita não vira contrato.",
-"É ato unilateral.",
-"Também é ato."
+"Ser paga também não, na visão tradicional.",
+"Ser gratuita não a torna contrato.",
+"Autorização é ato unilateral.",
+"Permissão também é ato unilateral."
 ],
 "b": "Doutrina"
 },
@@ -563,13 +563,13 @@
 "de uso especial."
 ],
 "c": 1,
-"k": "Não é do poder público, então é particular.",
+"k": "O que não é de ente público é particular. Simples assim.",
 "w": [
-"Não existe ligação que justifique.",
+"Não houve ligação com serviço público.",
 "",
-"Também é.",
-"É classe de bem público.",
-"Também é."
+"Uso comum é público, de todos.",
+"Dominical é público, sem destino.",
+"Uso especial é público, com serviço."
 ],
 "b": "Código Civil, art. 98"
 },
@@ -585,13 +585,13 @@
 "de uso especial."
 ],
 "c": 2,
-"k": "Estão no patrimônio, mas sem função: dominicais.",
+"k": "Terra parada, sem função, é dominical. É o que pode ser vendido, conforme a lei.",
 "w": [
-"Não são usados por todos.",
-"São públicos.",
+"Uso comum é rua e praça, em pleno uso.",
+"São do poder público.",
 "",
-"Podem ser vendidos, na forma da lei.",
-"Não têm serviço."
+"É o contrário: são os que podem ser alienados.",
+"Uso especial tem serviço funcionando."
 ],
 "b": "Código Civil, art. 99, III"
 },
@@ -607,13 +607,13 @@
 "bem dominical."
 ],
 "c": 3,
-"k": "O banco faz parte da praça, e a praça é de todos.",
+"k": "Praça é de todos, e o banco dela também: uso comum.",
 "w": [
-"O dono é o Município.",
-"É a casa onde a família mora.",
-"É do Município.",
+"É de todos, o que não é o mesmo que sem dono.",
+"Bem de família é a casa que não se penhora.",
+"O dono é a cidade.",
 "",
-"Tem uso."
+"Tem uso, então não é dominical."
 ],
 "b": "Código Civil, art. 99, I; Lei 9.605/1998, art. 65"
 },
@@ -651,13 +651,13 @@
 "não têm registro."
 ],
 "c": 1,
-"k": "É o nome difícil de \"não tem usucapião\".",
+"k": "Aqui \"prescrever\" é o tempo dar a propriedade a outro. Imprescritível: o tempo não dá.",
 "w": [
-"Podem ser reformados.",
+"Reformar pode, e deve.",
 "",
-"Podem ser usados.",
-"Têm valor.",
-"Podem ter registro."
+"Usar pode.",
+"Tem valor, como qualquer bem.",
+"Pode ter registro em cartório."
 ],
 "b": "Código Civil, art. 102"
 },
@@ -871,13 +871,13 @@
 "furtar um bem público."
 ],
 "c": 2,
-"k": "Afetar é dar uma função pública ao bem. O terreno vira praça: foi afetado.",
+"k": "Afetar é dar uma tarefa ao bem: \"você agora será escola\". Desafetar é tirar a tarefa.",
 "w": [
-"É alienar.",
-"É registro.",
+"Vender é alienar, e o afetado nem pode ser vendido.",
+"Registrar formaliza a propriedade, não o destino.",
 "",
-"É avaliação.",
-"É crime."
+"Pôr preço é avaliação.",
+"Furto é crime, e nada tem a ver com isso."
 ],
 "b": "Bens públicos, afetação"
 },
@@ -937,12 +937,12 @@
 "não podem ser tomados para garantir dívida do Estado."
 ],
 "c": 4,
-"k": "Penhorar é tomar um bem para pagar dívida. Com bem público não pode: imagine perder a ambulância. A dívida é paga por precatório.",
+"k": "Penhora é tomar o bem para pagar dívida. Do Estado não se toma: ele paga por precatório.",
 "w": [
-"Podem ser cedidos.",
-"Podem, sim.",
-"Isso seria inalienabilidade, e nem é absoluta.",
-"Podem ser usados, com autorização.",
+"Órgão pode ceder a outro órgão.",
+"Contratar conserto é normal.",
+"Dominical pode ser vendido, conforme a lei.",
+"Particular pode usar, com permissão ou autorização.",
 ""
 ],
 "b": "CF, art. 100"
@@ -1047,13 +1047,13 @@
 "passa a pagar aluguel automático ao Estado."
 ],
 "c": 3,
-"k": "Trinta anos não mudam nada: bem público não tem usucapião.",
+"k": "Trinta ou cem anos, dá no mesmo: tempo não transforma bem público em particular.",
 "w": [
-"Morar ali não dá cargo.",
-"Nem metade.",
-"É justamente o que a lei proíbe.",
+"Morar em área pública não dá cargo.",
+"Não existe meio-termo.",
+"É o que valeria em terreno particular, não no público.",
 "",
-"Não vira inquilino."
+"Aluguel precisa de contrato."
 ],
 "b": "Código Civil, art. 102; STJ, Súmula 619"
 },
@@ -1069,12 +1069,12 @@
 "peculato."
 ],
 "c": 1,
-"k": "Quebrar o que é do povo é mais grave. O crime é dano qualificado.",
+"k": "Quebrar é dano. Quebrar o que é do povo é mais grave: dano qualificado.",
 "w": [
-"Também é crime.",
+"Além de pagar o conserto, responde por crime.",
 "",
-"Seria simples se o bem fosse particular.",
-"Ele não levou nada.",
+"Seria simples se o banco fosse de um particular.",
+"Furto é levar embora, e aqui se quebrou.",
 "Peculato é crime de funcionário público."
 ],
 "b": "CP, art. 163, parágrafo único, III"
@@ -1113,13 +1113,13 @@
 "sem dono definido."
 ],
 "c": 2,
-"k": "A empresa pública tem personalidade de direito privado. Por isso, seus bens são particulares, em regra.",
+"k": "A empresa pública veste roupa de empresa privada, então os bens dela são particulares.",
 "w": [
-"Também é classe de bem público.",
-"Uso comum é classe de bem público.",
+"Uso especial é da pessoa de direito público.",
+"Uso comum é rua e praça.",
 "",
-"Também é.",
-"O dono é a empresa."
+"Dominical também é da pessoa de direito público.",
+"Tem dona: a própria empresa."
 ],
 "b": "Código Civil, art. 98"
 },
@@ -1223,13 +1223,13 @@
 "transfere a propriedade do bem."
 ],
 "c": 0,
-"k": "Autorização olha mais para quem pede. Permissão olha também para a cidade.",
+"k": "Autorização é um favor a quem pede: fechar a rua para a festa. Na permissão, o povo também ganha, como na banca de jornal.",
 "w": [
 "",
-"É precária, sem prazo mínimo.",
-"Vale para particulares.",
-"É a concessão.",
-"Só cede o uso."
+"Costuma ser curta, sem prazo mínimo.",
+"Qualquer pessoa pode pedir.",
+"Não é contrato, e costuma dispensar licitação.",
+"Usar não é ser dono."
 ],
 "b": "Doutrina"
 },
@@ -1333,13 +1333,13 @@
 "possível somente se a rua for desafetada."
 ],
 "c": 0,
-"k": "A rua é de todos, mas a lei pode cobrar pelo uso da vaga, para haver rodízio.",
+"k": "A rua é de todos, e mesmo assim pode ter cobrança. O Código Civil diz: gratuito ou retribuído.",
 "w": [
 "",
-"Rua é de uso comum.",
-"A gratuidade não é obrigatória.",
-"Vale para todos.",
-"Não precisa desafetar."
+"Rua é de uso comum, não especial.",
+"Gratuidade não é obrigatória.",
+"Vale para todos os carros.",
+"Não precisa mudar a classe da rua."
 ],
 "b": "Código Civil, art. 103; CTB, art. 24, X"
 },
@@ -1355,13 +1355,13 @@
 "regular, se o hotel limpar a praia."
 ],
 "c": 1,
-"k": "A areia é de todos. Hotel não pode criar praia particular.",
+"k": "A areia é de todos. Ninguém cerca o mar para si.",
 "w": [
-"Imposto não compra a praia.",
+"Pagar imposto não compra a praia.",
 "",
-"Vale o ano todo.",
-"Placa não autoriza.",
-"Limpar também não."
+"É irregular o ano inteiro.",
+"Placa não legaliza a cerca.",
+"Limpar é gentileza, não título de dono."
 ],
 "b": "CF, art. 20, IV; Lei 7.661/1988, art. 10"
 },
@@ -1399,12 +1399,12 @@
 "recebe proteção contra penhora que pare o serviço."
 ],
 "c": 4,
-"k": "O bem é da empresa, mas o serviço é do povo. Penhorar um ônibus em uso pararia a linha, então há proteção.",
+"k": "Se penhorar o ônibus, o povo fica a pé. Por isso há proteção para o que mantém o serviço.",
 "w": [
-"Não é de uso livre.",
-"Ela precisa usar para trabalhar.",
-"\"Livremente\" ignora o serviço.",
-"O dono é a empresa.",
+"A empresa usa no serviço, não é livre ao povo.",
+"Ela usa, é para isso que serve.",
+"Há limite: não pode parar o serviço.",
+"O bem é da empresa.",
 ""
 ],
 "b": "Doutrina e jurisprudência"
@@ -1443,12 +1443,12 @@
 "por lei, ato administrativo ou fato."
 ],
 "c": 4,
-"k": "O bem pode ganhar função no papel ou na vida real, quando o povo já usa como rua, por exemplo.",
+"k": "O bem pode ganhar função por lei, por ato ou pelo uso de fato, como a rua que o povo sempre usou.",
 "w": [
-"Nem de juiz.",
-"Nem de contrato.",
-"Não precisa de emenda.",
-"Usucapião não cabe.",
+"O juiz não precisa participar.",
+"Contrato não é o único caminho, nem o comum.",
+"Seria exigência demais.",
+"Usucapião nem existe para bem público.",
 ""
 ],
 "b": "Doutrina"
@@ -1465,13 +1465,13 @@
 "autoriza venda sem licitação."
 ],
 "c": 3,
-"k": "Fechar a porta não muda o destino do prédio. Precisa de decisão formal.",
+"k": "Portas fechadas não mudam a classe. Continua público e de uso especial até alguém desafetar.",
 "w": [
-"Continua do Município.",
-"Não virou praça.",
-"Usucapião nunca.",
+"Bem público não vira particular sozinho.",
+"O povo não passou a usar livremente.",
+"Nem aqui cabe usucapião.",
 "",
-"A venda tem regras."
+"Vender exige desafetar e seguir a lei."
 ],
 "b": "Doutrina"
 },
@@ -1553,13 +1553,13 @@
 "dominical."
 ],
 "c": 0,
-"k": "Tem controle de entrada e serve a uma atividade do Município. Uso especial.",
+"k": "Entra com ingresso e em dia de jogo: tem regra e função. Uso especial.",
 "w": [
 "",
-"Toda propriedade pública tem classe.",
-"Na praça se entra livremente; aqui, não.",
-"É do Município.",
-"Tem função."
+"Todo bem público tem classe.",
+"Na praça se entra a qualquer hora, no estádio não.",
+"O clube joga, mas o dono é o Município.",
+"Tem função, então não é dominical."
 ],
 "b": "Código Civil, art. 99, II"
 },
@@ -1597,13 +1597,13 @@
 "deve usar o bem por no mínimo cinco anos."
 ],
 "c": 2,
-"k": "Ele pediu por interesse próprio. Usa se quiser.",
+"k": "Autorizado é quem pode, não quem deve. Usa se quiser.",
 "w": [
-"O solo segue público.",
-"Não vira servidor.",
+"O solo continua público.",
+"Receber autorização não é ter cargo.",
 "",
-"O uso é pessoal.",
-"Não há prazo mínimo."
+"Foi dada a ele, não para passar adiante.",
+"Não há tempo mínimo."
 ],
 "b": "Doutrina"
 },
@@ -1641,11 +1641,11 @@
 "III, apenas."
 ],
 "c": 3,
-"k": "A II erra: nem o bem sem uso sofre usucapião. A I está certa, como no estacionamento pago. A III é a definição do Código Civil.",
+"k": "A II é a armadilha: nenhum bem público se ganha pelo tempo, nem o dominical. A I e a III são a letra do Código Civil.",
 "w": [
-"A II é falsa.",
-"A II é falsa.",
-"A II é falsa.",
+"A II é falsa: não há usucapião de bem público.",
+"Não podem ser as três, porque a II é falsa.",
+"Inclui a II, que é falsa, e esquece a I.",
 "",
 "A III está certa, mas a I também está."
 ],
@@ -1729,11 +1729,11 @@
 "I e II, apenas."
 ],
 "c": 4,
-"k": "A III erra: autorização pode acabar a qualquer hora e não dá direito de ficar. A I e a II estão certas: permissão é ato, concessão é contrato.",
+"k": "A III é falsa: autorização é frágil, pode acabar a qualquer hora. A I e a II estão certas.",
 "w": [
-"A III é falsa.",
-"A III é falsa.",
-"A III é falsa.",
+"A III é falsa: não há direito a permanecer.",
+"Não podem ser as três, porque a III é falsa.",
+"Inclui a III, que é falsa, e esquece a I.",
 "A I está certa, mas a II também está.",
 ""
 ],
@@ -1751,13 +1751,13 @@
 "só os imóveis, excluídos os veículos e equipamentos."
 ],
 "c": 1,
-"k": "O Estatuto cita as três classes. Nada fica de fora.",
+"k": "A guarda protege tudo o que é da cidade: a praça, a escola e o terreno vazio.",
 "w": [
-"Não depende de tombamento.",
+"Não precisa ser tombado para ser protegido.",
 "",
-"São as três.",
-"São as três.",
-"Viatura também é bem protegido."
+"Faltaram a escola e o terreno vazio.",
+"Faltaram a praça e o terreno vazio.",
+"Viatura e equipamento também são bens."
 ],
 "b": "Lei 13.022/2014, art. 4º, parágrafo único"
 },
@@ -1817,13 +1817,13 @@
 "I e III, apenas."
 ],
 "c": 0,
-"k": "A I erra: usucapião nunca. A II está certa: pode vender, com regras. A III também: basta desafetar.",
+"k": "A I é falsa: nem o dominical sofre usucapião. A II e a III estão certas.",
 "w": [
 "",
-"A I é falsa.",
+"Não podem ser as três, porque a I é falsa.",
 "A II está certa, mas a III também está.",
-"A I é falsa.",
-"A I é falsa."
+"A I é falsa, embora pareça lógica.",
+"Inclui a I, que é falsa, e esquece a II."
 ],
 "b": "Código Civil, arts. 100 a 102; Súmula 340 do STF"
 },
@@ -1839,12 +1839,12 @@
 "I, apenas."
 ],
 "c": 2,
-"k": "A III erra: boa-fé não vence essa proteção. A I e a II estão certas: está na Constituição e no Código, para cidade e campo.",
+"k": "A III é falsa: boa intenção não vence a Constituição. A I e a II estão certas.",
 "w": [
-"A III é falsa.",
-"A III é falsa.",
+"Inclui a III, que é falsa, e esquece a I.",
+"A III é falsa: boa-fé não muda a regra.",
 "",
-"A III é falsa.",
+"Não podem ser as três, porque a III é falsa.",
 "A I está certa, mas a II também está."
 ],
 "b": "CF, arts. 183, § 3º, e 191, parágrafo único; Código Civil, art. 102"
@@ -1993,12 +1993,12 @@
 "alienação."
 ],
 "c": 2,
-"k": "O terreno ganhou função: foi afetado.",
+"k": "O terreno estava parado e ganhou função: praça. Ganhar função é afetação.",
 "w": [
-"É o contrário.",
-"Não foi cedido a ninguém.",
+"Desafetar é perder a função.",
+"Ninguém recebeu contrato de uso.",
 "",
-"Cassar é retirar por falta.",
+"Cassar é punir quem descumpriu.",
 "Não foi vendido."
 ],
 "b": "Doutrina; Código Civil, art. 100"
@@ -2103,13 +2103,13 @@
 "venda o imóvel público livremente."
 ],
 "c": 3,
-"k": "A pessoa ganha o direito de morar ali, mas o dono continua sendo o poder público.",
+"k": "A pessoa ganha o direito de morar, não a escritura. O dono segue sendo o poder público.",
 "w": [
-"Não há usucapião.",
-"Continua pública.",
-"Não foi desapropriada.",
+"Usucapião continua proibida.",
+"A área segue pública.",
+"Ninguém foi desapropriado.",
 "",
-"Não pode vender o que não é seu."
+"Não se vende o que não é seu."
 ],
 "b": "MP 2.220/2001, art. 1º"
 },
@@ -2125,13 +2125,13 @@
 "pode transferir o bem aos filhos."
 ],
 "c": 1,
-"k": "Acabou o prazo, acabou o contrato. Renovar é escolha dentro das regras, não direito automático.",
+"k": "Contrato acabou, o bem volta. Renovar é possibilidade, não direito.",
 "w": [
-"Não há direito a novo prazo.",
+"Novo prazo depende do interesse público.",
 "",
-"Nada vitalício aqui.",
-"Uso não dá compra.",
-"O bem não é dele."
+"Nada é vitalício aqui.",
+"Usar não dá direito de comprar.",
+"Não é herança."
 ],
 "b": "Doutrina"
 },
@@ -2191,13 +2191,13 @@
 "Uso especial é inalienável: art. 102."
 ],
 "c": 0,
-"k": "O 101 libera a venda dos dominicais. As outras trocaram os números.",
+"k": "Conte a escadinha: 98 conceito, 99 classes, 100 e 101 venda, 102 usucapião, 103 uso pago ou grátis.",
 "w": [
 "",
-"É o 99.",
-"É o 102.",
-"É o 103.",
-"É o 100."
+"As três classes estão no 99.",
+"Usucapião é o 102.",
+"Uso pago ou grátis é o 103.",
+"Inalienável é o 100."
 ],
 "b": "Código Civil, arts. 98 a 103"
 }
