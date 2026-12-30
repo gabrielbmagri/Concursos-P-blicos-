@@ -500,7 +500,7 @@
 "k": "Usou gasolina para estragar. O perigo é maior: qualifica.",
 "w": [
 "",
-"É crime, sim.",
+"Estragar com fogo é crime, e dos mais graves entre os danos.",
 "Dano não tem forma privilegiada.",
 "A substância muda o crime.",
 "Ele agiu de propósito."
@@ -565,7 +565,7 @@
 "c": 2,
 "k": "Abriu sem quebrar, com algo que não era a chave. É chave falsa.",
 "w": [
-"Não houve explosão.",
+"Grampo abre a porta sem explodir nada.",
 "Destreza é tirar sem a vítima notar.",
 "",
 "Ninguém confiou nada a ele.",
@@ -1007,7 +1007,7 @@
 "w": [
 "O acesso veio da confiança, e isso qualifica.",
 "A chave era verdadeira, dada pela família.",
-"Não houve violência.",
+"Ela não usou violência, então não há roubo.",
 "",
 "O emprego piora, não alivia."
 ],
@@ -1182,7 +1182,7 @@
 "k": "Só paga mais quem sabia que era transporte de valores.",
 "w": [
 "",
-"Não há valor mínimo.",
+"A lei não pede valor mínimo, pede que ele saiba do transporte.",
 "A arma é outra causa de aumento.",
 "Não precisa ter trabalhado lá.",
 "Lesão grave é outra regra."
@@ -1293,7 +1293,7 @@
 "w": [
 "Não precisa sair da cidade.",
 "Não precisa ficar tranquilo com a coisa.",
-"Não precisa vender.",
+"Basta pegar a coisa; vender depois não importa.",
 "",
 "Confessar não completa crime."
 ],
@@ -1313,7 +1313,7 @@
 "c": 3,
 "k": "Traiu a confiança do patrão: qualifica.",
 "w": [
-"Não houve ameaça.",
+"Ele tirou escondido, sem ameaçar ninguém.",
 "Ele tirou, não comprou.",
 "Ele não estragou nada.",
 "",
@@ -1335,7 +1335,7 @@
 "c": 4,
 "k": "Enganou para se aproximar e tirar. A vítima não entregou nada.",
 "w": [
-"Não houve ameaça.",
+"Ele enganou o morador, mas não o ameaçou.",
 "Concussão é de funcionário público.",
 "O notebook não foi confiado a ele.",
 "No estelionato a própria vítima entrega.",
@@ -1403,7 +1403,7 @@
 "w": [
 "Nem multa penal ele recebe.",
 "",
-"Não houve ameaça.",
+"Não houve violência, e furto contra pai de até 59 anos isenta.",
 "Ele furtou, não comprou.",
 "Não há dobra entre parentes."
 ],
@@ -1514,7 +1514,7 @@
 "Com ameaça continua roubo.",
 "",
 "Hoje altera, desde 2026.",
-"Nunca reduz.",
+"Levar celular piora a pena, não alivia.",
 "Dobro é da arma restrita."
 ],
 "b": "CP, art. 157, § 2º, IX"
@@ -1778,7 +1778,7 @@
 "",
 "O tipo de vítima não define isso.",
 "A arma não define isso.",
-"Está trocado.",
+"Trocou: no impróprio é que a violência vem depois.",
 "Nos dois ele quer ficar com a coisa."
 ],
 "b": "CP, art. 157, caput e § 1º"
@@ -2194,7 +2194,7 @@
 "k": "Queria revender e devia desconfiar: artigo próprio para animais.",
 "w": [
 "O 180-A já pune quem devia saber.",
-"Não houve crueldade.",
+"Ele comprou o cavalo, não o machucou.",
 "Ele comprou, não furtou.",
 "",
 "Há artigo mais específico."

@@ -38,7 +38,7 @@ b6269fa8|Arma de fogo aumenta mais: dois terços. Por isso está fora dessa faix
 127ea341|Roubou e feriu gravemente: 7 a 18 anos.|6 a 10 é o roubo simples.;;2 a 8 é o furto qualificado.;;24 a 30 é quando há morte.;;4 a 12 é a lesão seguida de morte.
 ffe0344e|Trancar a vítima é tirar dela a liberdade. A pena sobe.|Roubo não precisa trancar ninguém.;;Prender não é favor.;;Houve domínio sobre a pessoa, não furto.;;Ele não quis destruir nada.
 34f20dd1|Dormindo, ela não podia reagir. Dopar vale como violência.|Dopar tira a defesa, e isso leva a roubo.;;Ela não percebeu porque foi dopada.;;Ele tomou a carteira.;;O alvo era o patrimônio.
-8a9f4758|Deram a ela a chave e a confiança. Ela traiu as duas.|A chave era verdadeira, dada pela família.;;O acesso veio da confiança, e isso qualifica.;;O emprego piora, não alivia.;;Não houve violência.
+8a9f4758|Deram a ela a chave e a confiança. Ela traiu as duas.|A chave era verdadeira, dada pela família.;;O acesso veio da confiança, e isso qualifica.;;O emprego piora, não alivia.;;Ela não usou violência, então não há roubo.
 1ce55117|Mão leve é habilidade. A lei chama de destreza.|Sem violência é furto, mas a habilidade qualifica.;;Escalada é pular ou subir.;;Rapidez não é benefício.;;O horário não foi citado.
 835cb6f3|Por puro egoísmo ou com grande prejuízo: qualifica.|Noite é do furto.;;Passado do réu não qualifica.;;Confiança e fraude são do furto.;;Vizinho ou parente não está na lista.
 b3b4f76b|Estragou coisa particular, sem nada mais grave. A vítima é que decide processar.|O bem é de todos, então quem processa é o Ministério Público.;;Roubo é grave: o Ministério Público age por conta própria.;;Receptação não depende da vítima, o Ministério Público age.;;Furto qualificado não depende da vítima para ter processo.
@@ -46,9 +46,9 @@ da7fc34c|Sem querer não é crime de dano. É só pagar o vidro.|O dano exige in
 acb9bf29|Comprar o que foi furtado do povo: pena dobrada.|Um sexto não é o que a lei prevê: ela dobra a pena.;;Um terço não é o que a lei prevê: ela dobra a pena.;;Muda, sim, porque o bem é do povo.;;Comprar bem público furtado piora a pena, nunca alivia.
 66f02689|Quem compra o cabo faz o bairro ficar sem luz. Pena em dobro.|O prejuízo atinge o bairro todo, então a pena sobe.;;Dano é quebrar a coisa; aqui ele comprou coisa furtada.;;A lei não fala em um sexto: manda dobrar.;;Receptação dá prisão e multa, não só multa.
 8a9b5447|Ele empurrou a coisa roubada para um inocente. Também é receptação.|A lei prevê essa forma.;;Ele não subtraiu.;;Há crime, não só dívida.;;Ele não estragou nada.
-895df0ae|Só paga mais quem sabia que era transporte de valores.|Não há valor mínimo.;;A arma é outra causa de aumento.;;Não precisa ter trabalhado lá.;;Lesão grave é outra regra.
+895df0ae|Só paga mais quem sabia que era transporte de valores.|A lei não pede valor mínimo, pede que ele saiba do transporte.;;A arma é outra causa de aumento.;;Não precisa ter trabalhado lá.;;Lesão grave é outra regra.
 b21c3dcd|Boi inteiro ou em pedaços: 4 a 10 anos.|2 a 5 era a pena antiga.;;1 a 6 é o furto simples.;;2 a 8 é o qualificado comum.;;3 a 8 é de quem compra o animal.
-93f88e7e|Próprio: bate para pegar. Impróprio: pega e bate para ficar.|Está trocado.;;A arma não define isso.;;Nos dois ele quer ficar com a coisa.;;O tipo de vítima não define isso.
+93f88e7e|Próprio: bate para pegar. Impróprio: pega e bate para ficar.|Trocou: no impróprio é que a violência vem depois.;;A arma não define isso.;;Nos dois ele quer ficar com a coisa.;;O tipo de vítima não define isso.
 42f27728|Passaram dias. "Logo depois" acabou, então são dois crimes.|Roubo impróprio exige violência na sequência.;;A violência não foi para pegar.;;Ele não tentou matar.;;Quem furtou não é receptador, e ele agrediu.
 db5aed32|Primeira vez e R$ 40. Cabe o furto privilegiado, até de noite.|O furto noturno não impede o benefício.;;A lei diminui, não absolve.;;Nada qualificou o furto.;;O juiz tem mais opções.
 6c5af539|A III é falsa: não precisa nem saber quem furtou.|Inclui a III, que é falsa, e esquece a II.;;Inclui a III, que é falsa, e esquece a I.;;Não podem ser as três, porque a III é falsa.;;A II está certa, mas a I também está.
@@ -65,24 +65,24 @@ e0608246|Pegou a luz antes do relógio: furto de energia.|Não houve ameaça a n
 3c1b7569|Dois contra um assusta mais. De um terço a metade.|Agir em grupo piora a situação, não alivia.;;O dobro é para a arma de fogo de uso restrito ou proibido.;;Ninguém fica livre da pena por ter agido junto.;;A lei não prevê triplo para o roubo em grupo.
 e947bc42|Faca: um terço a metade. Revólver: dois terços.|Dois terços é arma de fogo.;;Dobro é arma restrita.;;Um sexto não é a fração.;;Um oitavo também não.
 1f7ca53f|Matar para roubar: latrocínio.|Feminicídio é por razão de gênero.;;Concussão é exigir vantagem pelo cargo.;;Privilegiado é por motivo nobre ou emoção.;;Receptação é comprar coisa furtada.
-6f048928|Usou gasolina para estragar. O perigo é maior: qualifica.|A substância muda o crime.;;Ele agiu de propósito.;;Dano não tem forma privilegiada.;;É crime, sim.
+6f048928|Usou gasolina para estragar. O perigo é maior: qualifica.|A substância muda o crime.;;Ele agiu de propósito.;;Dano não tem forma privilegiada.;;Estragar com fogo é crime, e dos mais graves entre os danos.
 ad4150ed|Dano qualificado: 6 meses a 3 anos.|1 a 6 meses é o simples.;;1 a 4 anos é de outros crimes.;;2 a 8 é o furto qualificado.;;Fica abaixo do previsto.
 b74039e5|É para quem faz negócio com coisa furtada.|Religião ou política não tornam a receptação mais grave.;;Praticar esporte não tem relação com vender coisa furtada.;;Ser militar não é o que a lei exige; é ter comércio.;;Estudar não é negócio, e a lei mira quem lucra com isso.
-5f990da7|Abriu sem quebrar, com algo que não era a chave. É chave falsa.|Escalada é subir ou pular.;;Ninguém confiou nada a ele.;;Não houve explosão.;;Destreza é tirar sem a vítima notar.
+5f990da7|Abriu sem quebrar, com algo que não era a chave. É chave falsa.|Escalada é subir ou pular.;;Ninguém confiou nada a ele.;;Grampo abre a porta sem explodir nada.;;Destreza é tirar sem a vítima notar.
 75549e21|O puxão derrubou a pessoa. A violência chegou nela, então é roubo.|Rapidez não apaga a violência.;;Na destreza ela nem perceberia.;;Ele quis levar a bolsa.;;Ele não estava com a bolsa antes.
 1c5c7595|A vítima acreditou na arma e teve medo. Medo assim é grave ameaça.|A ameaça já afasta o furto.;;Ela entregou por medo, não por engano.;;Ele levou o celular.;;Sem arma de verdade não há esse aumento.
 120611a1|Assusta igual, mas não atira. É roubo, sem o aumento.|O aumento exige arma que possa ferir.;;A ameaça mantém o roubo.;;Dobro é da arma restrita.;;O medo causado basta para o crime.
-fba72732|A coisa mudou de mão, acabou. Mesmo que ele seja preso na esquina.|Não precisa ficar tranquilo com a coisa.;;Não precisa sair da cidade.;;Não precisa vender.;;Confessar não completa crime.
-11650bec|Traiu a confiança do patrão: qualifica.|Não houve ameaça.;;Peculato é de funcionário público.;;Ele tirou, não comprou.;;Ele não estragou nada.
-6b3ac762|Enganou para se aproximar e tirar. A vítima não entregou nada.|No estelionato a própria vítima entrega.;;Não houve ameaça.;;O notebook não foi confiado a ele.;;Concussão é de funcionário público.
+fba72732|A coisa mudou de mão, acabou. Mesmo que ele seja preso na esquina.|Não precisa ficar tranquilo com a coisa.;;Não precisa sair da cidade.;;Basta pegar a coisa; vender depois não importa.;;Confessar não completa crime.
+11650bec|Traiu a confiança do patrão: qualifica.|Ele tirou escondido, sem ameaçar ninguém.;;Peculato é de funcionário público.;;Ele tirou, não comprou.;;Ele não estragou nada.
+6b3ac762|Enganou para se aproximar e tirar. A vítima não entregou nada.|No estelionato a própria vítima entrega.;;Ele enganou o morador, mas não o ameaçou.;;O notebook não foi confiado a ele.;;Concussão é de funcionário público.
 895bf4ea|Achado não é roubado, mas também não é seu. Tem 15 dias para devolver.|No furto se tira de alguém, e aqui a carteira estava perdida.;;Não houve ameaça nem violência contra ninguém.;;A carteira foi perdida, não veio de um crime.;;Ficar com ela sem procurar o dono é crime, sim.
 9ed00a68|É para a oficina, que é comércio. Qualificada.|No comércio, "devendo saber" leva à qualificada.;;A atividade comercial agrava.;;São peças, não bichos.;;Não há privilégio aqui.
-37319506|Assunto de pai e filho, sem violência: a lei não aplica pena.|Não há dobra entre parentes.;;Não houve ameaça.;;Nem multa penal ele recebe.;;Ele furtou, não comprou.
+37319506|Assunto de pai e filho, sem violência: a lei não aplica pena.|Não há dobra entre parentes.;;Não houve violência, e furto contra pai de até 59 anos isenta.;;Nem multa penal ele recebe.;;Ele furtou, não comprou.
 1dec6034|A proteção é da família. O amigo paga.|Ele não é filho.;;Ele responde pelo crime inteiro.;;Ele participou, não só ajudou depois.;;É o contrário: por não ser parente, responde.
 58cdb86c|Arma furtada vai parar no crime. 4 a 10 anos.|Essa é a pena do furto simples, de coisa comum.;;Essa é a do furto qualificado comum, sem arma.;;Essa é a do roubo, que tem violência ou ameaça.;;Essa é a do dano simples, bem mais leve.
 a8805538|Bicho de estimação é da família. 4 a 10 anos.|1 a 6 é o furto simples.;;2 a 8 é o qualificado comum.;;3 a 8 é de quem compra animal furtado.;;6 a 10 é o roubo.
 3d86b197|Furar duto pode explodir um bairro. 4 a 10 anos, e mais se for em grupo.|1 a 6 é o furto simples.;;2 a 8 é o qualificado comum.;;6 a 12 é de roubo mais grave.;;24 a 30 é o latrocínio.
-6e14e870|Celular virou alvo preferido. A pena sobe.|Hoje altera, desde 2026.;;Dobro é da arma restrita.;;Nunca reduz.;;Com ameaça continua roubo.
+6e14e870|Celular virou alvo preferido. A pena sobe.|Hoje altera, desde 2026.;;Dobro é da arma restrita.;;Levar celular piora a pena, não alivia.;;Com ameaça continua roubo.
 81ed9578|Sabia que era roubado e dirigiu. "Conduzir" está no artigo.|Ele não participou do roubo.;;Ele não furtou o carro.;;Ele não estragou nada.;;Dirigir coisa roubada é crime.
 ea24d706|Vender é o fim natural do furto. Não paga duas vezes.|Receptador é outra pessoa, não o ladrão.;;Nem na forma qualificada.;;Ele não estragou nada.;;Não existe dobra por vender.
 1477f74b|Coisa particular, sem nada mais grave. O dono decide.|O MP só age no dano mais grave.;;Aqui é queixa, não representação.;;Ministro não participa disso.;;Existe, só que depende do dono.
@@ -97,4 +97,4 @@ e7969de3|Sem a vítima ajudar, como passar a senha, a extorsão não dá certo.|
 b3981bd8|O comando pede a INCORRETA. O autor do furto pode até ser desconhecido.|Está correta: ocultar é verbo da lei.;;Está correta: quem devia desconfiar responde.;;Está correta: loja em casa também conta.;;Está correta: bem público dobra a pena.
 bfb0c2c1|Coisa mínima, sem violência, pode não valer um processo. Depende do caso.|O STF já aplicou a furtos.;;Não existe esse valor fixo.;;Ele afasta o crime, não reduz.;;No roubo há violência, então não cabe.
 e44dde18|Se a qualificadora é sobre o COMO, convive. Se é sobre a intenção, não.|De intenção não convive.;;Abuso de confiança é visto como subjetivo.;;Só a objetiva serve.;;Reincidente nem tem o privilégio.
-4ac88250|Queria revender e devia desconfiar: artigo próprio para animais.|O 180-A já pune quem devia saber.;;Ele comprou, não furtou.;;Não houve crueldade.;;Há artigo mais específico.
+4ac88250|Queria revender e devia desconfiar: artigo próprio para animais.|O 180-A já pune quem devia saber.;;Ele comprou, não furtou.;;Ele comprou o cavalo, não o machucou.;;Há artigo mais específico.
