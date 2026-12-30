@@ -23,7 +23,7 @@ f5181cfb|Receptação simples: 2 a 6 anos.|1 a 4 era a pena antiga.;;3 a 8 é a 
 b992b319|Matar para roubar: 24 a 30 anos.|20 a 30 era a pena antiga.;;12 a 30 é o homicídio qualificado.;;20 a 40 é o feminicídio.;;7 a 18 é o roubo com lesão grave.
 c7513c16|Com comparsa: 2 a 8 anos.|1 a 4 era o furto simples antigo.;;4 a 10 é o de celular, arma ou animal.;;6 a 10 é o roubo.;;3 a 8 é a receptação qualificada.
 7150c277|Grampo, chave copiada, gazua: chave falsa qualifica.|O horário do dia não qualifica.;;Ser primário ajuda o réu.;;Não conhecer a vítima não importa.;;Confessar ajuda o réu.
-5900fd2e|Comprar gado furtado para vender: 3 a 8 anos.|1 a 4 é baixo demais.;;2 a 5 era a pena antiga.;;6 a 10 é o roubo.;;1 a 6 meses é o dano simples.
+5900fd2e|Comprar gado furtado para vender: 3 a 8 anos.|É menor que a pena que a lei dá para receptação de animal.;;Era a pena antiga desse crime, e ainda falta a multa.;;Essa é a faixa do roubo, que tem violência ou ameaça.;;Essa é a do dano simples, crime bem mais leve.
 2f354fbe|O mais leve do patrimônio: 1 a 6 meses, ou multa.|1 a 6 anos é o furto.;;6 meses a 3 anos é o dano qualificado.;;2 a 8 é o furto qualificado.;;Há prisão ou multa previstas.
 cd7c14f3|Quebrou o que é do povo: dano qualificado.|Bem público não fica no simples.;;Ele teve intenção de destruir.;;Não existe dano privilegiado.;;É crime, e com pena maior.
 2bba467c|Faca é arma branca. Ameaçou com ela, é roubo com aumento.|Ameaçar pessoa não é furto.;;Faca conta como arma branca.;;Ele tomou, não comprou.;;Ele levou o celular, não só ameaçou.
@@ -31,7 +31,7 @@ d7191c7c|Pulou muro alto, usou esforço fora do comum: qualifica.|A escalada pio
 fbe71bde|Carro que atravessa a divisa é difícil de achar: 4 a 10 anos.|2 a 8 é do furto qualificado comum.;;3 a 8 era a pena antiga.;;1 a 6 é o furto simples.;;6 a 12 é de roubo mais grave.
 10530292|Celular guarda a vida da pessoa. A pena subiu para 4 a 10.|1 a 6 é o furto simples.;;2 a 8 é o qualificado comum.;;6 a 10 é o roubo.;;3 a 8 é a receptação qualificada.
 003f5bea|Levou o cabo, deixou o bairro sem serviço: 2 a 8 anos.|1 a 6 é o furto simples.;;4 a 10 é o de celular ou arma.;;6 a 12 é de roubo mais grave.;;1 a 4 é pena antiga.
-1cd90f22|Golpe pelo celular ou computador: 4 a 10 anos.|2 a 8 é a fraude sem aparelho.;;1 a 4 é pena antiga.;;3 a 6 não é dessa conduta.;;6 a 10 é o roubo.
+1cd90f22|Golpe pelo celular ou computador: 4 a 10 anos.|É a do furto com fraude comum, sem usar aparelho eletrônico.;;Essa faixa é do furto simples de antes da mudança da lei.;;Essa faixa não é a do golpe por celular ou computador.;;É a do roubo, que exige violência ou ameaça.
 6c3e933f|Explodir caixa eletrônico: 4 a 10 anos.|2 a 8 é o qualificado comum.;;6 a 10 é o roubo.;;8 a 15 não está nesse crime.;;1 a 6 é o furto simples.
 b6269fa8|Arma de fogo aumenta mais: dois terços. Por isso está fora dessa faixa.|Agir em grupo está na faixa.;;Faca está na faixa.;;Prender a vítima está na faixa.;;Levar celular está na faixa.
 67d22265|Arma mais perigosa, pena dobrada.|Essa faixa é da arma branca.;;Um sexto não aparece no roubo.;;A arma sempre muda a pena.;;Latrocínio exige morte.
@@ -41,10 +41,10 @@ ffe0344e|Trancar a vítima é tirar dela a liberdade. A pena sobe.|Roubo não pr
 8a9f4758|Deram a ela a chave e a confiança. Ela traiu as duas.|A chave era verdadeira, dada pela família.;;O acesso veio da confiança, e isso qualifica.;;O emprego piora, não alivia.;;Não houve violência.
 1ce55117|Mão leve é habilidade. A lei chama de destreza.|Sem violência é furto, mas a habilidade qualifica.;;Escalada é pular ou subir.;;Rapidez não é benefício.;;O horário não foi citado.
 835cb6f3|Por puro egoísmo ou com grande prejuízo: qualifica.|Noite é do furto.;;Passado do réu não qualifica.;;Confiança e fraude são do furto.;;Vizinho ou parente não está na lista.
-b3b4f76b|Estragou coisa particular, sem nada mais grave. A vítima é que decide processar.|Bem público é com o MP.;;Roubo é com o MP.;;Receptação é com o MP.;;Furto é com o MP.
+b3b4f76b|Estragou coisa particular, sem nada mais grave. A vítima é que decide processar.|O bem é de todos, então quem processa é o Ministério Público.;;Roubo é grave: o Ministério Público age por conta própria.;;Receptação não depende da vítima, o Ministério Público age.;;Furto qualificado não depende da vítima para ter processo.
 da7fc34c|Sem querer não é crime de dano. É só pagar o vidro.|O dano exige intenção.;;Prejuízo não substitui a intenção.;;Essa forma não existe na lei.;;Ninguém perturbou o sossego.
-acb9bf29|Comprar o que foi furtado do povo: pena dobrada.|Um sexto é pouco.;;Um terço também é pouco.;;O bem público muda a pena.;;Nunca reduz.
-66f02689|Quem compra o cabo faz o bairro ficar sem luz. Pena em dobro.|Nunca reduz.;;Dano é outro crime.;;Um sexto é pouco.;;Há prisão também.
+acb9bf29|Comprar o que foi furtado do povo: pena dobrada.|Um sexto não é o que a lei prevê: ela dobra a pena.;;Um terço não é o que a lei prevê: ela dobra a pena.;;Muda, sim, porque o bem é do povo.;;Comprar bem público furtado piora a pena, nunca alivia.
+66f02689|Quem compra o cabo faz o bairro ficar sem luz. Pena em dobro.|O prejuízo atinge o bairro todo, então a pena sobe.;;Dano é quebrar a coisa; aqui ele comprou coisa furtada.;;A lei não fala em um sexto: manda dobrar.;;Receptação dá prisão e multa, não só multa.
 8a9b5447|Ele empurrou a coisa roubada para um inocente. Também é receptação.|A lei prevê essa forma.;;Ele não subtraiu.;;Há crime, não só dívida.;;Ele não estragou nada.
 895df0ae|Só paga mais quem sabia que era transporte de valores.|Não há valor mínimo.;;A arma é outra causa de aumento.;;Não precisa ter trabalhado lá.;;Lesão grave é outra regra.
 b21c3dcd|Boi inteiro ou em pedaços: 4 a 10 anos.|2 a 5 era a pena antiga.;;1 a 6 é o furto simples.;;2 a 8 é o qualificado comum.;;3 a 8 é de quem compra o animal.
@@ -58,16 +58,16 @@ db5aed32|Primeira vez e R$ 40. Cabe o furto privilegiado, até de noite.|O furto
 57e2f5c4|Suba a escada: dano (meses), furto (6 anos), roubo (10 anos).|O dano é o menor de todos.;;Está de cima para baixo.;;Roubo é maior que furto.;;O dano é menor que o furto.
 1e1d0d96|Parede de delegacia é bem público: qualifica. Mas há juiz que exige vontade de causar prejuízo.|O bem público tem proteção maior.;;Ele quebrou de propósito.;;Fugir não é um direito que autorize quebrar.;;Ele não levou nada.
 d1124894|Conte: dois agentes, um celular e um revólver. São três aumentos.|As outras não somem.;;No roubo, o celular também aumenta.;;Revólver é arma de fogo.;;Todas vão além do roubo simples.
-8424bbf3|155 é furto, e o roubo vem logo depois, no 157.|157 é roubo.;;163 é dano.;;180 é receptação.;;312 é peculato.
-0dd31b01|157, o famoso "um cinco sete".|155 é furto.;;158 é extorsão.;;163 é dano.;;171 é estelionato.
-6656d1b2|De noite ninguém vigia. Pena maior.|Nunca reduz.;;Continua crime.;;Só vira roubo com violência ou ameaça.;;O efeito é aumentar de metade.
+8424bbf3|155 é furto, e o roubo vem logo depois, no 157.|O 157 é o roubo, com violência ou ameaça.;;O 163 é o dano, quebrar a coisa dos outros.;;O 180 é a receptação, comprar coisa de crime.;;O 312 é o peculato, do funcionário público.
+0dd31b01|157, o famoso "um cinco sete".|O 155 é o furto, sem violência nem ameaça.;;O 158 é a extorsão, obrigar a vítima a entregar algo.;;O 163 é o dano, quebrar a coisa dos outros.;;O 171 é o estelionato, enganar para lucrar.
+6656d1b2|De noite ninguém vigia. Pena maior.|De noite a vítima está mais frágil, então a pena sobe.;;Continua sendo furto, só que com pena maior.;;Só vira roubo com violência ou ameaça, não pela hora.;;Tem efeito, sim: a pena aumenta de metade.
 e0608246|Pegou a luz antes do relógio: furto de energia.|Não houve ameaça a ninguém.;;Ele não quis estragar.;;Ele não comprou de ladrão.;;Peculato é de funcionário público.
-3c1b7569|Dois contra um assusta mais. De um terço a metade.|Nunca reduz.;;Dobro é da arma restrita.;;A pena continua.;;O triplo não existe aqui.
+3c1b7569|Dois contra um assusta mais. De um terço a metade.|Agir em grupo piora a situação, não alivia.;;O dobro é para a arma de fogo de uso restrito ou proibido.;;Ninguém fica livre da pena por ter agido junto.;;A lei não prevê triplo para o roubo em grupo.
 e947bc42|Faca: um terço a metade. Revólver: dois terços.|Dois terços é arma de fogo.;;Dobro é arma restrita.;;Um sexto não é a fração.;;Um oitavo também não.
 1f7ca53f|Matar para roubar: latrocínio.|Feminicídio é por razão de gênero.;;Concussão é exigir vantagem pelo cargo.;;Privilegiado é por motivo nobre ou emoção.;;Receptação é comprar coisa furtada.
 6f048928|Usou gasolina para estragar. O perigo é maior: qualifica.|A substância muda o crime.;;Ele agiu de propósito.;;Dano não tem forma privilegiada.;;É crime, sim.
 ad4150ed|Dano qualificado: 6 meses a 3 anos.|1 a 6 meses é o simples.;;1 a 4 anos é de outros crimes.;;2 a 8 é o furto qualificado.;;Fica abaixo do previsto.
-b74039e5|É para quem faz negócio com coisa furtada.|Religião e política não entram.;;Esporte não entra.;;Vida militar não entra.;;Estudo não entra.
+b74039e5|É para quem faz negócio com coisa furtada.|Religião ou política não tornam a receptação mais grave.;;Praticar esporte não tem relação com vender coisa furtada.;;Ser militar não é o que a lei exige; é ter comércio.;;Estudar não é negócio, e a lei mira quem lucra com isso.
 5f990da7|Abriu sem quebrar, com algo que não era a chave. É chave falsa.|Escalada é subir ou pular.;;Ninguém confiou nada a ele.;;Não houve explosão.;;Destreza é tirar sem a vítima notar.
 75549e21|O puxão derrubou a pessoa. A violência chegou nela, então é roubo.|Rapidez não apaga a violência.;;Na destreza ela nem perceberia.;;Ele quis levar a bolsa.;;Ele não estava com a bolsa antes.
 1c5c7595|A vítima acreditou na arma e teve medo. Medo assim é grave ameaça.|A ameaça já afasta o furto.;;Ela entregou por medo, não por engano.;;Ele levou o celular.;;Sem arma de verdade não há esse aumento.
@@ -75,11 +75,11 @@ b74039e5|É para quem faz negócio com coisa furtada.|Religião e política não
 fba72732|A coisa mudou de mão, acabou. Mesmo que ele seja preso na esquina.|Não precisa ficar tranquilo com a coisa.;;Não precisa sair da cidade.;;Não precisa vender.;;Confessar não completa crime.
 11650bec|Traiu a confiança do patrão: qualifica.|Não houve ameaça.;;Peculato é de funcionário público.;;Ele tirou, não comprou.;;Ele não estragou nada.
 6b3ac762|Enganou para se aproximar e tirar. A vítima não entregou nada.|No estelionato a própria vítima entrega.;;Não houve ameaça.;;O notebook não foi confiado a ele.;;Concussão é de funcionário público.
-895bf4ea|Achado não é roubado, mas também não é seu. Tem 15 dias para devolver.|Ele não tirou de ninguém.;;Não houve ameaça.;;Não veio de um crime.;;Ficar com ela é crime, sim.
+895bf4ea|Achado não é roubado, mas também não é seu. Tem 15 dias para devolver.|No furto se tira de alguém, e aqui a carteira estava perdida.;;Não houve ameaça nem violência contra ninguém.;;A carteira foi perdida, não veio de um crime.;;Ficar com ela sem procurar o dono é crime, sim.
 9ed00a68|É para a oficina, que é comércio. Qualificada.|No comércio, "devendo saber" leva à qualificada.;;A atividade comercial agrava.;;São peças, não bichos.;;Não há privilégio aqui.
 37319506|Assunto de pai e filho, sem violência: a lei não aplica pena.|Não há dobra entre parentes.;;Não houve ameaça.;;Nem multa penal ele recebe.;;Ele furtou, não comprou.
 1dec6034|A proteção é da família. O amigo paga.|Ele não é filho.;;Ele responde pelo crime inteiro.;;Ele participou, não só ajudou depois.;;É o contrário: por não ser parente, responde.
-58cdb86c|Arma furtada vai parar no crime. 4 a 10 anos.|1 a 6 é o furto simples.;;2 a 8 é o qualificado comum.;;6 a 10 é o roubo.;;1 a 6 meses é o dano.
+58cdb86c|Arma furtada vai parar no crime. 4 a 10 anos.|Essa é a pena do furto simples, de coisa comum.;;Essa é a do furto qualificado comum, sem arma.;;Essa é a do roubo, que tem violência ou ameaça.;;Essa é a do dano simples, bem mais leve.
 a8805538|Bicho de estimação é da família. 4 a 10 anos.|1 a 6 é o furto simples.;;2 a 8 é o qualificado comum.;;3 a 8 é de quem compra animal furtado.;;6 a 10 é o roubo.
 3d86b197|Furar duto pode explodir um bairro. 4 a 10 anos, e mais se for em grupo.|1 a 6 é o furto simples.;;2 a 8 é o qualificado comum.;;6 a 12 é de roubo mais grave.;;24 a 30 é o latrocínio.
 6e14e870|Celular virou alvo preferido. A pena sobe.|Hoje altera, desde 2026.;;Dobro é da arma restrita.;;Nunca reduz.;;Com ameaça continua roubo.

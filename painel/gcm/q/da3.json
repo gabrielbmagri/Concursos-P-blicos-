@@ -653,10 +653,10 @@
 "c": 4,
 "k": "É o valor básico do cargo, sem os extras. Somou as vantagens permanentes, virou remuneração.",
 "w": [
-"Multa é punição.",
-"Não é soma de cargos.",
-"Prazo é outra coisa.",
-"Posse é o ato de assumir.",
+"Multa é castigo, e vencimento é pagamento.",
+"É o valor de um cargo só, não a soma de todos.",
+"Vence o prazo, mas vencimento aqui é salário-base.",
+"Posse é o ato de assumir o cargo.",
 ""
 ],
 "b": "Lei 8.112/1990, arts. 40 e 41 (referência)"
@@ -829,11 +829,11 @@
 "c": 2,
 "k": "Quem passou primeiro é chamado primeiro. Pode até abrir novo concurso, mas ninguém fura a fila dos aprovados anteriores.",
 "w": [
-"Não precisa renunciar a nada.",
-"Inverte a prioridade.",
+"Passar em outro concurso não tira o direito neste.",
+"Inverte a fila: quem passou antes é chamado antes.",
 "",
 "Ele tem direito ao cargo da carreira, não a contrato temporário.",
-"Não há sorteio."
+"Sorteio não existe aqui, vale a prioridade de quem passou antes."
 ],
 "b": "CF, art. 37, IV"
 },
@@ -1291,11 +1291,11 @@
 "c": 3,
 "k": "X volta porque foi demitido injustamente. Y não fez nada errado e retorna para o cargo que tinha antes: recondução.",
 "w": [
-"A vaga é de X.",
-"Y não cometeu falta.",
-"Quem se reintegra é X.",
+"A vaga é de X, que voltou por ordem da Justiça.",
+"Y não cometeu falta, então não pode ser demitido.",
+"Reintegrado é quem foi demitido errado, ou seja, X.",
 "",
-"Perder a vaga não aposenta."
+"Perder a vaga não dá direito a aposentadoria."
 ],
 "b": "CF, art. 41, § 2º"
 },
@@ -1313,11 +1313,11 @@
 "c": 1,
 "k": "Ele está parado, então recebe conforme o tempo que trabalhou: proporcional.",
 "w": [
-"Quem paga é o próprio ente.",
+"Quem paga é o próprio ente onde ele trabalha.",
 "",
-"Integral era antes, não é a regra atual.",
-"Não é um valor fixo.",
-"Ele recebe, sim."
+"Integral não é a regra atual; o valor segue o tempo de serviço.",
+"Não é valor fixo, depende do tempo de cada um.",
+"Ele fica sem trabalhar, mas continua recebendo."
 ],
 "b": "CF, art. 41, § 3º"
 },
@@ -1467,10 +1467,10 @@
 "c": 4,
 "k": "Doença leve que não atrapalha o trabalho não tira a vaga. A lei pergunta só se a pessoa está apta para aquele cargo.",
 "w": [
-"Não há essa punição.",
-"Seria absurdo aposentar quem está apto.",
-"\"Qualquer doença\" vai além da lei.",
-"A lei não exige isso.",
+"Ninguém vai para o fim da lista por doença leve.",
+"Não faz sentido aposentar quem está apto a trabalhar.",
+"Exagera: só a doença que impede o trabalho tira a vaga.",
+"A lei não exige tratar antes de ser nomeado.",
 ""
 ],
 "b": "Lei Municipal 412/1995, art. 13, §§ 1º e 2º"
@@ -1489,11 +1489,11 @@
 "c": 2,
 "k": "Quer mais prazo? Peça por escrito e explique. O interessado faz o requerimento.",
 "w": [
-"Os outros não opinam.",
-"O edital não muda.",
+"Os outros aprovados não precisam concordar.",
+"O edital continua o mesmo; só muda o prazo dele.",
 "",
-"Não precisa de juiz.",
-"Residência não importa."
+"Basta pedir à Administração, sem ir ao juiz.",
+"O que se exige é o pedido com motivo, não onde mora."
 ],
 "b": "Lei Municipal 412/1995, art. 12, § 1º"
 },
@@ -1511,11 +1511,11 @@
 "c": 1,
 "k": "A enchente não foi culpa dele. A lei abre exceção para força maior, então o vínculo continua.",
 "w": [
-"A nomeação e a posse foram regulares.",
+"A nomeação foi correta, não há o que anular.",
 "",
-"A lei traz a exceção.",
-"Não houve abandono.",
-"Não há corte assim na lei."
+"Há exceção, sim: a força maior, como a enchente.",
+"Abandonar é sumir porque quer, e ele ficou ilhado.",
+"A lei não prevê cortar metade do salário."
 ],
 "b": "Lei Municipal 412/1995, art. 14, § 2º"
 },

@@ -235,11 +235,11 @@
 "c": 3,
 "k": "Quem apaga o número esconde a origem da arma. A lei pune com o artigo 16.",
 "w": [
-"Não houve menor nem descuido.",
-"Não houve tiro.",
-"A posse simples não envolve raspar.",
+"Omissão é deixar a arma ao alcance de menor.",
+"Ninguém atirou no caso.",
+"Posse simples é ter arma permitida em casa.",
 "",
-"Raspar não é vender."
+"Raspar número não é vender arma."
 ],
 "b": "Lei 10.826/2003, art. 16, § 1º, I"
 },
@@ -367,11 +367,11 @@
 "c": 2,
 "k": "Ordem para decorar: 12 posse, 14 porte, 15 disparo, 16 restrito.",
 "w": [
-"15 é o disparo.",
-"16 é o uso restrito.",
+"O 15 é o disparo de arma.",
+"O 16 é a arma de uso restrito.",
 "",
-"20 é o aumento de pena.",
-"14 é o porte, a troca mais comum."
+"O 20 é o aumento de pena.",
+"O 14 é o porte, a troca mais comum em prova."
 ],
 "b": "Lei 10.826/2003, art. 12"
 },
@@ -455,11 +455,11 @@
 "c": 1,
 "k": "Na rua é porte. Sem autorização, ilegal.",
 "w": [
-"Posse seria em casa.",
+"Posse é ter a arma em casa ou no trabalho.",
 "",
-"Omissão exige descuido com menor.",
-"Disparo exige tiro.",
-"Comércio exige venda."
+"Omissão é deixar a arma ao alcance de menor.",
+"Disparo exige que ele atire.",
+"Comércio é vender arma, e ele só andava com ela."
 ],
 "b": "Lei 10.826/2003, art. 14"
 },
@@ -1379,10 +1379,10 @@
 "c": 4,
 "k": "Arma na mão de adolescente, dada por adulto: artigo 16.",
 "w": [
-"14 seria entregar a um adulto.",
-"13 é descuido, e aqui foi de propósito.",
-"15 é disparo.",
-"12 é guardar em casa.",
+"O 14 seria entregar a outro adulto.",
+"O 13 é descuido, e aqui ele entregou de propósito.",
+"O 15 é disparar a arma.",
+"O 12 é guardar arma em casa.",
 ""
 ],
 "b": "Lei 10.826/2003, art. 16, § 1º, V"
@@ -2105,11 +2105,11 @@
 "c": 1,
 "k": "Sem a proibição, o juiz pode fixar fiança.",
 "w": [
-"A pena não mudou.",
+"O STF mexeu na fiança, não no tamanho da pena.",
 "",
-"Justiça militar não julga civil nesses casos.",
-"Os crimes continuam.",
-"Não existe fiança em dobro por isso."
+"Quem decide continua sendo o juiz comum.",
+"Os dois crimes continuam valendo.",
+"O STF liberou a fiança, não criou fiança em dobro."
 ],
 "b": "STF, ADI 3.112"
 },
@@ -2149,11 +2149,11 @@
 "c": 3,
 "k": "Arma e balas do mesmo tipo, no mesmo lugar: um crime só.",
 "w": [
-"Nada estava na rua.",
-"O contexto é um, então não se conta duas vezes.",
-"Sem registro é crime.",
+"O 14 é andar na rua, e estava tudo em casa.",
+"Mesma hora e mesmo lugar contam como um crime só.",
+"Ter arma sem registro é crime.",
 "",
-"Nada é de uso restrito."
+"O 16 é uso restrito, e tudo ali era permitido."
 ],
 "b": "STJ; Lei 10.826/2003, art. 12"
 },
@@ -2171,11 +2171,11 @@
 "c": 2,
 "k": "Permitida é 12, restrita é 16. Artigos diferentes, dois crimes.",
 "w": [
-"Estava tudo em casa.",
-"As duas condutas são crime.",
+"O 14 é andar na rua, e estava tudo em casa.",
+"Arma irregular em casa é crime, não só multa.",
 "",
-"Ninguém atirou.",
-"A restrita não cabe no 12."
+"Ninguém atirou, e o 15 é o disparo.",
+"A arma restrita tem artigo próprio, não cabe no 12."
 ],
 "b": "STJ; Lei 10.826/2003, arts. 12 e 16"
 },

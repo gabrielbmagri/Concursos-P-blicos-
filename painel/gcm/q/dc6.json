@@ -60,9 +60,9 @@
 "k": "Se não é locomoção nem dado pessoal, é mandado de segurança.",
 "w": [
 "É documento de licença ou de soltura.",
-"É ordem para prender.",
-"É recurso para o STJ.",
-"É ordem para procurar algo.",
+"É a ordem para prender alguém, não um remédio.",
+"É recurso ao STJ, não ação para proteger direito.",
+"É a ordem para procurar algo em um lugar.",
 ""
 ],
 "b": "CF, art. 5º, LXIX"
@@ -147,11 +147,11 @@
 "c": 3,
 "k": "Ninguém perde liberdade ou bens no improviso. Tem que haver processo dentro da lei.",
 "w": [
-"Aviso sozinho não basta.",
-"A vítima não decide.",
-"Fiança é outra coisa.",
+"Avisar antes não basta; é preciso processo e defesa.",
+"A vítima não decide quem perde a liberdade.",
+"Fiança é o dinheiro para responder em liberdade.",
 "",
-"Cartório não julga."
+"Cartório registra, não julga ninguém."
 ],
 "b": "CF, art. 5º, LIV"
 },
@@ -257,11 +257,11 @@
 "c": 3,
 "k": "Meio ilegal, prova fora.",
 "w": [
-"Delegado não legaliza.",
-"Mesmo verdadeira, não entra.",
-"Nem em crime grave.",
+"O delegado não consegue tornar legal o que é ilegal.",
+"Mesmo que mostre a verdade, foi obtida de forma ilegal.",
+"Crime grave não libera tortura nem invasão de casa.",
 "",
-"Pressa não justifica."
+"Pressa não dá licença para desrespeitar a lei."
 ],
 "b": "CF, art. 5º, LVI"
 },
@@ -368,10 +368,10 @@
 "k": "Acabaram os recursos. A decisão ficou definitiva.",
 "w": [
 "",
-"É só uma etapa.",
-"É o começo do processo.",
-"Inquérito é investigação.",
-"Flagrante é o início."
+"Ouvir a vítima é uma etapa do meio.",
+"Receber a denúncia abre o processo, não encerra.",
+"O inquérito é a investigação, antes do processo.",
+"O flagrante vem lá no começo, antes do processo."
 ],
 "b": "CF, art. 5º, LVII"
 },
@@ -412,10 +412,10 @@
 "k": "O crime está acontecendo: não dá tempo de pedir ordem. Qualquer um pode prender.",
 "w": [
 "",
-"Vale a qualquer hora.",
-"Qualquer pessoa pode.",
-"Mandado é a outra porta.",
-"A vítima não autoriza."
+"Crime não tem hora, e o flagrante também não.",
+"Qualquer pessoa pode prender em flagrante.",
+"O mandado é para quando não há flagrante.",
+"A vítima não precisa dar licença para a prisão."
 ],
 "b": "CF, art. 5º, LXI"
 },
@@ -477,11 +477,11 @@
 "c": 2,
 "k": "São os 3T+H: sem fiança e sem perdão.",
 "w": [
-"É o contrário: prescrevem e não têm fiança.",
-"A ação é pública.",
+"É o avesso: eles prescrevem, em regra, e não têm fiança.",
+"Quem processa é o Ministério Público, não a vítima.",
 "",
-"São punidos com prisão.",
-"São dos mais graves."
+"São crimes com prisão, e prisão longa.",
+"Estão entre os crimes mais graves que existem."
 ],
 "b": "CF, art. 5º, XLIII"
 },
@@ -521,11 +521,11 @@
 "c": 2,
 "k": "É direito, não afronta.",
 "w": [
-"Não há crime em calar.",
-"O advogado continua.",
+"Ficar calado não é desobedecer, é usar um direito.",
+"Quem se cala continua tendo advogado.",
 "",
-"Silêncio não é confissão.",
-"Não há multa."
+"Silêncio não vale como confissão.",
+"Ninguém paga multa por exercer um direito."
 ],
 "b": "CF, art. 5º, LXIII"
 },
@@ -895,10 +895,10 @@
 "c": 4,
 "k": "Discriminar é ferir direito fundamental. A lei tem que punir.",
 "w": [
-"Comércio não é o tema.",
-"Nem beleza da cidade.",
-"Nem símbolos.",
-"Trânsito também não.",
+"O texto protege pessoas e direitos, não negócios.",
+"A beleza da cidade não é o tema do artigo.",
+"Bandeira e brasão não são direitos fundamentais.",
+"Regra de trânsito está no Código de Trânsito.",
 ""
 ],
 "b": "CF, art. 5º, XLI"
@@ -1071,11 +1071,11 @@
 "c": 1,
 "k": "Até acabar o último recurso.",
 "w": [
-"Ainda cabe recurso.",
+"Dessa sentença ainda cabe recurso.",
 "",
-"É o começo do processo.",
-"É só suspeita formal.",
-"Prisão não é condenação."
+"A denúncia só abre o processo.",
+"Indiciar é só dizer que há suspeita.",
+"Quem foi preso em flagrante ainda não foi julgado."
 ],
 "b": "CF, art. 5º, LVII"
 },
@@ -1116,10 +1116,10 @@
 "k": "Ilegal: relaxa. Legal, mas sem necessidade: liberdade provisória. Duas situações, dois nomes.",
 "w": [
 "",
-"Ilegal não se mantém.",
-"Trocou tudo por punição.",
-"Quem decide é o juiz.",
-"Comandante e prefeito não decidem prisão."
+"Prisão ilegal tem de acabar na hora, não esperar a sentença.",
+"Fiança e trabalho comunitário não consertam prisão ilegal.",
+"Quem relaxa ou solta é o juiz, não o delegado nem a família.",
+"Comandante e prefeito não decidem sobre prisão."
 ],
 "b": "CF, art. 5º, LXV e LXVI"
 },
@@ -1160,10 +1160,10 @@
 "k": "Inafiançável: não dá para pagar e sair. Só isso.",
 "w": [
 "",
-"A pena depende do caso.",
-"Advogado todos têm.",
-"Recurso também cabe.",
-"Não é prisão perpétua, que é proibida."
+"O juiz calcula a pena conforme o caso.",
+"Todo réu tem direito a advogado, em qualquer crime.",
+"Recurso continua cabendo; só a fiança é que não.",
+"Prisão perpétua é proibida no Brasil."
 ],
 "b": "CF, art. 5º, XLII a XLIV"
 },
@@ -1269,11 +1269,11 @@
 "c": 2,
 "k": "\"Data\" é dado. Quer dado seu? Habeas data.",
 "w": [
-"É para locomoção.",
-"É para falta de norma.",
+"Protege o ir e vir, e aqui ninguém está preso.",
+"Serve quando falta uma norma, e aqui faltam dados.",
 "",
-"É para proteger o patrimônio público.",
-"É para prisão ilegal."
+"Serve para defender o patrimônio de todos, não dado pessoal.",
+"Serve para prisão ilegal, e aqui não há prisão."
 ],
 "b": "CF, art. 5º, LXXII"
 },
@@ -1357,10 +1357,10 @@
 "c": 4,
 "k": "Para salvar a liberdade, qualquer um pode pedir: vizinho, amigo, o próprio preso.",
 "w": [
-"Também dispensa procuração.",
-"Não precisa ser da família.",
-"É gratuito.",
-"HC dispensa advogado.",
+"Não precisa de procuração assinada pelo preso.",
+"Qualquer pessoa pode pedir, não só a família.",
+"É de graça, não há custas.",
+"O habeas corpus é o único que dispensa advogado.",
 ""
 ],
 "b": "CPP, art. 654"
@@ -1445,10 +1445,10 @@
 "c": 4,
 "k": "Regra do jogo vale em todo jogo: no fórum e na repartição.",
 "w": [
-"Vai além do crime.",
-"Vai além do júri.",
-"Vai além do trabalho.",
-"Vai além do inquérito.",
+"Vale também fora do crime, como em processo de multa.",
+"O júri é só um dos lugares onde ele vale.",
+"Vale também fora da Justiça do Trabalho.",
+"Vale no processo inteiro, não só na investigação.",
 ""
 ],
 "b": "CF, art. 5º, LIV e LV"
@@ -1577,11 +1577,11 @@
 "c": 1,
 "k": "A associação precisa ter pelo menos um ano, para não nascer só para o processo.",
 "w": [
-"Dois meses é menos ainda.",
+"Dois meses fica bem abaixo de um ano.",
 "",
-"Dez anos também.",
-"Cinco anos é muito além.",
-"Seis meses é pouco."
+"Dez anos é muito mais do que a Constituição pede.",
+"Cinco anos é mais do que a Constituição pede.",
+"Seis meses é só metade do tempo exigido."
 ],
 "b": "CF, art. 5º, LXX, \"b\""
 },
@@ -1621,11 +1621,11 @@
 "c": 3,
 "k": "Ou é flagrante e vai para a delegacia, ou está livre. Não existe meio-termo dentro da viatura.",
 "w": [
-"Não há esse limite na lei.",
-"Advogado não é condição.",
-"Água não legaliza.",
+"A lei não dá seis horas para segurar alguém na viatura.",
+"A ilegalidade existe com ou sem advogado.",
+"Dar água é o mínimo, não torna a prisão legal.",
 "",
-"Educar não é prender."
+"Guarda não prende para dar lição."
 ],
 "b": "CF, art. 5º, LXI e LXII"
 },
@@ -1665,10 +1665,10 @@
 "c": 1,
 "k": "Só é culpado quando não cabe mais recurso nenhum. Antes disso, é inocente.",
 "w": [
-"Ainda cabem recursos.",
+"Depois da segunda instância ainda cabem recursos.",
 "",
-"Indiciar é suspeitar.",
-"Denúncia é só o começo do processo.",
+"Indiciar é dizer que há suspeita, não que há culpa.",
+"Receber a denúncia é só começar o processo.",
 "Confissão precisa ser conferida com outras provas."
 ],
 "b": "CF, art. 5º, LVII"
@@ -1995,11 +1995,11 @@
 "c": 1,
 "k": "Pior que usar uma prova irregular é condenar um inocente. Por isso, excepcionalmente, se admite.",
 "w": [
-"A vítima não decide.",
+"Quem decide é o juiz, não a vítima.",
 "",
-"É tese do processo penal.",
-"Para o réu há exceção.",
-"Não gera."
+"A exceção nasceu justamente no processo penal.",
+"Em regra é proibido, mas para salvar inocente há exceção.",
+"Quem prova que é inocente não é condenado por isso."
 ],
 "b": "Doutrina; CF, art. 5º, LVI"
 },
@@ -2039,10 +2039,10 @@
 "c": 4,
 "k": "São 120 dias, cerca de quatro meses. De janeiro a fim de junho já passou.",
 "w": [
-"Prazo existe e venceu.",
-"O prazo não é 180.",
-"Está fora, mas o prazo é 120, não 30.",
-"Nem um ano.",
+"Tem prazo, sim, e ele já acabou.",
+"O prazo é de 120 dias, não de 180.",
+"Está fora mesmo, mas porque passou de 120 dias, não de 30.",
+"O prazo é de 120 dias, bem menos que um ano.",
 ""
 ],
 "b": "Lei 12.016/2009, art. 23"
@@ -2105,10 +2105,10 @@
 "c": 4,
 "k": "Não precisa de advogado nem de dinheiro. Os dois avisos estão errados.",
 "w": [
-"Há dois.",
-"Há também o do advogado.",
-"Os erros são outros.",
-"Há também o da taxa.",
+"Habeas corpus é livre e de graça, então há erro.",
+"Faltou contar a exigência de advogado, que também é errada.",
+"O cartaz nem fala em órgão ou horário errado.",
+"Faltou contar a taxa, que também é errada.",
 ""
 ],
 "b": "CF, art. 5º, LXVIII e LXXVII; CPP, art. 654"
@@ -2128,10 +2128,10 @@
 "k": "Crime só por lei federal. Estado não pode criar.",
 "w": [
 "",
-"Tratado não cria crime assim.",
-"Tem valor, mas crime é outra coisa.",
-"Município também não.",
-"Decreto menos ainda."
+"Crime no Brasil nasce de lei federal, não de tratado.",
+"O respeito importa, mas isso não cria crime sozinho.",
+"O Município também não pode criar crime.",
+"Decreto é ato do Executivo e vale menos que lei."
 ],
 "b": "CF, arts. 5º, XXXIX, e 22, I"
 },

@@ -38,9 +38,9 @@
 "k": "Monopólio é só um poder fazer. No nuclear, só a União.",
 "w": [
 "A União fiscaliza e também explora.",
-"Município não divide o controle.",
-"Estado não explora.",
-"Não é negócio livre.",
+"O Município não divide esse controle.",
+"Nenhum Estado divide essa atividade com a União.",
+"Não é negócio aberto a qualquer empresa.",
 ""
 ],
 "b": "CF, art. 21, XXIII"
@@ -764,10 +764,10 @@
 "k": "SIPRON é o plano para a hora do perigo: quem avisa, quem retira, quem protege.",
 "w": [
 "",
-"Minério é com a INB.",
-"Depósito é com a CNEN.",
-"Ele não opera usinas.",
-"Multar é com a ANSN."
+"Tirar minério nuclear é com a INB.",
+"Construir depósito de rejeito é com a CNEN.",
+"O SIPRON planeja a emergência, não vende energia.",
+"Multar operador de reator é com a ANSN."
 ],
 "b": "Lei 12.731/2012, arts. 2º e 3º"
 },
@@ -1621,10 +1621,10 @@
 "c": 4,
 "k": "Paga em dinheiro ou com parte do que vender.",
 "w": [
-"A INB não isenta tributo.",
-"Não.",
-"O monopólio não sai da União.",
-"Cargo exige concurso.",
+"A INB não tem poder para perdoar imposto da cidade.",
+"A lei não prevê pagar com terreno da União.",
+"O monopólio é da União e não se entrega a ninguém.",
+"Cargo efetivo só se ganha por concurso.",
 ""
 ],
 "b": "Lei 14.514/2022, art. 4º"
@@ -1666,10 +1666,10 @@
 "k": "A vítima mostra o dano e de onde veio. Não precisa mostrar o erro.",
 "w": [
 "",
-"Seguro não tira direito.",
-"Precisa da ligação.",
-"Intenção não importa.",
-"O dano tem que provar."
+"Existir seguro até facilita o pagamento.",
+"É preciso ligar o dano à atividade nuclear.",
+"Se nem culpa se exige, muito menos intenção.",
+"Do dano ela precisa: sem prejuízo não há indenização."
 ],
 "b": "CF, art. 21, XXIII, \"d\""
 },
@@ -1731,11 +1731,11 @@
 "c": 1,
 "k": "O Município aguenta o incômodo e recebe por isso, todo mês.",
 "w": [
-"Quem responde é a CNEN ou o titular.",
+"Quem responde pelo dano é a CNEN ou o dono do rejeito.",
 "",
-"Importar é proibido.",
-"Não é ele quem paga.",
-"Quem fiscaliza é a ANSN."
+"Trazer rejeito de fora do país é proibido.",
+"A remoção é paga por quem cuida do rejeito.",
+"Quem licencia e fiscaliza é a ANSN."
 ],
 "b": "Lei 10.308/2001, art. 34"
 },
@@ -1753,11 +1753,11 @@
 "c": 3,
 "k": "A União tem o monopólio, a INB executa e pode contratar empresas para ajudar.",
 "w": [
-"O minério é da União.",
-"Pode, sim, contratar.",
-"Município não autoriza.",
+"O minério nuclear é da União, não do Estado.",
+"A lei permite que ela contrate empresas para ajudar.",
+"A Câmara da cidade não libera nem barra a lavra.",
 "",
-"É empresa pública, com pessoal pela CLT."
+"É empresa pública, com empregados pela CLT."
 ],
 "b": "Lei 14.514/2022, arts. 2º a 6º"
 },
@@ -1841,11 +1841,11 @@
 "c": 1,
 "k": "Meio e fim são da CNEN, e ela paga mesmo sem culpa.",
 "w": [
-"A ANSN só fiscaliza.",
+"A ANSN fiscaliza, mas não é ela que indeniza.",
 "",
-"Não é do Município.",
-"Culpa não precisa ser provada.",
-"Esse responde no depósito inicial."
+"Receber o depósito não torna a cidade responsável.",
+"A vítima não precisa provar culpa.",
+"O gerador responde no depósito inicial, não nesses."
 ],
 "b": "Lei 10.308/2001, arts. 19 e 20"
 },
@@ -1863,10 +1863,10 @@
 "c": 4,
 "k": "Acidente aconteceu ali? O Estado manda a polícia vigiar.",
 "w": [
-"A lei fala em guarda policial.",
-"Não são elas.",
-"Onde moram não importa.",
-"Ela não tem polícia.",
+"A lei fala em guarda policial, não em vigilante particular.",
+"A lei dá essa tarefa ao Estado, não ao Exército.",
+"Vale onde foi o acidente, não onde as vítimas moram.",
+"A CNEN é técnica e não tem polícia.",
 ""
 ],
 "b": "Lei 10.308/2001, arts. 30 e 31"
@@ -2149,10 +2149,10 @@
 "c": 4,
 "k": "O sítio é dele, mas o urânio debaixo é da União.",
 "w": [
-"Imposto não resolve.",
-"O subsolo não é do dono.",
-"Prefeitura não autoriza.",
-"Vale em todo lugar.",
+"Pagar imposto não transforma o proibido em permitido.",
+"O dono da terra não é dono do minério embaixo dela.",
+"A prefeitura não pode liberar o que é da União.",
+"A regra vale no país todo, com ou sem usina por perto.",
 ""
 ],
 "b": "CF, art. 177, V; Lei 14.514/2022, arts. 2º e 4º"

@@ -104,10 +104,10 @@
 "k": "Lei importante pede maioria forte: dois terços.",
 "w": [
 "",
-"Metade dos presentes é maioria simples.",
-"Um terço é pouco.",
+"Metade dos presentes é maioria simples, usada em lei comum.",
+"Um terço não chega nem à metade; a lei pede dois terços.",
 "Congresso não vota lei de cidade, e três quintos é da emenda.",
-"Não precisa de todos."
+"Não precisa de unanimidade: um terço pode ficar contra."
 ],
 "b": "CF, art. 29"
 },
@@ -235,11 +235,11 @@
 "c": 2,
 "k": "Brasília, no Distrito Federal.",
 "w": [
-"É capital de Goiás.",
-"Foi a primeira capital.",
+"Fica perto, mas é a capital de Goiás.",
+"Foi a primeira capital, no tempo da colônia.",
 "",
-"Nunca foi capital do país.",
-"Foi capital até 1960."
+"É a maior cidade, mas nunca foi capital do país.",
+"Foi a capital até 1960, quando Brasília ficou pronta."
 ],
 "b": "CF, art. 18, § 1º"
 },
@@ -543,11 +543,11 @@
 "c": 1,
 "k": "O Município cuida da creche até o 9º ano.",
 "w": [
-"É das universidades.",
+"Mestrado e doutorado ficam nas universidades.",
 "",
-"É mais da União.",
-"O nome diz: federal.",
-"É das Forças Armadas."
+"Faculdade fica mais com a União e os Estados.",
+"O próprio nome diz: é da rede federal.",
+"Escola militar é das Forças Armadas."
 ],
 "b": "CF, art. 30, VI"
 },
@@ -653,11 +653,11 @@
 "c": 1,
 "k": "IPTU é o imposto da cidade, e a cidade cobra.",
 "w": [
-"Direito penal é da União.",
+"Criar crime é tarefa da União, não da cidade.",
 "",
-"Guerra é da União.",
-"Moeda é da União.",
-"Polícia Civil é do Estado."
+"Guerra é assunto do país, então é da União.",
+"Só a União fabrica dinheiro.",
+"A Polícia Civil é do Estado, não da cidade."
 ],
 "b": "CF, arts. 30, III, e 156"
 },
@@ -873,11 +873,11 @@
 "c": 2,
 "k": "Fazer a própria lei, eleger o próprio prefeito e cuidar dos próprios serviços: isso é autonomia.",
 "w": [
-"Soberania é do país.",
-"Município não responde por crime comum.",
+"Soberania é só do país inteiro, diante dos outros países.",
+"Imunidade penal é não ser punido por crime, outro assunto.",
 "",
-"Não há hierarquia entre entes.",
-"É o oposto."
+"Entre União, Estado e Município ninguém manda em ninguém.",
+"Quem cuida das próprias coisas é o contrário de dependente."
 ],
 "b": "CF, arts. 18, 29 e 30"
 },
@@ -1225,11 +1225,11 @@
 "c": 3,
 "k": "Comércio abre e fecha conforme a lei da cidade.",
 "w": [
-"Só registra empresas.",
-"Não é dele.",
-"Só negocia trabalho.",
+"A Junta só registra as empresas.",
+"O STF entendeu que o assunto é da cidade, não do Estado.",
+"Sindicato negocia jornada de trabalho, não horário de loja.",
 "",
-"Dela é o horário de banco."
+"A União define o horário dos bancos, não o das lojas."
 ],
 "b": "Súmula Vinculante 38 do STF"
 },
@@ -1335,10 +1335,10 @@
 "c": 4,
 "k": "Quem fixa é quem não recebe aquele salário: a Câmara.",
 "w": [
-"Só fiscaliza.",
-"Não depende do povo propor.",
-"Seria escolher o próprio ganho.",
-"Não manda na cidade.",
+"O Tribunal fiscaliza as contas, não propõe lei de salário.",
+"O povo pode propor leis, mas essa iniciativa é da Câmara.",
+"O prefeito estaria escolhendo o próprio salário.",
+"O governador cuida do Estado, não do salário da prefeitura.",
 ""
 ],
 "b": "CF, art. 29, V"
@@ -1380,10 +1380,10 @@
 "k": "Conta: 15 ÷ 3 = 5, vezes 2 = 10 votos.",
 "w": [
 "",
-"Cinco é só um terço.",
-"Oito é a maioria absoluta, e não basta.",
-"Doze passa do mínimo.",
-"Quinze seria unanimidade."
+"Cinco é só um terço; faltou multiplicar por dois.",
+"Oito é a maioria absoluta de 15, menos que dois terços.",
+"Doze também afasta, mas passa do mínimo pedido.",
+"Quinze seria todo mundo, e a lei não pede unanimidade."
 ],
 "b": "CF, art. 31, § 2º"
 },
@@ -1423,11 +1423,11 @@
 "c": 1,
 "k": "Do dia 1º ao dia 8 são só sete dias. O mínimo é dez.",
 "w": [
-"Dois turnos, mas perto demais.",
+"Teve dois turnos, mas sem o intervalo de dez dias.",
 "",
-"Sete não chega a dez.",
-"Unanimidade não dispensa o prazo.",
-"São dois turnos."
+"Sete dias é menos que os dez exigidos.",
+"Todos votarem a favor não dispensa o prazo.",
+"São dois turnos; o defeito está no intervalo."
 ],
 "b": "CF, art. 29"
 },
@@ -1709,11 +1709,11 @@
 "c": 2,
 "k": "IPTU é da cidade, fica na cidade.",
 "w": [
-"O da União é o imposto de renda.",
-"O do Estado é IPVA, por exemplo.",
+"A União fica com o imposto de renda, por exemplo.",
+"O Estado fica com o IPVA e o ICMS, por exemplo.",
 "",
-"Só fiscaliza.",
-"Câmara não arrecada."
+"O Tribunal confere as contas, não fica com o dinheiro.",
+"A Câmara faz leis, não arrecada imposto."
 ],
 "b": "CF, art. 156, I"
 },
@@ -1819,11 +1819,11 @@
 "c": 2,
 "k": "Crime só a União cria. O Município pode aplicar multa administrativa, não inventar crime.",
 "w": [
-"É da União, não do Estado.",
-"Quórum não resolve.",
+"O Estado também não pode; direito penal é da União.",
+"Nem com todos os votos a Câmara pode criar crime.",
 "",
-"Continua sendo crime.",
-"Ser dono da praça não dá esse poder."
+"Se a lei chama de crime, só a União pode criar, mesmo com multa.",
+"Ser dono da praça deixa cuidar dela, não criar crime."
 ],
 "b": "CF, arts. 22, I, e 30, I"
 },
@@ -1886,10 +1886,10 @@
 "k": "A cidade fica dentro do Estado, que fica dentro do Brasil. Respeita as duas Constituições.",
 "w": [
 "",
-"Faltou a federal.",
-"Lei ordinária não é o parâmetro.",
-"Regimento é regra interna.",
-"Há a estadual também."
+"Esqueceu a principal de todas, a Constituição Federal.",
+"Ela se guia por princípios de Constituição, não por lei comum.",
+"Regimento só organiza o trabalho interno das casas.",
+"O Município está dentro do Estado, então respeita a dele também."
 ],
 "b": "CF, art. 29"
 },
@@ -1930,10 +1930,10 @@
 "k": "Florestas é de todos (3). Direito penal é da União (1). Ônibus é do Município (2). Fica 3, 1, 2.",
 "w": [
 "",
-"Trocou as duas últimas.",
-"Florestas não é só da União.",
-"Começa errado.",
-"Nem só do Município."
+"Acertou florestas, mas pôs direito penal com o Município.",
+"Pôs florestas só com a União, mas todos protegem.",
+"Errou logo na primeira: florestas é competência comum.",
+"Pôs florestas só com o Município, mas todos protegem."
 ],
 "b": "CF, arts. 22, 23 e 30"
 },
@@ -2061,10 +2061,10 @@
 "c": 4,
 "k": "Mudou o nome, mas continua proibido: nem Tribunal, nem Conselho, nem órgão de contas.",
 "w": [
-"Vale para todas.",
-"Concordância não resolve.",
-"Interesse local não vence a proibição.",
-"Turnos não resolvem.",
+"A proibição vale para cidade grande e pequena.",
+"O Tribunal do Estado não pode liberar o que é vedado.",
+"O interesse local não passa por cima da proibição da Constituição.",
+"Votar duas vezes não conserta lei proibida.",
 ""
 ],
 "b": "CF, art. 31, § 4º"
@@ -2172,10 +2172,10 @@
 "k": "Brasileiro é brasileiro em qualquer cidade. Não se dá vantagem por lugar de nascimento.",
 "w": [
 "",
-"Vale para qualquer cargo.",
-"Não é interesse legítimo.",
-"Quantidade não muda.",
-"Nem no desempate."
+"A proibição vale para todo cargo público.",
+"Proteger a cidade não autoriza tratar mal o brasileiro de fora.",
+"Ter pouca gente inscrita não libera a discriminação.",
+"Nem para desempatar o lugar de nascimento pode contar."
 ],
 "b": "CF, art. 19, III"
 },

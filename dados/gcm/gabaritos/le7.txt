@@ -92,14 +92,14 @@ a9d25def|A defesa tem pelo menos 30 dias. No CTB, 30 aparece muito.|5 dias não 
 f051955a|O auto conta o fato: o quê, onde e quando.|Opinião do agente não é dado do auto.;;Valor do carro não importa.;;Passageiros não precisam constar.;;Renda do dono não interessa.
 5d695b9f|Não assinou? O auto vale igual. A assinatura é só "sempre que possível".|A falta de assinatura não anula nada.;;Não assinar é direito, não crime.;;O valor não muda.;;O carro não é apreendido por isso.
 0e9bc4ad|Matar sem querer no trânsito: 2 a 4 anos, e fica sem dirigir.|1 a 3 anos é o homicídio culposo comum.;;6 a 20 é matar de propósito.;;6 meses a 1 ano é pena de crimes menores do CTB.;;5 a 10 é racha com morte.
-088d08b1|Bebeu, dirigiu e matou: sobe para reclusão de 5 a 8.|2 a 4 é sem álcool.;;1 a 3 é baixo demais.;;6 meses a 3 anos é só por dirigir bêbado.;;12 a 30 é homicídio doloso qualificado.
+088d08b1|Bebeu, dirigiu e matou: sobe para reclusão de 5 a 8.|2 a 4 anos é para quem mata sem ter bebido.;;Fica abaixo até da pena de quem não bebeu.;;Essa é a pena de só dirigir bêbado, sem morte.;;Essa é do homicídio qualificado, com intenção de matar.
 2be2aa8f|Faixa e calçada são o lugar do pedestre. Matar ali pesa mais.|Chuva não está na lista.;;Carro alugado não muda nada.;;O tipo de rodovia não aumenta.;;O horário não aumenta.
-fcffab98|Fugir para não responder é crime próprio do CTB.|É mais que infração.;;A lei obriga a permanecer.;;Tem pena de detenção, não é só moral.;;O CTB chama de crime.
+fcffab98|Fugir para não responder é crime próprio do CTB.|Fugir do acidente é crime, vai além da multa leve.;;A lei manda ficar no local.;;Dá detenção ou multa, não só vergonha.;;O próprio CTB chama essa fuga de crime.
 942821d4|Dar a chave a quem não pode dirigir já é crime. Ninguém precisa se machucar.|Não é preciso haver acidente.;;Vale para qualquer carro.;;Emprestar de graça também é crime.;;Não é preciso haver morte.
 4b057a82|No ar, o número do crime é 0,3.|0,05 está perto da margem de tolerância.;;0,1 fica abaixo do crime.;;1 mg é bem acima do mínimo.;;0,6 confunde com os 6 decigramas do sangue.
 1ea16a50|Só participar do racha, com risco, já dá 6 meses a 3 anos.|É crime, não contravenção.;;10 a 15 não aparece nesse artigo.;;Além da multa, há detenção.;;1 a 2 meses é pouco demais.
-f953fc4e|Correr perto de escola, pondo gente em perigo, sai da multa e vira crime.|Leve ignora o perigo criado.;;Média também ignora.;;O CTB trata como crime.;;Há detenção ou multa.
-63c2873c|O juiz mandou não dirigir e ele dirigiu: crime do 307.|Peculato é servidor desviar bem público.;;É bem mais que leve.;;Dano é destruir coisa dos outros.;;O CTB chama de crime.
+f953fc4e|Correr perto de escola, pondo gente em perigo, sai da multa e vira crime.|Pôr crianças em perigo é bem mais que infração leve.;;Com perigo de dano, deixa de ser só multa.;;O CTB trata como crime, não contravenção.;;A lei prevê detenção ou multa.
+63c2873c|O juiz mandou não dirigir e ele dirigiu: crime do 307.|Peculato é o servidor desviar bem público.;;Desobedecer à suspensão é crime, não falta leve.;;Dano é destruir coisa dos outros.;;O CTB trata como crime, não contravenção.
 498eb1f3|Ficou e ajudou de verdade? Não vai preso em flagrante nem paga fiança.|Perdão depende do juiz e do caso.;;O socorro não dá desconto na multa.;;O caso ainda é investigado.;;Ele ainda pode ser julgado.
 1a88159b|A guarda pode multar, mas precisa de base: competência dada pelo Município ou convênio.|Ordem verbal não cria competência.;;O motorista não escolhe quem o fiscaliza.;;Não depende de faltar PM.;;Vale para todos, não só servidor.
 f6a01d04|Quem bateu tem cinco deveres, e sinalizar é um. Falhar dá gravíssima vezes cinco.|É gravíssima e multiplicada.;;Média é não tirar o carro quando não há vítima.;;Vezes vinte é do bloqueio proposital.;;Leve ignora que há uma vítima.
@@ -111,7 +111,7 @@ d9333ba3|Estava suspenso e dirigiu mesmo assim: perde a carteira de vez.|Pontos 
 0ba29394|Cassou, espera dois anos e refaz tudo.|Seis meses é tempo de suspensão.;;Um ano também é de suspensão.;;Cinco anos é demais.;;Três meses é de menos.
 0285512e|Bebeu e feriu gravemente: reclusão de 2 a 5.|6 meses a 2 anos é a lesão simples no trânsito.;;1 a 3 meses não aparece nesse crime.;;5 a 8 é quando há morte com álcool.;;A multa não basta para esse caso.
 8643ffca|Se bebeu, a vítima não precisa pedir. O processo anda sozinho.|Ser primário não muda a ação.;;O dono do carro não importa.;;Socorrer é bom, mas não muda a ação.;;A idade do motorista não importa.
-e24fe370|Sem perigo, sem crime. Fica a multa gravíssima.|O artigo 309 exige perigo de dano.;;Não é contravenção.;;Há multa vezes três.;;Ele não desobedeceu ordem.
+e24fe370|Sem perigo, sem crime. Fica a multa gravíssima.|O 309 só vale se houver perigo de dano.;;Hoje o assunto é do CTB, como infração.;;Há multa gravíssima multiplicada por três.;;Ele não recebeu uma ordem direta para desobedecer.
 214f8378|Mexeu na cena para enganar: inovação artificiosa.|Omissão de socorro é não ajudar.;;Fugir é sair do local, e aqui ele mexeu nele.;;Racha é disputa de velocidade.;;Ele mudou a cena, não um documento.
 63fc93a2|Sem placa ninguém identifica o carro. A pena sempre sobe.|Isentar premiaria quem se esconde.;;Agravante aumenta, mas não dobra.;;Tem efeito na pena do crime.;;Perdão não combina com isso.
 7df7b9a7|A I é falsa: remover é medida administrativa. Multa é castigo, e recolher a carteira é providência.|Inclui a I, que é falsa, e esquece a III.;;Inclui a I, que é falsa, e esquece a II.;;A II está certa, mas a III também está.;;Não podem ser as três, porque a I é falsa.
@@ -120,15 +120,15 @@ e24fe370|Sem perigo, sem crime. Fica a multa gravíssima.|O artigo 309 exige per
 1eeb7a2f|Ultrapassar onde não se vê é apostar a vida: vezes cinco.|Três é de quem dirige sem carteira.;;Dez é de quem força a passagem.;;Simples não basta para esse risco.;;Vinte é do bloqueio proposital.
 b19e3fde|Forçou no meio de dois carros que se encontram: vezes dez e suspensão.|Cinco é a ultrapassagem proibida comum.;;A multa multiplica, e há suspensão.;;Três não é o fator dessa infração.;;Vinte é do bloqueio, e cassação é outra coisa.
 855a36cf|Em serviço de urgência, ambulância para onde precisar.|A lei abre exceção para o socorro.;;O atendimento já justifica.;;O serviço é que conta, não o resultado.;;O prefeito não precisa autorizar.
-70d7a921|Grave: R$ 195,23.|R$ 293,47 é a gravíssima.;;R$ 130,16 é a média.;;R$ 88,38 é a leve.;;R$ 250,00 não existe na tabela.
-c6095ab9|A menor de todas: R$ 88,38.|R$ 53,20 é o valor antigo.;;R$ 130,16 é a média.;;R$ 195,23 é a grave.;;R$ 100,00 não existe na tabela.
+70d7a921|Grave: R$ 195,23.|R$ 293,47 é o valor da gravíssima.;;R$ 130,16 é o valor da média.;;R$ 88,38 é o valor da leve.;;R$ 250,00 não está na tabela do CTB.
+c6095ab9|A menor de todas: R$ 88,38.|R$ 53,20 é o valor antigo, de antes da mudança.;;R$ 130,16 é o valor da média.;;R$ 195,23 é o valor da grave.;;R$ 100,00 não está na tabela do CTB.
 91c683c9|Molhar pedestre de propósito é média.|Leve é buzinar fora de hora.;;Grave é não dar seta.;;Gravíssima é ameaçar o pedestre com o carro.;;O CTB prevê no artigo 171.
 e3f94c08|Ultrapassar é pela esquerda. Pela direita, média.|Leve é pouco para a manobra.;;Grave não é a natureza prevista.;;Gravíssima é passar pela direita de ônibus parado.;;Não há suspensão nesse caso.
 bd1f4824|A placa disse que não pode virar, e ele virou: grave.|Leve não alcança o risco da manobra.;;Média também fica abaixo.;;Gravíssima é furar o sinal.;;Há multa e 5 pontos.
 fd42e98c|Moto some no trânsito. A luz acesa de dia ajuda a ver. Sem ela, média.|Leve não é a natureza prevista.;;Grave é pilotar com uma mão só.;;Gravíssima é estar sem capacete.;;Não é gravíssima nem tem remoção.
 65515c75|Ciclista também tem regra. Pedalar na calçada sem permissão é média, e a bicicleta é removida.|Bicicleta não depende de CNH.;;A multa não dobra.;;É média, e há remoção.;;O CTB também vale para o ciclista.
 7697f220|As pessoas descem do ônibus e o carro passa ali. O risco leva a gravíssima.|Média é passar pela direita em geral.;;Grave ainda fica abaixo.;;Leve ignora o risco de atropelar.;;É gravíssima, e não há retenção.
-b27ffedf|Sem placa, passa primeiro quem vem da direita. Quem não respeita comete grave.|Leve é pouco para o risco de batida.;;Média também é pouco.;;Gravíssima é não respeitar o pedestre na faixa.;;Não há suspensão.
+b27ffedf|Sem placa, passa primeiro quem vem da direita. Quem não respeita comete grave.|Leve é pouco: não dar a vez pode causar batida.;;O CTB põe um degrau acima da média.;;O CTB classifica como grave, um degrau abaixo.;;Essa infração não suspende a carteira por si só.
 db696c13|Cone do trânsito é bloqueio comum: grave. Se fosse da polícia, gravíssima.|Isso é para bloqueio policial.;;É grave, e não há remoção.;;Leve ignora o bloqueio.;;Não dobra nem é gravíssima.
 f780410b|Ninguém se machucou, então tire o carro da frente. Não tirar é média.|Gravíssima é quando há vítima e o dever é descumprido.;;Leve é pouco para o trânsito parado.;;Não é grave nem suspende.;;O dever existe mesmo sem vítima.
 14084253|Esquecer é leve. Negar a entrega é desafiar o agente: gravíssima.|Leve é só não estar com o documento.;;Média fica abaixo do previsto.;;Grave também fica abaixo.;;Não é leve, e o CTB não tem advertência verbal.

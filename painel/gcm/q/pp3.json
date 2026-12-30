@@ -345,11 +345,11 @@
 "c": 1,
 "k": "Facultativa quer dizer \"se quiser\". Ninguém é obrigado a virar herói.",
 "w": [
-"A lei permite.",
+"A lei permite que qualquer pessoa prenda em flagrante.",
 "",
-"Ninguém recebe por isso.",
-"Qualquer pessoa pode.",
-"Obrigatória é para a polícia."
+"Ninguém recebe para prender em flagrante.",
+"O cidadão comum também pode, não só o policial.",
+"Obrigação é da polícia, não do cidadão comum."
 ],
 "b": "CPP, art. 301"
 },
@@ -455,10 +455,10 @@
 "c": 4,
 "k": "Em um dia, o papel está na mão dele.",
 "w": [
-"12 horas é menos que o previsto.",
-"72 passa do prazo.",
-"5 dias passa muito.",
-"48 é troca comum em prova.",
+"A lei dá um dia inteiro, não meio.",
+"72 horas é o triplo do prazo da lei.",
+"5 dias passa muito do prazo da lei.",
+"48 horas é o dobro do prazo da lei.",
 ""
 ],
 "b": "CPP, art. 306, § 2º"
@@ -610,10 +610,10 @@
 "k": "Quem entregou leva o recibo.",
 "w": [
 "",
-"O preso recebe a nota de culpa.",
-"O juiz recebe o auto.",
-"O advogado acompanha.",
-"O promotor recebe a comunicação."
+"O preso recebe a nota de culpa, não o recibo.",
+"O juiz recebe o auto de prisão.",
+"O advogado acompanha, mas não entregou o preso.",
+"O promotor recebe a comunicação da prisão."
 ],
 "b": "CPP, art. 304"
 },
@@ -631,11 +631,11 @@
 "c": 3,
 "k": "Forjado é armação contra inocente.",
 "w": [
-"Isso é o impróprio.",
-"A hora não define a espécie.",
-"Isso é o esperado.",
+"Prender depois de perseguir é o impróprio.",
+"A hora do dia não define o tipo de flagrante.",
+"Ficar esperando o crime é o flagrante esperado.",
 "",
-"Isso é o facultativo."
+"Prisão feita por cidadão comum é o facultativo."
 ],
 "b": "Doutrina; Lei 13.869/2019, art. 23"
 },
@@ -675,11 +675,11 @@
 "c": 3,
 "k": "Achado com a arma, presume-se que foi ele.",
 "w": [
-"Impróprio é perseguido.",
-"Preparado é provocado.",
-"Próprio é no ato.",
+"Impróprio é pego depois de perseguição.",
+"Preparado é quando alguém provoca o crime.",
+"Próprio é pego cometendo o crime.",
 "",
-"Forjado é armado."
+"Forjado é armação contra inocente."
 ],
 "b": "CPP, art. 302, IV"
 },
@@ -697,11 +697,11 @@
 "c": 1,
 "k": "A palavra é \"imediatamente\". Ilegal não espera.",
 "w": [
-"Multa também não.",
+"Prisão ilegal se desfaz, não se troca por multa.",
 "",
-"Não se confirma o que é ilegal.",
-"Gravidade não legaliza a prisão.",
-"Dinheiro não corrige."
+"Não se confirma o que é ilegal, nem se espera um mês.",
+"Crime grave não torna legal a prisão ilegal.",
+"Dinheiro não conserta a prisão; é preciso soltar."
 ],
 "b": "CF, art. 5º, LXV"
 },
@@ -1665,11 +1665,11 @@
 "c": 2,
 "k": "Na liberdade provisória a prisão foi certa, só não precisa continuar.",
 "w": [
-"O processo continua.",
-"Vale também para crime doloso e sem fiança.",
+"Ele sai da prisão, mas o processo continua.",
+"Vale também para crime doloso e pode vir sem fiança.",
 "",
-"Ilegal é caso de relaxamento.",
-"A vítima não decide."
+"Prisão ilegal é o caso de relaxamento.",
+"Quem decide é o juiz, não a vítima."
 ],
 "b": "CPP, art. 310, I e III"
 },
@@ -1929,11 +1929,11 @@
 "c": 1,
 "k": "Sete horas depois, sem perseguição e sem objetos: nenhuma espécie serve. O caso vai para investigação.",
 "w": [
-"O furto acaba na hora em que é feito.",
+"O furto acaba na hora em que a coisa é levada.",
 "",
-"A regra das 24 horas é lenda.",
-"Faltam os objetos.",
-"Falta a perseguição."
+"A regra das 24 horas é lenda, não está na lei.",
+"No presumido ele é achado com objetos do crime.",
+"No impróprio ele é perseguido logo após o crime."
 ],
 "b": "CPP, art. 302"
 },
@@ -2062,10 +2062,10 @@
 "k": "O texto é seco: reincidente, nega. Na prova, vá pela letra.",
 "w": [
 "",
-"O caso segue.",
-"A prisão era legal.",
-"Multa não é decisão dessa audiência.",
-"A letra da lei não permite, nem com fiança."
+"O caso continua; só a soltura é negada.",
+"Relaxar é para prisão ilegal, e esta era legal.",
+"Multa é pena, e aqui ainda não há condenação.",
+"A letra da lei manda negar, nem fiança resolve."
 ],
 "b": "CPP, art. 310, § 2º"
 },

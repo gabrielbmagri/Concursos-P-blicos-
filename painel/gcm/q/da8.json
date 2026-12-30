@@ -103,11 +103,11 @@
 "c": 2,
 "k": "Praça é de todos: uso comum do povo.",
 "w": [
-"É do Município.",
-"O dono é o Município.",
+"O enunciado diz que ela é municipal.",
+"Ela tem dono: o Município.",
 "",
-"Ela tem uso, então não é dominical.",
-"Não há serviço instalado ali."
+"Dominical é o bem parado, e a praça está em uso.",
+"Uso especial tem serviço dentro, como escola e prefeitura."
 ],
 "b": "Código Civil, art. 99, I"
 },
@@ -367,11 +367,11 @@
 "c": 2,
 "k": "Usucapião é ganhar a propriedade por cuidar e ficar por muito tempo. Só não vale com bem público.",
 "w": [
-"Aluguel não dá propriedade.",
-"Leilão é forma de venda.",
+"Quem aluga paga para usar, mas não vira dono.",
+"No leilão se compra; na usucapião se ganha pelo tempo.",
 "",
-"Multa é punição.",
-"Troca é permuta."
+"Multa é castigo, não faz ninguém dono.",
+"Trocar imóveis é permuta, outro contrato."
 ],
 "b": "Código Civil, arts. 102 e 1.238"
 },
@@ -698,10 +698,10 @@
 "k": "O bar vai ocupar sozinho um pedaço do que é de todos. Precisa do \"sim\" do Município.",
 "w": [
 "",
-"A calçada não é dele.",
-"A Federal não cuida disso.",
-"Não precisa de juiz.",
-"Calçada não se vende."
+"A calçada é de todos, não do dono do bar.",
+"Calçada é assunto da prefeitura, não da Federal.",
+"Basta a prefeitura autorizar, sem juiz.",
+"Bem de uso comum não se vende."
 ],
 "b": "Doutrina"
 },
@@ -763,11 +763,11 @@
 "c": 1,
 "k": "Chegou ao Município e ficou parado, sem função: dominical.",
 "w": [
-"Não tem serviço.",
+"Uso especial seria se virasse escola ou posto.",
 "",
-"Ninguém deu uso ao povo.",
-"Agora é do Município.",
-"Ele existe e tem dono."
+"Uso comum seria se virasse praça ou rua.",
+"Agora o dono é o Município, então é público.",
+"O bem existe e tem dono, só está sem função."
 ],
 "b": "Código Civil, arts. 99, III, e 1.822"
 },
@@ -1027,11 +1027,11 @@
 "c": 2,
 "k": "Quem recebe algo precário já sabe que pode acabar amanhã. Em regra, sem indenização.",
 "w": [
-"A lei permite.",
-"O imóvel nem é dele.",
+"A lei permite: precário é o que pode acabar.",
+"Ele só usava o imóvel, nunca foi dono.",
 "",
-"A própria Administração revoga.",
-"\"Sempre\" e \"em dobro\" exageram."
+"A própria Administração revoga, sem ir ao juiz.",
+"\"Sempre\" e \"em dobro\" exageram, a lei não diz isso."
 ],
 "b": "Bens públicos, uso por particulares"
 },
@@ -1138,10 +1138,10 @@
 "k": "A escola saiu e a lei tirou a função do terreno. Sem função, dominical.",
 "w": [
 "",
-"Era, quando havia a escola.",
-"Nunca é do prefeito.",
-"Não virou praça.",
-"Continua do Município."
+"Era de uso especial enquanto a escola funcionava.",
+"Bem público não passa para o nome do prefeito.",
+"Uso comum seria se virasse praça ou rua.",
+"Continua do Município, só mudou de classe."
 ],
 "b": "Código Civil, arts. 99, III, e 101"
 },
@@ -1159,11 +1159,11 @@
 "c": 2,
 "k": "Imóvel público é do povo, e quem representa o povo é a Câmara. Ela precisa autorizar.",
 "w": [
-"O juiz não participa.",
-"O Conselho cuida de crianças.",
+"A venda é decisão da cidade, não passa pelo juiz.",
+"O Conselho Tutelar cuida de crianças e adolescentes.",
 "",
-"A Guarda não decide venda.",
-"Vizinho não autoriza."
+"A Guarda protege o bem, mas não decide a venda.",
+"Vizinho não precisa concordar com a venda."
 ],
 "b": "Lei 14.133/2021, art. 76, I"
 },
@@ -1489,11 +1489,11 @@
 "c": 2,
 "k": "Faltava a terceira classe: dominicais.",
 "w": [
-"Também não.",
-"Não são bens públicos.",
+"Herança é um jeito de receber o bem, não uma classe.",
+"Particular não é bem público do Município.",
 "",
-"O foco é o Município.",
-"Não existe essa classe."
+"A guarda é municipal e protege bens do Município.",
+"Não existe classe de bem público chamada \"estrangeiro\"."
 ],
 "b": "Lei 13.022/2014, art. 4º, parágrafo único"
 },
@@ -1511,11 +1511,11 @@
 "c": 1,
 "k": "Fechar para reformar é cuidar do que é de todos. Há motivo e é temporário.",
 "w": [
-"Continua pública.",
+"Praça em obra continua sendo do povo.",
 "",
-"Não perdeu a função.",
-"O uso pode ser limitado com razão.",
-"Não há dano que obrigue a indenizar todos."
+"Depois da obra ela volta a ser praça.",
+"O uso pode parar por um tempo, com boa razão.",
+"Fechar para melhorar não causa dano a indenizar."
 ],
 "b": "Doutrina"
 },
@@ -1621,10 +1621,10 @@
 "c": 4,
 "k": "Areia, mar e calçada são de todos.",
 "w": [
-"Não têm dono particular.",
-"A Marinha fiscaliza, não usa sozinha.",
-"Não abrigam serviço.",
-"Têm uso.",
+"Ninguém é dono da areia nem do mar.",
+"A Marinha fiscaliza, mas a praia é de todos.",
+"Uso especial tem serviço instalado, como escola.",
+"Dominical fica parado, e a orla vive cheia.",
 ""
 ],
 "b": "Código Civil, art. 99, I"
@@ -1775,11 +1775,11 @@
 "c": 3,
 "k": "Há órgãos públicos montados com jeito de empresa. Os bens deles, em regra, também são dominicais.",
 "w": [
-"Seria uso comum.",
-"Teriam uso especial.",
-"Vigilância não muda a classe.",
+"Rua onde passa carro é de uso comum.",
+"Hospital e escola em uso são bens de uso especial.",
+"Ter guarda na porta não muda a classe do bem.",
 "",
-"Idade não classifica."
+"A idade do prédio não muda a classe dele."
 ],
 "b": "Código Civil, art. 99, parágrafo único"
 },
@@ -2194,10 +2194,10 @@
 "k": "Conte a escadinha: 98 conceito, 99 classes, 100 e 101 venda, 102 usucapião, 103 uso pago ou grátis.",
 "w": [
 "",
-"As três classes estão no 99.",
-"Usucapião é o 102.",
-"Uso pago ou grátis é o 103.",
-"Inalienável é o 100."
+"As três classes estão no art. 99.",
+"A proibição de usucapião está no art. 102.",
+"O uso pago ou gratuito está no art. 103.",
+"A inalienabilidade está no art. 100."
 ],
 "b": "Código Civil, arts. 98 a 103"
 }

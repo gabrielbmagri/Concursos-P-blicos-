@@ -126,10 +126,10 @@
 "k": "Guarda é 153. Decore junto: 190 polícia, 192 ambulância, 193 bombeiro, 199 defesa civil.",
 "w": [
 "",
-"199 é da Defesa Civil.",
-"193 é dos Bombeiros.",
-"190 é da Polícia Militar.",
-"192 é do SAMU."
+"O 199 chama a Defesa Civil.",
+"O 193 chama os Bombeiros.",
+"O 190 chama a Polícia Militar.",
+"O 192 chama a ambulância do SAMU."
 ],
 "b": "Lei 13.022/2014, art. 17"
 },
@@ -1335,11 +1335,11 @@
 "c": 1,
 "k": "Passou de 500 mil, 0,2%. Quanto maior a cidade, menor a porcentagem.",
 "w": [
-"0,4% é das pequenas.",
+"0,4% é para cidade de até 50 mil habitantes.",
 "",
-"1% está fora da lei.",
-"0,3% é da faixa do meio.",
-"0,5% também."
+"1% não aparece em nenhuma faixa da lei.",
+"0,3% é para cidade entre 50 mil e 500 mil habitantes.",
+"0,5% não aparece em nenhuma faixa da lei."
 ],
 "b": "Lei 13.022/2014, art. 7º, III"
 },
@@ -1401,11 +1401,11 @@
 "c": 2,
 "k": "Ouvidoria ouve tudo: bronca, ideia e elogio. E devolve resposta.",
 "w": [
-"Tiro é com a formação.",
-"Demitir exige processo, e não é com ela.",
+"Tiro se aprende na formação do guarda.",
+"Demissão depende de processo e não é tarefa da ouvidoria.",
 "",
-"Ela não comanda.",
-"Crime é com o juiz."
+"Na falta do comandante, assume quem o substitui, não a ouvidoria.",
+"Quem julga crime é o juiz."
 ],
 "b": "Lei 13.022/2014, art. 13, II"
 },
@@ -1423,11 +1423,11 @@
 "c": 3,
 "k": "São só 20 servidores, mas usam arma. Usou arma, precisa de corregedoria.",
 "w": [
-"População não é o critério.",
-"O tamanho dispensa só quem não tem arma.",
-"Aqui é obrigatória.",
+"O que conta é efetivo ou arma, não a população.",
+"O número só dispensa a guarda que não usa arma.",
+"Com arma de fogo ela é obrigatória.",
 "",
-"Proibida nunca."
+"A lei nunca proíbe ter corregedoria."
 ],
 "b": "Lei 13.022/2014, art. 13, I"
 },
@@ -1555,9 +1555,9 @@
 "c": 4,
 "k": "Emergência na frente dela? Atende ou chama quem atenda, na hora.",
 "w": [
-"Não precisa de ordem.",
-"Socorro é de graça.",
-"Em 24 horas já é tarde.",
+"Em emergência ninguém espera ordem do prefeito.",
+"Socorro público não é cobrado na hora.",
+"Em 24 horas já seria tarde demais.",
 "A vida vale mais que saber de quem é o prédio.",
 ""
 ],
@@ -2105,11 +2105,11 @@
 "c": 1,
 "k": "Limítrofe é quem faz divisa. Só vizinho de verdade.",
 "w": [
-"Partido não conta.",
+"O partido do prefeito não entra na regra.",
 "",
-"Tamanho não conta.",
-"Não precisa ser capital.",
-"Turismo não conta."
+"Podem ter tamanhos bem diferentes.",
+"Cidade pequena também pode se consorciar.",
+"Ser cidade de turismo não é exigência."
 ],
 "b": "Lei 13.022/2014, art. 8º"
 },
@@ -2127,10 +2127,10 @@
 "c": 4,
 "k": "\"Poderá\" é pode, não deve. O prefeito escolhe.",
 "w": [
-"É permitido.",
-"Deputado não cria conselho municipal.",
-"É da cidade, e não obrigatório.",
-"O juiz não participa.",
+"A lei permite: diz que o Município \"poderá\" criar.",
+"Deputado federal não cria conselho municipal.",
+"O órgão é da cidade, e o Estado não é obrigado a criar.",
+"O juiz não participa dessa criação.",
 ""
 ],
 "b": "Lei 13.022/2014, art. 13, § 1º"

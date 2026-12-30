@@ -125,11 +125,11 @@
 "c": 1,
 "k": "Pena de peso: 2 a 12 anos. Vale para os quatro grandes: peculato, concussão e as duas corrupções.",
 "w": [
-"6 a 20 é o homicídio.",
+"Essa é a faixa do homicídio simples.",
 "",
-"4 a 10 é de alguns furtos.",
-"3 meses a 1 ano é da prevaricação.",
-"1 a 4 é baixo demais."
+"Essa faixa é de alguns furtos, não da concussão.",
+"Essa é a pena da prevaricação, bem mais leve.",
+"É menos que a pena da lei para um crime tão grave."
 ],
 "b": "CP, art. 316"
 },
@@ -170,10 +170,10 @@
 "k": "Exigir é mandar. É o verbo da concussão.",
 "w": [
 "",
-"Receber é da passiva.",
-"Retardar é da prevaricação.",
-"Oferecer é da ativa.",
-"Solicitar é da passiva."
+"Receber também é da corrupção passiva.",
+"Retardar é atrasar o serviço, na prevaricação.",
+"Oferecer é do particular, na corrupção ativa.",
+"Solicitar é pedir, e isso é corrupção passiva."
 ],
 "b": "CP, arts. 316, 317, 319 e 333"
 },
@@ -235,11 +235,11 @@
 "c": 3,
 "k": "Um domingo de eleição já basta. Para a lei penal ele é funcionário público.",
 "w": [
-"A diária não importa.",
-"Não tem relação com militar.",
-"Ele responde, sim.",
+"Receber ou não diária não muda nada para a lei penal.",
+"Mesário não tem relação com carreira militar.",
+"Ele responde pelos crimes de funcionário, sim.",
 "",
-"Naquele dia ele exerce função pública."
+"No dia da eleição ele exerce função pública."
 ],
 "b": "CP, art. 327"
 },
@@ -411,11 +411,11 @@
 "c": 3,
 "k": "Força ou medo. Um dos dois tem de aparecer.",
 "w": [
-"Omissão é ficar parado.",
-"Fraude é enganar.",
-"Engano é outra coisa.",
+"Omissão é ficar parado, e resistir é reagir.",
+"Fraude é enganar, e resistir é enfrentar.",
+"Engano não enfrenta ninguém; falta força ou medo.",
 "",
-"Promessa é da corrupção."
+"Promessa de vantagem é da corrupção ativa."
 ],
 "b": "CP, art. 329"
 },
@@ -1203,11 +1203,11 @@
 "c": 3,
 "k": "Ele pagou com medo. Quem é forçado é vítima.",
 "w": [
-"Vítima não participa.",
-"Ele não ofereceu.",
-"Prevaricação é de funcionário.",
+"Quem sofre a exigência não é parceiro do crime.",
+"Ele não ofereceu nada, foi forçado a pagar.",
+"Prevaricação é do funcionário que falha por interesse pessoal.",
 "",
-"Peculato é de funcionário."
+"Peculato é do funcionário que pega bem do cargo."
 ],
 "b": "CP, arts. 316 e 333"
 },
@@ -1225,11 +1225,11 @@
 "c": 1,
 "k": "Aceitou a promessa, já era. O presente é detalhe.",
 "w": [
-"Aceitar já completa.",
+"Aceitar a promessa já completa o crime.",
 "",
-"Ele não exigiu.",
-"Aceitar promessa está na lei.",
-"Há vantagem prometida."
+"Na concussão ele exigiria, e aqui só aceitou.",
+"Aceitar promessa está escrito na lei como crime.",
+"Prevaricação não tem presente no meio."
 ],
 "b": "CP, art. 317"
 },
@@ -1247,11 +1247,11 @@
 "c": 2,
 "k": "Usou o cargo para se vingar. Sentimento pessoal é prevaricação.",
 "w": [
-"Não houve vantagem.",
-"Não ficou com bem público.",
+"Ninguém ofereceu nem pediu vantagem.",
+"Ele não ficou com dinheiro nem objeto público.",
 "",
-"Ele não exigiu nada.",
-"Desacato é do cidadão."
+"Ele não exigiu nada do ex-amigo.",
+"Desacato é de quem ofende o funcionário."
 ],
 "b": "CP, art. 319"
 },
@@ -1313,11 +1313,11 @@
 "c": 1,
 "k": "No doloso não extingue, mas devolver logo diminui.",
 "w": [
-"O crime já aconteceu.",
+"O crime já aconteceu quando ele pegou o bem.",
 "",
-"A intenção continua a mesma.",
-"Tem efeito, sim.",
-"Extinguir é só no culposo."
+"Devolver depois não muda a intenção que ele teve.",
+"Devolver cedo ajuda, sim: reduz a pena.",
+"Apagar a punição só vale no peculato culposo."
 ],
 "b": "CP, arts. 16 e 312, § 3º"
 },
@@ -1401,10 +1401,10 @@
 "c": 4,
 "k": "Se a própria lei já dá multa e não fala em crime, fica só na multa.",
 "w": [
-"\"Sempre\" erra: depende da lei.",
-"Não houve ofensa.",
-"Nunca dobra por isso.",
-"Não houve violência.",
+"\"Sempre\" erra: se a lei só prevê multa, fica na multa.",
+"Desacato pede ofensa ao funcionário.",
+"A lei não dobra a pena por causa disso.",
+"Resistência pede violência ou ameaça.",
 ""
 ],
 "b": "CP, art. 330; STJ"
@@ -1555,11 +1555,11 @@
 "c": 1,
 "k": "Cargo de chefia: um terço a mais.",
 "w": [
-"Metade é mais que o previsto.",
+"Metade é mais do que o um terço da lei.",
 "",
-"Chefe não tem desconto.",
-"O cargo muda a pena.",
-"Dobro também é."
+"Chefe tem mais responsabilidade, não desconto.",
+"O cargo de chefia aumenta a pena, então muda.",
+"O dobro é bem mais do que o um terço da lei."
 ],
 "b": "CP, art. 327, § 2º"
 },
@@ -1600,10 +1600,10 @@
 "k": "Quem ajuda o guarda está no mesmo guarda-chuva da lei.",
 "w": [
 "",
-"A lei cita quem presta auxílio.",
-"Farda não é exigida.",
-"Ameaça não é ofensa.",
-"Parentesco não é exigido."
+"A lei protege também quem ajuda o funcionário.",
+"Quem ajuda não precisa de farda para ser protegido.",
+"Desacato é ofender; aqui houve ameaça.",
+"Não precisa ser parente, basta estar ajudando."
 ],
 "b": "CP, art. 329"
 },

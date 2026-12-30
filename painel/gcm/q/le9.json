@@ -213,11 +213,11 @@
 "c": 1,
 "k": "Museu e biblioteca guardam a cultura. O crime é contra o patrimônio cultural.",
 "w": [
-"Fauna são os animais.",
+"Fauna são os animais, e museu é prédio.",
 "",
-"Flora são as plantas.",
-"Fé pública é confiança em documentos.",
-"Saúde pública não é o que se destruiu."
+"Flora são as plantas, e museu é prédio.",
+"Fé pública é a confiança em documentos.",
+"Saúde pública seria, por exemplo, contaminar a água."
 ],
 "b": "Lei 9.605/1998, art. 62"
 },
@@ -433,11 +433,11 @@
 "c": 2,
 "k": "Pichar suja a cidade e a cultura. Os dois estão na mesma seção.",
 "w": [
-"Ordem tributária é imposto.",
-"Paz pública é do Código Penal.",
+"Ordem tributária trata de imposto sonegado.",
+"Paz pública está no Código Penal, não nessa lei.",
 "",
-"Flora são as plantas.",
-"Fauna são os animais."
+"Flora são as plantas, e muro é construção.",
+"Fauna são os animais, e muro é construção."
 ],
 "b": "Lei 9.605/1998, art. 65"
 },
@@ -521,11 +521,11 @@
 "c": 3,
 "k": "Morreu? Mais um sexto a um terço.",
 "w": [
-"A prisão continua.",
-"Triplo é da caça profissional.",
-"A morte pesa, sim.",
+"A prisão continua e ainda aumenta.",
+"O triplo é da caça profissional, outro artigo.",
+"A morte do animal muda a pena, para mais.",
 "",
-"Morte nunca reduz a pena."
+"Matar o animal piora o crime, não alivia."
 ],
 "b": "Lei 9.605/1998, art. 32, § 2º"
 },
@@ -587,11 +587,11 @@
 "c": 3,
 "k": "A natureza é de todos, então todos podem avisar.",
 "w": [
-"Não precisa ter cargo.",
-"Não precisa de advogado.",
-"Avisar é de graça.",
+"O aviso é direito de qualquer pessoa, não só de servidor.",
+"Avisar um crime não exige formação em Direito.",
+"Avisar as autoridades é de graça.",
 "",
-"Não precisa ser dono."
+"A natureza é de todos, não só do dono do terreno."
 ],
 "b": "Lei 9.605/1998, art. 70, § 2º"
 },
@@ -697,11 +697,11 @@
 "c": 3,
 "k": "Sem querer: 6 meses a 1 ano. De propósito: 2 a 4.",
 "w": [
-"1 a 3 é da floresta permanente.",
-"2 a 4 é o doloso.",
-"Há detenção e multa.",
+"Essa é a de destruir floresta permanente.",
+"Essa é a pena de quem põe fogo de propósito.",
+"A lei prevê detenção e multa, não só serviço.",
 "",
-"1 a 5 é do dano a parque ou reserva."
+"Essa é a do dano a parque ou reserva."
 ],
 "b": "Lei 9.605/1998, art. 41"
 },
@@ -1160,8 +1160,8 @@
 "k": "O juiz escolhe: prisão, multa ou as duas.",
 "w": [
 "",
-"A multa é possível.",
-"A lei prevê detenção.",
+"A lei permite a multa, sozinha ou junto.",
+"A lei fala em detenção, não em reclusão.",
 "Perder o imóvel não está nesse artigo.",
 "\"Sempre\" erra: podem vir separadas."
 ],
@@ -1533,11 +1533,11 @@
 "c": 1,
 "k": "Explosivo mata tudo de uma vez. Sobe metade.",
 "w": [
-"A lei ambiental é justamente a que vale.",
+"É justamente a lei ambiental que pune o fato.",
 "",
-"Morte rápida não alivia nada.",
-"Há crime também.",
-"Pichar é sujar muro."
+"Morrer rápido não alivia; morreram muitos de uma vez.",
+"Além de reparar o dano, há crime.",
+"Pichar é sujar muro ou monumento."
 ],
 "b": "Lei 9.605/1998, art. 29, § 4º, VI"
 },
@@ -1709,10 +1709,10 @@
 "c": 4,
 "k": "Culpa na flora do 38, 38-A e 40: metade.",
 "w": [
-"Culpa não dobra.",
-"Um sexto não é a fração.",
-"Continua havendo crime.",
-"Descuido pesa menos.",
+"Descuido pesa menos, então não dobra.",
+"A lei fala em metade, não em um sexto.",
+"Continua sendo crime, só que com pena menor.",
+"Sem querer é menos grave que de propósito.",
 ""
 ],
 "b": "Lei 9.605/1998, art. 38-A, parágrafo único"
@@ -1973,11 +1973,11 @@
 "c": 2,
 "k": "Conspurcar é sujar. Com spray, cola ou lama, tanto faz.",
 "w": [
-"De graça também é crime.",
-"O horário não importa.",
+"Fazer de graça também é crime.",
+"De dia ou de noite, o crime é o mesmo.",
 "",
-"Sujar já basta.",
-"O meio não importa."
+"Não precisa destruir, basta sujar.",
+"Tanto faz a tinta: cola e cartaz também sujam."
 ],
 "b": "Lei 9.605/1998, art. 65"
 },
@@ -1995,11 +1995,11 @@
 "c": 3,
 "k": "A mudança está no piso: de 3 para 6 meses.",
 "w": [
-"Continua detenção.",
-"O teto continua em 1 ano.",
-"A multa continua.",
+"Continua sendo detenção, não reclusão.",
+"O máximo continua em um ano nos dois casos.",
+"A multa continua junto com a detenção.",
 "",
-"Não é o dobro da pena toda."
+"Só o mínimo dobra; o máximo fica igual."
 ],
 "b": "Lei 9.605/1998, art. 65, caput e § 1º"
 },
@@ -2018,10 +2018,10 @@
 "k": "Prédio alugado tem dono e morador. Peça aos dois.",
 "w": [
 "",
-"A guarda não autoriza grafite em prédio privado.",
-"O MP não autoriza.",
-"Quem passa não decide.",
-"O vizinho não decide."
+"A guarda não autoriza grafite em prédio particular.",
+"Nem o Ministério Público nem o juiz precisam autorizar.",
+"Quem passa na rua não é dono do muro.",
+"O vizinho não manda no prédio dos outros."
 ],
 "b": "Lei 9.605/1998, art. 65, § 2º"
 },
@@ -2105,11 +2105,11 @@
 "c": 1,
 "k": "5 anos é muito mais que 2. Fora do Juizado.",
 "w": [
-"O MP move a ação.",
+"Quem processa é o Ministério Público, não o dono do cão.",
 "",
-"Transação também só até 2 anos.",
-"Há reclusão.",
-"Termo só até 2 anos."
+"Transação penal é para pena máxima de até 2 anos.",
+"A pena é reclusão, com multa e perda da guarda.",
+"Termo circunstanciado é para pena máxima de até 2 anos."
 ],
 "b": "Lei 9.605/1998, art. 32, § 1º-A; Lei 9.099/1995, art. 61"
 },
@@ -2413,11 +2413,11 @@
 "c": 2,
 "k": "62 destrói, 63 muda a cara, 65 suja. Do pior para o mais leve.",
 "w": [
-"O 63 exige bem protegido.",
-"O 62 e o 63 são reclusão.",
+"O 63 só vale para bem protegido por lei.",
+"O 62 e o 63 são reclusão; só o 65 é detenção.",
 "",
-"Só o 62 admite culpa.",
-"Está tudo trocado."
+"Só o 62 pune quem age por descuido.",
+"Embaralhou os três: pichar é o 65 e destruir é o 62."
 ],
 "b": "Lei 9.605/1998, arts. 62, 63 e 65"
 },
@@ -2480,10 +2480,10 @@
 "k": "Fogo de propósito e poluição de propósito: os dois são reclusão.",
 "w": [
 "",
-"Os dois são detenção.",
-"Os dois são detenção.",
-"Os dois são detenção.",
-"A caça é detenção, só o cão é reclusão."
+"Mata Atlântica e poluição sem querer são detenção.",
+"Maus-tratos a cavalo e fogo sem querer são detenção.",
+"Pichar e destruir floresta permanente são detenção.",
+"Só o do cão é reclusão; a caça é detenção."
 ],
 "b": "Lei 9.605/1998, arts. 29, 32, 38, 38-A, 41, 54 e 65"
 },
@@ -2655,11 +2655,11 @@
 "c": 1,
 "k": "29 é a licença, 32 é a crueldade. Um só para silvestre, outro para todos.",
 "w": [
-"Nenhum dos dois é só disso.",
+"Os dois protegem muito mais animais do que isso.",
 "",
-"O 29 é detenção, e o 32 tem prisão também.",
-"Está trocado.",
-"O 29 exclui a pesca."
+"O 29 é detenção, e o 32 também tem prisão.",
+"Inverteu: a caça é o 29, e os maus-tratos, o 32.",
+"O próprio 29 deixa a pesca de fora."
 ],
 "b": "Lei 9.605/1998, arts. 29 e 32"
 },
@@ -2677,10 +2677,10 @@
 "c": 4,
 "k": "Podou mal, sem querer: culpa, e metade da pena.",
 "w": [
-"A lei prevê a forma culposa.",
-"O artigo é de detenção.",
-"Descuido pesa menos.",
-"Há crime também.",
+"A lei prevê, sim, a forma por descuido nesse artigo.",
+"O artigo fala em detenção, não em reclusão.",
+"Quem age sem querer recebe pena menor.",
+"Além da multa administrativa, há crime.",
 ""
 ],
 "b": "Lei 9.605/1998, art. 38, parágrafo único"
@@ -2699,11 +2699,11 @@
 "c": 2,
 "k": "A lei usa a palavra \"agravante\". O juiz pesa isso ao fixar a pena.",
 "w": [
-"O crime existe mesmo sem isso.",
-"Agrava, não extingue.",
+"O crime existe mesmo sem espécie ameaçada.",
+"Deixa a situação pior, não livra ninguém.",
 "",
-"Não vira outro crime.",
-"Triplo é da caça profissional."
+"Não vira crime novo; só pesa na pena deste.",
+"O triplo é da caça profissional, outro artigo."
 ],
 "b": "Lei 9.605/1998, art. 40, § 2º"
 },
@@ -2721,11 +2721,11 @@
 "c": 3,
 "k": "A terra é dele, o ar e a mata são de todos.",
 "w": [
-"Também não reduz.",
-"Ser dono não libera o fogo.",
-"Ele fez de propósito.",
+"Não há desconto por a terra ser dele.",
+"Ser dono da terra não dá direito de queimar a mata.",
+"Ele pôs fogo de propósito, então não é descuido.",
 "",
-"O Município não ateou o fogo."
+"Quem ateou o fogo foi ele, não o Município."
 ],
 "b": "Lei 9.605/1998, art. 41; CF, art. 225"
 },

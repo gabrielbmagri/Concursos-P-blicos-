@@ -81,10 +81,10 @@
 "c": 4,
 "k": "Três palavras: civil, uniformizada e armada. A troca preferida da banca é \"militar\".",
 "w": [
-"Obedece ao prefeito.",
-"Usa uniforme e pode ter arma.",
-"Guarda não é militar.",
-"É pública.",
+"Ela obedece ao prefeito, não ao Exército.",
+"A guarda usa uniforme e pode andar armada.",
+"A guarda é civil; militares são PM e bombeiros.",
+"É órgão público da cidade, não empresa contratada.",
 ""
 ],
 "b": "Livro Azul, item 5.2"
@@ -147,11 +147,11 @@
 "c": 3,
 "k": "A primeira parte só distrai. A pergunta é o telefone da guarda: 153.",
 "w": [
-"190 é da Polícia Militar.",
-"193 é dos Bombeiros.",
-"192 é do SAMU.",
+"O 190 chama a Polícia Militar.",
+"O 193 chama os Bombeiros.",
+"O 192 chama a ambulância do SAMU.",
 "",
-"199 é da Defesa Civil."
+"O 199 chama a Defesa Civil."
 ],
 "b": "Livro Azul, item 5.8"
 },
@@ -741,11 +741,11 @@
 "c": 1,
 "k": "Corregedoria corrige, ouvidoria ouve. As duas precisam existir.",
 "w": [
-"O conselho não substitui.",
+"O conselho ajuda, mas não faz o papel delas.",
 "",
-"A corregedoria também é, e não é da Civil.",
-"A ouvidoria também é.",
-"Não são opção."
+"Faltou a corregedoria, que é da própria guarda.",
+"A ouvidoria também é necessária, não é opcional.",
+"As duas são necessárias, não ficam à escolha."
 ],
 "b": "Livro Azul, item 5.3"
 },
@@ -1160,10 +1160,10 @@
 "k": "Trabalhar junto sem perder a própria cara e missão.",
 "w": [
 "",
-"Treinar junto ajuda.",
-"Quem comanda é o Município.",
-"O uniforme é dela.",
-"Integrar é compartilhar."
+"Treinar junto é parte da integração.",
+"Quem comanda a guarda é o Município, não a PF.",
+"A guarda mantém o próprio uniforme.",
+"Integrar é trocar informação, não esconder."
 ],
 "b": "Livro Azul, fundamento 4"
 },
@@ -1731,11 +1731,11 @@
 "c": 3,
 "k": "Luz acesa avisa: tem guarda aqui.",
 "w": [
-"Bateria não é o ponto.",
-"A ideia é ser visto.",
-"Sempre.",
+"A visibilidade vale mais que poupar bateria.",
+"A ideia é prevenir sendo visto, não pegar de surpresa.",
+"No patrulhamento comum as luzes também ficam ligadas.",
 "",
-"De noite é que mais precisa."
+"À noite a luz aparece ainda mais e afasta o ladrão."
 ],
 "b": "Livro Azul, POP Patrimônio Público"
 },
@@ -1841,11 +1841,11 @@
 "c": 3,
 "k": "Primeiro ano, formar. Segundo ano, cuidar de mulher e escola.",
 "w": [
-"Guarda não substitui a PM.",
-"Guarda é órgão público.",
-"Escola é da educação.",
+"A guarda soma forças com a PM, não a substitui.",
+"Guarda é órgão público, não vira empresa.",
+"Escola continua com a Secretaria de Educação.",
 "",
-"Elas são permanentes."
+"Ouvidoria e corregedoria existem para ficar."
 ],
 "b": "Livro Azul, PLAMUSP"
 },
@@ -1907,10 +1907,10 @@
 "c": 4,
 "k": "Pergunte: é de dentro ou de fora? É bom ou ruim? Falta de viatura é de dentro e é ruim: fraqueza.",
 "w": [
-"É bom e vem de dentro.",
-"Ameaça vem de fora.",
-"É bom e vem de fora.",
-"Meta é aonde se quer chegar.",
+"Força é boa e vem de dentro, como equipe treinada.",
+"Ameaça vem de fora, como o aumento do crime na região.",
+"Oportunidade é boa e vem de fora, como verba federal.",
+"Meta é aonde se quer chegar, não um problema.",
 ""
 ],
 "b": "Livro Azul, planejamento; análise SWOT"
@@ -1973,11 +1973,11 @@
 "c": 2,
 "k": "Volta de afastamento: 8 (3). Formação: 476 (1). Anual: 80 (2). Fica 3, 1, 2.",
 "w": [
-"Começa errado.",
-"Trocou as duas últimas.",
+"476 horas é a formação, e a primeira da lista é a volta.",
+"Começou certo, mas trocou formação com estágio anual.",
 "",
-"Afastamento não é 476.",
-"Afastamento não é 80."
+"476 horas é o curso de formação, não a volta do afastado.",
+"80 horas é o estágio anual, não a volta do afastado."
 ],
 "b": "Livro Azul, itens 5.4 e 6"
 },

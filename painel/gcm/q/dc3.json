@@ -192,10 +192,10 @@
 "k": "Tombar é proteger, não derrubar. O dono continua, mas com regras.",
 "w": [
 "",
-"É vender.",
-"Confisco toma o bem.",
-"É tirar o inquilino.",
-"É ganhar pelo tempo."
+"Leilão é vender a quem der mais.",
+"Confisco toma o bem do dono, e aqui ele continua dono.",
+"Despejo é tirar o inquilino do imóvel.",
+"Usucapião é virar dono pelo tempo de posse."
 ],
 "b": "CF, art. 216, § 1º; Decreto-Lei 25/1937"
 },
@@ -213,11 +213,11 @@
 "c": 2,
 "k": "Usina nuclear mexe com o país inteiro. O lugar é escolhido por lei federal.",
 "w": [
-"A cidade não decide isso.",
-"Contrato não basta.",
+"Afeta o país todo, então a cidade não decide sozinha.",
+"Combinar com a empresa não substitui a lei.",
 "",
-"O Estado também não.",
-"Muito menos portaria."
+"O Estado também não decide o lugar de usina nuclear.",
+"Portaria é ato pequeno; aqui se exige lei federal."
 ],
 "b": "CF, art. 225, § 6º"
 },
@@ -479,9 +479,9 @@
 "w": [
 "Comida típica não tem ligação com quartel.",
 "",
-"Nem com imposto.",
-"Nem com eleição.",
-"Nem com energia nuclear."
+"Comida típica não tem ligação com imposto.",
+"Comida típica não tem ligação com eleição.",
+"Comida típica não tem ligação com usina nuclear."
 ],
 "b": "CF, art. 216, II"
 },
@@ -565,10 +565,10 @@
 "c": 4,
 "k": "Dinossauro é paleontologia. Vaso antigo é arqueologia.",
 "w": [
-"Fóssil se toca, então é material.",
-"Nem tem ligação com voto.",
-"Fóssil não é moeda.",
-"Nem com quartel.",
+"Fóssil é uma peça que se toca, então é material.",
+"Fóssil não tem ligação com voto.",
+"Fóssil conta a história da vida, não é dinheiro.",
+"Fóssil não tem ligação com quartel.",
 ""
 ],
 "b": "CF, art. 216, V"
@@ -609,11 +609,11 @@
 "c": 1,
 "k": "O poder público fica com o bem e paga por ele.",
 "w": [
-"Isenção é outra coisa.",
+"Desconto de imposto é incentivo, não troca de dono.",
 "",
-"Multa não transfere.",
-"Isso é registro ou inventário.",
-"Não proíbe visita."
+"Multar castiga o dono, mas o bem continua dele.",
+"Anotar em livro é o registro ou o inventário.",
+"Ela protege o bem, não fecha a porta ao público."
 ],
 "b": "CF, arts. 5º, XXIV, e 216, § 1º"
 },
@@ -654,10 +654,10 @@
 "k": "Usina nuclear, lei federal. Sempre.",
 "w": [
 "",
-"Também não.",
-"O Estado também não.",
-"A cidade não decide.",
-"A guarda muito menos."
+"Vizinhos não decidem sobre energia nuclear.",
+"O governador também não escolhe onde fica a usina.",
+"A Câmara da cidade não escolhe onde fica a usina.",
+"Portaria da guarda só organiza o serviço interno."
 ],
 "b": "CF, art. 225, § 6º"
 },
@@ -961,11 +961,11 @@
 "c": 1,
 "k": "Empresa também paga: no crime, na multa e no conserto.",
 "w": [
-"Confessar não livra.",
+"Confessar pode ajudar, mas não apaga a sanção.",
 "",
-"Comete, segundo a Constituição.",
-"Há também as punições.",
-"O STF não exige isso."
+"A Constituição diz que empresa também comete crime ambiental.",
+"Além de pagar, pode sofrer multa e pena.",
+"O STF aceita punir a empresa mesmo sem o diretor."
 ],
 "b": "CF, art. 225, § 3º; STF, RE 548.181"
 },
@@ -983,11 +983,11 @@
 "c": 1,
 "k": "Causou dano ambiental, repara. Não adianta dizer \"foi sem querer\" nem \"foi a chuva\".",
 "w": [
-"O risco integral não aceita essa desculpa.",
+"No risco integral, chuva forte não serve de desculpa.",
 "",
-"Culpa também não.",
-"Paga o dano inteiro.",
-"Dolo não importa aqui."
+"Nem culpa leve nem grave precisa ser provada.",
+"A multa é uma conta, e reparar o dano é outra.",
+"Não importa se quis ou não: causou, repara."
 ],
 "b": "CF, art. 225, § 3º; Lei 6.938/1981, art. 14, § 1º"
 },
@@ -1269,11 +1269,11 @@
 "c": 3,
 "k": "A casa é dele, mas a história é de todos. Precisa de licença do órgão que protege.",
 "w": [
-"Vizinho não autoriza.",
-"A PM não cuida disso.",
-"Congresso não vê isso.",
+"Vizinho não precisa concordar com a obra.",
+"A PM cuida de segurança, não de fachada.",
+"O Congresso não analisa reforma de casa.",
 "",
-"Não se vota reforma."
+"O povo não vota sobre a reforma de uma casa."
 ],
 "b": "DL 25/1937, art. 17"
 },
@@ -1357,11 +1357,11 @@
 "c": 3,
 "k": "A multa é só uma parte. Falta limpar a baía e, se for crime, responder.",
 "w": [
-"O valor não importa.",
-"Não encerra.",
-"Empresa responde e repara.",
+"Multa alta também não substitui limpar a baía.",
+"A multa é só uma das três contas; faltam reparar e responder.",
+"Empresa responde por crime ambiental e repara o dano.",
 "",
-"Não precisa haver morte."
+"O dano ao mar já basta, sem precisar de morte."
 ],
 "b": "CF, art. 225, § 3º"
 },
@@ -1489,11 +1489,11 @@
 "c": 2,
 "k": "Quem lucra com a atividade paga o prejuízo dela.",
 "w": [
-"Não é vale-poluição.",
-"Ninguém é preso sem processo.",
+"Pagar não compra licença para sujar.",
+"Ninguém é preso sem processo, nem o poluidor.",
 "",
-"É justamente o que se quer evitar.",
-"Não é prêmio."
+"É isso que ele evita: o povo pagar pelo lucro de um.",
+"Não é prêmio, é a conta do estrago."
 ],
 "b": "CF, art. 225, § 3º; Lei 6.938/1981, art. 4º, VII"
 },
@@ -2039,11 +2039,11 @@
 "c": 1,
 "k": "Medida provisória é do Presidente sozinho e vale na hora. Para reduzir proteção, o STF quer lei debatida.",
 "w": [
-"Urgência também não.",
+"A pressa não dispensa a lei debatida.",
 "",
-"Força de lei não basta aqui.",
-"A conversão não salva.",
-"Vale sempre."
+"Valer desde a edição é o perigo: o dano viria antes do debate.",
+"Mesmo convertida depois, começou pelo caminho errado.",
+"A regra vale todo ano, com ou sem eleição."
 ],
 "b": "CF, art. 225, § 1º, III; STF, ADI 4.717"
 },
@@ -2062,10 +2062,10 @@
 "k": "Aumentar a proteção é bom, então é mais fácil: o mesmo tipo de ato que criou serve.",
 "w": [
 "",
-"Ampliar é permitido.",
-"Ele cuida de contas.",
-"Só para reduzir ou suprimir.",
-"Não chega a tanto."
+"Aumentar a proteção é permitido e desejado.",
+"O Tribunal de Contas olha gastos, não limites de parque.",
+"A lei só é exigida para diminuir ou acabar com o parque.",
+"Aumentar parque não mexe no texto da Constituição."
 ],
 "b": "Lei 9.985/2000, art. 22, § 6º"
 },

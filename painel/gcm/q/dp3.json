@@ -235,11 +235,11 @@
 "c": 2,
 "k": "Comprar gado furtado para vender: 3 a 8 anos.",
 "w": [
-"6 a 10 é o roubo.",
-"1 a 4 é baixo demais.",
+"Essa é a faixa do roubo, que tem violência ou ameaça.",
+"É menor que a pena que a lei dá para receptação de animal.",
 "",
-"2 a 5 era a pena antiga.",
-"1 a 6 meses é o dano simples."
+"Era a pena antiga desse crime, e ainda falta a multa.",
+"Essa é a do dano simples, crime bem mais leve."
 ],
 "b": "CP, art. 180-A"
 },
@@ -345,11 +345,11 @@
 "c": 2,
 "k": "155 é furto, e o roubo vem logo depois, no 157.",
 "w": [
-"312 é peculato.",
-"163 é dano.",
+"O 312 é o peculato, do funcionário público.",
+"O 163 é o dano, quebrar a coisa dos outros.",
 "",
-"157 é roubo.",
-"180 é receptação."
+"O 157 é o roubo, com violência ou ameaça.",
+"O 180 é a receptação, comprar coisa de crime."
 ],
 "b": "CP, art. 155"
 },
@@ -368,10 +368,10 @@
 "k": "157, o famoso \"um cinco sete\".",
 "w": [
 "",
-"163 é dano.",
-"158 é extorsão.",
-"171 é estelionato.",
-"155 é furto."
+"O 163 é o dano, quebrar a coisa dos outros.",
+"O 158 é a extorsão, obrigar a vítima a entregar algo.",
+"O 171 é o estelionato, enganar para lucrar.",
+"O 155 é o furto, sem violência nem ameaça."
 ],
 "b": "CP, art. 157"
 },
@@ -389,11 +389,11 @@
 "c": 1,
 "k": "De noite ninguém vigia. Pena maior.",
 "w": [
-"Nunca reduz.",
+"De noite a vítima está mais frágil, então a pena sobe.",
 "",
-"O efeito é aumentar de metade.",
-"Só vira roubo com violência ou ameaça.",
-"Continua crime."
+"Tem efeito, sim: a pena aumenta de metade.",
+"Só vira roubo com violência ou ameaça, não pela hora.",
+"Continua sendo furto, só que com pena maior."
 ],
 "b": "CP, art. 155, § 1º"
 },
@@ -433,10 +433,10 @@
 "c": 4,
 "k": "Dois contra um assusta mais. De um terço a metade.",
 "w": [
-"Nunca reduz.",
-"A pena continua.",
-"O triplo não existe aqui.",
-"Dobro é da arma restrita.",
+"Agir em grupo piora a situação, não alivia.",
+"Ninguém fica livre da pena por ter agido junto.",
+"A lei não prevê triplo para o roubo em grupo.",
+"O dobro é para a arma de fogo de uso restrito ou proibido.",
 ""
 ],
 "b": "CP, art. 157, § 2º, II"
@@ -543,11 +543,11 @@
 "c": 3,
 "k": "É para quem faz negócio com coisa furtada.",
 "w": [
-"Religião e política não entram.",
-"Estudo não entra.",
-"Vida militar não entra.",
+"Religião ou política não tornam a receptação mais grave.",
+"Estudar não é negócio, e a lei mira quem lucra com isso.",
+"Ser militar não é o que a lei exige; é ter comércio.",
 "",
-"Esporte não entra."
+"Praticar esporte não tem relação com vender coisa furtada."
 ],
 "b": "CP, art. 180, §§ 1º e 2º"
 },
@@ -852,10 +852,10 @@
 "k": "Golpe pelo celular ou computador: 4 a 10 anos.",
 "w": [
 "",
-"3 a 6 não é dessa conduta.",
-"1 a 4 é pena antiga.",
-"2 a 8 é a fraude sem aparelho.",
-"6 a 10 é o roubo."
+"Essa faixa não é a do golpe por celular ou computador.",
+"Essa faixa é do furto simples de antes da mudança da lei.",
+"É a do furto com fraude comum, sem usar aparelho eletrônico.",
+"É a do roubo, que exige violência ou ameaça."
 ],
 "b": "CP, art. 155, § 4º-B"
 },
@@ -1071,11 +1071,11 @@
 "c": 2,
 "k": "Estragou coisa particular, sem nada mais grave. A vítima é que decide processar.",
 "w": [
-"Receptação é com o MP.",
-"Bem público é com o MP.",
+"Receptação não depende da vítima, o Ministério Público age.",
+"O bem é de todos, então quem processa é o Ministério Público.",
 "",
-"Roubo é com o MP.",
-"Furto é com o MP."
+"Roubo é grave: o Ministério Público age por conta própria.",
+"Furto qualificado não depende da vítima para ter processo."
 ],
 "b": "CP, art. 167"
 },
@@ -1115,11 +1115,11 @@
 "c": 2,
 "k": "Comprar o que foi furtado do povo: pena dobrada.",
 "w": [
-"Nunca reduz.",
-"O bem público muda a pena.",
+"Comprar bem público furtado piora a pena, nunca alivia.",
+"Muda, sim, porque o bem é do povo.",
 "",
-"Um terço também é pouco.",
-"Um sexto é pouco."
+"Um terço não é o que a lei prevê: ela dobra a pena.",
+"Um sexto não é o que a lei prevê: ela dobra a pena."
 ],
 "b": "CP, art. 180, § 6º"
 },
@@ -1137,11 +1137,11 @@
 "c": 3,
 "k": "Quem compra o cabo faz o bairro ficar sem luz. Pena em dobro.",
 "w": [
-"Dano é outro crime.",
-"Há prisão também.",
-"Nunca reduz.",
+"Dano é quebrar a coisa; aqui ele comprou coisa furtada.",
+"Receptação dá prisão e multa, não só multa.",
+"O prejuízo atinge o bairro todo, então a pena sobe.",
 "",
-"Um sexto é pouco."
+"A lei não fala em um sexto: manda dobrar."
 ],
 "b": "CP, art. 180, § 7º"
 },
@@ -1357,11 +1357,11 @@
 "c": 2,
 "k": "Achado não é roubado, mas também não é seu. Tem 15 dias para devolver.",
 "w": [
-"Ficar com ela é crime, sim.",
-"Não houve ameaça.",
+"Ficar com ela sem procurar o dono é crime, sim.",
+"Não houve ameaça nem violência contra ninguém.",
 "",
-"Ele não tirou de ninguém.",
-"Não veio de um crime."
+"No furto se tira de alguém, e aqui a carteira estava perdida.",
+"A carteira foi perdida, não veio de um crime."
 ],
 "b": "CP, art. 169, p.ú., II"
 },
@@ -1445,11 +1445,11 @@
 "c": 3,
 "k": "Arma furtada vai parar no crime. 4 a 10 anos.",
 "w": [
-"1 a 6 é o furto simples.",
-"6 a 10 é o roubo.",
-"1 a 6 meses é o dano.",
+"Essa é a pena do furto simples, de coisa comum.",
+"Essa é a do roubo, que tem violência ou ameaça.",
+"Essa é a do dano simples, bem mais leve.",
 "",
-"2 a 8 é o qualificado comum."
+"Essa é a do furto qualificado comum, sem arma."
 ],
 "b": "CP, art. 155, § 7º, II"
 },
