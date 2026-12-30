@@ -13,7 +13,14 @@
 "projetor."
 ],
 "c": 2,
-"k": "Entrada envia dados ao computador; saída mostra o resultado. Tela sensível ao toque faz os dois.",
+"k": "Pense na direção da informação. No teclado, ela sai de você e entra na máquina: é entrada.",
+"w": [
+"O monitor comum só mostra a imagem: saída.",
+"A impressora comum recebe do computador e põe no papel: saída.",
+"",
+"A caixa de som entrega o áudio a você: saída.",
+"O projetor joga a imagem na parede: saída."
+],
 "b": "Periféricos"
 },
 {
@@ -28,7 +35,14 @@
 "navegador."
 ],
 "c": 3,
-"k": "Software é a parte lógica: programas e sistema operacional.",
+"k": "Hardware é o que você pode chutar; software é o que você só pode xingar. Peça física é hardware.",
+"w": [
+"Aplicativo é um programa que faz uma tarefa.",
+"Firmware é um programa gravado dentro da peça.",
+"Software são os programas, que você não toca.",
+"",
+"Navegador é um programa para acessar sites."
+],
 "b": "Conceitos básicos"
 },
 {
@@ -43,7 +57,14 @@
 "software."
 ],
 "c": 4,
-"k": "Hardware é a parte física; software, a lógica.",
+"k": "Programa e sistema são software: existem, funcionam, mas você não pega na mão.",
+"w": [
+"Gabinete é a caixa que abriga as peças.",
+"Periféricos são aparelhos ligados ao computador, como o mouse.",
+"Hardware é a parte física da máquina.",
+"Firmware é só um tipo de software, gravado na peça.",
+""
+],
 "b": "Informática, software"
 },
 {
@@ -58,7 +79,14 @@
 "o disco rígido."
 ],
 "c": 2,
-"k": "A CPU é chamada de \"cérebro\" do computador e trabalha com a memória RAM.",
+"k": "A CPU é o cérebro: lê as ordens dos programas e executa.",
+"w": [
+"O monitor apenas mostra o resultado.",
+"A placa de rede liga o computador à rede.",
+"",
+"A fonte entrega energia às peças.",
+"O disco rígido guarda os arquivos, não executa."
+],
 "b": "Informática, hardware"
 },
 {
@@ -73,7 +101,14 @@
 "a impressora comum."
 ],
 "c": 4,
-"k": "Saída leva informação do computador para o usuário. Mouse, scanner, microfone e teclado são de entrada.",
+"k": "Saída é quando o computador entrega algo a você. A impressora entrega papel.",
+"w": [
+"O teclado leva o que você digita: entrada.",
+"O mouse envia seus movimentos à máquina: entrada.",
+"O microfone leva sua voz para dentro: entrada.",
+"O scanner leva o papel para dentro: entrada.",
+""
+],
 "b": "Informática, periféricos"
 },
 {
@@ -88,7 +123,14 @@
 "armazenamento."
 ],
 "c": 1,
-"k": "Ele captura um dado e o envia ao computador.",
+"k": "O leitor do caixa lê o código e manda o número para o computador. Informação entrando é entrada.",
+"w": [
+"Alimentação é papel da fonte de energia.",
+"",
+"Processar é trabalho da CPU.",
+"Saída seria mostrar algo a você, como o monitor.",
+"Ele lê o código, mas não guarda arquivos."
+],
 "b": "Informática, periféricos"
 },
 {
@@ -103,7 +145,14 @@
 "processamento."
 ],
 "c": 0,
-"k": "Ela captura imagens e as envia ao computador.",
+"k": "A webcam pega sua imagem e leva para dentro do computador. É entrada.",
+"w": [
+"",
+"O vídeo é guardado no disco, não na câmera.",
+"Ela só capta; não exibe nada para você.",
+"Quem mostra a imagem é o monitor, não a câmera.",
+"Quem processa é o computador."
+],
 "b": "Informática, periféricos"
 },
 {
@@ -118,7 +167,14 @@
 "entrada, somente."
 ],
 "c": 3,
-"k": "Exibe a imagem (saída) e recebe o toque (entrada).",
+"k": "Ele mostra e também recebe seu dedo. Faz os dois papéis.",
+"w": [
+"Esquece que o toque manda comandos à máquina.",
+"Tela não guarda arquivos.",
+"O cálculo continua sendo da CPU.",
+"",
+"Esquece que a tela também exibe imagem."
+],
 "b": "Informática, periféricos"
 },
 {
@@ -133,7 +189,14 @@
 "processamento."
 ],
 "c": 0,
-"k": "Digitalizar é entrada; imprimir é saída.",
+"k": "Imprimir é saída; digitalizar é entrada. A multifuncional faz os dois.",
+"w": [
+"",
+"Esquece a parte do scanner, que é entrada.",
+"Ela não serve para guardar seus arquivos.",
+"Esquece a impressão, que é saída.",
+"Processar programas é papel da CPU."
+],
 "b": "Informática, periféricos"
 },
 {
@@ -148,7 +211,14 @@
 "o Teams."
 ],
 "c": 2,
-"k": "Os demais são aplicativos, que rodam sobre o sistema operacional.",
+"k": "O sistema operacional é o dono da casa; os aplicativos são os hóspedes. O Windows manda na máquina.",
+"w": [
+"O Word é aplicativo de textos.",
+"O Excel é aplicativo de planilhas.",
+"",
+"O Chrome é aplicativo para navegar na internet.",
+"O Teams é aplicativo de reuniões e conversas."
+],
 "b": "Informática, software"
 },
 {
@@ -163,7 +233,14 @@
 "o Word."
 ],
 "c": 4,
-"k": "Aplicativo executa tarefa para o usuário. Os outros são sistemas operacionais.",
+"k": "O Word faz uma tarefa para você: escrever. Isso é aplicativo.",
+"w": [
+"O macOS é sistema operacional da Apple.",
+"O Windows é sistema operacional da Microsoft.",
+"O Linux é sistema operacional de computadores.",
+"O Android é sistema operacional de celulares.",
+""
+],
 "b": "Informática, software"
 },
 {
@@ -178,7 +255,14 @@
 "magnético."
 ],
 "c": 3,
-"k": "Ele usa memória flash, sem partes móveis, e conserva os dados sem energia.",
+"k": "Dentro do pen drive há só um chip de memória flash, sem disco nenhum.",
+"w": [
+"Os dados são digitais, em zeros e uns.",
+"Volátil perderia tudo ao ser retirado, como a RAM.",
+"Óptico é CD ou DVD, lido por laser.",
+"",
+"Magnético é o HD, com discos que giram."
+],
 "b": "Informática, armazenamento"
 },
 {
@@ -193,7 +277,14 @@
 "em nuvem."
 ],
 "c": 1,
-"k": "A leitura é feita por laser. O HD é magnético; o SSD e o pen drive, flash.",
+"k": "\"Óptico\" lembra luz: um laser lê o disco.",
+"w": [
+"Magnético é o HD tradicional.",
+"",
+"Flash é a memória do pen drive e do SSD.",
+"Voláteis perdem os dados sem energia, e o CD não perde.",
+"Nuvem é guardar em servidores pela internet."
+],
 "b": "Informática, armazenamento"
 },
 {
@@ -208,7 +299,14 @@
 "kilobyte."
 ],
 "c": 0,
-"k": "O bit vale 0 ou 1. Oito bits formam um byte.",
+"k": "O bit é o grãozinho: só vale 0 ou 1.",
+"w": [
+"",
+"Pixel é o pontinho da tela.",
+"O byte é maior: junta 8 bits.",
+"Hertz mede frequência, não informação.",
+"O kilobyte tem cerca de mil bytes."
+],
 "b": "Informática, unidades"
 },
 {
@@ -223,7 +321,14 @@
 "8 bits."
 ],
 "c": 4,
-"k": "Memorize: 1 byte = 8 bits.",
+"k": "1 byte = 8 bits. É conta que vale decorar, porque resolve muita questão.",
+"w": [
+"16 bits já são 2 bytes.",
+"10 não é o tamanho de nenhuma dessas unidades.",
+"4 bits formam só meio byte.",
+"1.024 é a passagem de byte para KB, não de bit para byte.",
+""
+],
 "b": "Informática, unidades"
 },
 {
@@ -238,7 +343,14 @@
 "GB, TB, KB, MB."
 ],
 "c": 3,
-"k": "Cada passo multiplica por 1.024 (ou por 1.000 no padrão decimal dos fabricantes).",
+"k": "Sobe de mil em mil: quilo, mega, giga, tera. \"Kilo Mega Giga Tera.\"",
+"w": [
+"Inverte GB e MB no meio da fila.",
+"Está em ordem decrescente, do maior para o menor.",
+"Começa pelo MB, mas o KB é menor.",
+"",
+"Põe os maiores na frente dos menores."
+],
 "b": "Informática, unidades"
 },
 {
@@ -253,7 +365,14 @@
 "fonte."
 ],
 "c": 1,
-"k": "É a motherboard, que interliga todas as peças.",
+"k": "É \"mãe\" porque todas as peças se ligam a ela.",
+"w": [
+"A placa de som cuida só do áudio.",
+"",
+"O gabinete é a caixa por fora.",
+"A placa de vídeo cuida só das imagens.",
+"A fonte distribui energia."
+],
 "b": "Informática, hardware"
 },
 {
@@ -268,7 +387,14 @@
 "o estabilizador da CPU."
 ],
 "c": 2,
-"k": "A fonte transforma corrente alternada em contínua.",
+"k": "A tomada entrega corrente alternada, e as peças precisam de contínua. A fonte faz essa conversão.",
+"w": [
+"A placa de rede cuida da conexão.",
+"O cooler é o ventilador que esfria.",
+"",
+"O processador executa instruções, não converte energia.",
+"O estabilizador fica fora e só regula a tensão da tomada."
+],
 "b": "Informática, hardware"
 },
 {
@@ -283,7 +409,14 @@
 "conectar o computador à rede."
 ],
 "c": 1,
-"k": "O excesso de calor reduz o desempenho e pode danificar as peças.",
+"k": "Cooler vem de \"cool\", frio. É o ventilador que não deixa a máquina cozinhar.",
+"w": [
+"Guardar arquivos é papel do disco.",
+"",
+"Vídeo é papel da placa de vídeo.",
+"Para ampliar a RAM é preciso colocar outro pente.",
+"Conectar à rede é papel da placa de rede."
+],
 "b": "Informática, hardware"
 },
 {
@@ -298,7 +431,14 @@
 "VGA."
 ],
 "c": 2,
-"k": "HDMI e VGA são de vídeo; P2, de áudio; SATA liga discos internos.",
+"k": "É o cabo azul da internet, com aquele plugue que faz \"clique\": RJ-45.",
+"w": [
+"HDMI leva imagem e som para TV ou monitor.",
+"SATA liga o disco por dentro da máquina.",
+"",
+"P2 é o plugue do fone de ouvido.",
+"VGA leva só imagem ao monitor."
+],
 "b": "Informática, conexões"
 },
 {
@@ -313,7 +453,14 @@
 "apenas áudio analógico."
 ],
 "c": 0,
-"k": "A VGA transmite só vídeo, em sinal analógico.",
+"k": "Um cabo só para tudo: imagem e som, em formato digital.",
+"w": [
+"",
+"Vídeo analógico é o VGA.",
+"Rede por cabo é o RJ-45.",
+"A função dele não é alimentar aparelhos.",
+"Áudio analógico é o cabo P2."
+],
 "b": "Informática, conexões"
 },
 {
@@ -328,7 +475,14 @@
 "RJ-45."
 ],
 "c": 3,
-"k": "USB significa barramento serial universal e admite conectar com o computador ligado.",
+"k": "USB é a entrada universal. O próprio nome diz: \"U\" de universal.",
+"w": [
+"VGA é conexão de monitor.",
+"PCI Express é encaixe de placas dentro da máquina.",
+"HDMI é conexão de vídeo e áudio.",
+"",
+"RJ-45 é o cabo de rede."
+],
 "b": "Informática, conexões"
 },
 {
@@ -343,7 +497,14 @@
 "rede."
 ],
 "c": 3,
-"k": "Ele envia comandos do usuário ao computador.",
+"k": "Você mexe, o computador recebe. É entrada.",
+"w": [
+"Ele não guarda arquivos.",
+"Quem processa é a CPU.",
+"O mouse não mostra nada a você.",
+"",
+"Mesmo sem fio, ele não liga a máquina à rede."
+],
 "b": "Periféricos"
 },
 {
@@ -358,7 +519,14 @@
 "entrada."
 ],
 "c": 0,
-"k": "Ela transmite ao usuário o som produzido pelo computador.",
+"k": "O som sai do computador e chega ao seu ouvido. Saída.",
+"w": [
+"",
+"Leitura é coisa de scanner ou leitor de disco.",
+"Quem processa é o computador.",
+"Ela toca o som, mas não o guarda.",
+"Entrada de som é o microfone."
+],
 "b": "Periféricos"
 },
 {
@@ -373,7 +541,14 @@
 "energia."
 ],
 "c": 2,
-"k": "Leva o som do ambiente para o computador.",
+"k": "Sua voz entra na máquina por ele. Entrada.",
+"w": [
+"O áudio é guardado no disco, não nele.",
+"Saída de som é a caixa ou o fone.",
+"",
+"Imprimir é papel da impressora.",
+"Energia é papel da fonte."
+],
 "b": "Periféricos"
 },
 {
@@ -388,7 +563,14 @@
 "saída."
 ],
 "c": 4,
-"k": "Exibe a imagem gerada pelo computador.",
+"k": "A imagem sai do computador e vai para a parede. Saída.",
+"w": [
+"Ele não manda informação para a máquina.",
+"Digitalizar é papel do scanner.",
+"Ele não guarda arquivos.",
+"Quem calcula é a CPU.",
+""
+],
 "b": "Periféricos"
 },
 {
@@ -403,7 +585,14 @@
 "resfriar o processador."
 ],
 "c": 3,
-"k": "É dispositivo de entrada.",
+"k": "Papel vira arquivo: isso é digitalizar.",
+"w": [
+"Imprimir é o caminho inverso, da impressora.",
+"Memória se aumenta com outro pente de RAM.",
+"Som é com a caixa de som.",
+"",
+"Resfriar é com o cooler."
+],
 "b": "Periféricos"
 },
 {
@@ -418,7 +607,14 @@
 "proteção."
 ],
 "c": 1,
-"k": "É o processador, que executa as instruções.",
+"k": "CPU é a central que processa tudo.",
+"w": [
+"Pagamento não tem relação com a peça.",
+"",
+"Imagem é papel da placa de vídeo.",
+"O \"P\" não é de impressão; isso é com a impressora.",
+"Proteger é papel do antivírus."
+],
 "b": "Hardware"
 },
 {
@@ -433,7 +629,14 @@
 "vídeo."
 ],
 "c": 0,
-"k": "O disco rígido guarda dados de forma permanente.",
+"k": "HD é o armário dos arquivos.",
+"w": [
+"",
+"Entrada de texto é o teclado.",
+"Imprimir é papel da impressora.",
+"Refrigeração é papel do cooler.",
+"Vídeo é papel da placa de vídeo e da tela."
+],
 "b": "Armazenamento"
 },
 {
@@ -448,7 +651,14 @@
 "sistema de disco óptico."
 ],
 "c": 2,
-"k": "É armazenamento sem partes móveis.",
+"k": "O primeiro S é de \"solid\": sólido, sem peça que se mexe.",
+"w": [
+"O S não é de som; ele guarda arquivos.",
+"Ele armazena; não é aparelho de saída.",
+"",
+"Ele guarda dados, mas a sigla não fala em segurança.",
+"Disco óptico é CD ou DVD."
+],
 "b": "Armazenamento"
 },
 {
@@ -463,7 +673,14 @@
 "restrito."
 ],
 "c": 1,
-"k": "É a memória de trabalho do computador, volátil.",
+"k": "Aleatório quer dizer: vai direto a qualquer ponto, sem seguir fila.",
+"w": [
+"O R não fala de repetição.",
+"",
+"O R não fala de tamanho reduzido.",
+"Remoto é acesso a distância.",
+"O R não fala de restrição."
+],
 "b": "Memória"
 },
 {
@@ -478,7 +695,14 @@
 "saída."
 ],
 "c": 4,
-"k": "Só exibe imagens. Com toque, é entrada e saída.",
+"k": "O monitor comum só mostra. Se tivesse toque, seria os dois.",
+"w": [
+"Tela não guarda arquivos.",
+"Rede é papel da placa de rede.",
+"Quem processa é a CPU.",
+"Sem toque, você não manda nada por ele.",
+""
+],
 "b": "Periféricos"
 },
 {
@@ -493,7 +717,14 @@
 "de BIOS."
 ],
 "c": 3,
-"k": "Aplicativo executa tarefa do usuário.",
+"k": "O Excel faz uma tarefa sua, planilhas. É aplicativo.",
+"w": [
+"Sistema operacional é o Windows, onde ele roda.",
+"Malicioso é vírus e parecidos.",
+"Driver faz o sistema conversar com aparelhos.",
+"",
+"BIOS é o programa que liga a máquina."
+],
 "b": "Software"
 },
 {
@@ -508,7 +739,14 @@
 "sistema operacional."
 ],
 "c": 4,
-"k": "Windows, Linux e macOS são sistemas operacionais.",
+"k": "O Linux manda na máquina, como o Windows. É sistema operacional.",
+"w": [
+"Navegador é Chrome, Edge ou Firefox.",
+"Periférico é aparelho, e o Linux é programa.",
+"Planilha é Excel ou Calc.",
+"Antivírus é o Windows Defender, por exemplo.",
+""
+],
 "b": "Software"
 },
 {
@@ -523,7 +761,14 @@
 "pen drives."
 ],
 "c": 3,
-"k": "O iOS é o equivalente nos aparelhos da Apple.",
+"k": "Quase todo celular que não é iPhone usa Android.",
+"w": [
+"Impressora funciona com firmware próprio.",
+"Teclado só envia o que você digita.",
+"Monitor comum só exibe imagem.",
+"",
+"Pen drive só guarda arquivos, não roda sistema."
+],
 "b": "Software"
 },
 {
@@ -538,7 +783,14 @@
 "entrada de voz."
 ],
 "c": 1,
-"k": "Usa memória flash, como o pen drive.",
+"k": "As fotos ficam guardadas nele. É armazenamento.",
+"w": [
+"Resfriar é com o cooler.",
+"",
+"Imprimir é com a impressora.",
+"Quem processa é a câmera ou o computador.",
+"Voz entra pelo microfone."
+],
 "b": "Armazenamento"
 },
 {
@@ -553,7 +805,14 @@
 "8 MB."
 ],
 "c": 2,
-"k": "Cada unidade é 1.024 vezes a anterior.",
+"k": "Um degrau na escada = 1.024. De GB para MB é um degrau.",
+"w": [
+"1.024 KB formam 1 MB, um degrau abaixo.",
+"100 não é o fator usado entre as unidades.",
+"",
+"TB é maior que GB, então não pode ser.",
+"8 é a relação entre byte e bit."
+],
 "b": "Unidades de medida"
 },
 {
@@ -568,7 +827,14 @@
 "5 TB."
 ],
 "c": 0,
-"k": "A ordem é KB, MB, GB, TB e PB.",
+"k": "Tera está acima de giga. 1 TB são cerca de mil GB.",
+"w": [
+"",
+"PB, petabyte, fica acima do TB.",
+"2 TB é o dobro de 1 TB.",
+"1.000 TB é mil vezes maior que 1 TB.",
+"5 TB é cinco vezes maior."
+],
 "b": "Unidades de medida"
 },
 {
@@ -583,7 +849,14 @@
 "RJ-45."
 ],
 "c": 3,
-"k": "HDMI, VGA e DVI são conexões de vídeo; RJ-45 é de rede.",
+"k": "Sem fio e de perto: Bluetooth, o mesmo do fone do celular.",
+"w": [
+"VGA é cabo de vídeo antigo.",
+"DVI também é cabo de vídeo.",
+"HDMI é cabo de vídeo e áudio.",
+"",
+"RJ-45 é cabo de rede."
+],
 "b": "Conexões"
 },
 {
@@ -598,7 +871,14 @@
 "desligar o sistema operacional."
 ],
 "c": 2,
-"k": "Os arquivos são copiados e configurados no sistema.",
+"k": "Instalar é arrumar a casa para o programa morar: copia os arquivos e deixa tudo pronto.",
+"w": [
+"Manual impresso não faz o programa funcionar.",
+"Não precisa trocar peça nenhuma.",
+"",
+"Apagar é desinstalar.",
+"O sistema continua ligado durante a instalação."
+],
 "b": "Software"
 },
 {
@@ -613,7 +893,14 @@
 "matricial."
 ],
 "c": 0,
-"k": "Jato de tinta usa cartucho líquido.",
+"k": "Laser combina com pó: o toner é fixado no papel com calor.",
+"w": [
+"",
+"Manual nem é tipo de impressora de computador.",
+"A térmica usa calor em papel especial.",
+"A jato de tinta usa tinta líquida em cartucho.",
+"A matricial bate agulhas numa fita."
+],
 "b": "Periféricos"
 },
 {
@@ -628,7 +915,14 @@
 "jato de tinta."
 ],
 "c": 1,
-"k": "É comum em caixas de lojas e em multas impressas na hora.",
+"k": "O papel do recibo escurece com o calor, sem tinta. Por isso ele apaga com o tempo.",
+"w": [
+"A matricial usa fita e agulhas.",
+"",
+"A laser usa toner em pó.",
+"A tridimensional cria objetos.",
+"A jato de tinta usa cartucho líquido."
+],
 "b": "Periféricos"
 },
 {
@@ -643,7 +937,14 @@
 "pixels."
 ],
 "c": 4,
-"k": "Exemplo: 1920 × 1080 pixels.",
+"k": "A tela é um mosaico de pontinhos, e cada um é um pixel.",
+"w": [
+"Bytes por segundo medem transferência de dados.",
+"Hertz mede quantas vezes a imagem atualiza por segundo.",
+"Grau mede ângulo ou temperatura.",
+"Watt mede consumo de energia.",
+""
+],
 "b": "Hardware"
 },
 {
@@ -658,7 +959,14 @@
 "6 MB."
 ],
 "c": 1,
-"k": "Basta somar, pois a unidade é a mesma.",
+"k": "Tudo já está em GB, é só somar: 3 + 2 + 1 = 6.",
+"w": [
+"60 GB põe um zero a mais.",
+"",
+"3 GB conta só o maior vídeo.",
+"5 GB esquece o vídeo de 1 GB.",
+"O número está certo, mas a unidade é GB, não MB."
+],
 "b": "Unidades de medida"
 },
 {
@@ -673,7 +981,14 @@
 "Caps Lock."
 ],
 "c": 2,
-"k": "Caps Lock fixa as letras maiúsculas.",
+"k": "Num Lock: \"Num\" de número.",
+"w": [
+"Tab pula para o próximo campo.",
+"Alt é usada em atalhos, como Alt+Tab.",
+"",
+"Esc cancela ou fecha.",
+"Caps Lock é para maiúsculas."
+],
 "b": "Periféricos"
 },
 {
@@ -688,7 +1003,14 @@
 "Home."
 ],
 "c": 3,
-"k": "Um novo toque desativa.",
+"k": "Caps vem de \"capital letters\", maiúsculas. Lock é travar.",
+"w": [
+"Insert alterna entre inserir e sobrescrever.",
+"Ctrl só funciona com outra tecla, em atalhos.",
+"Num Lock liga o teclado numérico.",
+"",
+"Home leva ao começo da linha."
+],
 "b": "Periféricos"
 },
 {
@@ -703,7 +1025,14 @@
 "mais lenta do que o HD e o SSD em qualquer situação."
 ],
 "c": 1,
-"k": "Guarda o que está em uso. Permanentes são SSD, HD e pen drive. A de leitura é a ROM.",
+"k": "A RAM é a mesa de trabalho: guarda o que você está usando agora. Desligou, a mesa é limpa.",
+"w": [
+"Quem guarda sem energia é o HD, o SSD ou o pen drive.",
+"",
+"Somente leitura, gravada na fábrica, descreve a ROM.",
+"Ela fica dentro da máquina, encaixada na placa-mãe.",
+"É o contrário: a RAM é bem mais rápida que HD e SSD."
+],
 "b": "Memória"
 },
 {
@@ -718,7 +1047,14 @@
 "usa discos magnéticos giratórios e é mais lento."
 ],
 "c": 0,
-"k": "O SSD usa memória flash. Os dois são armazenamento permanente.",
+"k": "O HD tem um disco que gira, como toca-discos. O SSD é um chip, sem nada se mexendo, e por isso é mais rápido.",
+"w": [
+"",
+"Quem processa cálculos é o processador.",
+"Quem perde os dados ao desligar é a RAM.",
+"O SSD fica dentro do computador e funciona sem internet.",
+"Discos magnéticos giratórios descrevem o HD."
+],
 "b": "Armazenamento"
 },
 {
@@ -733,7 +1069,14 @@
 "na memória RAM."
 ],
 "c": 4,
-"k": "A RAM é volátil: depende de energia. Salvar grava o arquivo no disco ou na nuvem.",
+"k": "O texto estava na mesa (RAM), não na gaveta (disco). Sem salvar, a mesa é limpa ao desligar.",
+"w": [
+"A ROM guarda instruções de fábrica, não o seu texto.",
+"O pen drive conserva os dados sem energia.",
+"Na nuvem o texto estaria salvo.",
+"Se estivesse no SSD, continuaria lá.",
+""
+],
 "b": "Informática, memórias"
 },
 {
@@ -748,7 +1091,14 @@
 "volátil, usada para guardar os programas abertos no momento."
 ],
 "c": 2,
-"k": "A RAM guarda o que está em uso; a ROM traz o conteúdo gravado de fábrica.",
+"k": "A ROM traz de fábrica as instruções para o computador acordar, e não esquece quando falta luz.",
+"w": [
+"Acelerar o processador é papel da cache.",
+"Transportar arquivos é papel do pen drive.",
+"",
+"Ela é interna e não faz backup em nuvem.",
+"Guardar programas abertos é papel da RAM."
+],
 "b": "Informática, memórias"
 },
 {
@@ -763,7 +1113,14 @@
 "guardar definitivamente os documentos do usuário."
 ],
 "c": 1,
-"k": "É pequena, muito rápida e fica junto ao processador.",
+"k": "A cache é o bolso do processador: o que ele mais usa fica à mão.",
+"w": [
+"Quem segura sem energia é o nobreak.",
+"",
+"Transmitir sem fio é papel da placa de rede.",
+"Tamanho de tela não depende de memória.",
+"Guardar documentos é papel do HD ou SSD."
+],
 "b": "Informática, memórias"
 },
 {
@@ -778,7 +1135,14 @@
 "cache, RAM, SSD, HD."
 ],
 "c": 4,
-"k": "Quanto mais perto do processador, mais rápida e menor a memória.",
+"k": "Bolso, mesa, gaveta, porão: cache, RAM, SSD, HD. Quanto mais perto do processador, mais rápido.",
+"w": [
+"Começa pelo HD, que é o mais lento.",
+"A cache é a primeira, não a terceira.",
+"Põe os discos na frente das memórias rápidas.",
+"A cache vence a RAM, e o SSD vence o HD.",
+""
+],
 "b": "Informática, memórias"
 },
 {
@@ -793,7 +1157,14 @@
 "megapixels (MP)."
 ],
 "c": 3,
-"k": "GHz mede ciclos por segundo; GB mede capacidade.",
+"k": "GHz são bilhões de ciclos por segundo: o ritmo do processador.",
+"w": [
+"Watt mede o consumo de energia.",
+"GB mede quanto cabe, não a velocidade.",
+"Polegada mede o tamanho da tela.",
+"",
+"Megapixel mede a imagem da câmera."
+],
 "b": "Informática, processador"
 },
 {
@@ -808,7 +1179,14 @@
 "200 KB."
 ],
 "c": 0,
-"k": "2.048 ÷ 1.024 = 2.",
+"k": "Divida por 1.024: 2.048 ÷ 1.024 = 2 GB.",
+"w": [
+"",
+"Erro de vírgula: 0,2 GB são cerca de 205 MB.",
+"TB está dois degraus acima do MB, não um.",
+"20 GB seriam 20.480 MB, dez vezes mais.",
+"KB é menor que MB, então o número teria de aumentar."
+],
 "b": "Informática, unidades"
 },
 {
@@ -823,7 +1201,14 @@
 "8."
 ],
 "c": 1,
-"k": "16.000 ÷ 800 = 20.",
+"k": "Ponha tudo em MB: 16 GB = 16.000 MB. Dividido por 800, dá 20 vídeos.",
+"w": [
+"16 vídeos seriam de 1.000 MB cada.",
+"",
+"12 vídeos ocupariam só 9.600 MB; ainda sobra espaço.",
+"25 vídeos precisariam de 20.000 MB.",
+"8 vídeos encheriam menos da metade do pen drive."
+],
 "b": "Informática, unidades"
 },
 {
@@ -838,7 +1223,14 @@
 "driver."
 ],
 "c": 4,
-"k": "Sem o driver correto, o equipamento pode não funcionar.",
+"k": "O driver é o intérprete: traduz a conversa entre o sistema e o aparelho.",
+"w": [
+"O antivírus combate programas maliciosos.",
+"O navegador abre sites.",
+"O compactador diminui o tamanho de arquivos.",
+"O editor de texto serve para escrever.",
+""
+],
 "b": "Informática, software"
 },
 {
@@ -853,7 +1245,14 @@
 "cabo HDMI."
 ],
 "c": 3,
-"k": "Os programas abertos ocupam a RAM. Fechar programas ou ampliar a memória ajuda.",
+"k": "Muita coisa aberta e mesa pequena: falta espaço na RAM.",
+"w": [
+"A impressora não interfere nos programas abertos.",
+"Caixas de som não afetam o desempenho.",
+"Tela maior não deixa a máquina mais rápida.",
+"",
+"O cabo HDMI só leva imagem e som."
+],
 "b": "Informática, memórias"
 },
 {
@@ -868,7 +1267,14 @@
 "funciona somente durante um período de teste definido."
 ],
 "c": 0,
-"k": "\"Livre\" fala de liberdade, não de preço. Freeware é gratuito, mas pode ter o código fechado.",
+"k": "\"Livre\" é liberdade: usar, estudar, mudar e repassar. Não quer dizer grátis.",
+"w": [
+"",
+"Ele funciona com ou sem internet.",
+"Grátis mas fechado é o freeware.",
+"Vir de fábrica não torna o programa livre.",
+"Período de teste é o shareware ou versão trial."
+],
 "b": "Informática, licenças"
 },
 {
@@ -883,7 +1289,14 @@
 "não tem processador, e por isso consome menos energia."
 ],
 "c": 2,
-"k": "O computador de mesa depende da tomada ou de um nobreak.",
+"k": "O notebook leva a própria energia na bateria. O de mesa morre junto com a tomada.",
+"w": [
+"Ele precisa de energia, só que guarda um pouco na bateria.",
+"O notebook já vem com a própria tela.",
+"",
+"A bateria existe justamente para usar longe da tomada.",
+"Sem processador, nenhum computador funciona."
+],
 "b": "Informática, hardware"
 },
 {
@@ -898,7 +1311,14 @@
 "filtro de linha."
 ],
 "c": 2,
-"k": "O nobreak tem bateria. O filtro de linha só protege contra variações e distribui tomadas.",
+"k": "O nobreak tem bateria. \"No break\" quer dizer \"sem interrupção\".",
+"w": [
+"O switch liga vários aparelhos à rede por cabo.",
+"O roteador distribui a internet.",
+"",
+"O hub USB só multiplica as entradas USB.",
+"O filtro de linha protege, mas não tem bateria."
+],
 "b": "Informática, periféricos"
 },
 {
@@ -913,7 +1333,14 @@
 "conecta o computador à internet sem fio."
 ],
 "c": 3,
-"k": "Ela tem processador gráfico (GPU) e memória próprios. A de vídeo integrada usa a RAM do computador.",
+"k": "Ela é uma especialista em imagem. Com ela, o processador fica livre para o resto.",
+"w": [
+"Ela não mexe na velocidade do disco.",
+"Gravar vídeos é papel do disco.",
+"Ela produz a imagem, mas a tela é que exibe.",
+"",
+"Internet sem fio é a placa de rede."
+],
 "b": "Informática, hardware"
 },
 {
@@ -928,7 +1355,14 @@
 "imprimir documentos em três dimensões."
 ],
 "c": 0,
-"k": "Sem OCR, a página digitalizada é apenas uma imagem.",
+"k": "Sem OCR você tem uma foto do texto. Com OCR, tem letras que dá para editar.",
+"w": [
+"",
+"Restaurar arquivos é função da Lixeira ou de programas próprios.",
+"Gravar som é papel do microfone.",
+"Medir internet é teste de velocidade.",
+"Isso é impressora 3D."
+],
 "b": "Informática, periféricos"
 },
 {
@@ -943,7 +1377,14 @@
 "ter mais espaço para guardar arquivos."
 ],
 "c": 2,
-"k": "Núcleos dividem o trabalho de processamento.",
+"k": "Mais núcleos são mais cozinheiros na cozinha: vários pratos ao mesmo tempo.",
+"w": [
+"Todo processador precisa de energia.",
+"A RAM continua necessária.",
+"",
+"Núcleo não combate vírus; antivírus, sim.",
+"Espaço para arquivos é do HD ou SSD."
+],
 "b": "Processador"
 },
 {
@@ -958,7 +1399,14 @@
 "a memória volátil."
 ],
 "c": 3,
-"k": "Espaço de armazenamento não é memória RAM.",
+"k": "SSD maior é armário maior: cabem mais arquivos.",
+"w": [
+"Resolução é da tela.",
+"Núcleos são do processador.",
+"Internet depende do plano e da rede.",
+"",
+"Memória volátil é a RAM, outra peça."
+],
 "b": "Armazenamento"
 },
 {
@@ -973,7 +1421,14 @@
 "cache e placa de vídeo."
 ],
 "c": 0,
-"k": "A RAM costuma ter bem menos capacidade que o armazenamento.",
+"k": "O número pequeno é a mesa (RAM); o grande é o armário (SSD).",
+"w": [
+"",
+"Está invertido: 256 GB de RAM seria raríssimo.",
+"Processador se mede em GHz, não em GB.",
+"ROM e cache são bem menores e não se anunciam assim.",
+"Cache tem poucos MB, e vídeo não é \"espaço\"."
+],
 "b": "Memória e armazenamento"
 },
 {
@@ -988,7 +1443,14 @@
 "gravado no próprio equipamento, para controlar seu funcionamento."
 ],
 "c": 4,
-"k": "BIOS e UEFI são exemplos de firmware.",
+"k": "Fica entre o hard e o soft: programa que já vem gravado na peça.",
+"w": [
+"Digitar textos é com aplicativo de escritório.",
+"Malicioso é vírus ou malware.",
+"Ouvir música é com aplicativo de áudio.",
+"Ele trabalha com o sistema, não no lugar dele.",
+""
+],
 "b": "Software"
 },
 {
@@ -1003,7 +1465,14 @@
 "resfriar o processador."
 ],
 "c": 3,
-"k": "A placa pode vir integrada à placa-mãe.",
+"k": "Rede sem fio é Wi-Fi. A placa é a antena do computador.",
+"w": [
+"Imprimir em cores depende da impressora.",
+"Guardar arquivos é com o disco.",
+"Som depende da placa de som e das caixas.",
+"",
+"Resfriar é com o cooler."
+],
 "b": "Hardware"
 },
 {
@@ -1018,7 +1487,14 @@
 "transmitir só energia."
 ],
 "c": 1,
-"k": "Pode transmitir dados, vídeo e energia, conforme o aparelho.",
+"k": "Acabou o \"virei do lado errado\": o USB-C entra dos dois jeitos.",
+"w": [
+"Está em celulares, notebooks e muito mais.",
+"",
+"Ele também leva dados, vídeo e energia.",
+"Quem tem parafusos é o VGA.",
+"Além de energia, transmite dados e vídeo."
+],
 "b": "Conexões"
 },
 {
@@ -1033,7 +1509,14 @@
 "é mais moderno."
 ],
 "c": 2,
-"k": "HDMI leva vídeo e áudio digitais.",
+"k": "VGA é o velho azul: só imagem e analógica. HDMI leva imagem e som digitais.",
+"w": [
+"Rede é com o RJ-45.",
+"Áudio digital é com o HDMI.",
+"",
+"Os dois usam cabo.",
+"O VGA é o mais antigo dos dois."
+],
 "b": "Conexões"
 },
 {
@@ -1048,7 +1531,14 @@
 "funcionar só em celular."
 ],
 "c": 0,
-"k": "O Windows é exemplo. No software livre, o código pode ser estudado e alterado.",
+"k": "Tem dono, e o dono dita as regras de uso na licença.",
+"w": [
+"",
+"Poder alterar é característica do software livre.",
+"Muitos são pagos, como o Windows.",
+"O dono costuma oferecer suporte.",
+"Roda em computador, celular e outros."
+],
 "b": "Software"
 },
 {
@@ -1063,7 +1553,14 @@
 "pode ter código fechado."
 ],
 "c": 4,
-"k": "Livre refere-se às liberdades de uso, estudo, alteração e distribuição.",
+"k": "Grátis é preço; livre é liberdade. Pode ser grátis com o código trancado.",
+"w": [
+"Muitos gratuitos são atualizados sempre.",
+"Só é livre se der as quatro liberdades.",
+"Ele se instala como qualquer outro programa.",
+"Distribuir de graça é legal quando o dono permite.",
+""
+],
 "b": "Software"
 },
 {
@@ -1078,7 +1575,14 @@
 "proteger a tomada elétrica."
 ],
 "c": 2,
-"k": "Ele faz a ligação entre usuário, programas e equipamento.",
+"k": "É o gerente: cuida das peças e dos programas para você usar tudo junto.",
+"w": [
+"Planilhas são com o Excel.",
+"Editar textos é com o Word e similares.",
+"",
+"Sem impressora não se imprime em papel.",
+"Tomada se protege com filtro de linha."
+],
 "b": "Software"
 },
 {
@@ -1093,7 +1597,14 @@
 "a versão do Word."
 ],
 "c": 3,
-"k": "Sem qualquer sinal, suspeita-se da alimentação elétrica.",
+"k": "Sem luz e sem som, comece pelo básico: está na tomada?",
+"w": [
+"Papel não impede o computador de ligar.",
+"O navegador só funciona com a máquina ligada.",
+"A senha só importa depois de ligado.",
+"",
+"Sem ligar, o Word nem chega a abrir."
+],
 "b": "Hardware"
 },
 {
@@ -1108,7 +1619,14 @@
 "a bateria da placa-mãe gasta."
 ],
 "c": 4,
-"k": "A bateria mantém o relógio e as configurações com o computador desligado.",
+"k": "Uma pilha pequena na placa-mãe mantém o relógio andando. Gastou, a hora se perde.",
+"w": [
+"O mouse não controla a hora.",
+"O tamanho da tela não muda o relógio.",
+"Teclado sujo só atrapalha a digitação.",
+"Papel é assunto da impressora.",
+""
+],
 "b": "Hardware"
 },
 {
@@ -1123,7 +1641,14 @@
 "volátil e interno."
 ],
 "c": 1,
-"k": "O conteúdo permanece sem energia.",
+"k": "Você tira e leva, e os dados ficam mesmo sem energia: removível e não volátil.",
+"w": [
+"Se perdesse sem energia, não serviria de cópia.",
+"",
+"Ele grava, senão não faria o backup.",
+"Ele guarda arquivos, não toca som.",
+"Ele fica fora e não perde os dados."
+],
 "b": "Armazenamento"
 },
 {
@@ -1138,7 +1663,14 @@
 "não pode ser lido."
 ],
 "c": 0,
-"k": "RW indica que se pode regravar.",
+"k": "CD-R grava uma vez só. O \"W\" do RW é o que permite regravar.",
+"w": [
+"",
+"Ele não perde os dados sem energia.",
+"CD guarda cerca de 700 MB, muito menos que SSD.",
+"CD é óptico, lido por laser.",
+"Ele pode ser lido quantas vezes quiser."
+],
 "b": "Armazenamento"
 },
 {
@@ -1153,7 +1685,14 @@
 "sonoro."
 ],
 "c": 0,
-"k": "CD e DVD: óptico. SSD e pen drive: memória flash.",
+"k": "O HD escreve como ímã: cada pedacinho do disco é magnetizado.",
+"w": [
+"",
+"Papel é coisa de cartão perfurado, bem antigo.",
+"Óptico é CD ou DVD, com laser.",
+"Térmico é tipo de impressora.",
+"Som não grava os dados no HD."
+],
 "b": "Armazenamento"
 },
 {
@@ -1168,7 +1707,14 @@
 "entrada e saída."
 ],
 "c": 4,
-"k": "A tela exibe e recebe comandos.",
+"k": "A mesma tela mostra o desenho e recebe o risco da caneta. Faz os dois.",
+"w": [
+"Esquece que a caneta manda comandos.",
+"Quem guarda é a memória do tablet.",
+"Esquece que a tela mostra a imagem.",
+"Energia vem da bateria.",
+""
+],
 "b": "Periféricos"
 },
 {
@@ -1183,7 +1729,14 @@
 "processamento."
 ],
 "c": 1,
-"k": "O microfone é entrada; os fones são saída.",
+"k": "Você fala no microfone (entra) e ouve no fone (sai).",
+"w": [
+"Esquece o microfone, por onde a voz entra.",
+"",
+"Esquece os fones, por onde o som sai.",
+"Ele não guarda as conversas.",
+"Quem processa é o computador."
+],
 "b": "Periféricos"
 },
 {
@@ -1198,7 +1751,14 @@
 "memória base por sistema."
 ],
 "c": 3,
-"k": "Bit usa \"b\" minúsculo; byte, \"B\" maiúsculo.",
+"k": "\"b\" minúsculo é bit. Internet se vende em megabits por segundo.",
+"w": [
+"\"ps\" significa \"por segundo\", não servidor.",
+"Byte seria \"B\" maiúsculo, e o tempo é segundo.",
+"O \"b\" é bit e o \"s\" é segundo.",
+"",
+"A sigla não fala de memória."
+],
 "b": "Unidades de medida"
 },
 {
@@ -1213,7 +1773,14 @@
 "apagar vírus."
 ],
 "c": 2,
-"k": "A extensão .zip é a mais comum.",
+"k": "Compactar é espremer a mala: o mesmo conteúdo em menos espaço.",
+"w": [
+"A tela não muda com isso.",
+"A RAM só aumenta com outro pente.",
+"",
+"A impressão não fica mais rápida.",
+"Quem remove vírus é o antivírus."
+],
 "b": "Software"
 },
 {
@@ -1228,7 +1795,14 @@
 "pen drive, pois apaga vírus."
 ],
 "c": 3,
-"k": "No SSD, não há ganho de leitura e há desgaste extra. O Windows usa outra otimização.",
+"k": "O HD anda pelo disco para juntar os pedaços do arquivo. Arrumar os pedaços encurta o caminho.",
+"w": [
+"A RAM continua volátil.",
+"Não tem efeito na imagem.",
+"No SSD é o contrário: só gasta mais o chip.",
+"",
+"Desfragmentar não remove vírus."
+],
 "b": "Armazenamento"
 },
 {
@@ -1243,7 +1817,14 @@
 "servidor de e-mail."
 ],
 "c": 1,
-"k": "Significa \"tudo em um\".",
+"k": "\"All in one\" é \"tudo em um\": o computador mora atrás da tela.",
+"w": [
+"Hub só multiplica conexões.",
+"",
+"Nobreak segura a energia quando a luz cai.",
+"Roteador distribui a internet.",
+"Servidor de e-mail guarda e entrega mensagens."
+],
 "b": "Hardware"
 },
 {
@@ -1258,7 +1839,14 @@
 "I, II e III."
 ],
 "c": 1,
-"k": "III é falsa: a RAM é volátil.",
+"k": "A III é falsa: desligou, a RAM esquece tudo.",
+"w": [
+"Inclui a III, que é falsa, e deixa a I de fora.",
+"",
+"Inclui a III, que é falsa, e deixa a II de fora.",
+"A I está certa, mas a II também está.",
+"Não podem ser as três, porque a III é falsa."
+],
 "b": "Informática, memórias e armazenamento"
 },
 {
@@ -1273,7 +1861,14 @@
 "Microfone, projetor e pen drive."
 ],
 "c": 4,
-"k": "Microfone capta, projetor exibe e pen drive guarda.",
+"k": "Voz entra (microfone), imagem sai (projetor), arquivo fica (pen drive).",
+"w": [
+"Caixa de som é saída, e webcam não armazena.",
+"Está invertido: projetor é saída e microfone é entrada.",
+"O monitor comum é saída e o mouse é entrada: trocados.",
+"O scanner é entrada, não saída.",
+""
+],
 "b": "Informática, periféricos"
 },
 {
@@ -1288,7 +1883,14 @@
 "1, 2, 3."
 ],
 "c": 0,
-"k": "SSD é permanente; CPU processa; RAM é temporária.",
+"k": "SSD guarda (3), CPU executa (1), RAM segura o que está em uso (2).",
+"w": [
+"",
+"A RAM não é permanente, e quem executa é a CPU.",
+"A RAM não guarda de forma permanente.",
+"Quem executa é a CPU, não a RAM.",
+"A CPU não guarda arquivos de forma permanente."
+],
 "b": "Informática, hardware"
 },
 {
@@ -1303,7 +1905,14 @@
 "a memória RAM ocupa parte do disco de forma permanente."
 ],
 "c": 1,
-"k": "1.000.000.000.000 bytes ÷ 1.024³ dá cerca de 931. Não falta espaço: muda a forma de contar.",
+"k": "É como medir a mesma mesa em palmos e em metros. O disco é o mesmo, muda a régua: 1.000 ou 1.024.",
+"w": [
+"Disco novo não vem com vírus por padrão.",
+"",
+"A Lixeira não explica essa diferença; é só conta.",
+"É normal em todo disco; não há defeito.",
+"RAM é outra peça e não mora no disco."
+],
 "b": "Informática, unidades"
 },
 {
@@ -1318,7 +1927,14 @@
 "a inicialização e a abertura de programas mais rápidas."
 ],
 "c": 4,
-"k": "O SSD não tem partes mecânicas e lê os dados muito mais rápido.",
+"k": "O SSD acha tudo na hora. Ligar e abrir programas é onde você mais sente.",
+"w": [
+"Os núcleos são do processador, que não mudou.",
+"SSD não protege contra vírus.",
+"A resolução depende do monitor e do vídeo.",
+"A RAM é outra peça e continua igual.",
+""
+],
 "b": "Informática, armazenamento"
 },
 {
@@ -1333,7 +1949,14 @@
 "é um aplicativo de edição de textos que acompanha o Windows."
 ],
 "c": 2,
-"k": "É um firmware: software gravado em chip da placa-mãe.",
+"k": "É o primeiro a acordar: confere as peças e chama o Windows.",
+"w": [
+"Ele não procura vírus.",
+"Ele fica num chip da placa-mãe e não se perde.",
+"",
+"Rede é papel da placa de rede.",
+"Editor de texto é o Word ou o Bloco de Notas."
+],
 "b": "Informática, firmware"
 },
 {
@@ -1348,7 +1971,14 @@
 "8 MB."
 ],
 "c": 0,
-"k": "8 bits formam 1 byte: 80 ÷ 8 = 10.",
+"k": "Mbps é bit, MB é byte. Divida por 8: 80 ÷ 8 = 10 MB por segundo.",
+"w": [
+"",
+"80 MB ignora que são bits, não bytes.",
+"640 multiplicou por 8 em vez de dividir.",
+"1 MB equivaleria a apenas 8 Mbps.",
+"8 é o divisor, não a resposta."
+],
 "b": "Unidades de medida"
 },
 {
@@ -1363,7 +1993,14 @@
 "21 horas."
 ],
 "c": 4,
-"k": "32 ÷ 1,5 ≈ 21,3.",
+"k": "Quantas vezes 1,5 cabe em 32? 32 ÷ 1,5 dá cerca de 21.",
+"w": [
+"32 horas seria com 1 GB por hora.",
+"Em 15 horas só se usam 22,5 GB.",
+"48 multiplicou 32 por 1,5 em vez de dividir.",
+"Em 12 horas só se usam 18 GB.",
+""
+],
 "b": "Unidades de medida"
 },
 {
@@ -1378,7 +2015,14 @@
 "1, 3, 2."
 ],
 "c": 1,
-"k": "Windows gerencia a máquina; PowerPoint é aplicativo; RAM é peça física.",
+"k": "Windows gerencia (2), PowerPoint faz tarefa (3), RAM é peça (1).",
+"w": [
+"O Windows não é peça física.",
+"",
+"O Windows é sistema, não aplicativo.",
+"O PowerPoint não é peça física.",
+"O Windows não é peça, e a RAM não é programa."
+],
 "b": "Hardware e software"
 },
 {
@@ -1393,7 +2037,14 @@
 "II e III, apenas."
 ],
 "c": 2,
-"k": "II está errada: a ROM não é volátil.",
+"k": "A II é falsa: a ROM lembra de tudo mesmo sem luz.",
+"w": [
+"A I está certa, mas a III também está.",
+"Inclui a II, que é falsa, e deixa a III de fora.",
+"",
+"Não podem ser as três, porque a II é falsa.",
+"Inclui a II, que é falsa, e deixa a I de fora."
+],
 "b": "Memória"
 },
 {
@@ -1408,7 +2059,14 @@
 "Pen drive, scanner e mouse."
 ],
 "c": 1,
-"k": "Todos guardam dados de modo não volátil.",
+"k": "Os três guardam arquivos: HD, pen drive e cartão.",
+"w": [
+"Teclado é entrada e monitor é saída.",
+"",
+"Processador calcula e microfone é entrada.",
+"Impressora é saída e webcam é entrada.",
+"Scanner e mouse são entrada."
+],
 "b": "Armazenamento"
 },
 {
@@ -1423,7 +2081,14 @@
 "O teclado é dispositivo de entrada."
 ],
 "c": 2,
-"k": "A RAM é volátil.",
+"k": "O comando pede a INCORRETA. A RAM esquece tudo quando falta energia.",
+"w": [
+"Está correta: o SSD é só chip.",
+"Está correta: o driver é o intérprete do aparelho.",
+"",
+"Está correta: tudo se encaixa na placa-mãe.",
+"Está correta: o que você digita entra na máquina."
+],
 "b": "Hardware"
 },
 {
@@ -1438,7 +2103,14 @@
 "instalar outro HD."
 ],
 "c": 3,
-"k": "Guias e programas abertos ocupam a RAM.",
+"k": "O armário já é rápido; a mesa é que está pequena. Cada guia aberta ocupa RAM.",
+"w": [
+"O monitor só mostra; não acelera.",
+"A impressora não ajuda o navegador.",
+"O travamento é da máquina, não da rede.",
+"",
+"Outro HD dá espaço, não velocidade para guias."
+],
 "b": "Memória"
 },
 {
@@ -1453,7 +2125,14 @@
 "do navegador."
 ],
 "c": 0,
-"k": "O driver faz a comunicação entre sistema e periférico.",
+"k": "\"Desconhecido\" quer dizer que o sistema não fala a língua dela. Falta o driver.",
+"w": [
+"",
+"O antivírus não faz a impressora funcionar.",
+"A placa de vídeo cuida só da imagem.",
+"HDMI é para tela, não para impressora.",
+"Para imprimir não é preciso navegador."
+],
 "b": "Software"
 },
 {
@@ -1468,7 +2147,14 @@
 "no armazenamento permanente."
 ],
 "c": 4,
-"k": "O HD ou SSD guarda os dados após o desligamento.",
+"k": "Salvar é passar da mesa para o armário: do que se apaga para o que fica.",
+"w": [
+"A cache também se apaga ao desligar.",
+"O monitor só mostra o texto.",
+"A fonte só entrega energia.",
+"O processador executa, não guarda.",
+""
+],
 "b": "Memória e armazenamento"
 },
 {
@@ -1483,7 +2169,14 @@
 "3, 1, 2."
 ],
 "c": 4,
-"k": "P2 é o conector de áudio de 3,5 mm.",
+"k": "P2 é o fone (3), RJ-45 é a rede (1), HDMI é a tela (2).",
+"w": [
+"RJ-45 não é fone, e P2 não é rede.",
+"O cabo de rede é RJ-45, não HDMI.",
+"RJ-45 é cabo de rede, não fone.",
+"HDMI liga a tela, não o fone.",
+""
+],
 "b": "Conexões"
 },
 {
@@ -1498,7 +2191,14 @@
 "ler apenas arquivos de texto."
 ],
 "c": 1,
-"k": "Sistemas de 32 bits ficam limitados a cerca de 4 GB de memória.",
+"k": "Com 32 bits a máquina só enxerga uns 4 GB de RAM. Com 64, enxerga muito mais.",
+"w": [
+"Papel não tem relação com bits.",
+"",
+"Todo computador precisa de sistema operacional.",
+"O processador é a própria peça de 64 bits.",
+"Ela abre qualquer tipo de arquivo."
+],
 "b": "Processador"
 },
 {
@@ -1513,7 +2213,14 @@
 "imprimir documentos sem impressora ou papel."
 ],
 "c": 0,
-"k": "É muito usada em servidores e na nuvem.",
+"k": "É um computador de mentira dentro do verdadeiro: Linux rodando numa janela do Windows, por exemplo.",
+"w": [
+"",
+"O tamanho do monitor é físico e não muda.",
+"A máquina real continua gastando energia.",
+"Disco não se transforma em cache do processador.",
+"Imprimir em papel continua exigindo impressora."
+],
 "b": "Software"
 }
 ]
