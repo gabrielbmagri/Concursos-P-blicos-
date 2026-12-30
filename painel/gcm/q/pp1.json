@@ -13,7 +13,14 @@
 "acusatório, com ampla defesa plena."
 ],
 "c": 2,
-"k": "Serve para apurar a infração e sua autoria e reunir elementos para a ação penal. Não é processo nem aplica pena.",
+"k": "O inquérito é a fase de juntar informações, feita pela polícia. Ninguém é julgado nem condenado ali.",
+"w": [
+"Judicial é o processo, que vem depois e corre com o juiz.",
+"Legislativo é quem faz leis, como a Câmara.",
+"",
+"Punir servidor é papel do processo disciplinar.",
+"Acusar e se defender plenamente é coisa do processo."
+],
 "b": "CPP, art. 4º"
 },
 {
@@ -28,7 +35,14 @@
 "pelos juízes criminais, durante a fase de investigação."
 ],
 "c": 1,
-"k": "O art. 4º fixa também o fim: apurar as infrações penais e a sua autoria. A guarda municipal não preside inquérito.",
+"k": "Quem investiga é a polícia judiciária, ou seja, o delegado, dentro da área dele. Essa área se chama circunscrição.",
+"w": [
+"O oficial só cumpre ordens do juiz.",
+"",
+"A PM faz o policiamento de rua, que evita o crime.",
+"O guarda protege e preserva, mas não conduz investigação.",
+"O juiz julga; se investigasse, perderia a imparcialidade."
+],
 "b": "CPP, art. 4º"
 },
 {
@@ -43,7 +57,14 @@
 "auto de apreensão."
 ],
 "c": 3,
-"k": "O conceito está no art. 158-A, que rastreia a posse e o manuseio do vestígio do reconhecimento até o descarte.",
+"k": "É o \"histórico de vida\" da prova: quem achou, quem pegou, por onde passou. Sem isso, ninguém confia nela.",
+"w": [
+"Necroscópico é o exame feito no cadáver.",
+"Corpo de delito é o conjunto de marcas que o crime deixou.",
+"Reconstituição é encenar o crime para entender como foi.",
+"",
+"O auto só registra a apreensão de um objeto."
+],
 "b": "CPP, art. 158-A"
 },
 {
@@ -58,7 +79,14 @@
 "as faltas disciplinares dos servidores."
 ],
 "c": 1,
-"k": "A polícia judiciária apura; quem acusa é o Ministério Público; quem julga é o juiz.",
+"k": "O inquérito responde duas perguntas: houve crime? Quem fez?",
+"w": [
+"A pena quem fixa é o juiz, na sentença.",
+"",
+"Indenização se discute no processo civil.",
+"Se a lei fere a Constituição, quem diz é o Judiciário.",
+"Falta de servidor se apura em processo disciplinar."
+],
 "b": "CPP, art. 4º"
 },
 {
@@ -73,7 +101,14 @@
 "encontrado apenas em locais fechados."
 ],
 "c": 2,
-"k": "\"Latente\" é o que não se vê de imediato, como impressão digital.",
+"k": "Pode ser o que se vê ou o que está escondido, como a digital no copo. Basta ter ligação com o crime.",
+"w": [
+"Ele já é vestígio antes de qualquer laudo.",
+"Não precisa ser visível nem valer dinheiro.",
+"",
+"Pode ser do autor, da vítima ou de ninguém.",
+"Na rua também se acha vestígio."
+],
 "b": "CPP, art. 158-A, § 3º"
 },
 {
@@ -88,7 +123,14 @@
 "familiar da vítima."
 ],
 "c": 1,
-"k": "O guarda preserva o local; a coleta cabe, de preferência, ao perito.",
+"k": "Cada um no seu papel: o guarda preserva, o perito coleta. Ele sabe recolher sem estragar.",
+"w": [
+"O guarda cuida do local, mas não recolhe em regra.",
+"",
+"Testemunha conta o que viu, não mexe na prova.",
+"Advogado defende uma das partes.",
+"Familiar pode contaminar ou ter interesse."
+],
 "b": "CPP, art. 158-C"
 },
 {
@@ -103,7 +145,14 @@
 "apenas após a prisão do autor."
 ],
 "c": 3,
-"k": "Também por requisição do juiz ou do Ministério Público ou por requerimento do ofendido.",
+"k": "\"De ofício\" é por conta própria. Se o crime é de ação pública incondicionada, o delegado age sem esperar ninguém.",
+"w": [
+"Prefeito não manda na investigação criminal.",
+"O juiz não precisa autorizar a abertura.",
+"Representação só é exigida na ação condicionada.",
+"",
+"Primeiro se investiga, a prisão pode nem acontecer."
+],
 "b": "CPP, art. 5º, I"
 },
 {
@@ -118,7 +167,14 @@
 "verbalmente ou por escrito."
 ],
 "c": 4,
-"k": "É a chamada notícia do crime por qualquer pessoa. A autoridade verifica a procedência e instaura o inquérito.",
+"k": "Qualquer um pode avisar a polícia, falando ou escrevendo. Avisar tem de ser fácil.",
+"w": [
+"Pode ir direto à delegacia.",
+"Não precisa ir ao cartório para avisar de um crime.",
+"Pode ser até um desconhecido da vítima.",
+"Advogado não é exigido.",
+""
+],
 "b": "CPP, art. 5º, § 3º"
 },
 {
@@ -133,7 +189,14 @@
 "militar"
 ],
 "c": 3,
-"k": "Cabe à Polícia Civil, dirigida por delegado de carreira.",
+"k": "Investigar é com a Polícia Civil. Ela trabalha depois do crime.",
+"w": [
+"A rodoviária patrulha estradas.",
+"A penal cuida dos presídios.",
+"Guarda municipal protege o município, não investiga.",
+"",
+"A PM faz policiamento de rua e investiga só crime militar."
+],
 "b": "CPP, art. 4º; CF, art. 144, § 4º"
 },
 {
@@ -148,7 +211,14 @@
 "delegado de polícia"
 ],
 "c": 4,
-"k": "A autoridade policial preside; o Ministério Público acompanha e pode requisitar.",
+"k": "Quem comanda o inquérito é o delegado.",
+"w": [
+"O escrivão registra os atos, não comanda.",
+"O juiz só entra quando há direito em jogo, como prisão.",
+"O guarda não preside investigação.",
+"O promotor acompanha e acusa depois.",
+""
+],
 "b": "CPP, art. 4º; Lei 12.830/2013"
 },
 {
@@ -163,7 +233,14 @@
 "custas do processo"
 ],
 "c": 0,
-"k": "Autoria e materialidade formam a base da denúncia.",
+"k": "Duas palavras: quem fez (autoria) e se aconteceu (materialidade).",
+"w": [
+"",
+"Quem está sendo investigado não é a vítima.",
+"Indenização é assunto do processo civil.",
+"Pena é com o juiz.",
+"Custas são gastos do processo."
+],
 "b": "CPP, art. 4º"
 },
 {
@@ -178,7 +255,14 @@
 "fixação"
 ],
 "c": 2,
-"k": "Etapa IV da cadeia de custódia.",
+"k": "Recolher é coletar. O nome já diz.",
+"w": [
+"Isolar é cercar o local.",
+"Descartar é o último passo.",
+"",
+"Receber é registrar a entrega da posse.",
+"Fixar é descrever antes de tocar."
+],
 "b": "CPP, art. 158-B, IV"
 },
 {
@@ -193,7 +277,14 @@
 "transporte"
 ],
 "c": 4,
-"k": "Etapa VI.",
+"k": "Levar de um lugar para outro é transportar, com cuidado para não estragar.",
+"w": [
+"Reconhecer é perceber que aquilo importa.",
+"Fixar é descrever como está.",
+"Coletar é recolher no local.",
+"Processar é examinar.",
+""
+],
 "b": "CPP, art. 158-B, VI"
 },
 {
@@ -208,7 +299,14 @@
 "a coleta"
 ],
 "c": 0,
-"k": "O descarte depende da legislação e, quando for o caso, de autorização judicial.",
+"k": "A história do vestígio termina no descarte, feito conforme a lei.",
+"w": [
+"",
+"O transporte fica no meio.",
+"A fixação é a terceira.",
+"O armazenamento é a penúltima.",
+"A coleta é a quarta etapa."
+],
 "b": "CPP, art. 158-B, X"
 },
 {
@@ -223,7 +321,14 @@
 "a fixação"
 ],
 "c": 1,
-"k": "Reconhecer é distinguir o elemento como de interesse para a perícia.",
+"k": "Antes de tudo, alguém precisa perceber: \"isso aqui pode ser prova\".",
+"w": [
+"Isolar é a segunda etapa.",
+"",
+"A coleta só vem depois de descrever.",
+"O transporte só vem depois de embalar.",
+"Fixar é a terceira etapa."
+],
 "b": "CPP, art. 158-B, I"
 },
 {
@@ -238,7 +343,14 @@
 "recebimento"
 ],
 "c": 3,
-"k": "É a etapa em que a guarda mais atua.",
+"k": "É passar a fita e segurar os curiosos. Nessa parte o guarda é fundamental.",
+"w": [
+"Descartar é o fim da história.",
+"Coletar é recolher, papel do perito.",
+"Processar é o exame no laboratório.",
+"",
+"Receber é registrar a troca de posse."
+],
 "b": "CPP, art. 158-B, II"
 },
 {
@@ -253,7 +365,14 @@
 "bruto"
 ],
 "c": 3,
-"k": "O § 3º do art. 158-A fala em visível ou latente.",
+"k": "Latente é o que está ali mas não aparece, como a digital que só surge com o pó.",
+"w": [
+"Falso não tem relação com enxergar.",
+"Descartado é o que já teve fim.",
+"Visível é justamente o que se vê.",
+"",
+"Bruto é o material como foi achado."
+],
 "b": "CPP, art. 158-A, § 3º"
 },
 {
@@ -268,7 +387,14 @@
 "central de custódia"
 ],
 "c": 4,
-"k": "Deve existir em todos os Institutos de Criminalística.",
+"k": "A central de custódia é o \"cofre\" das provas, dentro do órgão de perícia.",
+"w": [
+"A guarda não armazena vestígio de crime.",
+"Corregedoria fiscaliza a conduta dos servidores.",
+"A secretaria cuida dos papéis do processo.",
+"Na audiência se ouvem pessoas.",
+""
+],
 "b": "CPP, art. 158-E"
 },
 {
@@ -283,7 +409,14 @@
 "o transporte"
 ],
 "c": 1,
-"k": "Art. 158-A, caput.",
+"k": "Do primeiro olhar ao último destino: do reconhecimento ao descarte.",
+"w": [
+"Depois da perícia ele volta para a central.",
+"",
+"Depois da coleta ainda há muito caminho.",
+"A sentença não é etapa da cadeia.",
+"O transporte fica no meio."
+],
 "b": "CPP, art. 158-A"
 },
 {
@@ -298,7 +431,14 @@
 "genética"
 ],
 "c": 0,
-"k": "O art. 6º, VIII, fala em processo datiloscópico.",
+"k": "\"Datilo\" vem de dedo. É a ficha com as digitais.",
+"w": [
+"",
+"Grafotécnica compara a escrita.",
+"Fotográfica é por foto do rosto.",
+"Testemunhal é por relato de alguém.",
+"Genética é por DNA."
+],
 "b": "CPP, art. 6º, VIII"
 },
 {
@@ -313,7 +453,14 @@
 "queixa-crime"
 ],
 "c": 2,
-"k": "Denúncia, em sentido técnico, é a peça do Ministério Público.",
+"k": "Avisar a polícia é dar a notícia do crime. No dia a dia chamamos de denúncia, mas no processo o nome é outro.",
+"w": [
+"Denúncia é a peça do promotor.",
+"Sentença é a decisão do juiz.",
+"",
+"Contestação é defesa no processo civil.",
+"Queixa-crime é a peça do ofendido na ação privada."
+],
 "b": "CPP, art. 5º, § 3º"
 },
 {
@@ -328,7 +475,14 @@
 "não devem ser mexidos"
 ],
 "c": 4,
-"k": "A apreensão ocorre após a liberação pelos peritos.",
+"k": "Regra de ouro: não toque em nada até o perito liberar.",
+"w": [
+"A família não leva objetos da cena.",
+"Embalar é tarefa ligada à perícia.",
+"Limpar apaga a prova.",
+"Fotografar não autoriza recolher.",
+""
+],
 "b": "CPP, art. 6º, I e II"
 },
 {
@@ -343,7 +497,14 @@
 "oral"
 ],
 "c": 2,
-"k": "Art. 9º: as peças são reduzidas a escrito.",
+"k": "Tudo vai para o papel. O art. 9º manda escrever as peças.",
+"w": [
+"O advogado vê o que já está documentado.",
+"Se cabe inquérito, o delegado não escolhe se quer.",
+"",
+"É da polícia, não do juiz.",
+"O que for falado precisa ser registrado."
+],
 "b": "CPP, art. 9º"
 },
 {
@@ -358,7 +519,14 @@
 "Não, em nenhuma hipótese"
 ],
 "c": 1,
-"k": "Art. 155 do CPP: a convicção se forma com prova em contraditório.",
+"k": "Prova boa é a que passou pelo debate no processo. Do inquérito, só valem sozinhas as que não dá para repetir.",
+"w": [
+"Confissão na delegacia não basta sozinha.",
+"",
+"Gravidade não dispensa prova boa.",
+"\"Sempre\" erra: falta o debate com a defesa.",
+"Há três exceções na lei."
+],
 "b": "CPP, art. 155"
 },
 {
@@ -373,7 +541,14 @@
 "à vítima"
 ],
 "c": 3,
-"k": "Art. 158-F.",
+"k": "Examinou, devolveu para a central, a casa das provas.",
+"w": [
+"O guarda só preservou o local.",
+"O advogado não guarda vestígio.",
+"O juiz decide, não guarda o material.",
+"",
+"A vítima não recebe nessa hora."
+],
 "b": "CPP, art. 158-F"
 },
 {
@@ -388,7 +563,14 @@
 "a natureza do material"
 ],
 "c": 4,
-"k": "Art. 158-D. Ex.: material úmido e sangue pedem embalagem própria.",
+"k": "Roupa com sangue não vai em qualquer saco. O material é que escolhe a embalagem.",
+"w": [
+"A cor da viatura não tem relação.",
+"O número de agentes não importa.",
+"O preço não é o critério.",
+"A vítima não decide a embalagem.",
+""
+],
 "b": "CPP, art. 158-D"
 },
 {
@@ -403,7 +585,14 @@
 "indenizar a vítima"
 ],
 "c": 0,
-"k": "Art. 6º, IV.",
+"k": "Ofendido é a vítima. Ouvi-la é um dos primeiros passos do delegado.",
+"w": [
+"",
+"Fixar a pena também cabe ao juiz.",
+"Jurados são sorteados no Tribunal do Júri.",
+"Julgar o autor é tarefa do juiz.",
+"Quem indeniza é o autor do crime."
+],
 "b": "CPP, art. 6º, IV"
 },
 {
@@ -418,7 +607,14 @@
 "requisição"
 ],
 "c": 0,
-"k": "Art. 6º, VI.",
+"k": "Duas versões que não batem? Põe frente a frente. Isso é acareação.",
+"w": [
+"",
+"Fixar é etapa da cadeia de custódia.",
+"Reconhecer é apontar quem é a pessoa.",
+"Interrogar é ouvir o investigado.",
+"Requisitar é mandar fazer."
+],
 "b": "CPP, art. 6º, VI"
 },
 {
@@ -433,7 +629,14 @@
 "religião"
 ],
 "c": 3,
-"k": "Também o contato de quem cuida deles.",
+"k": "A preocupação é com a criança que ficou em casa: idade, deficiência e quem cuida dela.",
+"w": [
+"Time de futebol não tem relação.",
+"Renda dos avós não está na lei.",
+"Nota escolar não ajuda a protegê-la agora.",
+"",
+"Religião não é pedida."
+],
 "b": "CPP, art. 6º, X"
 },
 {
@@ -448,7 +651,14 @@
 "promotor"
 ],
 "c": 2,
-"k": "O perito descreve e analisa o vestígio.",
+"k": "Laudo é o texto do perito, o especialista.",
+"w": [
+"O escrivão registra os atos.",
+"O condutor é quem leva o preso à delegacia.",
+"",
+"O guarda preserva o local.",
+"O promotor acusa."
+],
 "b": "CPP, arts. 158-B e 160"
 },
 {
@@ -463,7 +673,14 @@
 "fixação"
 ],
 "c": 4,
-"k": "Etapa III, com fotos, filmagens ou croqui.",
+"k": "Descrever como está, antes de tocar: fixação.",
+"w": [
+"Embalar é depois da coleta.",
+"Receber é registrar a troca de posse.",
+"Guardar é depois da perícia.",
+"Coletar é recolher.",
+""
+],
 "b": "CPP, art. 158-B, III"
 },
 {
@@ -478,7 +695,14 @@
 "7"
 ],
 "c": 0,
-"k": "Do reconhecimento ao descarte.",
+"k": "São dez. Reconhecer, isolar, fixar, coletar, embalar, transportar, receber, examinar, guardar, descartar.",
+"w": [
+"",
+"5 cobre só até o acondicionamento.",
+"8 para no exame pericial.",
+"12 passa do número da lei.",
+"7 para no recebimento."
+],
 "b": "CPP, art. 158-B"
 },
 {
@@ -493,7 +717,14 @@
 "da perícia ou autoridade responsável"
 ],
 "c": 4,
-"k": "O agente que o reconhece responde pela preservação.",
+"k": "Fique de guarda até chegar quem entende: a perícia ou a autoridade.",
+"w": [
+"O prefeito não atua na cena.",
+"O suspeito poderia destruí-la.",
+"A imprensa só observa.",
+"O dono do imóvel não cuida da prova.",
+""
+],
 "b": "CPP, art. 158-A, § 2º"
 },
 {
@@ -508,7 +739,14 @@
 "seção eleitoral"
 ],
 "c": 1,
-"k": "É a palavra do art. 4º. Jurisdição é do juiz.",
+"k": "Delegado tem circunscrição; juiz tem jurisdição. A banca adora trocar.",
+"w": [
+"Propriedade não tem relação.",
+"",
+"Comarca é divisão do Judiciário.",
+"A casa dele não define a área.",
+"Seção eleitoral é onde se vota."
+],
 "b": "CPP, art. 4º"
 },
 {
@@ -523,7 +761,14 @@
 "a entrada do vestígio na central de custódia do órgão oficial de perícia criminal."
 ],
 "c": 0,
-"k": "Por isso a atuação da guarda no isolamento da cena importa: ela pode ser o primeiro elo da cadeia.",
+"k": "Tudo começa no primeiro cuidado com o local ou quando se percebe o vestígio. Por isso o guarda pode ser o primeiro elo.",
+"w": [
+"",
+"A denúncia já é início da ação penal.",
+"O vestígio existe antes mesmo de abrirem o inquérito.",
+"O laudo sai bem depois do começo.",
+"Quando chega à central, já passou por várias etapas."
+],
 "b": "CPP, art. 158-A, § 1º"
 },
 {
@@ -538,7 +783,14 @@
 "fica responsável por sua preservação."
 ],
 "c": 4,
-"k": "O § 2º do art. 158-A alcança qualquer agente público, guarda incluído. A coleta deve ser feita preferencialmente por perito oficial.",
+"k": "Viu algo que pode servir de prova? A partir daí você cuida para ninguém mexer. Cuidar não é recolher.",
+"w": [
+"Levar consigo quebra a cadeia; a coleta é do perito.",
+"A vítima não guarda prova do crime.",
+"Descartar destruiria a prova.",
+"A lei fala em agente público, e isso inclui o guarda.",
+""
+],
 "b": "CPP, arts. 158-A, § 2º, e 158-C"
 },
 {
@@ -553,7 +805,14 @@
 "liberar o local após registrar fotografias com o celular."
 ],
 "c": 3,
-"k": "O art. 6º, I, incumbe à autoridade policial providenciar que não se alterem o estado e a conservação das coisas até a chegada dos peritos. A Lei 13.022 dá à guarda a competência de preservar o local do crime quando possível.",
+"k": "O papel do guarda é \"congelar\" a cena: isolar, preservar e chamar quem investiga.",
+"w": [
+"Inquérito é do delegado.",
+"Recolher antes do perito estraga a prova.",
+"Mover o corpo muda a cena e atrapalha a perícia.",
+"",
+"Quem libera o local é o perito, não a foto do celular."
+],
 "b": "CPP, art. 6º, I; Lei 13.022/2014, art. 5º"
 },
 {
@@ -568,7 +827,14 @@
 "remeter o caso ao juiz, para que este decida se haverá investigação do fato."
 ],
 "c": 2,
-"k": "Inciso I. Os objetos só são apreendidos \"após liberados pelos peritos criminais\" (II).",
+"k": "Primeiro proteger a cena, depois o resto. Se mexerem no local, a prova se perde para sempre.",
+"w": [
+"Os objetos só são apreendidos depois que o perito libera.",
+"Avisar a imprensa não está na lei e pode atrapalhar.",
+"",
+"Ouvir o indiciado vem depois, e a confissão não é obrigatória.",
+"O delegado investiga sem pedir licença ao juiz."
+],
 "b": "CPP, art. 6º, I e II"
 },
 {
@@ -583,7 +849,14 @@
 "são permitidas ao primeiro agente que chegar."
 ],
 "c": 0,
-"k": "A regra vale para todos, inclusive agentes públicos. O socorro à vítima é prioridade.",
+"k": "Fita amarela é para valer. Entrar ou tirar algo antes do perito pode virar crime de fraude processual.",
+"w": [
+"",
+"Não existe prazo; quem libera é o perito.",
+"Há consequência, sim: a lei fala em fraude processual.",
+"A família não manda na cena do crime.",
+"Chegar primeiro obriga a preservar, não autoriza a mexer."
+],
 "b": "CPP, art. 158-C, § 2º"
 },
 {
@@ -598,7 +871,14 @@
 "coleta, isolamento, reconhecimento e fixação."
 ],
 "c": 0,
-"k": "Seguem: acondicionamento, transporte, recebimento, processamento, armazenamento e descarte. São dez etapas.",
+"k": "Pense na ordem natural: perceber, cercar, descrever e só então recolher.",
+"w": [
+"",
+"O isolamento é o segundo passo, não o último.",
+"Ninguém descreve o que ainda não reconheceu.",
+"Falta reconhecer, e a fixação vem antes da coleta.",
+"Recolher antes de cercar estragaria tudo."
+],
 "b": "CPP, art. 158-B"
 },
 {
@@ -613,7 +893,14 @@
 "a transferência formal da posse do vestígio."
 ],
 "c": 2,
-"k": "Pode ser ilustrada por fotos, filmagens ou croqui, mas a descrição no laudo é indispensável.",
+"k": "Fixar é \"fotografar com palavras\": descrever o vestígio do jeito que ele está, antes de tocar.",
+"w": [
+"Embalar é o acondicionamento.",
+"Recolher é a coleta.",
+"",
+"O exame em si é o processamento.",
+"Passar a posse com registro é o recebimento."
+],
 "b": "CPP, art. 158-B, III"
 },
 {
@@ -628,7 +915,14 @@
 "acondicionamento."
 ],
 "c": 4,
-"k": "Acondicionar é embalar; armazenar é guardar em condições adequadas.",
+"k": "Acondicionar é embalar direitinho, cada coisa no seu pacote e com etiqueta.",
+"w": [
+"Processar é examinar no laboratório.",
+"Armazenar é guardar depois da perícia.",
+"Receber é registrar que mudou de mãos.",
+"Isolar é cercar o local.",
+""
+],
 "b": "CPP, art. 158-B, V"
 },
 {
@@ -643,7 +937,14 @@
 "fornecidos pela defesa."
 ],
 "c": 3,
-"k": "O lacre rompido vai para dentro do novo recipiente.",
+"k": "Cada lacre tem um número só dele. Se alguém trocar, dá para perceber.",
+"w": [
+"A lei não fala em cor.",
+"A vítima não assina lacre.",
+"Lacre reutilizado não prova que ninguém abriu.",
+"",
+"A defesa não fornece o material da perícia."
+],
 "b": "CPP, art. 158-D, §§ 1º e 5º"
 },
 {
@@ -658,7 +959,14 @@
 "pela vítima ou por seus familiares, na presença do delegado."
 ],
 "c": 1,
-"k": "Cada rompimento de lacre deve ser registrado na ficha de acompanhamento.",
+"k": "Abre o perito que vai examinar. Outra pessoa, só se autorizada e com motivo registrado.",
+"w": [
+"Participar da investigação não basta para abrir.",
+"",
+"O guarda cuidou do local, não do recipiente.",
+"Toda abertura precisa de registro.",
+"A vítima não pode mexer na prova."
+],
 "b": "CPP, art. 158-D, §§ 3º e 4º"
 },
 {
@@ -673,7 +981,14 @@
 "ser descartado de imediato."
 ],
 "c": 3,
-"k": "Se a central não tiver espaço ou condições, a autoridade policial ou judiciária define outro local.",
+"k": "Terminou o exame, volta para a \"casa\" da prova, a central. Pode ser preciso examinar de novo.",
+"w": [
+"A guarda não guarda vestígio periciado.",
+"O perito examina, mas não fica com o material.",
+"O investigado não pode ficar com a prova.",
+"",
+"Descartar já impediria uma nova perícia."
+],
 "b": "CPP, art. 158-F"
 },
 {
@@ -688,7 +1003,14 @@
 "não há crime, por ser flagrante preparado."
 ],
 "c": 4,
-"k": "No flagrante esperado, a autoridade só aguarda, sem induzir: é válido.",
+"k": "O agente armou a cena e garantiu que nada desse certo. Sem chance de consumar, não há crime.",
+"w": [
+"No esperado a polícia só aguarda, não provoca ninguém.",
+"Era impossível consumar, então nem tentativa há.",
+"Próprio é pegar quem está cometendo de verdade.",
+"Reincidência não cria crime onde não há.",
+""
+],
 "b": "Súmula 145 do STF"
 },
 {
@@ -703,7 +1025,14 @@
 "a vítima pede rapidez no julgamento."
 ],
 "c": 2,
-"k": "O inquérito é peça informativa. Se há prova por outro meio, a denúncia pode ser oferecida sem ele.",
+"k": "O inquérito é ajuda, não obrigação. Se o promotor já tem prova por outro caminho, pode denunciar.",
+"w": [
+"O registro da guarda pode ajudar, mas sozinho não é a regra.",
+"O cargo do autor não muda essa regra.",
+"",
+"A comoção não substitui prova.",
+"Pressa da vítima também não."
+],
 "b": "CPP, arts. 27 e 39, § 5º"
 },
 {
@@ -718,7 +1047,14 @@
 "pode ignorar a requisição"
 ],
 "c": 0,
-"k": "Requisição tem caráter de ordem, salvo ilegalidade manifesta.",
+"k": "Requisição do promotor é ordem com base na lei. O delegado cumpre, salvo se for claramente ilegal.",
+"w": [
+"",
+"A guarda não abre inquérito.",
+"Investigação de crime não tem taxa.",
+"Prefeito não participa disso.",
+"Ele não pode simplesmente ignorar."
+],
 "b": "CPP, art. 5º, II"
 },
 {
@@ -733,7 +1069,14 @@
 "Tribunal do Júri"
 ],
 "c": 3,
-"k": "§ 2º do art. 5º.",
+"k": "O delegado disse não? A vítima recorre ao chefe dele, o chefe de Polícia.",
+"w": [
+"A guarda é outra instituição.",
+"O prefeito não manda na Polícia Civil.",
+"O STF não cuida desse tipo de recurso.",
+"",
+"O júri julga crimes dolosos contra a vida."
+],
 "b": "CPP, art. 5º, § 2º"
 },
 {
@@ -748,7 +1091,14 @@
 "90 dias em qualquer caso"
 ],
 "c": 1,
-"k": "Art. 10. Leis especiais trazem outros prazos.",
+"k": "Preso tem pressa: 10 dias. Solto pode esperar: 30 dias.",
+"w": [
+"O CPP não traz prazo único de 5 dias.",
+"",
+"24 horas é o prazo para comunicar o flagrante e dar a nota de culpa.",
+"Está invertido: o preso não pode esperar mais.",
+"90 dias aparece na Lei de Drogas para solto."
+],
 "b": "CPP, art. 10"
 },
 {
@@ -763,7 +1113,14 @@
 "pode arquivar, por ser o presidente"
 ],
 "c": 2,
-"k": "Art. 17: a autoridade policial não poderá mandar arquivar autos de inquérito.",
+"k": "Delegado abre, mas não arquiva. Essa porta só o Ministério Público move.",
+"w": [
+"A vítima também não autoriza isso.",
+"Passar do prazo não autoriza arquivar.",
+"",
+"A opinião do preso não muda a regra.",
+"Presidir não dá poder de encerrar o caso."
+],
 "b": "CPP, art. 17"
 },
 {
@@ -778,7 +1135,14 @@
 "proibido, pelo sigilo do inquérito"
 ],
 "c": 2,
-"k": "Diligências em andamento podem ficar em sigilo.",
+"k": "O que já está no papel, o advogado pode ver. É a Súmula Vinculante 14.",
+"w": [
+"É direito dele, não favor da chefia.",
+"O defensor também tem acesso.",
+"",
+"O direito existe já no inquérito.",
+"O sigilo vale para o que ainda está em andamento."
+],
 "b": "Súmula Vinculante 14"
 },
 {
@@ -793,7 +1157,14 @@
 "não há registro escrito"
 ],
 "c": 1,
-"k": "Direitos como silêncio e acesso do advogado continuam garantidos.",
+"k": "Inquisitivo quer dizer que ali só se apura, sem o debate completo entre acusação e defesa.",
+"w": [
+"O silêncio é garantido em qualquer fase.",
+"",
+"O advogado pode, sim, acompanhar.",
+"O delegado é justamente quem comanda.",
+"O inquérito é todo por escrito."
+],
 "b": "CPP; CF, art. 5º, LXIII"
 },
 {
@@ -808,7 +1179,14 @@
 "ajudar a mover, com luvas"
 ],
 "c": 3,
-"k": "Remoção sem liberação pode configurar fraude processual.",
+"k": "A dor da família merece respeito, mas a posição do corpo é prova. Só mexe depois do perito.",
+"w": [
+"O respeito se mostra explicando, não alterando a cena.",
+"Anotar não traz de volta a cena original.",
+"Na chuva, cobre-se a área sem mover.",
+"",
+"Luva não evita que a posição mude."
+],
 "b": "CPP, arts. 6º, I, e 158-C, § 2º"
 },
 {
@@ -823,7 +1201,14 @@
 "quebra a preservação do local e compromete a prova"
 ],
 "c": 4,
-"k": "A exceção seria risco imediato a pessoas, com registro do motivo.",
+"k": "Sem risco para ninguém, a faca devia ficar onde estava. O lugar dela contava parte da história.",
+"w": [
+"Avisar depois não conserta.",
+"Salvou a faca, mas perdeu a informação da cena.",
+"A pressa aqui prejudica a prova.",
+"A luva evita digital, mas não devolve a posição.",
+""
+],
 "b": "CPP, arts. 158-A e 158-C"
 },
 {
@@ -838,7 +1223,14 @@
 "varrer o local"
 ],
 "c": 0,
-"k": "Protege-se sem alterar, com registro do que foi feito.",
+"k": "Proteja sem tocar: cubra a área e chame a perícia.",
+"w": [
+"",
+"Esperar é deixar a chuva levar a prova.",
+"Recolher a terra destrói a pegada.",
+"Pisar perto cria vestígio falso.",
+"Varrer apaga tudo."
+],
 "b": "CPP, art. 158-B, II"
 },
 {
@@ -853,7 +1245,14 @@
 "apenas objetos de valor"
 ],
 "c": 1,
-"k": "Inciso II do art. 158-B.",
+"k": "O crime não acaba onde está o corpo. Vale o ponto principal, os arredores e o que tiver ligação.",
+"w": [
+"O corpo é só o centro da cena.",
+"",
+"O autor pode ter deixado marcas fora da sala.",
+"Fechar a rua sem olhar dentro deixa a cena aberta.",
+"Prova não se mede pelo valor."
+],
 "b": "CPP, art. 158-B, II"
 },
 {
@@ -868,7 +1267,14 @@
 "desenho feito dias depois de memória, apenas"
 ],
 "c": 3,
-"k": "A descrição no laudo é indispensável.",
+"k": "Foto, vídeo ou desenho ajudam a mostrar como estava. Mas o texto no laudo não pode faltar.",
+"w": [
+"Opinião não descreve vestígio.",
+"Boato não registra nada.",
+"Jornal não é documento de perícia.",
+"",
+"De memória e dias depois, o desenho erra."
+],
 "b": "CPP, art. 158-B, III"
 },
 {
@@ -883,7 +1289,14 @@
 "queimado"
 ],
 "c": 2,
-"k": "§ 5º do art. 158-D.",
+"k": "O lacre velho também é prova de que houve abertura. Vai para dentro do pacote novo.",
+"w": [
+"Jogar fora apaga parte da história.",
+"A vítima não guarda material da perícia.",
+"",
+"Ele fica com o vestígio, não no processo.",
+"Queimar destruiria o registro."
+],
 "b": "CPP, art. 158-D, § 5º"
 },
 {
@@ -898,7 +1311,14 @@
 "apenas a assinatura do delegado"
 ],
 "c": 0,
-"k": "E as informações do novo lacre.",
+"k": "A ficha responde: quem abriu, quando, onde e para quê.",
+"w": [
+"",
+"A hora sozinha é pouco.",
+"O nome do suspeito não tem a ver com a abertura.",
+"Ficha registra fato, não opinião.",
+"Só a assinatura não conta a história."
+],
 "b": "CPP, art. 158-D, § 4º"
 },
 {
@@ -913,7 +1333,14 @@
 "identificado, com registro de data e hora"
 ],
 "c": 4,
-"k": "Vale para todas as pessoas.",
+"k": "Entrou na central, deixou o nome, o dia e a hora. Vale para todo mundo.",
+"w": [
+"Conhecido ou estranho, todos registram.",
+"Isso seria humilhação, e não está na lei.",
+"A vítima não controla a central.",
+"Servidor também se identifica.",
+""
+],
 "b": "CPP, art. 158-E, § 3º"
 },
 {
@@ -928,7 +1355,14 @@
 "venda pelo perito"
 ],
 "c": 2,
-"k": "Mediante requerimento do diretor do órgão de perícia.",
+"k": "Caminhão não cabe na prateleira. A lei deixa guardar em outro lugar, com decisão da autoridade.",
+"w": [
+"Tem de haver registro sempre.",
+"Na rua a prova se perderia.",
+"",
+"Falta de espaço não autoriza jogar fora.",
+"O perito não vende prova."
+],
 "b": "CPP, art. 158-F, p.ú."
 },
 {
@@ -943,7 +1377,14 @@
 "o endereço da imprensa"
 ],
 "c": 1,
-"k": "O recebimento é ato formal de transferência da posse.",
+"k": "Quem entregou e quem recebeu. É como assinar o recibo de uma encomenda.",
+"w": [
+"Pena só na sentença.",
+"",
+"O prefeito não participa.",
+"O valor de venda não interessa à prova.",
+"Imprensa não faz parte do controle."
+],
 "b": "CPP, art. 158-B, VII"
 },
 {
@@ -958,7 +1399,14 @@
 "a entrega do vestígio à polícia"
 ],
 "c": 0,
-"k": "É a manipulação do vestígio segundo metodologia adequada.",
+"k": "Processar aqui é examinar. É a hora do perito trabalhar e escrever o laudo.",
+"w": [
+"",
+"Guardar depois é o armazenamento.",
+"Embalar é o acondicionamento.",
+"Decisão do juiz é outra fase.",
+"Entregar a outro é o recebimento."
+],
 "b": "CPP, art. 158-B, VIII"
 },
 {
@@ -973,7 +1421,14 @@
 "contraperícia, descarte ou transporte, em condições adequadas"
 ],
 "c": 4,
-"k": "Etapa IX.",
+"k": "Guardar bem guardado, porque pode ser preciso examinar de novo.",
+"w": [
+"A equipe não pode usar o material.",
+"A devolução não é automática.",
+"Prova não é peça de exposição.",
+"Leilão não faz parte dessa etapa.",
+""
+],
 "b": "CPP, art. 158-B, IX"
 },
 {
@@ -988,7 +1443,14 @@
 "deve pedir ordem ao juiz"
 ],
 "c": 3,
-"k": "§ 4º do art. 5º.",
+"k": "Sem o \"eu quero\" da vítima, o delegado fica de mãos atadas.",
+"w": [
+"Prisão também depende da vontade da vítima aqui.",
+"Ser grave não dispensa a representação.",
+"De ofício só na ação incondicionada.",
+"",
+"O juiz não substitui a vítima."
+],
 "b": "CPP, art. 5º, § 4º"
 },
 {
@@ -1003,7 +1465,14 @@
 "decretar busca"
 ],
 "c": 2,
-"k": "Investigação é atribuição da polícia judiciária.",
+"k": "O furto já acabou e ninguém está em flagrante. O guarda registra, orienta e encaminha.",
+"w": [
+"Guarda não abre inquérito.",
+"Chamar suspeito para depor é da polícia judiciária.",
+"",
+"Quebra de sigilo depende do juiz.",
+"Busca em casa só com ordem do juiz."
+],
 "b": "CPP, art. 4º; CF, art. 144, §§ 4º e 8º"
 },
 {
@@ -1018,7 +1487,14 @@
 "I e III, apenas"
 ],
 "c": 1,
-"k": "A denúncia pode se basear em outros elementos.",
+"k": "A I é falsa: se o promotor já tem provas, pode denunciar sem inquérito.",
+"w": [
+"Não podem ser as três, porque a I é falsa.",
+"",
+"Inclui a I, que é falsa, e esquece a III.",
+"A II está certa, mas a III também está.",
+"Inclui a I, que é falsa, e esquece a II."
+],
 "b": "CPP, arts. 4º, 6º e 39, § 5º"
 },
 {
@@ -1033,7 +1509,14 @@
 "I e II, apenas"
 ],
 "c": 0,
-"k": "Termina com o descarte.",
+"k": "A II é falsa: a cadeia termina no descarte, não na coleta.",
+"w": [
+"",
+"A III está certa, mas a I também está.",
+"Não podem ser as três, porque a II é falsa.",
+"Inclui a II, que é falsa, e esquece a I.",
+"Inclui a II, que é falsa, e esquece a III."
+],
 "b": "CPP, arts. 158-A, 158-B e 158-D"
 },
 {
@@ -1048,7 +1531,14 @@
 "for cometida à noite"
 ],
 "c": 3,
-"k": "Art. 158: a confissão não o substitui.",
+"k": "Deixou marca, tem de examinar. Nem a confissão substitui o exame.",
+"w": [
+"O tamanho do crime não é o critério.",
+"Ter testemunha não dispensa o exame se há vestígio.",
+"Confessar não dispensa: a pessoa pode estar mentindo.",
+"",
+"O horário não importa."
+],
 "b": "CPP, art. 158"
 },
 {
@@ -1063,7 +1553,14 @@
 "não seja obrigado a participar"
 ],
 "c": 4,
-"k": "Ninguém é obrigado a produzir prova contra si.",
+"k": "Ele pode dizer não. Ninguém é obrigado a ajudar a acusação contra si.",
+"w": [
+"O investigado não paga por isso.",
+"Obrigar fere o direito de não se incriminar.",
+"Algema só com motivo de verdade.",
+"Confessar não é condição para nada.",
+""
+],
 "b": "CPP, art. 7º; CF, art. 5º, LXIII"
 },
 {
@@ -1078,7 +1575,14 @@
 "após a sentença"
 ],
 "c": 1,
-"k": "Vale para crime de ação pública incondicionada.",
+"k": "De ofício é por conta própria, sem esperar pedido de ninguém.",
+"w": [
+"A pedido seria por requerimento.",
+"",
+"Não tem nada a ver com carta ou papel timbrado.",
+"Com ordem não seria iniciativa dele.",
+"Depois da sentença o caso já foi julgado."
+],
 "b": "CPP, art. 5º, I"
 },
 {
@@ -1093,7 +1597,14 @@
 "preservar, registrar e acionar a autoridade policial"
 ],
 "c": 4,
-"k": "Pode haver digitais e ligação com crime.",
+"k": "Aquela arma pode ter matado alguém. Não mexa: preserve, anote e chame a polícia.",
+"w": [
+"Testar é perigoso e apaga vestígios.",
+"Limpar apaga as digitais.",
+"Guardar no armário esconde a prova.",
+"O dono do terreno não é dono da arma.",
+""
+],
 "b": "CPP, art. 158-A, § 2º"
 },
 {
@@ -1108,7 +1619,14 @@
 "a rapidez do trânsito"
 ],
 "c": 0,
-"k": "Ela mostra que o vestígio examinado é o mesmo que foi recolhido.",
+"k": "A cadeia garante que o objeto do laudo é o mesmo que estava na cena. Sem troca, sem dúvida.",
+"w": [
+"",
+"Não serve para arrecadar.",
+"O alvo é a prova, não a imagem.",
+"Sigilo bancário é outro assunto.",
+"Trânsito não tem relação."
+],
 "b": "CPP, art. 158-A"
 },
 {
@@ -1123,7 +1641,14 @@
 "isolamento"
 ],
 "c": 1,
-"k": "Cada vestígio deve ser embalado de forma individualizada.",
+"k": "Tudo no mesmo saco se mistura e se contamina. Era para embalar cada um e etiquetar.",
+"w": [
+"Descartar é o fim.",
+"",
+"Fixar é descrever antes de recolher.",
+"Reconhecer é perceber que importa.",
+"Isolar é cercar o local."
+],
 "b": "CPP, art. 158-B, V"
 },
 {
@@ -1138,7 +1663,14 @@
 "perito ou escrivão"
 ],
 "c": 2,
-"k": "Inciso II do art. 5º. O ofendido faz requerimento.",
+"k": "Só juiz e Ministério Público requisitam. A vítima requer, isto é, pede.",
+"w": [
+"Políticos não requisitam inquérito.",
+"Guarda comunica o crime, não requisita.",
+"",
+"Jornalista pode avisar, não mandar.",
+"Perito e escrivão trabalham no caso, sem esse poder."
+],
 "b": "CPP, art. 5º, II"
 },
 {
@@ -1153,7 +1685,14 @@
 "fazer a perícia preliminar"
 ],
 "c": 3,
-"k": "A Lei 13.022/2014 também prevê preservação do local e encaminhamento ao delegado.",
+"k": "Chegar, proteger e chamar. É isso que a lei dá ao guarda.",
+"w": [
+"Indiciar é ato do delegado.",
+"Reconhecimento formal é do delegado.",
+"Investigar e indiciar são do delegado.",
+"",
+"Perícia é do perito."
+],
 "b": "CPP, arts. 4º e 6º; Lei 13.022/2014, art. 5º"
 },
 {
@@ -1168,7 +1707,14 @@
 "levar o vestígio para casa"
 ],
 "c": 3,
-"k": "O silêncio não pode prejudicá-lo.",
+"k": "O silêncio é direito e não é confissão.",
+"w": [
+"Ninguém escolhe quem o investiga.",
+"O prazo corre normalmente.",
+"A perícia acontece mesmo sem ele querer.",
+"",
+"Vestígio fica na central."
+],
 "b": "CF, art. 5º, LXIII; CPP, art. 6º, V"
 },
 {
@@ -1183,7 +1729,14 @@
 "abertura do recipiente por quem não podia"
 ],
 "c": 4,
-"k": "Só o perito ou pessoa autorizada, com motivo, pode abrir.",
+"k": "O recipiente é lacrado para ninguém abrir à toa. Curioso não abre.",
+"w": [
+"Nota de culpa é do flagrante.",
+"Testemunha do fato é outro ponto.",
+"Foto do suspeito não tem relação.",
+"A denúncia nem chegou ainda.",
+""
+],
 "b": "CPP, art. 158-D, § 3º"
 },
 {
@@ -1198,7 +1751,14 @@
 "não poderá ser iniciado sem a representação."
 ],
 "c": 4,
-"k": "É o art. 5º, § 4º. Na ação privada, exige-se requerimento de quem tenha qualidade para intentá-la (§ 5º).",
+"k": "Nesses crimes a vítima tem a chave. Sem a representação dela, o inquérito nem começa.",
+"w": [
+"Nem o juiz pode passar por cima da vontade da vítima.",
+"Notícia anônima não substitui a vontade da vítima.",
+"De ofício só nos crimes de ação incondicionada.",
+"Queixa é para crime de ação privada.",
+""
+],
 "b": "CPP, art. 5º, §§ 4º e 5º"
 },
 {
@@ -1213,7 +1773,14 @@
 "Coleta: descrição detalhada do vestígio conforme se encontra no local do crime."
 ],
 "c": 0,
-"k": "Fixação é a descrição detalhada; coleta é recolher; reconhecimento é distinguir o elemento de interesse; descarte é a liberação, com autorização judicial quando pertinente; transferir é transporte.",
+"k": "Isolar é passar a fita e não deixar ninguém mexer. As outras opções trocaram os nomes das etapas.",
+"w": [
+"",
+"Levar de um lugar a outro é o transporte.",
+"Liberar o vestígio é o descarte.",
+"Recolher o vestígio é a coleta.",
+"Descrever como ele está é a fixação."
+],
 "b": "CPP, art. 158-B"
 },
 {
@@ -1228,7 +1795,14 @@
 "Reconhecimento: exame pericial do vestígio em laboratório."
 ],
 "c": 0,
-"k": "Processamento é o exame; armazenamento, a guarda; fixação, a descrição; reconhecimento, distinguir o que interessa à prova.",
+"k": "Receber é passar a posse no papel: quem entregou, quem pegou e quando.",
+"w": [
+"",
+"Descrever com fotos é a fixação.",
+"Embalar é o acondicionamento.",
+"Guardar para nova perícia é o armazenamento.",
+"Examinar em laboratório é o processamento."
+],
 "b": "CPP, art. 158-B"
 },
 {
@@ -1243,7 +1817,14 @@
 "recolher a arma e os estojos, para evitar que curiosos os levem do local do fato."
 ],
 "c": 1,
-"k": "A vida vem primeiro. Depois, isolar, preservar e informar ao perito toda alteração feita.",
+"k": "A vida vem antes da prova. Socorra mexendo o mínimo e anote tudo o que mudou.",
+"w": [
+"Tentativa de homicídio também precisa de perícia.",
+"",
+"Limpar apaga vestígios.",
+"Barrar o socorro pode custar a vida da vítima.",
+"Recolher arma sem necessidade estraga a prova."
+],
 "b": "CPP, arts. 6º, I, e 158-A"
 },
 {
@@ -1258,7 +1839,14 @@
 "por comunicação de qualquer pessoa do povo, mesmo sem interesse."
 ],
 "c": 1,
-"k": "Exemplo: dano simples. Na ação pública condicionada, é preciso a representação.",
+"k": "Na ação privada quem manda é o ofendido. Sem o pedido dele, o delegado não abre nada.",
+"w": [
+"Comandante da guarda não tem esse poder.",
+"",
+"O Ministério Público não substitui o ofendido aqui.",
+"A gravidade não muda a regra.",
+"Tem de ser quem pode propor a queixa, não qualquer um."
+],
 "b": "CPP, art. 5º, §§ 4º e 5º"
 },
 {
@@ -1273,7 +1861,14 @@
 "regular, desde que a vítima tenha sido avisada com antecedência do descarte."
 ],
 "c": 2,
-"k": "O descarte é a última etapa. O material volta à central de custódia, inclusive para eventual contraperícia.",
+"k": "Vestígio não vai para o lixo por falta de espaço. O descarte tem regra e, muitas vezes, precisa do juiz.",
+"w": [
+"Pode ser preciso examinar de novo.",
+"A lei não traz esse prazo de dez dias.",
+"",
+"A cadeia só termina no descarte correto.",
+"Avisar a vítima não autoriza jogar fora."
+],
 "b": "CPP, arts. 158-B, X, e 158-F"
 },
 {
@@ -1288,7 +1883,14 @@
 "à absolvição automática em todo caso, sem outra análise"
 ],
 "c": 0,
-"k": "A consequência depende do prejuízo e das demais provas.",
+"k": "O STJ manda olhar o caso: a falha atrapalhou a confiança na prova? Só então se decide.",
+"w": [
+"",
+"Falha grave tira, sim, o valor da prova.",
+"A falha não vira prisão do perito.",
+"O processo não para sozinho por isso.",
+"Não é automático: pode haver outras provas boas."
+],
 "b": "STJ, HC 653.515"
 },
 {
@@ -1303,7 +1905,14 @@
 "Recebimento, processamento, armazenamento e descarte"
 ],
 "c": 4,
-"k": "São dez etapas. Decore o fim: receber, processar, armazenar, descartar.",
+"k": "Siga a lógica: chega, examina, guarda e, por fim, descarta.",
+"w": [
+"Ninguém examina antes de receber.",
+"O exame vem logo depois do recebimento.",
+"Guardar vem depois de examinar.",
+"Descartar é sempre o último.",
+""
+],
 "b": "CPP, art. 158-B"
 },
 {
@@ -1318,7 +1927,14 @@
 "sua venda"
 ],
 "c": 1,
-"k": "§ 2º do art. 158-A. Vale para o guarda municipal.",
+"k": "Reconheceu, cuidou. O dever é preservar até o perito chegar.",
+"w": [
+"Descarte é a última etapa, com regra própria.",
+"",
+"O laudo é escrito pelo perito.",
+"Análise é do perito.",
+"Prova não se vende."
+],
 "b": "CPP, art. 158-A, § 2º"
 },
 {
@@ -1333,7 +1949,14 @@
 "limpar o sangue"
 ],
 "c": 2,
-"k": "A vida vem primeiro. A alteração é registrada, não corrigida.",
+"k": "Salvar a vida foi certo. Agora é contar ao perito tudo o que mudou.",
+"w": [
+"Mentir atrapalha a investigação.",
+"Recolocar engana a perícia.",
+"",
+"Esconder pode virar fraude.",
+"Limpar destrói a prova."
+],
 "b": "CPP, arts. 6º, I, e 158-B"
 },
 {
@@ -1348,7 +1971,14 @@
 "ordem do comandante"
 ],
 "c": 3,
-"k": "§ 5º do art. 5º.",
+"k": "Na ação privada, o inquérito só nasce com o pedido de quem pode fazer a queixa.",
+"w": [
+"Prefeito não tem esse poder.",
+"Anônimo não pode propor queixa.",
+"Barulho nas ruas não substitui o pedido.",
+"",
+"O comandante também não."
+],
 "b": "CPP, art. 5º, § 5º"
 },
 {
@@ -1363,7 +1993,14 @@
 "verificação preliminar da informação"
 ],
 "c": 4,
-"k": "O anonimato permite diligência prévia, e não inquérito direto só com base nele.",
+"k": "Denúncia anônima é pista, não prova. Primeiro a polícia confere se faz sentido.",
+"w": [
+"Prender só com base em bilhete é ilegal.",
+"O denunciante pode continuar anônimo.",
+"O prefeito não autoriza investigação.",
+"Direto para o inquérito não pode, falta conferir.",
+""
+],
 "b": "STF, HC 95.244; CF, art. 5º, IV"
 },
 {
@@ -1378,7 +2015,14 @@
 "vale se for por foto única"
 ],
 "c": 3,
-"k": "O procedimento do art. 226 é obrigatório.",
+"k": "A memória engana. Se não seguiu o passo a passo do CPP, não dá para condenar só com isso.",
+"w": [
+"Ao contrário: precisa de outras provas.",
+"Certeza da vítima também pode estar errada.",
+"Falta garantia, então não é prova plena.",
+"",
+"Mostrar uma foto só induz a vítima."
+],
 "b": "CPP, art. 226; STJ, HC 598.886"
 },
 {
@@ -1393,7 +2037,14 @@
 "exclui qualquer outra investigação, ainda que legal"
 ],
 "c": 0,
-"k": "Ex.: CPI, Ministério Público e órgãos fiscais.",
+"k": "A polícia não é a única que investiga. CPI e Ministério Público também podem.",
+"w": [
+"",
+"A guarda não faz polícia judiciária.",
+"Os Estados têm Polícia Civil.",
+"O Judiciário julga.",
+"O texto diz o contrário: não exclui."
+],
 "b": "CPP, art. 4º, p.ú."
 },
 {
@@ -1408,7 +2059,14 @@
 "desacato"
 ],
 "c": 1,
-"k": "§ 2º do art. 158-C e art. 347 do CP.",
+"k": "Mexer na cena para enganar a perícia ou o juiz é fraude processual.",
+"w": [
+"Peculato é ficar com bem do cargo.",
+"",
+"Receptação é ficar com coisa roubada.",
+"Omissão é não ajudar quem está em perigo.",
+"Desacato é ofender funcionário."
+],
 "b": "CPP, art. 158-C, § 2º"
 },
 {
@@ -1423,7 +2081,14 @@
 "substitui a perícia"
 ],
 "c": 2,
-"k": "A preservação inclui o sigilo do que se viu.",
+"k": "Aquilo é dor de uma família e prova de um crime. Postar é falta, e ainda atrapalha a investigação.",
+"w": [
+"Fixar é registro técnico, não postagem.",
+"Transparência é sobre atos do governo.",
+"",
+"Publicidade não autoriza expor a vítima.",
+"Foto de celular não vale como perícia."
+],
 "b": "CPP, art. 20; Código de Conduta da ONU, art. 4"
 },
 {
@@ -1438,7 +2103,14 @@
 "escrivão"
 ],
 "c": 2,
-"k": "O delegado nunca arquiva. O STF, nas ADIs do Pacote Anticrime, manteve a possibilidade de controle judicial.",
+"k": "Quem decide arquivar é o Ministério Público, com o controle que a lei prevê.",
+"w": [
+"O delegado nunca arquiva.",
+"A guarda não participa disso.",
+"",
+"O investigado pode pedir, mas não decide.",
+"O escrivão só registra."
+],
 "b": "CPP, arts. 17 e 28; STF, ADI 6.298"
 },
 {
@@ -1453,7 +2125,14 @@
 "publicar o relato"
 ],
 "c": 3,
-"k": "Identificar testemunhas ajuda, mas a oitiva formal é da autoridade policial.",
+"k": "Anote o nome, o contato e o que ela contou, e passe adiante. Quem ouve formalmente é o delegado.",
+"w": [
+"Sem registro, a testemunha se perde.",
+"Depoimento formal não é tarefa do guarda.",
+"Testemunha não vai à força com o guarda.",
+"",
+"Publicar põe a testemunha em risco."
+],
 "b": "CPP, arts. 4º e 6º"
 },
 {
@@ -1468,7 +2147,14 @@
 "são corrigidos pelo guarda"
 ],
 "c": 1,
-"k": "O inquérito é informativo. A prova ilícita, porém, não pode ser usada.",
+"k": "O erro no inquérito não derruba o processo inteiro. Só a prova ilícita é jogada fora.",
+"w": [
+"Pode-se investigar de novo.",
+"",
+"Extinguir a punibilidade é prescrição, morte e afins.",
+"\"Sempre\" erra: as outras provas continuam.",
+"O guarda não corrige inquérito."
+],
 "b": "CPP, art. 157; jurisprudência"
 },
 {
@@ -1483,7 +2169,14 @@
 "O acesso deve ser controlado."
 ],
 "c": 2,
-"k": "A coleta é feita, de preferência, por perito oficial.",
+"k": "O comando pede a INCORRETA. Guarda preserva, quem recolhe de preferência é o perito.",
+"w": [
+"Está correta: o perito precisa saber.",
+"Está correta: é o primeiro cuidado.",
+"",
+"Está correta: primeiro o perito libera.",
+"Está correta: menos gente, menos estrago."
+],
 "b": "CPP, arts. 6º e 158-C"
 },
 {
@@ -1498,7 +2191,14 @@
 "ser reutilizado sem limpeza"
 ],
 "c": 0,
-"k": "§ 2º do art. 158-D.",
+"k": "A embalagem protege: nada entra e nada vaza.",
+"w": [
+"",
+"Às vezes precisa ser escura, e a lei não pede transparência.",
+"Sem etiqueta, ninguém sabe o que é.",
+"Quanto menos abrir, melhor.",
+"Embalagem suja contamina a prova."
+],
 "b": "CPP, art. 158-D, § 2º"
 }
 ]

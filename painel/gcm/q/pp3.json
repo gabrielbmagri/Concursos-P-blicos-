@@ -13,7 +13,14 @@
 "deverá prender; as autoridades policiais poderão fazê-lo."
 ],
 "c": 3,
-"k": "É o flagrante facultativo (povo) e o obrigatório (polícia). O art. 301 usa \"poderá\" e \"deverão\".",
+"k": "Preste atenção nos verbos: o povo PODE, a polícia DEVE. Cidadão não é obrigado a se arriscar; o agente é.",
+"w": [
+"Vale para qualquer crime, não só contra a vida.",
+"Prender em flagrante é permitido a qualquer um.",
+"No flagrante, mandado é dispensado.",
+"",
+"Os verbos estão trocados."
+],
 "b": "CPP, art. 301"
 },
 {
@@ -28,7 +35,14 @@
 "poderão prendê-la, se quiserem."
 ],
 "c": 3,
-"k": "Qualquer do povo \"poderá\" (facultativo); autoridades e agentes \"deverão\" (obrigatório).",
+"k": "Para o agente é dever: tem de prender.",
+"w": [
+"Só anotar seria deixar o crime correr.",
+"Flagrante não tem hora.",
+"No flagrante não se pede mandado.",
+"",
+"Quem escolhe é o cidadão comum."
+],
 "b": "CPP, art. 301"
 },
 {
@@ -43,7 +57,14 @@
 "confessa o crime na delegacia, sem perseguição."
 ],
 "c": 0,
-"k": "Próprio: incisos I e II. Impróprio: perseguido logo após. Presumido: encontrado logo depois com objetos.",
+"k": "Próprio é a mão na massa: está fazendo ou acabou de fazer.",
+"w": [
+"",
+"Foto serve para investigar, não para prender na hora.",
+"Uma semana depois já não é flagrante.",
+"Isso é prisão por ordem do juiz.",
+"Confessar não cria flagrante."
+],
 "b": "CPP, art. 302, I e II"
 },
 {
@@ -58,7 +79,14 @@
 "à imprensa local."
 ],
 "c": 1,
-"k": "O CPP acrescenta o Ministério Público à lista da Constituição.",
+"k": "A prisão é contada na hora a três: juiz, Ministério Público e família.",
+"w": [
+"O patrão não está na lei.",
+"",
+"A Câmara faz leis, não controla prisão.",
+"O prefeito não fiscaliza prisão.",
+"Imprensa não faz parte da lista."
+],
 "b": "CPP, art. 306"
 },
 {
@@ -73,7 +101,14 @@
 "os antecedentes criminais do preso e de sua família."
 ],
 "c": 2,
-"k": "É entregue mediante recibo e assinada pela autoridade.",
+"k": "A nota de culpa responde ao preso: por que estou aqui, quem me prendeu e quem viu.",
+"w": [
+"Indenização é outra discussão.",
+"Os exames nem ficaram prontos.",
+"",
+"Pena só vem na sentença.",
+"O passado dele não entra na nota."
+],
 "b": "CPP, art. 306, § 2º"
 },
 {
@@ -88,7 +123,14 @@
 "deverão aguardar o juiz."
 ],
 "c": 2,
-"k": "Para eles é dever; para qualquer do povo, faculdade.",
+"k": "Agente não escolhe: deve prender.",
+"w": [
+"\"Poderão\" é para o povo.",
+"O flagrante dispensa mandado.",
+"",
+"Só anotar é descumprir o dever.",
+"O juiz entra depois."
+],
 "b": "CPP, art. 301"
 },
 {
@@ -103,7 +145,14 @@
 "está cometendo a infração penal."
 ],
 "c": 4,
-"k": "É o flagrante próprio, junto com quem acaba de cometê-la.",
+"k": "Pegou fazendo, é flagrante. Simples assim.",
+"w": [
+"Ter passado não é crime de agora.",
+"Condenação antiga não é flagrante.",
+"Parente não responde pelo outro.",
+"O crime já é antigo.",
+""
+],
 "b": "CPP, art. 302, I"
 },
 {
@@ -118,7 +167,14 @@
 "requerimento da vítima."
 ],
 "c": 0,
-"k": "É a regra do art. 5º, LXI, da Constituição e do art. 283 do CPP.",
+"k": "Não foi flagrante? Então só com ordem escrita do juiz.",
+"w": [
+"",
+"Prefeito não manda prender.",
+"Delegado não manda prender por telefone.",
+"O comandante também não manda.",
+"A vítima pede, mas quem decide é o juiz."
+],
 "b": "CPP, art. 283"
 },
 {
@@ -133,7 +189,14 @@
 "24 horas."
 ],
 "c": 4,
-"k": "No mesmo prazo se entrega a nota de culpa.",
+"k": "Um dia para o juiz receber os papéis.",
+"w": [
+"5 dias passa muito do prazo.",
+"72 horas passa do prazo.",
+"12 horas é menos que o previsto.",
+"48 horas é pegadinha comum da banca.",
+""
+],
 "b": "CPP, art. 306, § 1º"
 },
 {
@@ -148,7 +211,14 @@
 "a denúncia."
 ],
 "c": 1,
-"k": "Entrega em até 24 horas, mediante recibo.",
+"k": "\"Culpa\" aqui é o motivo da prisão, não uma condenação. O preso tem direito a esse papel.",
+"w": [
+"Alvará é a ordem que solta.",
+"",
+"Boletim escolar são as notas da escola.",
+"A folha mostra o passado criminal.",
+"Denúncia é a acusação do promotor."
+],
 "b": "CPP, art. 306, § 2º"
 },
 {
@@ -163,7 +233,14 @@
 "fixar a pena do acusado."
 ],
 "c": 3,
-"k": "Não se julga o mérito do crime nessa audiência.",
+"k": "O juiz pergunta duas coisas: foi legal? É preciso manter?",
+"w": [
+"Culpa se decide na sentença.",
+"Testemunhas são ouvidas no processo.",
+"Ninguém é chamado ali para confessar.",
+"",
+"Sem condenação não há pena."
+],
 "b": "CPP, art. 310"
 },
 {
@@ -178,7 +255,14 @@
 "aumentar o prazo da prisão."
 ],
 "c": 2,
-"k": "Relaxa-se a prisão ilegal; concede-se liberdade provisória quando a prisão é legal, mas desnecessária.",
+"k": "Prisão ilegal tem um remédio só: relaxar, ou seja, soltar.",
+"w": [
+"O inquérito pode continuar.",
+"\"Sempre\" erra: preventiva exige requisitos.",
+"",
+"Fiança é para prisão legal.",
+"Não se estica o que é ilegal."
+],
 "b": "CPP, art. 310, I"
 },
 {
@@ -193,7 +277,14 @@
 "pode prendê-lo em flagrante e conduzi-lo à delegacia."
 ],
 "c": 4,
-"k": "Se qualquer do povo pode prender, o guarda também. O auto cabe à autoridade policial.",
+"k": "Pegou no ato, prende e leva à delegacia.",
+"w": [
+"Segurar na base é prisão ilegal.",
+"Furto é crime, conselho não resolve.",
+"Flagrante dispensa mandado.",
+"O auto é feito pelo delegado.",
+""
+],
 "b": "CPP, arts. 301 e 304"
 },
 {
@@ -208,7 +299,14 @@
 "o Tribunal de Contas e a Câmara."
 ],
 "c": 1,
-"k": "A comunicação inclui o local onde o preso está.",
+"k": "O juiz controla, o promotor fiscaliza, a família fica sabendo.",
+"w": [
+"A lei fala na família do preso.",
+"",
+"Nenhum deles cuida de prisão.",
+"Patrão não está na lista.",
+"Esses órgãos cuidam de contas e leis."
+],
 "b": "CPP, art. 306"
 },
 {
@@ -223,7 +321,14 @@
 "sem identificação do responsável pela prisão."
 ],
 "c": 2,
-"k": "O silêncio não pode ser usado contra ele.",
+"k": "Ele pode se calar, e isso não vira prova contra ele.",
+"w": [
+"Isolar o preso é proibido.",
+"O motivo tem de ser informado.",
+"",
+"O advogado é direito dele.",
+"Ele tem direito de saber quem o prendeu."
+],
 "b": "CF, art. 5º, LXIII"
 },
 {
@@ -238,7 +343,14 @@
 "obrigatória"
 ],
 "c": 1,
-"k": "\"Qualquer do povo poderá.\"",
+"k": "Facultativa quer dizer \"se quiser\". Ninguém é obrigado a virar herói.",
+"w": [
+"A lei permite.",
+"",
+"Ninguém recebe por isso.",
+"Qualquer pessoa pode.",
+"Obrigatória é para a polícia."
+],
 "b": "CPP, art. 301"
 },
 {
@@ -253,7 +365,14 @@
 "presumido"
 ],
 "c": 0,
-"k": "Incisos I e II do art. 302: flagrante próprio ou real.",
+"k": "Acabou de fazer, ainda está quente: próprio.",
+"w": [
+"",
+"Forjado é armação.",
+"Impróprio tem perseguição.",
+"Esperado é aguardado pela polícia.",
+"Presumido é achado com objetos."
+],
 "b": "CPP, art. 302, II"
 },
 {
@@ -268,7 +387,14 @@
 "244"
 ],
 "c": 0,
-"k": "301 sujeitos; 302 espécies; 303 permanentes; 304 auto.",
+"k": "302 é a lista das espécies. Macete: 301 quem prende, 302 quando prende.",
+"w": [
+"",
+"310 é a audiência de custódia.",
+"158-A é a cadeia de custódia.",
+"240 é a busca.",
+"244 é a busca pessoal."
+],
 "b": "CPP, art. 302"
 },
 {
@@ -283,7 +409,14 @@
 "240"
 ],
 "c": 1,
-"k": "306 trata das comunicações.",
+"k": "310 é a porta do juiz: a audiência de custódia.",
+"w": [
+"304 ensina a fazer o auto.",
+"",
+"301 diz quem pode prender.",
+"305 trata da falta de escrivão.",
+"240 é a busca."
+],
 "b": "CPP, art. 310"
 },
 {
@@ -298,7 +431,14 @@
 "escrivão"
 ],
 "c": 3,
-"k": "Na audiência de custódia.",
+"k": "Só o juiz decide manter alguém preso.",
+"w": [
+"O guarda só conduz.",
+"O delegado pede, não converte.",
+"O promotor pede, não decide.",
+"",
+"O escrivão só registra."
+],
 "b": "CPP, art. 310, II"
 },
 {
@@ -313,7 +453,14 @@
 "24 horas"
 ],
 "c": 4,
-"k": "§ 2º do art. 306.",
+"k": "Em um dia, o papel está na mão dele.",
+"w": [
+"12 horas é menos que o previsto.",
+"72 passa do prazo.",
+"5 dias passa muito.",
+"48 é troca comum em prova.",
+""
+],
 "b": "CPP, art. 306, § 2º"
 },
 {
@@ -328,7 +475,14 @@
 "reduzir a pena"
 ],
 "c": 2,
-"k": "Prisão ilegal: relaxamento. Prisão legal desnecessária: liberdade provisória.",
+"k": "Relaxar é desfazer o que nasceu errado.",
+"w": [
+"Adiar não corrige a ilegalidade.",
+"Regime também é só depois.",
+"",
+"Não se troca prisão ilegal por multa.",
+"Pena é depois da sentença."
+],
 "b": "CF, art. 5º, LXV; CPP, art. 310, I"
 },
 {
@@ -343,7 +497,14 @@
 "relator"
 ],
 "c": 0,
-"k": "É o primeiro a ser ouvido.",
+"k": "Conduz, logo condutor. Pode ser o guarda ou um cidadão.",
+"w": [
+"",
+"Quem acusa é o promotor.",
+"Fiador paga por outro.",
+"O perito faz exames.",
+"Relator é o juiz que relata no tribunal."
+],
 "b": "CPP, art. 304"
 },
 {
@@ -358,7 +519,14 @@
 "o prefeito"
 ],
 "c": 2,
-"k": "Art. 310, caput.",
+"k": "Um julga, um defende, um fiscaliza. O terceiro é o Ministério Público.",
+"w": [
+"O condutor já falou na delegacia.",
+"A vítima não precisa estar.",
+"",
+"A imprensa não participa.",
+"O prefeito não participa."
+],
 "b": "CPP, art. 310"
 },
 {
@@ -373,7 +541,14 @@
 "só com denúncia"
 ],
 "c": 3,
-"k": "Art. 303.",
+"k": "Enquanto está guardada, o crime está vivo.",
+"w": [
+"O prazo de 24 horas não existe.",
+"Guardar continua depois da compra.",
+"Nem precisa vender.",
+"",
+"Flagrante não espera denúncia."
+],
 "b": "CPP, art. 303"
 },
 {
@@ -388,7 +563,14 @@
 "do comandante"
 ],
 "c": 1,
-"k": "Art. 5º, LXIII, da Constituição.",
+"k": "Família para apoiar, advogado para defender.",
+"w": [
+"Imprensa também não.",
+"",
+"A vítima está do outro lado.",
+"Prefeito não assiste preso.",
+"O comandante não é defensor."
+],
 "b": "CF, art. 5º, LXIII"
 },
 {
@@ -403,7 +585,14 @@
 "depois de ouvidos condutor e testemunhas"
 ],
 "c": 4,
-"k": "Ordem: condutor, testemunhas, acusado.",
+"k": "Ele fala por último para poder responder a tudo.",
+"w": [
+"O condutor abre a fila.",
+"Antes da prisão nem há auto.",
+"Há interrogatório também na delegacia.",
+"O auto vem antes da audiência.",
+""
+],
 "b": "CPP, art. 304"
 },
 {
@@ -418,7 +607,14 @@
 "promotor"
 ],
 "c": 0,
-"k": "Comprova que o condutor cumpriu a apresentação.",
+"k": "Quem entregou leva o recibo.",
+"w": [
+"",
+"O preso recebe a nota de culpa.",
+"O juiz recebe o auto.",
+"O advogado acompanha.",
+"O promotor recebe a comunicação."
+],
 "b": "CPP, art. 304"
 },
 {
@@ -433,7 +629,14 @@
 "é feito por particular"
 ],
 "c": 3,
-"k": "É ilegal e gera responsabilidade para quem o cria.",
+"k": "Forjado é armação contra inocente.",
+"w": [
+"Isso é o impróprio.",
+"A hora não define a espécie.",
+"Isso é o esperado.",
+"",
+"Isso é o facultativo."
+],
 "b": "Doutrina; Lei 13.869/2019, art. 23"
 },
 {
@@ -448,7 +651,14 @@
 "comandante"
 ],
 "c": 1,
-"k": "Autoridade judiciária competente, salvo transgressão e crime militar.",
+"k": "Só o juiz manda prender.",
+"w": [
+"O delegado pede ao juiz.",
+"",
+"O prefeito também não.",
+"O promotor também pede.",
+"O comandante não tem esse poder."
+],
 "b": "CF, art. 5º, LXI"
 },
 {
@@ -463,7 +673,14 @@
 "forjado"
 ],
 "c": 3,
-"k": "Também chamado ficto.",
+"k": "Achado com a arma, presume-se que foi ele.",
+"w": [
+"Impróprio é perseguido.",
+"Preparado é provocado.",
+"Próprio é no ato.",
+"",
+"Forjado é armado."
+],
 "b": "CPP, art. 302, IV"
 },
 {
@@ -478,7 +695,14 @@
 "paga em dinheiro"
 ],
 "c": 1,
-"k": "Art. 5º, LXV.",
+"k": "A palavra é \"imediatamente\". Ilegal não espera.",
+"w": [
+"Multa também não.",
+"",
+"Não se confirma o que é ilegal.",
+"Gravidade não legaliza a prisão.",
+"Dinheiro não corrige."
+],
 "b": "CF, art. 5º, LXV"
 },
 {
@@ -493,7 +717,14 @@
 "esperado."
 ],
 "c": 2,
-"k": "Encontrado com instrumentos ou objetos: presumido (art. 302, IV). Perseguido logo após: impróprio (III). Cometendo ou acabando de cometer: próprio (I e II).",
+"k": "Ninguém perseguiu Pedro. Ele foi achado logo depois, com a arma e os objetos, e tudo aponta para ele. É o presumido.",
+"w": [
+"Próprio é pegar durante o crime ou no fim dele.",
+"Impróprio exige perseguição.",
+"",
+"Preparado é alguém provocar o crime.",
+"Esperado é a polícia aguardar o crime acontecer."
+],
 "b": "CPP, art. 302, IV"
 },
 {
@@ -508,7 +739,14 @@
 "até a expedição do mandado de prisão."
 ],
 "c": 1,
-"k": "É o art. 303. No sequestro, por exemplo, há flagrante durante todo o tempo em que a vítima estiver presa.",
+"k": "Crime permanente é o que continua acontecendo. Enquanto continua, dá para prender.",
+"w": [
+"Perseguição é outra espécie de flagrante.",
+"",
+"Registrar ocorrência não encerra o crime.",
+"Não existe prazo de 24 horas para isso.",
+"O mandado não tem relação com o fim do crime."
+],
 "b": "CPP, art. 303"
 },
 {
@@ -523,7 +761,14 @@
 "transferido o preso ao presídio e nomeado curador especial."
 ],
 "c": 0,
-"k": "A comunicação da prisão ao juiz, ao MP e à família é imediata; o prazo de 24 horas é para o envio do auto e para a nota de culpa. O IDIB trocou \"imediatamente\" por \"48 horas\" em Duque de Caxias (2025).",
+"k": "Duas coisas em 24 horas: o auto vai para o juiz e a nota de culpa vai para o preso.",
+"w": [
+"",
+"Habeas corpus só existe se alguém pedir.",
+"Ouvir todas as testemunhas leva mais tempo e não tem esse prazo.",
+"O inquérito de preso tem 10 dias.",
+"A transferência não tem esse prazo na lei."
+],
 "b": "CPP, art. 306"
 },
 {
@@ -538,7 +783,14 @@
 "relaxar a prisão ilegal, convertê-la em preventiva quando cabível ou conceder liberdade provisória."
 ],
 "c": 4,
-"k": "São os três caminhos do art. 310. O flagrante não se mantém sozinho como título de prisão, e não há julgamento do mérito nessa audiência.",
+"k": "O juiz tem três portas: ilegal, relaxa; necessária, vira preventiva; desnecessária, solta.",
+"w": [
+"Quem decide sobre prisão é o juiz.",
+"Nada é automático, e o juiz precisa explicar.",
+"O flagrante não segura ninguém até o fim do processo.",
+"Ali não se julga o crime, só a prisão.",
+""
+],
 "b": "CPP, art. 310"
 },
 {
@@ -553,7 +805,14 @@
 "esperado."
 ],
 "c": 1,
-"k": "Impróprio ou \"quase flagrante\": perseguição logo após. A lei não fixa o prazo de 24 horas para o fim da perseguição.",
+"k": "A palavra que decide é \"perseguido\". Perseguiu logo após, é impróprio.",
+"w": [
+"Preparado é quando alguém provocou.",
+"",
+"No presumido ele é encontrado, não perseguido.",
+"Próprio é durante ou no fim do ato.",
+"Esperado é quando a polícia já aguardava."
+],
 "b": "CPP, art. 302, III"
 },
 {
@@ -568,7 +827,14 @@
 "5 dias após a prisão."
 ],
 "c": 0,
-"k": "Participam o preso, seu defensor e o Ministério Público.",
+"k": "Em até um dia o preso está diante do juiz.",
+"w": [
+"",
+"O prazo conta da prisão, não da denúncia.",
+"72 horas passa do limite.",
+"Não tem relação com o fim do inquérito.",
+"5 dias passa muito do limite."
+],
 "b": "CPP, art. 310"
 },
 {
@@ -583,7 +849,14 @@
 "o advogado."
 ],
 "c": 3,
-"k": "Depois as testemunhas que o acompanham e, por fim, o interrogatório do acusado. O condutor recebe cópia do termo e recibo de entrega do preso.",
+"k": "Fala primeiro quem trouxe: o condutor. Depois as testemunhas e, por último, o preso.",
+"w": [
+"O perito faz laudo, não abre o auto.",
+"O preso fala por último, sabendo do que o acusam.",
+"A vítima pode ser ouvida, mas não abre a ordem.",
+"",
+"O advogado acompanha, não depõe."
+],
 "b": "CPP, art. 304"
 },
 {
@@ -598,7 +871,14 @@
 "à Defensoria Pública."
 ],
 "c": 4,
-"k": "O prazo é de até 24 horas após a prisão.",
+"k": "Não tem advogado? O Estado dá um. Por isso a cópia vai à Defensoria Pública.",
+"w": [
+"A OAB representa os advogados, não defende presos.",
+"O Conselho Tutelar cuida de crianças.",
+"A Procuradoria defende o Município.",
+"A ouvidoria recebe reclamações.",
+""
+],
 "b": "CPP, art. 306, § 1º"
 },
 {
@@ -613,7 +893,14 @@
 "exige a confissão do preso."
 ],
 "c": 2,
-"k": "Devem assinar com o condutor ao menos duas pessoas que tenham testemunhado a apresentação do preso.",
+"k": "Crime sem plateia também se prende. Assinam duas pessoas que viram o preso chegar.",
+"w": [
+"A lei tem solução, então o auto é feito.",
+"Soltar premiaria quem age escondido.",
+"",
+"O tipo do crime é que define o Juizado.",
+"Confissão nunca é obrigatória."
+],
 "b": "CPP, art. 304, § 2º"
 },
 {
@@ -628,7 +915,14 @@
 "impróprio."
 ],
 "c": 0,
-"k": "Art. 302, IV: \"é encontrado, logo depois\". No impróprio (III), ele \"é perseguido, logo após\".",
+"k": "\"Encontrado, logo depois\": presumido. Se fosse \"perseguido\", seria impróprio.",
+"w": [
+"",
+"Próprio é durante ou ao acabar.",
+"Preparado é provocar o crime.",
+"Esperado é aguardar o crime.",
+"Impróprio pede perseguição."
+],
 "b": "CPP, art. 302, IV"
 },
 {
@@ -643,7 +937,14 @@
 "forjado."
 ],
 "c": 3,
-"k": "A palavra-chave é \"perseguido\". A perseguição pode durar horas, se não for interrompida.",
+"k": "Houve perseguição? Impróprio. Até a vítima pode perseguir.",
+"w": [
+"No presumido ele é achado com objetos.",
+"Preparado é provocado.",
+"Próprio é no ato.",
+"",
+"Forjado é armado contra inocente."
+],
 "b": "CPP, art. 302, III"
 },
 {
@@ -658,7 +959,14 @@
 "é o mesmo que o flagrante esperado."
 ],
 "c": 3,
-"k": "Súmula 145 do STF. No flagrante esperado, a polícia só aguarda, sem provocar, e a prisão é lícita.",
+"k": "Quem arma o teatro não pode prender o ator. O crime nunca daria certo.",
+"w": [
+"Testemunha não conserta.",
+"Não é obrigatório, é proibido.",
+"A vontade da vítima não conserta.",
+"",
+"No esperado ninguém provoca."
+],
 "b": "STF, Súmula 145"
 },
 {
@@ -673,7 +981,14 @@
 "esperado, que é lícito."
 ],
 "c": 4,
-"k": "Não houve provocação, só vigilância.",
+"k": "Eles só esperaram. O ladrão agiu porque quis. Isso pode.",
+"w": [
+"Forjado seria colocar prova falsa.",
+"Impróprio pede perseguição.",
+"Presumido é achar depois, e é lícito.",
+"Preparado teria provocação.",
+""
+],
 "b": "CPP, art. 302; STF, Súmula 145"
 },
 {
@@ -688,7 +1003,14 @@
 "esperado, legal, se a pessoa tiver antecedentes."
 ],
 "c": 0,
-"k": "Não existe crime do preso: a prova foi fabricada.",
+"k": "Plantar prova é crime de quem planta. O outro é vítima.",
+"w": [
+"",
+"Preparado é provocar, e também é ilegal.",
+"Não há crime do preso.",
+"A droga não era dele.",
+"Esperado é aguardar, não fabricar."
+],
 "b": "CPP, art. 302; Lei 13.869/2019"
 },
 {
@@ -703,7 +1025,14 @@
 "somente com ordem judicial."
 ],
 "c": 1,
-"k": "É crime permanente: a consumação se prolonga.",
+"k": "A vítima ainda está presa? O crime ainda está acontecendo.",
+"w": [
+"Pode passar de 24 horas.",
+"",
+"Depois da libertação, o crime já acabou.",
+"Ele dura além da captura.",
+"Flagrante não precisa de ordem."
+],
 "b": "CPP, art. 303"
 },
 {
@@ -718,7 +1047,14 @@
 "condutor, acusado e testemunhas."
 ],
 "c": 2,
-"k": "Depois de cada oitiva, colhe-se a assinatura. O condutor recebe recibo de entrega do preso.",
+"k": "Siga a fila: quem trouxe, quem viu, quem foi preso.",
+"w": [
+"O acusado nunca é o primeiro.",
+"O acusado é sempre o último.",
+"",
+"O condutor abre a fila.",
+"As testemunhas falam antes do acusado."
+],
 "b": "CPP, art. 304"
 },
 {
@@ -733,7 +1069,14 @@
 "a nota de culpa e a fiança do preso."
 ],
 "c": 3,
-"k": "Com isso, ele pode ser liberado para voltar ao serviço.",
+"k": "Entregou o preso, ganhou o recibo. É a prova de que cumpriu a parte dele.",
+"w": [
+"O documento é do preso.",
+"Preventiva só o juiz decreta.",
+"Ainda não há denúncia nem sentença.",
+"",
+"A nota de culpa é do preso."
+],
 "b": "CPP, art. 304"
 },
 {
@@ -748,7 +1091,14 @@
 "o condutor assinará em nome do preso, com sua autorização."
 ],
 "c": 2,
-"k": "A recusa é um direito e não invalida o auto.",
+"k": "Não quer assinar? Lê-se em voz alta e duas testemunhas assinam. Vale igual.",
+"w": [
+"Falta assinatura de alguém que viu.",
+"Força para assinar é abuso.",
+"",
+"Se fosse assim, bastava não assinar para sair.",
+"Ninguém assina no lugar dele."
+],
 "b": "CPP, art. 304, § 3º"
 },
 {
@@ -763,7 +1113,14 @@
 "o valor dos bens e o saldo em conta bancária."
 ],
 "c": 0,
-"k": "A regra busca proteger as crianças que dependem do preso.",
+"k": "O filho não pode pagar. A lei quer saber quem vai cuidar dele.",
+"w": [
+"",
+"Escola também não.",
+"Religião e partido são assuntos dele.",
+"Saúde da família não está na lei.",
+"Dinheiro não importa nessa hora."
+],
 "b": "CPP, art. 304, § 4º"
 },
 {
@@ -778,7 +1135,14 @@
 "apresentado à do lugar mais próximo."
 ],
 "c": 4,
-"k": "A apresentação deve ser feita logo.",
+"k": "Não tem delegado ali? Leva ao da cidade mais perto.",
+"w": [
+"Segurar na viatura é abuso.",
+"A família não faz o papel da autoridade.",
+"Prefeitura não recebe preso.",
+"A falta de delegado não solta ninguém.",
+""
+],
 "b": "CPP, art. 308"
 },
 {
@@ -793,7 +1157,14 @@
 "só pode prendê-lo se o crime for hediondo."
 ],
 "c": 1,
-"k": "A autoridade do lugar da captura lavra o auto, se for o caso.",
+"k": "O crime não para na divisa, nem o guarda. Prende onde alcançar e entrega ao delegado dali.",
+"w": [
+"Sem apresentar à autoridade, é irregular.",
+"",
+"Flagrante dispensa mandado.",
+"Prefeito não autoriza prisão.",
+"Vale para qualquer crime."
+],
 "b": "CPP, art. 290"
 },
 {
@@ -808,7 +1179,14 @@
 "quando o preso ofende verbalmente o agente."
 ],
 "c": 1,
-"k": "É o art. 284: a regra é não usar força.",
+"k": "Regra: sem força. Só entra se ele resistir ou tentar fugir.",
+"w": [
+"O passado não autoriza.",
+"",
+"Força não é para mostrar poder.",
+"\"Nunca\" erra: há exceções.",
+"Palavra não se responde com força."
+],
 "b": "CPP, art. 284"
 },
 {
@@ -823,7 +1201,14 @@
 "somente durante o dia, em qualquer lugar."
 ],
 "c": 0,
-"k": "Na rua, pode ser à noite. Na casa, sem consentimento, só de dia.",
+"k": "Na rua, a qualquer hora. Em casa, só de dia, salvo se deixar entrar.",
+"w": [
+"",
+"O mandado vale no país todo.",
+"O advogado não precisa estar.",
+"Não há esse limite de horário.",
+"Na rua pode ser à noite."
+],
 "b": "CPP, art. 283, § 2º"
 },
 {
@@ -838,7 +1223,14 @@
 "pode ser com ou sem fiança."
 ],
 "c": 4,
-"k": "É o art. 310, III.",
+"k": "Às vezes o juiz cobra fiança, às vezes não.",
+"w": [
+"A vítima não decide.",
+"Quem não é primário também pode ter direito.",
+"Soltar não é declarar inocente.",
+"\"Sempre\" erra: pode ser sem fiança.",
+""
+],
 "b": "CPP, art. 310, III"
 },
 {
@@ -853,7 +1245,14 @@
 "anular o inquérito, trocar o delegado ou ouvir testemunhas."
 ],
 "c": 2,
-"k": "O juiz escolhe uma das três, com fundamentação.",
+"k": "Relaxar, converter ou soltar. Decore as três.",
+"w": [
+"São punições, e não há condenação.",
+"Não há julgamento ali.",
+"",
+"Isso é assunto de presídio e de estrangeiro.",
+"Nada disso cabe naquela audiência."
+],
 "b": "CPP, art. 310, I a III"
 },
 {
@@ -868,7 +1267,14 @@
 "a confissão do preso, assinada por testemunhas."
 ],
 "c": 3,
-"k": "A preventiva é a última opção.",
+"k": "Prender antes da sentença é a última saída. Só se nada mais resolver.",
+"w": [
+"Crime grave no papel não basta.",
+"Falta de advogado se resolve com defensor.",
+"A vítima não decide.",
+"",
+"Confessar não é motivo."
+],
 "b": "CPP, art. 310, II"
 },
 {
@@ -883,7 +1289,14 @@
 "à Câmara Municipal."
 ],
 "c": 0,
-"k": "Prazo de até 24 horas.",
+"k": "Sem advogado, a Defensoria assume.",
+"w": [
+"",
+"O procurador defende o Município.",
+"Ouvidoria ouve queixas.",
+"A OAB não faz a defesa.",
+"A Câmara faz leis."
+],
 "b": "CPP, art. 306, § 1º"
 },
 {
@@ -898,7 +1311,14 @@
 "legal, pois não há limite de 24 horas na perseguição"
 ],
 "c": 4,
-"k": "O mito das 24 horas não existe para o flagrante contínuo.",
+"k": "Trinta horas sem parar ainda é a mesma perseguição.",
+"w": [
+"A regra das 24 horas é lenda.",
+"Flagrante dispensa mandado.",
+"Vale de noite também.",
+"O bairro não muda nada.",
+""
+],
 "b": "CPP, arts. 290 e 302, III"
 },
 {
@@ -913,7 +1333,14 @@
 "cabe, por 24 horas"
 ],
 "c": 0,
-"k": "Pode haver prisão preventiva, se decretada pelo juiz.",
+"k": "Ele foi sozinho, dias depois. Não estava cometendo nem fugindo.",
+"w": [
+"",
+"Confessar não cria flagrante.",
+"Toda vítima tem direitos, mas isso não gera flagrante.",
+"Gravidade se resolve com ordem do juiz.",
+"O mito das 24 horas não vale."
+],
 "b": "CPP, art. 302"
 },
 {
@@ -928,7 +1355,14 @@
 "presumido"
 ],
 "c": 4,
-"k": "Encontrado com objetos que façam presumir a autoria: inciso IV.",
+"k": "Foi achado com o celular e a roupa descrita. Tudo aponta para ele: presumido.",
+"w": [
+"Ninguém provocou.",
+"Próprio seria pegar no ato.",
+"Impróprio teria perseguição.",
+"Ninguém plantou prova.",
+""
+],
 "b": "CPP, art. 302, IV"
 },
 {
@@ -943,7 +1377,14 @@
 "confissão"
 ],
 "c": 2,
-"k": "III: perseguido logo após. IV: encontrado logo depois.",
+"k": "Impróprio persegue, presumido encontra.",
+"w": [
+"Encontrar é do presumido.",
+"Flagrante dispensa mandado.",
+"",
+"Denúncia vem depois.",
+"Confissão não entra em nenhum."
+],
 "b": "CPP, art. 302, III e IV"
 },
 {
@@ -958,7 +1399,14 @@
 "presumido e ilícito"
 ],
 "c": 3,
-"k": "Não houve indução ao crime.",
+"k": "Só olhou e esperou. Não pediu para comprar, não provocou.",
+"w": [
+"Preparado seria pedir a droga para provocar.",
+"Forjado seria plantar a droga.",
+"Era possível e aconteceu.",
+"",
+"Presumido é achar depois, e é lícito."
+],
 "b": "CPP, art. 302; Súmula 145 do STF"
 },
 {
@@ -973,7 +1421,14 @@
 "exige audiência de custódia sempre, em até 24 horas"
 ],
 "c": 1,
-"k": "Art. 69, p.ú., da Lei 9.099. Exceção: violência doméstica.",
+"k": "Crime pequeno se resolve no Juizado. Aceitou ir, assina o termo e vai embora.",
+"w": [
+"A lei não pede fiança aí.",
+"",
+"Justamente se evita a prisão.",
+"Preventiva não cabe nesse caso simples.",
+"Sem prisão, não há audiência de custódia."
+],
 "b": "Lei 9.099/1995, art. 69"
 },
 {
@@ -988,7 +1443,14 @@
 "omitir, para evitar suspeita sobre a equipe"
 ],
 "c": 0,
-"k": "O registro protege o preso e o agente.",
+"k": "Anote, fotografe e leve ao médico. Isso protege o preso e protege você.",
+"w": [
+"",
+"Os ferimentos não apagam o crime.",
+"Mandar mentir é errado.",
+"Ferido não pode esperar.",
+"Esconder é que levanta suspeita."
+],
 "b": "CPP, art. 304; Código de Conduta da ONU, art. 6"
 },
 {
@@ -1003,7 +1465,14 @@
 "ignorar, por falta de prova"
 ],
 "c": 2,
-"k": "Verificar maus-tratos é uma das finalidades da audiência.",
+"k": "O preso denunciou, o juiz manda investigar. É para isso que ele o vê de perto.",
+"w": [
+"Fiança não tem relação.",
+"Encerrar seria virar as costas.",
+"",
+"Sem apurar, não dá para prender todos.",
+"Prova se busca investigando."
+],
 "b": "CPP, art. 310; Resolução CNJ 213/2015"
 },
 {
@@ -1018,7 +1487,14 @@
 "esperar 24 horas para decidir"
 ],
 "c": 1,
-"k": "Só se recolhe se a suspeita for fundada e houver flagrante. O caso segue em inquérito.",
+"k": "Sem flagrante, sem cela. O caso segue por inquérito.",
+"w": [
+"Pena é do juiz.",
+"",
+"Seria prender sem motivo legal.",
+"O guarda não decide isso.",
+"Não se prende para pensar."
+],
 "b": "CPP, art. 304, § 1º"
 },
 {
@@ -1033,7 +1509,14 @@
 "será feita após a sentença"
 ],
 "c": 3,
-"k": "\"À família do preso ou à pessoa por ele indicada.\"",
+"k": "A lei deixa o preso escolher: família ou alguém que ele indique.",
+"w": [
+"Consulado é para estrangeiro.",
+"Ela nunca é dispensada.",
+"O juiz é só um dos avisados.",
+"",
+"A comunicação é na hora."
+],
 "b": "CPP, art. 306"
 },
 {
@@ -1048,7 +1531,14 @@
 "não está sujeito a ela antes da sentença condenatória"
 ],
 "c": 4,
-"k": "Art. 86, § 3º, da Constituição.",
+"k": "É proteção do cargo: o Presidente só vai preso depois de condenado, por crime comum.",
+"w": [
+"Guarda também não pode.",
+"Ele é a exceção à regra.",
+"A hora não importa.",
+"Não há prisão, então não há fiança.",
+""
+],
 "b": "CF, art. 86, § 3º"
 },
 {
@@ -1063,7 +1553,14 @@
 "indiciado"
 ],
 "c": 1,
-"k": "Segue-se o ECA, com apresentação à autoridade policial competente.",
+"k": "Adolescente não comete crime, comete ato infracional. Por isso se fala em apreensão.",
+"w": [
+"Denunciar é para adulto.",
+"",
+"Prender para averiguar é ilegal.",
+"Internar depende do juiz.",
+"Indiciar é para adulto."
+],
 "b": "ECA, arts. 106 e 172"
 },
 {
@@ -1078,7 +1575,14 @@
 "será preso por 24 horas"
 ],
 "c": 2,
-"k": "Art. 301 do CTB.",
+"k": "Quem para e ajuda não vai preso em flagrante. A lei premia o socorro.",
+"w": [
+"Perder o carro não está previsto.",
+"A lei também dispensa a fiança.",
+"",
+"Mesmo com morte, a regra vale.",
+"Não há essa prisão."
+],
 "b": "CTB, art. 301"
 },
 {
@@ -1093,7 +1597,14 @@
 "II e III, apenas"
 ],
 "c": 3,
-"k": "A apresentação à autoridade policial deve ser imediata.",
+"k": "A II é falsa: preso vai direto ao delegado, não dorme na base.",
+"w": [
+"Não podem ser as três, porque a II é falsa.",
+"Inclui a II, que é falsa, e esquece a III.",
+"A I está certa, mas a III também está.",
+"",
+"Inclui a II, que é falsa, e esquece a I."
+],
 "b": "CPP, arts. 301, 304 e 306"
 },
 {
@@ -1108,7 +1619,14 @@
 "I e II, apenas"
 ],
 "c": 0,
-"k": "A audiência avalia a prisão, não o mérito.",
+"k": "A II é falsa: ali se discute a prisão, não a culpa.",
+"w": [
+"",
+"Não podem ser as três, porque a II é falsa.",
+"A III está certa, mas a I também está.",
+"Inclui a II, que é falsa, e esquece a I.",
+"Inclui a II, que é falsa, e esquece a III."
+],
 "b": "CPP, art. 310"
 },
 {
@@ -1123,7 +1641,14 @@
 "permite designar outra pessoa, com compromisso legal"
 ],
 "c": 4,
-"k": "Art. 305.",
+"k": "Faltou o escrivão, nomeia-se outro na hora, que promete agir direito.",
+"w": [
+"A guarda não lavra auto.",
+"O trabalho não para por isso.",
+"Prazo de preso não se suspende.",
+"Seria soltar por falta de pessoal.",
+""
+],
 "b": "CPP, art. 305"
 },
 {
@@ -1138,7 +1663,14 @@
 "depende da vítima"
 ],
 "c": 2,
-"k": "Relaxa-se a ilegal.",
+"k": "Na liberdade provisória a prisão foi certa, só não precisa continuar.",
+"w": [
+"O processo continua.",
+"Vale também para crime doloso e sem fiança.",
+"",
+"Ilegal é caso de relaxamento.",
+"A vítima não decide."
+],
 "b": "CPP, art. 310, I e III"
 },
 {
@@ -1153,7 +1685,14 @@
 "a vítima assim pediu"
 ],
 "c": 2,
-"k": "Direito à identificação dos responsáveis pela prisão.",
+"k": "O preso tem direito de saber quem o prendeu. Evita abuso.",
+"w": [
+"Pena não tem relação.",
+"É regra da Constituição, não do regimento.",
+"",
+"São documentos diferentes e todos necessários.",
+"É direito do preso, não da vítima."
+],
 "b": "CF, art. 5º, LXIV"
 },
 {
@@ -1168,7 +1707,14 @@
 "Mandado de prisão antigo não localizado"
 ],
 "c": 2,
-"k": "Flagrante delito autoriza a entrada.",
+"k": "Alguém está apanhando agora: entra.",
+"w": [
+"Suspeita antiga é para investigar.",
+"O som já parou.",
+"",
+"Boato não é flagrante.",
+"Mandado não entra à noite sem permissão."
+],
 "b": "CF, art. 5º, XI; CPP, art. 302, I"
 },
 {
@@ -1183,7 +1729,14 @@
 "próprio"
 ],
 "c": 4,
-"k": "Está cometendo a infração.",
+"k": "A guarnição viu acontecer. Mais próprio, impossível.",
+"w": [
+"Não estavam esperando a briga.",
+"Não foi achado depois.",
+"Ninguém precisou perseguir.",
+"Ninguém armou nada.",
+""
+],
 "b": "CPP, art. 302, I"
 },
 {
@@ -1198,7 +1751,14 @@
 "ao promotor"
 ],
 "c": 0,
-"k": "O guarda conduz e apresenta; o delegado lavra.",
+"k": "Guarda conduz, delegado lavra.",
+"w": [
+"",
+"O guarda é o condutor, e é ouvido.",
+"O comandante chefia a guarda, não a delegacia.",
+"O prefeito não atua em prisão.",
+"O promotor recebe a comunicação."
+],
 "b": "CPP, art. 304"
 },
 {
@@ -1213,7 +1773,14 @@
 "pode entrar sem mandado, por haver flagrante delito e necessidade de prestar socorro."
 ],
 "c": 4,
-"k": "O art. 5º, XI, da CF admite a entrada a qualquer hora em flagrante, desastre ou para prestar socorro. A limitação ao dia só vale para o ingresso por determinação judicial.",
+"k": "O crime está acontecendo na frente dele e a mulher precisa de ajuda. Entra já, de noite ou de dia.",
+"w": [
+"O guarda pode e deve proteger a vítima.",
+"Esperar o juiz pode custar uma vida.",
+"O limite do dia vale para quem entra com mandado.",
+"Flagrante não depende de papel assinado.",
+""
+],
 "b": "CF, art. 5º, XI; CPP, art. 302"
 },
 {
@@ -1228,7 +1795,14 @@
 "I, apenas."
 ],
 "c": 0,
-"k": "Não existe essa regra de 24 horas. A perseguição ininterrupta, iniciada logo após, mantém o flagrante.",
+"k": "A III é falsa: enquanto a perseguição não para, o flagrante continua.",
+"w": [
+"",
+"Não podem ser as três, porque a III é falsa.",
+"Inclui a III, que é falsa, e esquece a II.",
+"Inclui a III, que é falsa, e esquece a I.",
+"A I está certa, mas a II também está."
+],
 "b": "CPP, arts. 302 e 303"
 },
 {
@@ -1243,7 +1817,14 @@
 "responderá apenas se o preso for depois absolvido."
 ],
 "c": 3,
-"k": "A falta da audiência também pode tornar a prisão ilegal, sem impedir eventual preventiva.",
+"k": "Esqueceu a audiência sem um bom motivo? Responde de três formas.",
+"w": [
+"Não é só um puxão de orelha.",
+"Afastar precisa de processo.",
+"A confirmação da prisão não apaga a falha.",
+"",
+"A culpa dela não depende do resultado do caso."
+],
 "b": "CPP, art. 310, §§ 3º e 4º"
 },
 {
@@ -1258,7 +1839,14 @@
 "soltar o detido, pois só agente público pode prender em flagrante."
 ],
 "c": 1,
-"k": "Qualquer do povo pode prender em flagrante. Quem lavra o auto é a autoridade policial.",
+"k": "O cidadão fez o que podia. Agora a guarda recebe e leva ao delegado.",
+"w": [
+"O auto é feito pelo delegado.",
+"",
+"Ele agiu dentro da lei.",
+"Quem decide sobre soltar é o delegado ou o juiz.",
+"Qualquer pessoa pode prender em flagrante."
+],
 "b": "CPP, arts. 301 e 304"
 },
 {
@@ -1273,7 +1861,14 @@
 "residência fixa e trabalho com carteira assinada na mesma cidade."
 ],
 "c": 2,
-"k": "A lista do § 5º inclui também violência ou grave ameaça, prática reiterada e risco de fuga.",
+"k": "Foi solto há pouco e já foi preso de novo? Isso pesa contra ele.",
+"w": [
+"Pedir defensor também é direito.",
+"Filhos também contam a favor.",
+"",
+"Silêncio é direito e não pesa.",
+"Isso ajuda a ser solto."
+],
 "b": "CPP, art. 310, § 5º"
 },
 {
@@ -1288,7 +1883,14 @@
 "determinar que a guarda refaça o auto de prisão."
 ],
 "c": 3,
-"k": "Vale para as excludentes do art. 23 do Código Penal.",
+"k": "Se tudo indica defesa, não faz sentido deixar preso. Ele só promete comparecer.",
+"w": [
+"Tipo de crime não obriga a prender.",
+"A audiência já olha isso.",
+"Absolver é depois, no processo.",
+"",
+"O auto é do delegado."
+],
 "b": "CPP, art. 310, § 1º"
 },
 {
@@ -1303,7 +1905,14 @@
 "denegar a liberdade provisória."
 ],
 "c": 4,
-"k": "A regra alcança reincidente, integrante de organização criminosa armada ou milícia e quem porta arma de uso restrito.",
+"k": "A lei fechou a porta para miliciano: o texto manda negar.",
+"w": [
+"Prefeito não decide prisão.",
+"A prisão era legal, não há o que relaxar.",
+"O texto proíbe, com fiança ou sem.",
+"O parágrafo não abre essa saída.",
+""
+],
 "b": "CPP, art. 310, § 2º"
 },
 {
@@ -1318,7 +1927,14 @@
 "cabível, por flagrante impróprio."
 ],
 "c": 1,
-"k": "Não existe a regra popular das \"24 horas\". Cabe registrar e encaminhar à Polícia Civil.",
+"k": "Sete horas depois, sem perseguição e sem objetos: nenhuma espécie serve. O caso vai para investigação.",
+"w": [
+"O furto acaba na hora em que é feito.",
+"",
+"A regra das 24 horas é lenda.",
+"Faltam os objetos.",
+"Falta a perseguição."
+],
 "b": "CPP, art. 302"
 },
 {
@@ -1333,7 +1949,14 @@
 "II e III, apenas."
 ],
 "c": 4,
-"k": "Sem testemunhas do fato, assinam duas pessoas que viram a apresentação do preso.",
+"k": "A I é falsa: sem testemunha do crime, assinam duas que viram a apresentação.",
+"w": [
+"A II está certa, mas a III também está.",
+"Inclui a I, que é falsa, e esquece a II.",
+"Inclui a I, que é falsa, e esquece a III.",
+"Não podem ser as três, porque a I é falsa.",
+""
+],
 "b": "CPP, arts. 304 e 306"
 },
 {
@@ -1348,7 +1971,14 @@
 "ilegal, pois passou o tempo do flagrante."
 ],
 "c": 3,
-"k": "\"Logo após\" se refere ao início da perseguição, que pode se prolongar enquanto não for interrompida.",
+"k": "Começou logo após e não parou. Podia durar o dia todo.",
+"w": [
+"Flagrante dispensa mandado.",
+"Nenhuma lei fala em 30 minutos.",
+"Temporária é ordem do juiz.",
+"",
+"O tempo só acaba se a perseguição parar."
+],
 "b": "CPP, arts. 290, § 1º, e 302, III"
 },
 {
@@ -1363,7 +1993,14 @@
 "responde apenas com advertência verbal."
 ],
 "c": 2,
-"k": "E a prisão pode se tornar ilegal, sem impedir a preventiva.",
+"k": "Deixou o preso esquecido? Responde nas três áreas.",
+"w": [
+"A falha dela não depende do julgamento.",
+"Perder o cargo exige processo.",
+"",
+"O prazo é obrigação.",
+"É mais que uma advertência."
+],
 "b": "CPP, art. 310, §§ 3º e 4º"
 },
 {
@@ -1378,7 +2015,14 @@
 "não há crime, pela provocação"
 ],
 "c": 1,
-"k": "A provocação não criou a conduta anterior e permanente.",
+"k": "A droga já estava lá antes da provocação. Esse crime ninguém provocou.",
+"w": [
+"Só a venda era impossível.",
+"",
+"Só a venda foi provocada.",
+"Guardar já estava consumado.",
+"Guardar já era crime."
+],
 "b": "STJ; CPP, art. 303"
 },
 {
@@ -1393,7 +2037,14 @@
 "legal, pela palavra da vítima"
 ],
 "c": 3,
-"k": "Resta identificar o suspeito e encaminhar os dados.",
+"k": "Sem perseguição e sem objetos, nenhuma porta do flagrante abre.",
+"w": [
+"Ele não estava no ato.",
+"A lenda das 24 horas de novo.",
+"Mesmo dia não é critério.",
+"",
+"A palavra da vítima ajuda a investigar."
+],
 "b": "CPP, art. 302"
 },
 {
@@ -1408,7 +2059,14 @@
 "conceder fiança"
 ],
 "c": 0,
-"k": "A constitucionalidade da vedação automática é discutida, mas a banca costuma cobrar a letra.",
+"k": "O texto é seco: reincidente, nega. Na prova, vá pela letra.",
+"w": [
+"",
+"O caso segue.",
+"A prisão era legal.",
+"Multa não é decisão dessa audiência.",
+"A letra da lei não permite, nem com fiança."
+],
 "b": "CPP, art. 310, § 2º"
 },
 {
@@ -1423,7 +2081,14 @@
 "abuso de autoridade"
 ],
 "c": 4,
-"k": "A Lei 13.869 pune prolongar ilegalmente a privação de liberdade ou deixar de comunicar a prisão.",
+"k": "Preso se apresenta logo. Segurar sem motivo é abuso de autoridade.",
+"w": [
+"Resistência é de quem reage à prisão.",
+"Desacato é contra funcionário.",
+"O delegado nem foi avisado.",
+"Receptação é de coisa roubada.",
+""
+],
 "b": "Lei 13.869/2019, arts. 9º e 12"
 },
 {
@@ -1438,7 +2103,14 @@
 "absolvição imediata"
 ],
 "c": 2,
-"k": "Formalidade essencial descumprida torna a prisão ilegal. A ação penal pode seguir.",
+"k": "Pulou uma etapa obrigatória. A prisão fica viciada e pode cair.",
+"w": [
+"O erro é do Estado, não do preso.",
+"Trocar o delegado não conserta.",
+"",
+"Nada é automático.",
+"Cair a prisão não é ser inocente."
+],
 "b": "CPP, arts. 304 e 310, I"
 },
 {
@@ -1453,7 +2125,14 @@
 "requisição do guarda"
 ],
 "c": 3,
-"k": "Sem a vontade da vítima, não se lavra o auto.",
+"k": "Na ação privada a vítima é quem manda. Sem o \"sim\" dela, não há auto.",
+"w": [
+"Prefeito não participa.",
+"Perícia não autoriza auto.",
+"Flagrante dispensa mandado.",
+"",
+"O guarda não requisita."
+],
 "b": "CPP, art. 5º, § 5º; doutrina"
 },
 {
@@ -1468,7 +2147,14 @@
 "Pessoa que acabou de agredir a vítima"
 ],
 "c": 0,
-"k": "Suspeita antiga exige investigação e, se for o caso, ordem do juiz.",
+"k": "O comando quer a que NÃO é. Uma semana depois, já é investigação.",
+"w": [
+"",
+"É flagrante: está no ato.",
+"É flagrante: achado com a arma.",
+"É flagrante: houve perseguição.",
+"É flagrante: acabou de fazer."
+],
 "b": "CPP, art. 302"
 },
 {
@@ -1483,7 +2169,14 @@
 "eles são sempre permanentes"
 ],
 "c": 1,
-"k": "A habitualidade precisa estar demonstrada no momento.",
+"k": "Habitual é o que se repete, como exercer medicina sem ser médico. Uma cena só não mostra o hábito.",
+"w": [
+"Pode investigar à vontade.",
+"",
+"A pena varia.",
+"Há autor, difícil é provar a repetição.",
+"Permanente dura, habitual repete."
+],
 "b": "Doutrina; CPP, art. 302"
 },
 {
@@ -1498,7 +2191,14 @@
 "termo de comparecimento aos atos do processo"
 ],
 "c": 4,
-"k": "Sob pena de revogação.",
+"k": "Ele só precisa prometer que vai comparecer quando chamado.",
+"w": [
+"Ninguém é obrigado a confessar.",
+"Passaporte não é exigido.",
+"A lei não pede fiança aí.",
+"Serviço é pena, e não houve condenação.",
+""
+],
 "b": "CPP, art. 310, § 1º"
 }
 ]
