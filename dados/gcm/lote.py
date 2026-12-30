@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Mostra as questões que ainda não têm gabarito de professor: python3 dados/gcm/lote.py dp3 [quantas]"""
-import hashlib, pathlib, sys
+import hashlib, pathlib, signal, sys
+signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 AQUI = pathlib.Path(__file__).resolve().parent
 feitas = {l.split("|")[0] for f in (AQUI / "gabaritos").glob("*.txt") for l in f.read_text().splitlines()}
 tid, falta = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 999
