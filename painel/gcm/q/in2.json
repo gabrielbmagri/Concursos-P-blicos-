@@ -13,7 +13,14 @@
 "Windows Explorer de arquivos."
 ],
 "c": 0,
-"k": "Chrome, Firefox e Safari também são. Google é buscador; Chrome é navegador.",
+"k": "Navegador é o carro que leva você até os sites. O Edge é o da Microsoft.",
+"w": [
+"",
+"O Google Drive guarda arquivos na nuvem.",
+"O Outlook cuida de e-mail e agenda.",
+"O Excel faz planilhas.",
+"O Explorador abre pastas e arquivos do computador, não sites."
+],
 "b": "Internet"
 },
 {
@@ -28,7 +35,14 @@
 "o Excel."
 ],
 "c": 2,
-"k": "Bing e DuckDuckGo também são buscadores. Não confunda com navegador, como o Chrome.",
+"k": "Você pergunta e ele acha: é buscador. O Google é o mais famoso.",
+"w": [
+"O Outlook serve para e-mail.",
+"O Windows é o sistema operacional.",
+"",
+"O Word serve para escrever textos.",
+"O Excel serve para planilhas."
+],
 "b": "Internet, busca"
 },
 {
@@ -43,7 +57,14 @@
 "buscador."
 ],
 "c": 1,
-"k": "Exemplos: Edge, Chrome, Firefox e Safari.",
+"k": "Navegador é o programa que abre as páginas. O buscador é um site que você visita dentro dele.",
+"w": [
+"Servidor é o computador que hospeda os sites.",
+"",
+"Antivírus combate programas maliciosos.",
+"Roteador distribui o sinal da rede.",
+"O buscador só encontra páginas, e abre dentro do navegador."
+],
 "b": "Internet, navegadores"
 },
 {
@@ -58,7 +79,14 @@
 "PDF."
 ],
 "c": 0,
-"k": "Exemplo: https://www.exemplo.gov.br/concursos.",
+"k": "URL é o endereço da casa na internet, aquele que fica na barra de cima.",
+"w": [
+"",
+"USB é entrada para pen drive e mouse.",
+"CPU é o processador.",
+"RAM é a memória de trabalho.",
+"PDF é um tipo de arquivo."
+],
 "b": "Internet, endereços"
 },
 {
@@ -73,7 +101,14 @@
 "órgão do governo."
 ],
 "c": 4,
-"k": ".com.br é comercial; .org.br, organizações; .mil.br, militares; .jus.br, Judiciário.",
+"k": "\"gov\" vem de governo. Só órgão público consegue esse final.",
+"w": [
+"Militar brasileiro usa .mil.br; estrangeiro não usa .br.",
+"Pessoa física não pode registrar .gov.br.",
+"Empresa usa o .com.br.",
+"Organização sem fins lucrativos usa .org.br.",
+""
+],
 "b": "Internet, domínios"
 },
 {
@@ -88,7 +123,14 @@
 "%"
 ],
 "c": 3,
-"k": "Ele separa o usuário do domínio: nome@dominio.",
+"k": "O arroba separa o seu nome da empresa que guarda o e-mail.",
+"w": [
+"O & significa \"e\" e não é exigido.",
+"O * serve como curinga em buscas.",
+"O # é usado em hashtags.",
+"",
+"O % é símbolo de porcentagem."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -103,7 +145,14 @@
 "indicar o assunto da mensagem."
 ],
 "c": 2,
-"k": "Na Cco, os demais não veem o endereço.",
+"k": "Cc é cópia às claras: todo mundo vê quem recebeu.",
+"w": [
+"Anexar é com o botão do clipe.",
+"Cópia escondida é o Cco.",
+"",
+"Cc acrescenta gente, não cancela o envio.",
+"O tema vai no campo Assunto."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -118,7 +167,14 @@
 "esvaziar a caixa de entrada."
 ],
 "c": 1,
-"k": "O símbolo costuma ser um clipe de papel.",
+"k": "Anexar é prender o arquivo com o clipe na mensagem.",
+"w": [
+"Marcar como lida só muda a aparência.",
+"",
+"Imprimir só põe a mensagem no papel.",
+"Mandar um contato não manda o documento.",
+"Esvaziar a caixa apaga mensagens."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -133,7 +189,14 @@
 "arquivo morto."
 ],
 "c": 0,
-"k": "Mensagens legítimas às vezes caem lá, então convém conferir.",
+"k": "Spam é o lixo da caixa de correio: propaganda e golpe.",
+"w": [
+"",
+"Favoritos guarda o que você quer achar rápido.",
+"Enviados guarda o que você mandou.",
+"Rascunhos guarda o que você ainda não enviou.",
+"Arquivo guarda mensagens boas, fora da vista."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -148,7 +211,14 @@
 "Caixa de Entrada."
 ],
 "c": 2,
-"k": "Depois de enviada, passa para Enviados.",
+"k": "Escreveu e não mandou? Está em rascunhos, como o rascunho da redação.",
+"w": [
+"Na Lixeira fica o que você apagou.",
+"Spam é para mensagens suspeitas recebidas.",
+"",
+"Só vai para Enviados depois do envio.",
+"Na Caixa de Entrada fica o que você recebeu."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -163,7 +233,14 @@
 "imprimir sem impressora."
 ],
 "c": 1,
-"k": "Os dados ficam em servidores remotos, acessados de qualquer lugar.",
+"k": "Seus arquivos moram num servidor longe, e você abre de onde estiver.",
+"w": [
+"A senha fica ainda mais importante na nuvem.",
+"",
+"O monitor continua do mesmo tamanho.",
+"Sem energia o computador não liga.",
+"Para o papel sair ainda é preciso impressora."
+],
 "b": "Computação em nuvem"
 },
 {
@@ -178,7 +255,14 @@
 "o Paint."
 ],
 "c": 0,
-"k": "Zoom e Google Meet também são.",
+"k": "No Teams você vê e ouve os colegas: videoconferência.",
+"w": [
+"",
+"O Excel é para planilhas.",
+"O Explorador é para pastas e arquivos.",
+"O Bloco de Notas é para texto simples.",
+"O Paint é para desenhos simples."
+],
 "b": "Videoconferência"
 },
 {
@@ -193,7 +277,14 @@
 "Ctrl + G."
 ],
 "c": 3,
-"k": "Ctrl + N abre nova janela; Ctrl + W fecha a guia.",
+"k": "T de \"tab\", que é guia em inglês.",
+"w": [
+"N abre uma janela nova, não uma guia.",
+"P é de print: abre a impressão.",
+"B não abre guia nenhuma.",
+"",
+"G repete a busca de uma palavra na página."
+],
 "b": "Navegadores, atalhos"
 },
 {
@@ -208,7 +299,14 @@
 "F5."
 ],
 "c": 4,
-"k": "Ctrl + F5 recarrega ignorando o cache.",
+"k": "F5 é o \"atualize aí\". Bom quando a página trava ou é velha.",
+"w": [
+"F12 abre as ferramentas de desenvolvedor.",
+"F1 abre a ajuda.",
+"F2 renomeia arquivos no Windows.",
+"F7 não recarrega; costuma ligar a navegação por cursor.",
+""
+],
 "b": "Navegadores, atalhos"
 },
 {
@@ -223,7 +321,14 @@
 "Favoritos."
 ],
 "c": 1,
-"k": "O atalho é Ctrl + H.",
+"k": "Histórico é o diário do navegador: tudo por onde você passou.",
+"w": [
+"Impressão põe a página no papel.",
+"",
+"Downloads mostra o que você baixou.",
+"Extensões são programinhas extras.",
+"Favoritos são só os que você escolheu guardar."
+],
 "b": "Navegadores"
 },
 {
@@ -238,7 +343,14 @@
 "Zoom."
 ],
 "c": 2,
-"k": "O atalho Ctrl + D adiciona a página.",
+"k": "Favorito é o marcador de página do livro: você guarda e volta direto.",
+"w": [
+"Cookies guardam preferências do site.",
+"O histórico registra tudo, sem você escolher.",
+"",
+"O cache guarda pedaços para abrir mais rápido.",
+"Zoom só aumenta ou diminui a página."
+],
 "b": "Navegadores"
 },
 {
@@ -253,7 +365,14 @@
 "download."
 ],
 "c": 4,
-"k": "Upload é o envio do computador para a internet.",
+"k": "Down é para baixo: o arquivo desce da internet para você.",
+"w": [
+"Backup é fazer cópia de segurança.",
+"Logout é sair da conta.",
+"Login é entrar na conta.",
+"Upload é o contrário: sobe para a internet.",
+""
+],
 "b": "Internet"
 },
 {
@@ -268,7 +387,14 @@
 "download."
 ],
 "c": 3,
-"k": "Subir é upload; baixar é download.",
+"k": "Up é para cima: a foto sobe para o site.",
+"w": [
+"Login é entrar na conta.",
+"Streaming é assistir ou ouvir sem baixar.",
+"Chat é conversa por mensagens.",
+"",
+"Download é baixar, no sentido contrário."
+],
 "b": "Internet"
 },
 {
@@ -283,7 +409,14 @@
 "editor de planilhas."
 ],
 "c": 3,
-"k": "Edge, Firefox, Safari e Opera também são navegadores.",
+"k": "Chrome é navegador; Google é buscador. Os dois são da mesma empresa, por isso confundem.",
+"w": [
+"Provedor de energia é a companhia de luz.",
+"Antivírus combate programas maliciosos.",
+"Sistema da Google é o Android ou o ChromeOS.",
+"",
+"Planilha é com o Excel ou o Planilhas Google."
+],
 "b": "Navegadores"
 },
 {
@@ -298,7 +431,14 @@
 "Google Chrome."
 ],
 "c": 1,
-"k": "O Internet Explorer foi descontinuado.",
+"k": "O Windows já vem com o Edge, os dois da Microsoft.",
+"w": [
+"O Safari vem nos aparelhos da Apple.",
+"",
+"O Firefox é da Mozilla e precisa ser instalado.",
+"O Opera também precisa ser instalado.",
+"O Chrome é da Google e precisa ser instalado."
+],
 "b": "Navegadores"
 },
 {
@@ -313,7 +453,14 @@
 "Microsoft."
 ],
 "c": 0,
-"k": "O Firefox é da Mozilla.",
+"k": "Safari é o navegador do iPhone e do Mac, então é da Apple.",
+"w": [
+"",
+"A Adobe faz programas como o Photoshop.",
+"A Google faz o Chrome.",
+"A Mozilla faz o Firefox.",
+"A Microsoft faz o Edge."
+],
 "b": "Navegadores"
 },
 {
@@ -328,7 +475,14 @@
 "internet."
 ],
 "c": 4,
-"k": "Intranet é a rede privada de uma organização.",
+"k": "\"Inter\" é entre: redes do mundo todo ligadas entre si.",
+"w": [
+"Excel é programa de planilhas.",
+"Bluetooth liga aparelhos próximos.",
+"Intranet é a rede fechada de uma organização.",
+"Extranet é a rede interna aberta a parceiros.",
+""
+],
 "b": "Internet"
 },
 {
@@ -343,7 +497,14 @@
 "Wireless Work Web."
 ],
 "c": 2,
-"k": "É o serviço de páginas ligadas por links.",
+"k": "World Wide Web: a teia do tamanho do mundo.",
+"w": [
+"A ordem está trocada, e Windows não entra.",
+"Wi-Fi é conexão, não o serviço de páginas.",
+"",
+"Windows e Word não têm nada a ver com a sigla.",
+"Wireless é sem fio, e a web não depende disso."
+],
 "b": "Internet"
 },
 {
@@ -358,7 +519,14 @@
 "empresa privada."
 ],
 "c": 2,
-"k": "É o código do país.",
+"k": "br de Brasil. Portugal usa .pt, por exemplo.",
+"w": [
+"Banco costuma usar .com.br ou .b.br.",
+"Navegador é o programa que abre o site.",
+"",
+"Biblioteca não tem relação com o .br.",
+"Quem indica comércio é o .com."
+],
 "b": "Endereços"
 },
 {
@@ -373,7 +541,14 @@
 "defesa."
 ],
 "c": 3,
-"k": "O final \".gov.br\" é de governo; \".com.br\", de uso comercial geral.",
+"k": "edu de educação: faculdades e universidades.",
+"w": [
+"Turismo costuma usar .tur.br ou .com.br.",
+"Comércio usa .com.br.",
+"Saúde não usa .edu.br.",
+"",
+"Defesa usa .mil.br ou .gov.br."
+],
 "b": "Endereços"
 },
 {
@@ -388,7 +563,14 @@
 "o domínio do e-mail."
 ],
 "c": 4,
-"k": "Antes do @ vem o nome da conta.",
+"k": "É como um endereço: antes do @ é a pessoa, depois é o prédio onde ela recebe as cartas.",
+"w": [
+"O nome da conta vem antes do @.",
+"O anexo é um arquivo, não faz parte do endereço.",
+"A senha nunca aparece no endereço.",
+"O assunto tem campo próprio.",
+""
+],
 "b": "Correio eletrônico"
 },
 {
@@ -403,7 +585,14 @@
 "Cco."
 ],
 "c": 0,
-"k": "Assunto claro ajuda o destinatário.",
+"k": "Assunto é a manchete da mensagem.",
+"w": [
+"",
+"Rascunho é a mensagem não enviada.",
+"Para é para o destinatário.",
+"Anexo é para arquivos.",
+"Cco é para destinatário oculto."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -418,7 +607,14 @@
 "Assunto."
 ],
 "c": 1,
-"k": "Cc: cópia visível. Cco: cópia oculta.",
+"k": "\"Para quem é?\" O campo já responde.",
+"w": [
+"Assinatura é o texto que fecha a mensagem.",
+"",
+"Spam é a pasta de lixo eletrônico.",
+"Cco é para cópia escondida.",
+"Assunto é o tema da mensagem."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -433,7 +629,14 @@
 "Lixeira."
 ],
 "c": 1,
-"k": "Mensagens suspeitas podem ir para o spam.",
+"k": "O que entra vai para a Caixa de Entrada.",
+"w": [
+"Contatos guarda nomes e endereços.",
+"",
+"Rascunhos guarda o que você não terminou.",
+"Enviados guarda o que saiu.",
+"Lixeira guarda o que você apagou."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -448,7 +651,14 @@
 "Rascunhos."
 ],
 "c": 3,
-"k": "Rascunhos guarda o que ainda não foi enviado.",
+"k": "Você mandou, então está em Enviados.",
+"w": [
+"Na Entrada está o que você recebeu.",
+"No Lixo Eletrônico estão os suspeitos recebidos.",
+"Na Lixeira está o que você apagou.",
+"",
+"Em Rascunhos está o que ainda não saiu."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -463,7 +673,14 @@
 "compactação de arquivos."
 ],
 "c": 2,
-"k": "É da Microsoft. O Gmail é o serviço da Google.",
+"k": "O Outlook é a mesa do escritório: e-mail, agenda e contatos.",
+"w": [
+"Fotos se editam no Photoshop ou similares.",
+"Planilhas são com o Excel.",
+"",
+"Vírus é com o antivírus.",
+"Compactar é com o WinRAR ou o próprio Windows."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -478,7 +695,14 @@
 "antivírus."
 ],
 "c": 0,
-"k": "Pode ser usado pelo navegador, sem instalação.",
+"k": "\"mail\" no nome já entrega: é e-mail.",
+"w": [
+"",
+"Sistema da Google para celular é o Android.",
+"Vídeo se edita em programa próprio.",
+"Planilha da Google é o Google Planilhas.",
+"Ele filtra spam, mas não é antivírus."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -493,7 +717,14 @@
 "mecanismo de busca."
 ],
 "c": 4,
-"k": "É o buscador da Microsoft.",
+"k": "Bing é o \"Google da Microsoft\": você pesquisa nele.",
+"w": [
+"O editor de textos dela é o Word.",
+"É um site confiável, não um vírus.",
+"O sistema da Microsoft é o Windows.",
+"Cabo é HDMI, RJ-45 e outros.",
+""
+],
 "b": "Busca"
 },
 {
@@ -508,7 +739,14 @@
 "correio eletrônico."
 ],
 "c": 2,
-"k": "Teams e Google Meet têm a mesma função.",
+"k": "Zoom é reunião por vídeo, famoso desde a pandemia.",
+"w": [
+"Desenho técnico é com o AutoCAD.",
+"Planilha é com o Excel.",
+"",
+"Compactar é com o WinRAR ou o 7-Zip.",
+"E-mail é com o Gmail ou o Outlook."
+],
 "b": "Videoconferência"
 },
 {
@@ -523,7 +761,14 @@
 "armazenamento em nuvem."
 ],
 "c": 4,
-"k": "OneDrive, Dropbox e iCloud são similares.",
+"k": "Drive é a gaveta da Google na nuvem.",
+"w": [
+"Ele não substitui o antivírus.",
+"Imprimir é com a impressora.",
+"Telefone fixo é outro serviço.",
+"Sistema da Google é Android ou ChromeOS.",
+""
+],
 "b": "Nuvem"
 },
 {
@@ -538,7 +783,14 @@
 "USB."
 ],
 "c": 0,
-"k": "HDMI e VGA são conexões de vídeo.",
+"k": "Casa sem fio é Wi-Fi.",
+"w": [
+"",
+"VGA é cabo de vídeo antigo.",
+"SATA liga o disco dentro da máquina.",
+"HDMI é cabo de TV e monitor.",
+"USB é conexão para aparelhos, com cabo."
+],
 "b": "Redes"
 },
 {
@@ -553,7 +805,14 @@
 "ir à página inicial."
 ],
 "c": 3,
-"k": "A seta para a direita avança.",
+"k": "Seta para trás é voltar, como no livro.",
+"w": [
+"Imprimir é Ctrl + P.",
+"Recarregar é a seta em círculo.",
+"Fechar é o X.",
+"",
+"Página inicial é a casinha."
+],
 "b": "Navegadores"
 },
 {
@@ -568,7 +827,14 @@
 "área de downloads."
 ],
 "c": 1,
-"k": "A página inicial é definida pelo usuário.",
+"k": "Casinha é voltar para casa: a página inicial.",
+"w": [
+"A última visitada é com a seta de voltar.",
+"",
+"E-mail abre no site do serviço.",
+"A Lixeira é do Windows, não do navegador.",
+"Downloads é com Ctrl + J."
+],
 "b": "Navegadores"
 },
 {
@@ -583,7 +849,14 @@
 "F5."
 ],
 "c": 0,
-"k": "Ctrl + T abre nova guia.",
+"k": "T abre, W fecha. São as duas teclas da guia.",
+"w": [
+"",
+"T abre uma guia nova.",
+"H abre o histórico.",
+"P abre a impressão.",
+"F5 só recarrega a página."
+],
 "b": "Atalhos do navegador"
 },
 {
@@ -598,7 +871,14 @@
 "o histórico."
 ],
 "c": 4,
-"k": "Ctrl + J abre os downloads.",
+"k": "H de histórico.",
+"w": [
+"Os downloads são com Ctrl + J.",
+"A ajuda é com F1.",
+"A janela anônima é com Ctrl + Shift + N.",
+"A impressão é com Ctrl + P.",
+""
+],
 "b": "Atalhos do navegador"
 },
 {
@@ -613,7 +893,14 @@
 "enviar e-mail."
 ],
 "c": 2,
-"k": "Funciona nos principais navegadores.",
+"k": "F de \"find\", achar. Procura a palavra na página aberta.",
+"w": [
+"Aumentar a letra é Ctrl e a tecla +.",
+"Fechar o navegador é Alt + F4.",
+"",
+"Favoritar é Ctrl + D.",
+"Enviar e-mail não tem esse atalho."
+],
 "b": "Atalhos do navegador"
 },
 {
@@ -628,7 +915,14 @@
 "cabos de conexão mais longos, usados no modem."
 ],
 "c": 0,
-"k": "Instale só as confiáveis, pois elas podem ter acesso ao que você navega.",
+"k": "São acessórios do navegador: bloqueador de anúncio, tradutor, corretor.",
+"w": [
+"",
+"Página salva em papel é impressão.",
+"Memória removível é pen drive.",
+"Endereço de e-mail não é extensão.",
+"Extensão de cabo é outra coisa."
+],
 "b": "Navegadores"
 },
 {
@@ -643,7 +937,14 @@
 "um modelo de impressora."
 ],
 "c": 3,
-"k": "Também chamado de hiperlink.",
+"k": "Link é a porta: clicou, foi para outro lugar.",
+"w": [
+"Cabo é peça física.",
+"Senha é o que abre sua conta.",
+"Pasta de e-mail guarda mensagens.",
+"",
+"Impressora é aparelho."
+],
 "b": "Internet"
 },
 {
@@ -658,7 +959,14 @@
 "imprime documentos."
 ],
 "c": 1,
-"k": "O usuário contrata o serviço do provedor.",
+"k": "O provedor é quem vende a internet para sua casa.",
+"w": [
+"Teclado é feito por fabricante de hardware.",
+"",
+"Vírus é feito por criminosos.",
+"Planilha se edita no Excel.",
+"Documento se imprime na gráfica ou em casa."
+],
 "b": "Internet"
 },
 {
@@ -673,7 +981,14 @@
 "extranet pública."
 ],
 "c": 1,
-"k": "A intranet pode funcionar mesmo sem acesso à internet.",
+"k": "Intranet é a internet \"da casa\": mesmas ferramentas, mas só entra quem é da organização. \"Intra\" é dentro.",
+"w": [
+"Rede social é aberta a quem se cadastra.",
+"",
+"Nuvem pública é serviço alugado de um provedor.",
+"Web aberta é a internet comum, para todos.",
+"A extranet abre a rede para parceiros de fora, e não é pública."
+],
 "b": "Internet e intranet"
 },
 {
@@ -688,7 +1003,14 @@
 "agendar o envio da mensagem para outra data, sem aviso prévio."
 ],
 "c": 2,
-"k": "Cc é a cópia visível. O Cco é útil para não expor endereços em envios a muitas pessoas.",
+"k": "O \"o\" do Cco é de oculta: a pessoa recebe, e ninguém fica sabendo.",
+"w": [
+"Cópia que todos veem é o campo Cc.",
+"Cco esconde endereços, não embaralha o conteúdo.",
+"",
+"O destinatário principal continua podendo responder.",
+"Agendar envio é outro recurso do programa."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -703,7 +1025,14 @@
 "Windows e Linux."
 ],
 "c": 3,
-"k": "Na nuvem, o arquivo fica em servidores remotos e pode ser aberto em vários aparelhos.",
+"k": "Nuvem é guardar no computador dos outros, pela internet. OneDrive e Google Drive fazem isso.",
+"w": [
+"Instalados no computador, eles não guardam nada na nuvem.",
+"Teclado e mouse servem para mandar comandos.",
+"Pen drive e HD externo ficam na sua mão, não na nuvem.",
+"",
+"Windows e Linux são sistemas operacionais."
+],
 "b": "Computação em nuvem"
 },
 {
@@ -718,7 +1047,14 @@
 "entre aspas."
 ],
 "c": 4,
-"k": "O hífen antes de um termo exclui resultados com ele. \"site:\" restringe a um endereço.",
+"k": "As aspas amarram as palavras: tem de vir igual e nessa ordem.",
+"w": [
+"O hífen antes faz o contrário: tira a palavra da busca.",
+"Os parênteses não obrigam a ordem exata.",
+"O Google não diferencia maiúscula de minúscula.",
+"O asterisco vale por uma palavra qualquer.",
+""
+],
 "b": "Mecanismos de busca"
 },
 {
@@ -733,7 +1069,14 @@
 "impede o empregador de ver o tráfego da rede."
 ],
 "c": 0,
-"k": "Ela evita registros locais. Provedor, rede e sites continuam vendo o acesso.",
+"k": "Ela apaga as pegadas dentro da sua casa, mas a rua continua vendo você passar.",
+"w": [
+"",
+"Ela não mexe nos arquivos do computador.",
+"Ela não bloqueia vírus nem golpes.",
+"Sites e provedor ainda enxergam o acesso.",
+"Quem controla a rede ainda vê o tráfego."
+],
 "b": "Navegadores"
 },
 {
@@ -748,7 +1091,14 @@
 "pequenos arquivos em que sites guardam informações da navegação."
 ],
 "c": 4,
-"k": "Mantêm o login e preferências, mas também servem para rastreamento.",
+"k": "Cookie é o bilhetinho que o site deixa no seu navegador para lembrar de você.",
+"w": [
+"Cookie não é backup nem tem dia marcado.",
+"Atalho para site é favorito.",
+"Quem combate vírus é o antivírus.",
+"Página falsa é phishing.",
+""
+],
 "b": "Navegadores"
 },
 {
@@ -763,7 +1113,14 @@
 "traduzir páginas estrangeiras."
 ],
 "c": 0,
-"k": "Ele guarda cópias de imagens e arquivos. Limpar o cache pode resolver página desatualizada.",
+"k": "O navegador guarda uma cópia para não buscar tudo de novo. Por isso abre mais rápido.",
+"w": [
+"",
+"Senhas ficam no gerenciador, não no cache.",
+"Bloquear propaganda é com extensão própria.",
+"A velocidade do plano não muda.",
+"Traduzir é outra função do navegador."
+],
 "b": "Navegadores"
 },
 {
@@ -778,7 +1135,14 @@
 "só funciona com cabo e nunca por conexão sem fio."
 ],
 "c": 3,
-"k": "As duas usam as mesmas tecnologias e protocolos.",
+"k": "A diferença é a porta: na internet entra todo mundo, na intranet só quem é da casa.",
+"w": [
+"Guardar documentos é um dos usos mais comuns.",
+"Ela usa navegador e páginas, igual à internet.",
+"Ela é muito usada em órgãos e empresas.",
+"",
+"Também funciona por Wi-Fi."
+],
 "b": "Internet e intranet"
 },
 {
@@ -793,7 +1157,14 @@
 "ethernet."
 ],
 "c": 2,
-"k": "Ethernet é padrão de rede local por cabo.",
+"k": "\"Extra\" é fora: a rede interna aberta a parceiros de fora autorizados.",
+"w": [
+"Subnet é um pedaço de uma rede.",
+"Telnet é acesso remoto antigo por texto.",
+"",
+"Internet é aberta a todos.",
+"Ethernet é o padrão da rede por cabo."
+],
 "b": "Internet e intranet"
 },
 {
@@ -808,7 +1179,14 @@
 "somente a quem está em cópia oculta."
 ],
 "c": 1,
-"k": "Quem estava em Cco não aparece e não recebe.",
+"k": "\"Todos\" são os que aparecem: remetente, Para e Cc.",
+"w": [
+"A agenda não entra na resposta.",
+"",
+"Quem estava em Cco não aparece, então não recebe.",
+"Só o remetente é o botão Responder.",
+"Quem está oculto não é alcançado."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -823,7 +1201,14 @@
 "fica só com o remetente original."
 ],
 "c": 0,
-"k": "Ao responder, em regra, o anexo original não vai.",
+"k": "Encaminhar é repassar o pacote inteiro, com o que tinha dentro.",
+"w": [
+"",
+"Sair sem anexo acontece no Responder.",
+"Vai tudo junto, no mesmo envio.",
+"O arquivo não muda de formato.",
+"O novo destinatário também recebe o arquivo."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -838,7 +1223,14 @@
 "site:"
 ],
 "c": 4,
-"k": "Exemplo: concurso site:angra.rj.gov.br.",
+"k": "site: prende a busca dentro de um site só.",
+"w": [
+"title= não é operador do Google.",
+"from: é usado para buscar remetente no e-mail.",
+"file: não é o comando para limitar o site.",
+"only: não existe no Google.",
+""
+],
 "b": "Internet, busca avançada"
 },
 {
@@ -853,7 +1245,14 @@
 "de aspas (\")."
 ],
 "c": 1,
-"k": "Exemplo: guarda -roupa.",
+"k": "Menos é tirar: \"-roupa\" tira os resultados com roupa.",
+"w": [
+"O igual não tem essa função.",
+"",
+"O mais não tira nada da busca.",
+"O asterisco vale por qualquer palavra.",
+"As aspas exigem a frase exata."
+],
 "b": "Internet, busca avançada"
 },
 {
@@ -868,7 +1267,14 @@
 "site:pdf"
 ],
 "c": 2,
-"k": "O operador limita pelo tipo de arquivo.",
+"k": "filetype é \"tipo de arquivo\" em inglês. Depois vem a extensão.",
+"w": [
+"O @ não filtra tipo de arquivo.",
+"Isso só busca a palavra pdf, sem filtrar o tipo.",
+"",
+"Esse comando não existe no Google.",
+"site: limita o endereço, não o tipo."
+],
 "b": "Internet, busca avançada"
 },
 {
@@ -883,7 +1289,14 @@
 "POP3."
 ],
 "c": 3,
-"k": "O S é de seguro. SMTP envia e-mail; POP3 e IMAP recebem.",
+"k": "O S no fim é de seguro: a conversa vai embaralhada.",
+"w": [
+"HTTP é a versão sem proteção.",
+"SMTP envia e-mails.",
+"FTP transfere arquivos.",
+"",
+"POP3 recebe e-mails."
+],
 "b": "Internet, protocolos"
 },
 {
@@ -898,7 +1311,14 @@
 "POP3."
 ],
 "c": 0,
-"k": "IMAP e POP3 são de recebimento. O IMAP sincroniza com o servidor.",
+"k": "Macete: SMTP, \"Sua Mensagem Tá Partindo\". É envio.",
+"w": [
+"",
+"HTTP abre páginas.",
+"IMAP recebe e sincroniza.",
+"DHCP distribui endereços IP na rede.",
+"POP3 recebe e baixa."
+],
 "b": "Correio eletrônico, protocolos"
 },
 {
@@ -913,7 +1333,14 @@
 "HTML."
 ],
 "c": 1,
-"k": "Funciona como uma agenda: nome vira número IP.",
+"k": "O DNS é a agenda do celular: você procura pelo nome e ele acha o número.",
+"w": [
+"FTP transfere arquivos.",
+"",
+"PDF é tipo de arquivo.",
+"USB é entrada do computador.",
+"HTML é a linguagem das páginas."
+],
 "b": "Internet, DNS"
 },
 {
@@ -928,7 +1355,14 @@
 "roteador."
 ],
 "c": 4,
-"k": "Ele encaminha os dados entre a rede local e a internet.",
+"k": "O roteador recebe a internet e reparte pela casa.",
+"w": [
+"O monitor só mostra imagem.",
+"O scanner digitaliza papéis.",
+"O nobreak segura a energia.",
+"O projetor joga a imagem na parede.",
+""
+],
 "b": "Redes, equipamentos"
 },
 {
@@ -943,7 +1377,14 @@
 "acessar arquivos em vários aparelhos."
 ],
 "c": 3,
-"k": "Sem internet dá para abrir cópias locais, mas a sincronização espera a conexão.",
+"k": "O comando pede a exceção. Para sincronizar, a nuvem precisa de internet.",
+"w": [
+"É vantagem: vários usam a mesma pasta.",
+"É vantagem: precisou de mais, contrata mais.",
+"É vantagem: o arquivo está salvo longe da máquina.",
+"",
+"É vantagem: abre no celular, no PC e no tablet."
+],
 "b": "Computação em nuvem"
 },
 {
@@ -958,7 +1399,14 @@
 "Alt + F4."
 ],
 "c": 1,
-"k": "Funciona em Chrome, Edge e Firefox.",
+"k": "Ctrl + T abre; com o Shift, traz de volta a que você fechou sem querer.",
+"w": [
+"Ctrl + D salva nos favoritos.",
+"",
+"Sem o Shift abre uma guia vazia.",
+"W fecha mais uma guia.",
+"Alt + F4 fecha o navegador todo."
+],
 "b": "Atalhos do navegador"
 },
 {
@@ -973,7 +1421,14 @@
 "abrir nova guia."
 ],
 "c": 3,
-"k": "Os favoritos guardam o endereço, não o conteúdo.",
+"k": "Achou um site bom? Ctrl + D guarda nos favoritos.",
+"w": [
+"Salvar em PDF é pela impressão, Ctrl + P.",
+"Atalho do navegador não desliga a máquina.",
+"Apagar o histórico é Ctrl + Shift + Delete.",
+"",
+"Nova guia é Ctrl + T."
+],
 "b": "Atalhos do navegador"
 },
 {
@@ -988,7 +1443,14 @@
 "F11."
 ],
 "c": 0,
-"k": "No Firefox, a janela privativa abre com Ctrl + Shift + P.",
+"k": "N é nova janela; com o Shift, a nova é anônima.",
+"w": [
+"",
+"Alt + N não abre janela anônima.",
+"Com T ele reabre a guia fechada.",
+"Só Ctrl + N abre janela comum.",
+"F11 põe a página em tela cheia."
+],
 "b": "Atalhos do navegador"
 },
 {
@@ -1003,7 +1465,14 @@
 "errado, pois a rede e os sites ainda podem registrar o acesso."
 ],
 "c": 4,
-"k": "A janela anônima só evita registros no próprio navegador.",
+"k": "A janela só não anota no computador. A rede do trabalho e o site continuam anotando.",
+"w": [
+"Antivírus não esconde os acessos.",
+"Ninguém fica invisível na internet.",
+"No trabalho a rede costuma ser ainda mais vigiada.",
+"É o contrário: o histórico local não fica gravado.",
+""
+],
 "b": "Navegadores"
 },
 {
@@ -1018,7 +1487,14 @@
 "o nome do órgão."
 ],
 "c": 1,
-"k": "Protocolo: https. Domínio: angra.rj.gov.br.",
+"k": "O https vem na frente de tudo e diz como a conversa será feita. É o protocolo.",
+"w": [
+"Tipo de arquivo viria no fim, como .pdf.",
+"",
+"O país é o .br, no fim.",
+"Senha não aparece no endereço.",
+"O órgão aparece em \"angra\"."
+],
 "b": "Endereços"
 },
 {
@@ -1033,7 +1509,14 @@
 "dispensa a internet."
 ],
 "c": 2,
-"k": "O \"S\" vem de seguro (secure).",
+"k": "HTTP é cartão-postal: qualquer um lê. HTTPS é carta lacrada.",
+"w": [
+"O HTTP é que é o mais antigo.",
+"Funciona em qualquer aparelho.",
+"",
+"Os dois abrem páginas inteiras.",
+"Os dois precisam de internet."
+],
 "b": "Protocolos"
 },
 {
@@ -1048,7 +1531,14 @@
 "transferir energia."
 ],
 "c": 3,
-"k": "SMTP envia. IMAP mantém as mensagens sincronizadas com o servidor.",
+"k": "IMAP e POP3 trazem a carta; SMTP leva.",
+"w": [
+"Traduzir nomes é com o DNS.",
+"Enviar é com o SMTP.",
+"Abrir páginas é com HTTP ou HTTPS.",
+"",
+"Protocolo leva dados, não energia."
+],
 "b": "Protocolos"
 },
 {
@@ -1063,7 +1553,14 @@
 "FTP."
 ],
 "c": 4,
-"k": "A sigla vem de File Transfer Protocol.",
+"k": "F de \"file\", arquivo. FTP é o caminhão de mudança dos arquivos.",
+"w": [
+"DHCP dá endereço IP aos aparelhos.",
+"SMTP envia e-mail.",
+"DNS acha o endereço do site.",
+"POP3 recebe e-mail.",
+""
+],
 "b": "Protocolos"
 },
 {
@@ -1078,7 +1575,14 @@
 "PDF."
 ],
 "c": 3,
-"k": "Exemplo: 192.168.0.10.",
+"k": "Cada aparelho tem seu número na rede, como o telefone. É o IP.",
+"w": [
+"CEP é dos Correios.",
+"URL é o endereço da página, em letras.",
+"USB é entrada do computador.",
+"",
+"PDF é tipo de arquivo."
+],
 "b": "Redes"
 },
 {
@@ -1093,7 +1597,14 @@
 "POP3."
 ],
 "c": 0,
-"k": "POP3, por padrão, baixa as mensagens para um aparelho.",
+"k": "O IMAP deixa tudo no servidor, e cada aparelho vê o mesmo.",
+"w": [
+"",
+"HTTP é para páginas.",
+"SMTP só envia.",
+"FTP é para transferir arquivos.",
+"O POP3 costuma baixar para um aparelho só."
+],
 "b": "Protocolos"
 },
 {
@@ -1108,7 +1619,14 @@
 "ninguém, só fica salva."
 ],
 "c": 2,
-"k": "\"Responder a todos\" inclui os demais destinatários visíveis.",
+"k": "Responder é conversa a dois: só quem escreveu recebe.",
+"w": [
+"A resposta não vai para lista de spam.",
+"Quem está oculto nem aparece para você.",
+"",
+"Para todos existe o \"Responder a todos\".",
+"A mensagem é enviada ao remetente."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -1123,7 +1641,14 @@
 "vira imagem."
 ],
 "c": 1,
-"k": "No encaminhamento, o anexo segue.",
+"k": "Quem mandou já tem o arquivo, então ele não volta.",
+"w": [
+"Responder não manda nada para o spam.",
+"",
+"O e-mail original fica intacto.",
+"Seguir junto acontece no Encaminhar.",
+"O arquivo não muda de formato."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -1138,7 +1663,14 @@
 "mudar o assunto da mensagem."
 ],
 "c": 3,
-"k": "É preciso ajustar quem pode acessar o link.",
+"k": "O pacote não cabe na caixa? Deixe na nuvem e mande só a chave.",
+"w": [
+"A fonte não mexe no anexo.",
+"Cco só esconde o endereço.",
+"Repetir o envio esbarra no mesmo limite.",
+"",
+"O assunto não muda o tamanho do arquivo."
+],
 "b": "Nuvem"
 },
 {
@@ -1153,7 +1685,14 @@
 "editor."
 ],
 "c": 1,
-"k": "Editor pode alterar o conteúdo.",
+"k": "Só para ler, o papel é de leitor. Dê sempre a menor permissão que resolve.",
+"w": [
+"Organizador poderia mover e apagar arquivos.",
+"",
+"Administrador teria poder demais.",
+"Proprietário manda em tudo, até apaga.",
+"Editor poderia mudar o texto."
+],
 "b": "Nuvem"
 },
 {
@@ -1168,7 +1707,14 @@
 "só por funcionários do órgão."
 ],
 "c": 2,
-"k": "Para dado sigiloso, prefira liberar pessoas específicas.",
+"k": "É chave debaixo do tapete: quem achar, entra.",
+"w": [
+"O lugar onde a pessoa está não importa.",
+"Não é só o dono; o link está liberado.",
+"",
+"O sistema não pede confirmação.",
+"Para limitar ao órgão é outra opção de acesso."
+],
 "b": "Nuvem"
 },
 {
@@ -1183,7 +1729,14 @@
 "a mudança feita em um aparelho apareça nos outros."
 ],
 "c": 4,
-"k": "Os aparelhos usam a mesma conta.",
+"k": "Mudou no celular, aparece no computador. É tudo o mesmo arquivo.",
+"w": [
+"Todo computador precisa de sistema.",
+"A internet continua na mesma velocidade.",
+"Ele fica na nuvem e nos aparelhos ligados.",
+"Podem ser apagados, e a exclusão também se espalha.",
+""
+],
 "b": "Nuvem"
 },
 {
@@ -1198,7 +1751,14 @@
 "só imagens."
 ],
 "c": 0,
-"k": "OR deve estar em maiúsculas.",
+"k": "OR é \"ou\" em inglês: serve uma ou outra.",
+"w": [
+"",
+"As duas juntas é a busca comum.",
+"Para tirar palavras usa-se o sinal de menos.",
+"OR funciona como comando, não como palavra.",
+"Imagens ficam em outra aba."
+],
 "b": "Busca"
 },
 {
@@ -1213,7 +1773,14 @@
 "filetype:gov concurso"
 ],
 "c": 0,
-"k": "O operador site: limita o domínio.",
+"k": "site:gov.br manda procurar só na casa do governo.",
+"w": [
+"",
+"As aspas buscariam essa frase esquisita, tal e qual.",
+"O menos tiraria palavras, em vez de limitar o site.",
+"O @ não limita o domínio.",
+"filetype é para tipo de arquivo, e gov não é um."
+],
 "b": "Busca"
 },
 {
@@ -1228,7 +1795,14 @@
 "apenas se a câmera estiver quebrada."
 ],
 "c": 1,
-"k": "O microfone aberto pode trazer ruídos.",
+"k": "Abre para falar, fecha para ouvir. Assim o barulho da sua casa não vai para todos.",
+"w": [
+"Aberto o tempo todo leva ruído à reunião.",
+"",
+"Sem microfone você não participa.",
+"Antes da reunião ninguém ouviria você.",
+"Câmera e microfone são independentes."
+],
 "b": "Videoconferência"
 },
 {
@@ -1243,7 +1817,14 @@
 "avisos e arquivos privados podem aparecer."
 ],
 "c": 4,
-"k": "Prefira compartilhar só a janela necessária.",
+"k": "Uma mensagem pessoal pode pular na tela na frente de todos.",
+"w": [
+"Os arquivos continuam abertos.",
+"A rede não muda de senha.",
+"A reunião não se apaga por isso.",
+"O som segue normal.",
+""
+],
 "b": "Videoconferência"
 },
 {
@@ -1258,7 +1839,14 @@
 "gravar sem avisar os presentes."
 ],
 "c": 3,
-"k": "É recurso contra entrada de estranhos.",
+"k": "É a sala de espera do consultório: só entra quem é chamado.",
+"w": [
+"Tradução é outro recurso.",
+"Não mexe na velocidade da rede.",
+"Ela controla a entrada, não as mensagens.",
+"",
+"Gravar é outro recurso, e deve ser avisado."
+],
 "b": "Videoconferência"
 },
 {
@@ -1273,7 +1861,14 @@
 "conexão criptografada, o que não garante que o site seja honesto."
 ],
 "c": 4,
-"k": "Páginas falsas também usam https. Confira o domínio antes de digitar dados.",
+"k": "O cadeado diz que ninguém lê a conversa no caminho. Não diz com quem você está falando: golpista também tem cadeado.",
+"w": [
+"A conexão protegida pode levar a um site com golpe.",
+"O site ainda pode guardar tudo o que você digita.",
+"Quem indica governo é o final .gov.br.",
+"https é usado em toda a internet, não só na rede interna.",
+""
+],
 "b": "Navegação segura"
 },
 {
@@ -1288,7 +1883,14 @@
 "desligar o microfone dos convidados, mantendo o acesso livre à sala."
 ],
 "c": 3,
-"k": "Controle quem entra, quem compartilha e quem grava.",
+"k": "É como portaria de prédio: senha na porta e alguém conferindo quem entra.",
+"w": [
+"Link fixo e aberto permite entrar a qualquer hora.",
+"Link em rede social chama estranhos para dentro.",
+"Todos gravando e mostrando a tela aumenta o vazamento.",
+"",
+"Mudo ou não, o estranho ainda ouve tudo."
+],
 "b": "Videoconferência"
 },
 {
@@ -1303,7 +1905,14 @@
 "I, II e III."
 ],
 "c": 2,
-"k": "Sem assunto, o programa costuma só avisar.",
+"k": "A II é falsa: dá para mandar sem assunto; o programa só avisa.",
+"w": [
+"Inclui a II, que é falsa, e deixa a I de fora.",
+"Inclui a II, que é falsa, e deixa a III de fora.",
+"",
+"A I está certa, mas a III também está.",
+"Não podem ser as três, porque a II é falsa."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -1318,7 +1927,14 @@
 "Assunto."
 ],
 "c": 1,
-"k": "Assim ninguém vê o e-mail dos outros. É também cuidado com dados pessoais.",
+"k": "Oitenta pessoas não precisam saber o e-mail umas das outras. Cco esconde.",
+"w": [
+"Em Para todos veem os endereços.",
+"",
+"Anexo é para arquivos.",
+"Em Cc todos também veem.",
+"Assunto é para o tema, não para e-mails."
+],
 "b": "Correio eletrônico; LGPD"
 },
 {
@@ -1333,7 +1949,14 @@
 "software como serviço (SaaS)."
 ],
 "c": 4,
-"k": "No SaaS o usuário usa o programa pronto. No IaaS contrata servidores; no PaaS, ambiente de desenvolvimento.",
+"k": "Você usa o programa pronto, sem instalar. É o Software entregue como serviço.",
+"w": [
+"No PaaS você recebe o ambiente para criar programas.",
+"Faltar licença não é modelo de nuvem.",
+"Servidor local fica na empresa, não na nuvem.",
+"No IaaS você aluga servidores, a base bruta.",
+""
+],
 "b": "Computação em nuvem"
 },
 {
@@ -1348,7 +1971,14 @@
 "trocar o plano de fundo por uma imagem desfocada."
 ],
 "c": 0,
-"k": "O microfone capta o som das caixas e o devolve à reunião.",
+"k": "O som sai da caixa, entra no microfone e volta. Corte o caminho com fone ou mudo.",
+"w": [
+"",
+"Câmera cuida da imagem, não do som.",
+"Editor de textos não faz barulho.",
+"Mais volume deixa o eco ainda pior.",
+"Fundo desfocado só muda a imagem."
+],
 "b": "Videoconferência"
 },
 {
@@ -1363,7 +1993,14 @@
 "o arquivo volta sozinho para a pasta em vinte e quatro horas."
 ],
 "c": 2,
-"k": "Sincronizar não é o mesmo que fazer backup: o que se apaga de um lado some do outro.",
+"k": "Sincronizar é espelho: apagou aqui, some lá. A salvação é a Lixeira do serviço.",
+"w": [
+"A exclusão também é sincronizada.",
+"O OneDrive tem Lixeira, sim.",
+"",
+"A Microsoft não pede autorização para isso.",
+"Ele só volta se você restaurar."
+],
 "b": "Computação em nuvem"
 },
 {
@@ -1378,7 +2015,14 @@
 "procura apenas páginas do governo."
 ],
 "c": 3,
-"k": "As aspas travam a ordem e a forma da expressão.",
+"k": "Aspas exigem a expressão inteira, e a palavra Angra fora delas é somada à busca.",
+"w": [
+"Para imagens existe uma aba própria.",
+"As aspas são levadas em conta.",
+"Para tirar a expressão seria preciso o sinal de menos.",
+"",
+"Para sites do governo usa-se site:gov.br."
+],
 "b": "Internet, busca avançada"
 },
 {
@@ -1393,7 +2037,14 @@
 "1, 2, 3."
 ],
 "c": 2,
-"k": "São os protocolos mais cobrados.",
+"k": "Segura é HTTPS (2), nome em número é DNS (3), envio é SMTP (1).",
+"w": [
+"SMTP não é navegação, e DNS não envia e-mail.",
+"Nomes são com o DNS, não com o SMTP.",
+"",
+"DNS não é navegação; quem é segura é o HTTPS.",
+"SMTP é envio, não navegação."
+],
 "b": "Protocolos"
 },
 {
@@ -1408,7 +2059,14 @@
 "3, 2, 1."
 ],
 "c": 2,
-"k": "Software, infraestrutura e plataforma como serviço.",
+"k": "Servidor alugado é infraestrutura (2), e-mail pronto é software (1), criar sistemas é plataforma (3).",
+"w": [
+"Alugar servidor não é usar software pronto.",
+"Servidor alugado não é SaaS.",
+"",
+"E-mail pronto é software, não plataforma.",
+"Alugar servidor é infraestrutura, não plataforma."
+],
 "b": "Nuvem"
 },
 {
@@ -1423,7 +2081,14 @@
 "I e II, apenas."
 ],
 "c": 1,
-"k": "II está errada: pode haver Wi-Fi e acesso remoto autorizado.",
+"k": "A II é falsa: a intranet também funciona por Wi-Fi e até de longe, com autorização.",
+"w": [
+"A III está certa, mas a I também está.",
+"",
+"Não podem ser as três, porque a II é falsa.",
+"Inclui a II, que é falsa, e deixa a I de fora.",
+"Inclui a II, que é falsa, e deixa a III de fora."
+],
 "b": "Intranet"
 },
 {
@@ -1438,7 +2103,14 @@
 "Pode-se enviar a vários destinatários."
 ],
 "c": 0,
-"k": "Cc é cópia visível.",
+"k": "O comando pede a INCORRETA. Em Cc todos se veem; só o Cco esconde.",
+"w": [
+"",
+"Está correta: rascunho existe para isso.",
+"Está correta: por isso não abra anexo estranho.",
+"Está correta: o \"o\" é de oculta.",
+"Está correta: pode mandar para muitos de uma vez."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -1453,7 +2125,14 @@
 "recebem só o anexo."
 ],
 "c": 3,
-"k": "O chefe não vê, nem alcança, quem está em cópia oculta.",
+"k": "O chefe nem sabe que eles estão lá. A resposta só vai para quem aparece.",
+"w": [
+"O sistema não alcança quem está oculto.",
+"Eles continuam com o e-mail que receberam.",
+"Responder não revela quem estava oculto.",
+"",
+"Nem o anexo chega a eles."
+],
 "b": "Correio eletrônico"
 },
 {
@@ -1468,7 +2147,14 @@
 "problema no cache ou em extensão do Chrome."
 ],
 "c": 4,
-"k": "Se o site abre em outro navegador, a internet e o site funcionam.",
+"k": "Se abre no vizinho, a rua está boa. O problema está dentro do Chrome.",
+"w": [
+"Com a placa ruim, nenhum navegador abriria.",
+"Se o site caísse, cairia para os dois.",
+"Sem internet, também não abriria no Edge.",
+"Sem energia, o computador nem ligaria.",
+""
+],
 "b": "Navegadores"
 },
 {
@@ -1483,7 +2169,14 @@
 "promo.com.br"
 ],
 "c": 2,
-"k": "O domínio real é o que vem por último, antes da primeira barra. É técnica comum em golpes.",
+"k": "Leia de trás para frente, antes da barra: quem manda é o final, promo-xyz.com. O nome do banco é só isca.",
+"w": [
+"É pedaço da isca, não o domínio.",
+"Está no começo só para enganar.",
+"",
+"http é o protocolo, não o dono.",
+"Esse endereço não aparece ali."
+],
 "b": "Endereços"
 },
 {
@@ -1498,7 +2191,14 @@
 "atende a vários clientes em estrutura compartilhada do provedor."
 ],
 "c": 4,
-"k": "\"Pública\" não quer dizer que os dados fiquem expostos.",
+"k": "Pública é como ônibus: vários usam o mesmo, cada um no seu lugar. Privada é carro próprio.",
+"w": [
+"Qualquer pessoa ou empresa pode contratar.",
+"Toda nuvem precisa de conexão.",
+"Guarda também dados importantes, com proteção.",
+"Seus dados continuam com senha.",
+""
+],
 "b": "Nuvem"
 }
 ]
