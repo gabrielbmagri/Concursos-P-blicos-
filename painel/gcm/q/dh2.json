@@ -13,7 +13,14 @@
 "obter vantagem patrimonial indevida para si ou para outrem."
 ],
 "c": 3,
-"k": "É a chamada tortura-prova. A lei ainda prevê a tortura para provocar ação criminosa e a motivada por discriminação racial ou religiosa. Vantagem patrimonial indevida leva a extorsão.",
+"k": "Machucar para fazer alguém falar é a tortura-prova. O agente quer arrancar informação ou confissão.",
+"w": [
+"Cobrar contrato à força não está nas finalidades da lei.",
+"Impedir o voto é crime eleitoral, não tortura.",
+"Garantir fuga depois do furto lembra o roubo impróprio.",
+"",
+"Quem força para ganhar dinheiro comete extorsão."
+],
 "b": "Lei 9.455/1997, art. 1º, I, a"
 },
 {
@@ -28,7 +35,14 @@
 "imprescritível e afiançável."
 ],
 "c": 1,
-"k": "A tortura é inafiançável e não admite graça nem anistia. Imprescritíveis, na CF, são o racismo e a ação de grupos armados contra a ordem constitucional.",
+"k": "Tortura não tem fiança, não tem graça e não tem anistia. Só não confunda: ela prescreve.",
+"w": [
+"A primeira parte está certa, mas a anistia também é proibida.",
+"",
+"Ser primário não abre a porta da fiança.",
+"A segunda parte está certa, mas não cabe fiança.",
+"Imprescritível é o racismo, e a tortura não aceita fiança."
+],
 "b": "Lei 9.455/1997, art. 1º, § 6º; CF, art. 5º, XLIII"
 },
 {
@@ -43,7 +57,14 @@
 "prejuízos patrimoniais graves ao investigado."
 ],
 "c": 0,
-"k": "O art. 1º abrange o sofrimento físico e o mental e exige intenção. Ficam fora as dores que decorram unicamente de sanções legítimas.",
+"k": "A dor pode ser no corpo ou na mente, desde que forte e causada de propósito.",
+"w": [
+"",
+"Não precisa deixar marca: a dor mental também conta.",
+"Pena legal cumprida direito não é tortura.",
+"Tem de ser dor aguda e com intenção, não qualquer incômodo.",
+"Perder dinheiro não é sofrimento físico ou mental agudo."
+],
 "b": "Convenção contra a Tortura, art. 1º"
 },
 {
@@ -58,7 +79,14 @@
 "um a quatro anos."
 ],
 "c": 2,
-"k": "Com lesão grave ou gravíssima: 4 a 10. Com morte: 8 a 16.",
+"k": "Guarde a base: 2 a 8 anos. As outras crescem a partir dela.",
+"w": [
+"8 a 16 é quando resulta morte.",
+"6 a 20 é a pena do homicídio simples.",
+"",
+"4 a 10 é quando há lesão grave ou gravíssima.",
+"1 a 4 é de quem se omitiu."
+],
 "b": "Lei 9.455/1997, art. 1º"
 },
 {
@@ -73,7 +101,14 @@
 "reclusão de dois a oito anos."
 ],
 "c": 0,
-"k": "É a \"tortura por omissão\", com pena menor.",
+"k": "Viu, podia evitar e não fez nada: detenção de 1 a 4 anos. É a menor pena da lei.",
+"w": [
+"",
+"A lei não prevê pena tão baixa assim.",
+"Há prisão prevista, não só multa.",
+"4 a 10 é da tortura com lesão grave.",
+"2 a 8 é de quem torturou."
+],
 "b": "Lei 9.455/1997, art. 1º, § 2º"
 },
 {
@@ -88,7 +123,14 @@
 "dois a oito anos."
 ],
 "c": 1,
-"k": "Aqui a morte não é desejada. Se o agente tortura para matar, responde por homicídio qualificado.",
+"k": "Morreu por causa da tortura, sem que ele quisesse matar: 8 a 16 anos.",
+"w": [
+"4 a 10 é quando há lesão grave.",
+"",
+"20 a 40 é a pena do feminicídio.",
+"12 a 30 era a pena do homicídio qualificado.",
+"2 a 8 é a tortura simples."
+],
 "b": "Lei 9.455/1997, art. 1º, § 3º"
 },
 {
@@ -103,7 +145,14 @@
 "dobro do prazo da pena aplicada."
 ],
 "c": 4,
-"k": "A perda do cargo e a interdição são efeitos previstos na própria lei.",
+"k": "Dobro da pena longe do serviço público. Pena de 4, fora por 8.",
+"w": [
+"8 anos fixos lembram a inelegibilidade, não a tortura.",
+"A lei manda dobrar, não repetir o prazo.",
+"O triplo não aparece na lei.",
+"5 anos renováveis não existem nessa lei.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, § 5º"
 },
 {
@@ -118,7 +167,14 @@
 "é crime apenas quando praticado por militar."
 ],
 "c": 3,
-"k": "Alínea \"b\": obrigar alguém, com violência que cause sofrimento, a cometer um crime.",
+"k": "Torturar para obrigar alguém a cometer um crime também é tortura. É a letra \"b\" da lei.",
+"w": [
+"É crime grave, com prisão, não multa administrativa.",
+"Está prevista de forma expressa na lei.",
+"A vítima não precisa estar presa.",
+"",
+"Qualquer pessoa pode cometer, não só militar."
+],
 "b": "Lei 9.455/1997, art. 1º, I, b"
 },
 {
@@ -133,7 +189,14 @@
 "Lei nº 11.340/2006"
 ],
 "c": 1,
-"k": "7.716 é racismo; 9.099, juizados; 13.869, abuso de autoridade; 11.340, Maria da Penha.",
+"k": "9.455 é a Lei de Tortura. É curtinha e cai muito, vale ler inteira.",
+"w": [
+"7.716 é a lei do racismo.",
+"",
+"9.099 é a dos Juizados Especiais.",
+"13.869 é a do abuso de autoridade.",
+"11.340 é a Maria da Penha."
+],
 "b": "Lei 9.455/1997"
 },
 {
@@ -148,7 +211,14 @@
 "semiaberto"
 ],
 "c": 2,
-"k": "A exceção é quem apenas se omitiu, no § 2º.",
+"k": "A letra da lei manda começar no fechado. Só quem se omitiu fica fora dessa regra.",
+"w": [
+"Prisão domiciliar é para casos especiais, como doença grave.",
+"O aberto é o mais leve, não combina com esse crime.",
+"",
+"O RDD é castigo por falta grave dentro do presídio.",
+"Semiaberto não é o que a lei escreveu."
+],
 "b": "Lei 9.455/1997, art. 1º, § 7º"
 },
 {
@@ -163,7 +233,14 @@
 "detenção, de um a quatro anos"
 ],
 "c": 4,
-"k": "É a única pena de detenção da lei.",
+"k": "É a única pena de detenção da lei: 1 a 4 anos para quem viu e se calou.",
+"w": [
+"8 a 16 é quando a vítima morre.",
+"A lei não prevê pena tão curta.",
+"4 a 10 é quando há lesão grave.",
+"2 a 8 é de quem torturou.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, § 2º"
 },
 {
@@ -178,7 +255,14 @@
 "um a quatro anos"
 ],
 "c": 1,
-"k": "Grave ou gravíssima: 4 a 10. Morte: 8 a 16.",
+"k": "Suba a escada: 2 a 8, depois 4 a 10 com lesão grave, depois 8 a 16 com morte.",
+"w": [
+"8 a 16 é quando há morte.",
+"",
+"12 a 30 não aparece na Lei de Tortura.",
+"2 a 8 é a tortura sem lesão grave.",
+"1 a 4 é de quem se omitiu."
+],
 "b": "Lei 9.455/1997, art. 1º, § 3º"
 },
 {
@@ -193,7 +277,14 @@
 "simples descuido"
 ],
 "c": 3,
-"k": "Sem violência ou grave ameaça, não há a tortura do inciso I.",
+"k": "Para forçar alguém, ou se bate ou se ameaça. São os dois meios da lei.",
+"w": [
+"Abuso de confiança qualifica o furto.",
+"Enganar é o meio do estelionato.",
+"Promessa de vantagem lembra a corrupção.",
+"",
+"Por descuido ninguém tortura."
+],
 "b": "Lei 9.455/1997, art. 1º, I"
 },
 {
@@ -208,7 +299,14 @@
 "crime"
 ],
 "c": 2,
-"k": "É a do art. 1º, I, \"a\": busca informação, declaração ou confissão.",
+"k": "O torturador quer uma prova: a confissão. Por isso se chama tortura-prova.",
+"w": [
+"Discriminação é torturar por raça ou religião.",
+"Castigo é punir quem está sob seu poder.",
+"",
+"Omissão é ver e não impedir.",
+"Crime é forçar alguém a cometer um delito."
+],
 "b": "Lei 9.455/1997, art. 1º, I, a"
 },
 {
@@ -223,7 +321,14 @@
 "inciso I, \"b\""
 ],
 "c": 0,
-"k": "Inciso II: castigo pessoal ou medida preventiva, com intenso sofrimento.",
+"k": "Castigo é o inciso II. O inciso I fica com prova, crime e discriminação.",
+"w": [
+"",
+"A letra \"c\" é a discriminação racial ou religiosa.",
+"A letra \"a\" é obter confissão ou informação.",
+"O § 2º é de quem se omite.",
+"A letra \"b\" é provocar ação criminosa."
+],
 "b": "Lei 9.455/1997, art. 1º, II"
 },
 {
@@ -238,7 +343,14 @@
 "profissional ou escolar"
 ],
 "c": 3,
-"k": "O inciso I, \"c\", só menciona discriminação racial ou religiosa.",
+"k": "Só duas palavras na lei: racial ou religiosa. A banca inventa outras para confundir.",
+"w": [
+"Política e sindicato não foram citados.",
+"Idade aumenta a pena, mas não é a discriminação da lei.",
+"Renda e região não aparecem no texto.",
+"",
+"Profissão e escola também não aparecem."
+],
 "b": "Lei 9.455/1997, art. 1º, I, c"
 },
 {
@@ -253,7 +365,14 @@
 "denúncia e processo"
 ],
 "c": 1,
-"k": "A Constituição equipara a tortura aos hediondos nesse ponto.",
+"k": "Os três \"nãos\" da tortura: sem fiança, sem graça, sem anistia.",
+"w": [
+"O réu pode recorrer, como qualquer outro.",
+"",
+"Investigar e provar é obrigatório.",
+"Todo acusado tem direito de se defender.",
+"Sem denúncia não haveria como punir."
+],
 "b": "CF, art. 5º, XLIII"
 },
 {
@@ -268,7 +387,14 @@
 "60 anos"
 ],
 "c": 4,
-"k": "O texto fala em maior de 60 anos.",
+"k": "Passou dos 60, a lei protege mais. É a idade do Estatuto da Pessoa Idosa também.",
+"w": [
+"55 anos não aparece na lei.",
+"80 anos dá prioridade especial entre os idosos.",
+"70 anos é usada para o réu, não para a vítima.",
+"65 é a idade do ônibus gratuito na Constituição.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º, II"
 },
 {
@@ -283,7 +409,14 @@
 "à metade da pena aplicada"
 ],
 "c": 0,
-"k": "Pena de 3 anos gera interdição de 6.",
+"k": "Multiplique por dois. Pena de 3 anos, 6 fora do serviço público.",
+"w": [
+"",
+"O triplo não aparece nessa regra.",
+"5 anos fixos é prazo da Lei de Abuso, não desta.",
+"8 anos fixos não estão na lei.",
+"Metade é menos do que a lei manda."
+],
 "b": "Lei 9.455/1997, art. 1º, § 5º"
 },
 {
@@ -298,7 +431,14 @@
 "678/1992"
 ],
 "c": 2,
-"k": "678 é o Pacto de São José; 7.053, a população em situação de rua.",
+"k": "O Decreto 40, de 1991, trouxe a Convenção contra a Tortura. Número curto, fácil de guardar.",
+"w": [
+"12.341 trata do uso da força.",
+"6.949 é o da Convenção da Pessoa com Deficiência.",
+"",
+"7.053 cuida da população em situação de rua.",
+"678 é o Pacto de São José da Costa Rica."
+],
 "b": "Decreto 40/1991"
 },
 {
@@ -313,7 +453,14 @@
 "por negligência"
 ],
 "c": 0,
-"k": "A definição exige intenção. Sofrimento por descuido não é tortura.",
+"k": "Tortura é maldade com objetivo. Tem de haver intenção.",
+"w": [
+"",
+"Imperícia é falta de técnica.",
+"O que acontece por acaso não é tortura.",
+"Costume não substitui a intenção.",
+"Negligência é falta de cuidado, sem vontade de ferir."
+],
 "b": "Convenção contra a Tortura, art. 1"
 },
 {
@@ -328,7 +475,14 @@
 "vigiar a pessoa à distância"
 ],
 "c": 2,
-"k": "Constranger, no Direito Penal, é obrigar, coagir.",
+"k": "No dia a dia, constranger é envergonhar. No Direito Penal, é obrigar alguém à força.",
+"w": [
+"Esse é o sentido comum, não o da lei penal.",
+"Ofender a honra é injúria ou difamação.",
+"",
+"Enganar é fraude, não coação.",
+"Vigiar de longe lembra a perseguição."
+],
 "b": "Lei 9.455/1997, art. 1º, I"
 },
 {
@@ -343,7 +497,14 @@
 "conflito entre vizinhos"
 ],
 "c": 1,
-"k": "O inciso exige também reiteração e intenso sofrimento.",
+"k": "É a mulher que sofre dentro de casa, muitas vezes e de forma intensa.",
+"w": [
+"Consumo tem o próprio Código.",
+"",
+"Conflito de trabalho vai para a Justiça do Trabalho.",
+"Sindicato não tem relação com o inciso.",
+"Briga de vizinhos fica no Código Penal comum."
+],
 "b": "Lei 9.455/1997, art. 1º, III"
 },
 {
@@ -358,7 +519,14 @@
 "reduz a pena da tortura"
 ],
 "c": 1,
-"k": "Obter informação, castigar, intimidar ou discriminar são as finalidades citadas.",
+"k": "Assustar e forçar estão na lista, junto com castigar e obter confissão.",
+"w": [
+"Vale para qualquer agente público.",
+"",
+"Vale para civis e militares.",
+"Ela faz parte da tortura, não a exclui.",
+"A Convenção não trata de reduzir pena."
+],
 "b": "Convenção contra a Tortura, art. 1"
 },
 {
@@ -373,7 +541,14 @@
 "X"
 ],
 "c": 2,
-"k": "\"Ninguém será submetido a tortura nem a tratamento desumano ou degradante.\"",
+"k": "Inciso III, logo no comecinho do art. 5º. Macete: tortura tem três \"nãos\" e está no III.",
+"w": [
+"O I trata de homens e mulheres iguais.",
+"O XVI trata das reuniões.",
+"",
+"O XI protege a casa.",
+"O X protege a intimidade e a honra."
+],
 "b": "CF, art. 5º, III"
 },
 {
@@ -388,7 +563,14 @@
 "participação política"
 ],
 "c": 0,
-"k": "A integridade é o bem protegido central.",
+"k": "Ela fere o corpo e a cabeça. É a integridade física e psíquica.",
+"w": [
+"",
+"Livre iniciativa é da economia.",
+"Reunião é outra liberdade.",
+"Propriedade é atingida por furto e dano.",
+"Participação política é votar e ser votado."
+],
 "b": "CF, art. 5º, III; Lei 9.455/1997"
 },
 {
@@ -403,7 +585,14 @@
 "\"c\""
 ],
 "c": 4,
-"k": "\"a\" é prova, \"b\" é crime, \"c\" é discriminação.",
+"k": "Guarde a ordem: a de prova, b de crime, c de discriminação.",
+"w": [
+"A lei não tem letra \"d\".",
+"A letra \"a\" é obter informação ou confissão.",
+"A letra \"b\" é provocar ação criminosa.",
+"A lei não tem letra \"e\".",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, I, c"
 },
 {
@@ -418,7 +607,14 @@
 "servidor público"
 ],
 "c": 2,
-"k": "Criança, gestante, pessoa com deficiência, adolescente ou maior de 60 anos.",
+"k": "A lista protege os mais frágeis, e a criança está nela.",
+"w": [
+"O comerciante não está na lista.",
+"O advogado não está na lista.",
+"",
+"O turista não está na lista.",
+"O servidor não está na lista."
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º, II"
 },
 {
@@ -433,7 +629,14 @@
 "responde por prevaricação, afastada a Lei de Tortura."
 ],
 "c": 2,
-"k": "Quem se omite quando tinha o dever de evitar ou apurar a tortura incorre em detenção de 1 a 4 anos, pena menor que a dos executores (reclusão de 2 a 8). O IDIB cobrou situação parecida em Duque de Caxias (2025).",
+"k": "O supervisor podia parar aquilo e cruzou os braços. A lei tem pena só para ele: detenção de 1 a 4 anos.",
+"w": [
+"A pena dele é menor que a de quem bateu, não maior.",
+"É crime, não só falta de serviço.",
+"",
+"Ficar parado tendo o dever de agir também é crime.",
+"A Lei de Tortura tem regra própria para a omissão."
+],
 "b": "Lei 9.455/1997, art. 1º, § 2º"
 },
 {
@@ -448,7 +651,14 @@
 "por agente público."
 ],
 "c": 4,
-"k": "O § 4º prevê três grupos de aumento: agente público; vítima criança, gestante, pessoa com deficiência, adolescente ou maior de 60 anos; e mediante sequestro.",
+"k": "Quem devia proteger e tortura merece pena maior. Por isso ser agente público aumenta de um sexto a um terço.",
+"w": [
+"Motivo fútil qualifica o homicídio.",
+"Repouso noturno aumenta a pena do furto.",
+"Reincidência é agravante geral, não causa dessa lei.",
+"Local público não está na lista do § 4º.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º"
 },
 {
@@ -463,7 +673,14 @@
 "a perda do cargo e a interdição definitiva para qualquer função pública."
 ],
 "c": 3,
-"k": "A perda do cargo, função ou emprego e a interdição pelo dobro do prazo da pena estão no § 5º. Não é interdição perpétua nem depende de pena mínima.",
+"k": "Perde o cargo e fica de fora pelo dobro da pena. Pegou 3 anos? São 6 anos sem função pública.",
+"w": [
+"Trocar de setor não basta: ele perde o cargo.",
+"Quem fala em 4 anos é o Código Penal; aqui vale para qualquer pena.",
+"É perda, não suspensão, e o prazo é o dobro.",
+"",
+"A interdição tem prazo, não é para sempre."
+],
 "b": "Lei 9.455/1997, art. 1º, § 5º"
 },
 {
@@ -478,7 +695,14 @@
 "constrangimento ilegal."
 ],
 "c": 2,
-"k": "É a tortura-castigo do inciso II. O que a separa dos maus-tratos é o intenso sofrimento e a finalidade de castigar, e não de educar com excesso.",
+"k": "Tem poder sobre a vítima, causa sofrimento intenso e quer castigar. É a tortura-castigo.",
+"w": [
+"Ele agiu de propósito, não por descuido.",
+"Nos maus-tratos a pessoa exagera ao educar, sem querer fazer sofrer intensamente.",
+"",
+"O abuso não exige sofrimento intenso; aqui a lei especial é outra.",
+"Constranger é forçar alguém a algo, sem esse sofrimento todo."
+],
 "b": "Lei 9.455/1997, art. 1º, II"
 },
 {
@@ -493,7 +717,14 @@
 "submeter animal doméstico, reiteradamente, a sofrimento físico, em ambiente familiar."
 ],
 "c": 0,
-"k": "Inciso III do art. 1º. Aplica-se sem prejuízo das penas de outras infrações.",
+"k": "A lei de 2026 olhou para a mulher que sofre em casa, dia após dia. Precisa ser repetido e intenso.",
+"w": [
+"",
+"Uma vez só não basta, e o foco não é o trabalho.",
+"Cobrança abusiva é assunto do Código do Consumidor.",
+"Castigo moderado na escola não é o caso da lei.",
+"Animais têm proteção em outra lei."
+],
 "b": "Lei 9.455/1997, art. 1º, III"
 },
 {
@@ -508,7 +739,14 @@
 "por duas ou mais pessoas, com divisão prévia de tarefas entre elas."
 ],
 "c": 1,
-"k": "As outras duas causas: agente público e mediante sequestro.",
+"k": "A lei protege mais quem é mais frágil: criança, grávida, deficiente, adolescente e idoso.",
+"w": [
+"Noite e lugar ermo não aumentam essa pena.",
+"",
+"O servidor não está entre as vítimas citadas.",
+"Arma também não aparece nessa lista.",
+"Número de pessoas não está na lista do § 4º."
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º"
 },
 {
@@ -523,7 +761,14 @@
 "incorre na mesma pena da tortura."
 ],
 "c": 4,
-"k": "§ 1º do art. 1º: não exige finalidade especial.",
+"k": "Quem está preso depende do Estado. Fazê-lo sofrer fora da lei tem a mesma pena da tortura, sem precisar de motivo.",
+"w": [
+"É crime, não simples falta no serviço.",
+"A pena é a mesma, mesmo sem buscar confissão.",
+"O condenado continua protegido contra o sofrimento.",
+"O sofrimento foi causado de propósito, não por descuido.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, § 1º"
 },
 {
@@ -538,7 +783,14 @@
 "o agente for servidor público federal em missão oficial no exterior."
 ],
 "c": 2,
-"k": "É hipótese de extraterritorialidade da lei.",
+"k": "A lei viaja junto com a vítima brasileira. E também pega o torturador que esteja sob nossa jurisdição.",
+"w": [
+"A lei não depende de licença do outro país.",
+"Comparar penas não faz parte da regra.",
+"",
+"Pedido da ONU não é exigido.",
+"O cargo do agente não é o critério."
+],
 "b": "Lei 9.455/1997, art. 2º"
 },
 {
@@ -553,7 +805,14 @@
 "que a vítima esteja sob a guarda, poder ou autoridade do agente."
 ],
 "c": 4,
-"k": "Exige também \"intenso\" sofrimento, como castigo pessoal ou medida preventiva.",
+"k": "Só castiga quem tem poder: pai, carcereiro, guarda. A vítima precisa estar nas mãos dele.",
+"w": [
+"Pode ser qualquer pessoa com autoridade sobre a vítima.",
+"Lesão grave aumenta a pena, mas não é exigida.",
+"Buscar confissão é a tortura-prova, do inciso I.",
+"A vítima pode ter qualquer idade.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, II"
 },
 {
@@ -568,7 +827,14 @@
 "responde só por ameaça, por não ter função pública."
 ],
 "c": 1,
-"k": "No Brasil a tortura é, em regra, crime comum. Ser agente público aumenta a pena.",
+"k": "A senha é informação. Torturar para obtê-la é tortura-prova, e o autor pode ser qualquer pessoa.",
+"w": [
+"Abuso de autoridade é crime de agente público.",
+"",
+"A morte só aumenta a pena, não é exigida.",
+"No Brasil a tortura é crime comum, não só de agente público.",
+"Ele fez a vítima sofrer, não só ameaçou."
+],
 "b": "Lei 9.455/1997, art. 1º, I e § 4º"
 },
 {
@@ -583,7 +849,14 @@
 "a dor infligida para castigar por ato cometido."
 ],
 "c": 3,
-"k": "São dores \"inerentes a tais sanções ou delas decorrentes\", desde que legítimas.",
+"k": "O comando quer o que NÃO é tortura. A dor normal de uma pena legal fica de fora.",
+"w": [
+"Se o agente público concorda, já é tortura.",
+"Discriminar é um dos motivos citados.",
+"Dor na mente para assustar também conta.",
+"",
+"Castigar por algo feito é uma das finalidades da tortura."
+],
 "b": "Convenção contra a Tortura, art. 1º"
 },
 {
@@ -598,7 +871,14 @@
 "educar, tratar da saúde, alimentar ou abrigar."
 ],
 "c": 2,
-"k": "E ainda \"qualquer motivo baseado em discriminação de qualquer natureza\".",
+"k": "Pense no que o torturador quer: fazer falar, castigar, assustar ou forçar.",
+"w": [
+"Isso é investigação feita dentro da lei.",
+"Isso é rotina de quem cuida de presos.",
+"",
+"Isso é trabalho de fiscalização e impostos.",
+"Isso é cuidar de alguém, o oposto de torturar."
+],
 "b": "Convenção contra a Tortura, art. 1º"
 },
 {
@@ -613,7 +893,14 @@
 "físico e mental, sempre em conjunto."
 ],
 "c": 0,
-"k": "A alternativa \"ou\" basta: ameaça de morte a familiar pode caracterizar tortura psicológica.",
+"k": "Repare no \"ou\". Basta um: dor no corpo ou dor na mente.",
+"w": [
+"",
+"A dor física também conta.",
+"Marca no corpo não é exigida.",
+"A lei não exige laudo de lesão grave.",
+"Não precisa dos dois juntos, um já serve."
+],
 "b": "Lei 9.455/1997, art. 1º, I"
 },
 {
@@ -628,7 +915,14 @@
 "redução da pena de um terço."
 ],
 "c": 0,
-"k": "Inciso III do § 4º.",
+"k": "Prender alguém para torturar é ainda pior. A pena sobe de um sexto a um terço.",
+"w": [
+"",
+"A lei não fixa um número único de anos.",
+"O aumento é menor que o dobro.",
+"Os crimes não somem um dentro do outro por essa regra.",
+"Sequestro piora, nunca reduz."
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º, III"
 },
 {
@@ -643,7 +937,14 @@
 "os mandantes, os executores e os que, podendo evitá-lo, se omitirem."
 ],
 "c": 4,
-"k": "É o texto do art. 5º, XLIII.",
+"k": "Respondem três: quem manda, quem faz e quem podia impedir e não impediu.",
+"w": [
+"Mandante responde com ou sem chefia.",
+"Quem viu e podia evitar também responde.",
+"Crime é de pessoas, não da instituição.",
+"A Constituição vai além de quem pôs a mão.",
+""
+],
 "b": "CF, art. 5º, XLIII"
 },
 {
@@ -658,7 +959,14 @@
 "nenhum crime, por falta de laudo"
 ],
 "c": 3,
-"k": "A lei pede sofrimento, não lesão.",
+"k": "O saco na cabeça não deixa marca, mas o pavor é real. A lei pede sofrimento, não ferida.",
+"w": [
+"Buscar informação com sofrimento é mais que constranger.",
+"Ele agiu, não ficou só na promessa.",
+"A falta de marca não tira o sofrimento.",
+"",
+"O laudo ajuda, mas outras provas também servem."
+],
 "b": "Lei 9.455/1997, art. 1º, I, a"
 },
 {
@@ -673,7 +981,14 @@
 "\"b\", por provocar ação criminosa"
 ],
 "c": 4,
-"k": "É a chamada tortura para a prática de crime.",
+"k": "O rapaz foi forçado a cometer um crime. É a letra \"b\": provocar ação criminosa.",
+"w": [
+"Não houve motivo de raça ou religião.",
+"Ele não queria confissão nenhuma.",
+"A letra \"c\" é discriminação; castigo está no inciso II.",
+"Ele não buscava informação.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, I, b"
 },
 {
@@ -688,7 +1003,14 @@
 "exercício regular do direito de educar"
 ],
 "c": 1,
-"k": "Há autoridade, intenso sofrimento e finalidade de castigo. Vítima criança ou adolescente aumenta a pena.",
+"k": "Pai tem autoridade, mas queimar é fazer sofrer de propósito. É tortura-castigo, com aumento pela idade.",
+"w": [
+"Ele queria punir, não obter informação.",
+"",
+"O sofrimento intenso passa muito dos maus-tratos.",
+"Ele quis queimar, não foi descuido.",
+"Educar nunca inclui queimar."
+],
 "b": "Lei 9.455/1997, art. 1º, II e § 4º"
 },
 {
@@ -703,7 +1025,14 @@
 "a idade da vítima, sempre menor de 14 anos"
 ],
 "c": 0,
-"k": "Nos maus-tratos há abuso de correção ou disciplina; na tortura, vontade de fazer sofrer intensamente.",
+"k": "Nos maus-tratos a pessoa passa do ponto ao educar. Na tortura ela quer ver sofrer.",
+"w": [
+"",
+"Hora e testemunhas não definem o crime.",
+"O autor pode ser particular nos dois.",
+"Pode acontecer em qualquer lugar.",
+"A vítima pode ter qualquer idade nos dois."
+],
 "b": "Lei 9.455/1997, art. 1º, II; CP, art. 136"
 },
 {
@@ -718,7 +1047,14 @@
 "só incide aumento se houver sequestro"
 ],
 "c": 2,
-"k": "Os dois motivos estão no § 4º, incisos I e II. O aumento vai de um sexto a um terço.",
+"k": "O guarda é agente público e a vítima está grávida: dois motivos da lista de uma vez.",
+"w": [
+"Guarda também é agente público.",
+"Lesão grave muda a pena base, não é condição do aumento.",
+"",
+"O aumento certo vai de um sexto a um terço.",
+"Sequestro é só outro motivo, não condição."
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º"
 },
 {
@@ -733,7 +1069,14 @@
 "o Ministro da Justiça pedir"
 ],
 "c": 3,
-"k": "É caso de extraterritorialidade: vítima brasileira ou agente em local sob jurisdição brasileira.",
+"k": "Onde houver vítima brasileira, a lei alcança. Não importa o país.",
+"w": [
+"O dinheiro do autor não interessa.",
+"A lei do outro país não é condição.",
+"Aparecer no jornal não muda nada.",
+"",
+"O Ministro não precisa pedir."
+],
 "b": "Lei 9.455/1997, art. 2º"
 },
 {
@@ -748,7 +1091,14 @@
 "aplica-se, pela nacionalidade da vítima"
 ],
 "c": 4,
-"k": "O art. 2º alcança a vítima brasileira, onde quer que o fato ocorra.",
+"k": "A vítima é brasileira, isso já basta para a nossa lei valer.",
+"w": [
+"A lei não exige tratado entre os países.",
+"O autor pode ser de qualquer país.",
+"O lugar não impede, por causa da vítima brasileira.",
+"Não precisa haver morte.",
+""
+],
 "b": "Lei 9.455/1997, art. 2º"
 },
 {
@@ -763,7 +1113,14 @@
 "fica isento de pena se confessar"
 ],
 "c": 3,
-"k": "O § 7º ressalva a hipótese do § 2º. Além disso, a pena é de detenção.",
+"k": "A pena dele é detenção, e a lei o tirou da regra do fechado.",
+"w": [
+"Essa é a regra de quem torturou.",
+"É crime, com pena de detenção.",
+"A pena de quem se omite é menor.",
+"",
+"Confessar pode atenuar, não isentar."
+],
 "b": "Lei 9.455/1997, art. 1º, §§ 2º e 7º"
 },
 {
@@ -778,7 +1135,14 @@
 "não responde, pois a lei pune só ações"
 ],
 "c": 0,
-"k": "O dever de apurar também gera responsabilidade pela omissão.",
+"k": "O delegado soube e engavetou. A lei pune quem devia evitar e também quem devia apurar.",
+"w": [
+"",
+"A pena dele é a da omissão, menor.",
+"O dever de apurar existe mesmo de longe.",
+"Mesmo sem dar ordem, ele tinha de agir.",
+"A lei pune também quem deixa de agir."
+],
 "b": "Lei 9.455/1997, art. 1º, § 2º"
 },
 {
@@ -793,7 +1157,14 @@
 "art. 2º, sobre fato no exterior"
 ],
 "c": 1,
-"k": "O § 1º não exige violência ou grave ameaça, e sim ato não previsto em lei que cause sofrimento.",
+"k": "Preso sofrendo por algo que a lei não prevê: § 1º. Nem precisa de pancada.",
+"w": [
+"O art. 4º só revogou uma regra do ECA.",
+"",
+"O § 4º só aumenta penas.",
+"Ele agiu contra o preso, não apenas deixou de impedir.",
+"O caso aconteceu aqui dentro."
+],
 "b": "Lei 9.455/1997, art. 1º, § 1º"
 },
 {
@@ -808,7 +1179,14 @@
 "apenas adolescente internado"
 ],
 "c": 2,
-"k": "Abrange preso provisório, definitivo e quem cumpre medida de segurança.",
+"k": "Preso ou internado por doença mental: os dois dependem do Estado e estão protegidos.",
+"w": [
+"Testemunha não está sob custódia.",
+"A nacionalidade não importa.",
+"",
+"O preso provisório também está protegido.",
+"Adolescente aparece no aumento de pena, não aqui."
+],
 "b": "Lei 9.455/1997, art. 1º, § 1º"
 },
 {
@@ -823,7 +1201,14 @@
 "que a vítima esteja sob guarda, poder ou autoridade do autor"
 ],
 "c": 4,
-"k": "E também exige \"intenso\" sofrimento.",
+"k": "No inciso II há alguém no comando: pai, chefe, carcereiro. No inciso I isso não é exigido.",
+"w": [
+"A idade só aumenta a pena.",
+"Pode acontecer em casa, por exemplo.",
+"Buscar confissão é do inciso I.",
+"A lei não exige lesão grave.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, I e II"
 },
 {
@@ -838,7 +1223,14 @@
 "apenas no inciso I do art. 1º"
 ],
 "c": 1,
-"k": "No inciso I basta \"sofrimento físico ou mental\". Detalhe que a banca explora.",
+"k": "Detalhe de prova: \"intenso\" está no II (castigo) e no III (mulher). No I basta sofrimento.",
+"w": [
+"O inciso I não traz a palavra.",
+"",
+"O § 2º trata de quem se omite.",
+"O § 1º fala só em sofrimento físico ou mental.",
+"É justamente no I que ela não aparece."
+],
 "b": "Lei 9.455/1997, art. 1º"
 },
 {
@@ -853,7 +1245,14 @@
 "apenas ameaça, pela falta de lesão"
 ],
 "c": 3,
-"k": "É a hipótese do inciso III, incluída pela Lei 15.410/2026.",
+"k": "Meses de humilhação e portas trancadas. É o inciso III: repetido, intenso e dentro de casa.",
+"w": [
+"Casamento não dá licença para fazer sofrer.",
+"É muito mais que uma ofensa.",
+"Esse inciso não pede confissão.",
+"",
+"Sofrimento mental também conta."
+],
 "b": "Lei 9.455/1997, art. 1º, III"
 },
 {
@@ -868,7 +1267,14 @@
 "o preenche, pois basta um ato"
 ],
 "c": 0,
-"k": "A lei usa \"reiteradamente\". O fato pode ser outro crime.",
+"k": "A lei usa \"reiteradamente\". Um episódio só não forma esse crime, mas pode formar outro.",
+"w": [
+"",
+"A idade não dispensa a repetição.",
+"Testemunha prova o fato, não cria a repetição.",
+"É o contrário: vale no contexto doméstico.",
+"Um ato só não atende ao texto."
+],
 "b": "Lei 9.455/1997, art. 1º, III"
 },
 {
@@ -883,7 +1289,14 @@
 "são reduzidas à metade"
 ],
 "c": 2,
-"k": "O texto diz \"sem prejuízo da aplicação das penas correspondentes a outras infrações penais\".",
+"k": "Se ele também bateu ou ameaçou, responde por isso também. As penas se somam.",
+"w": [
+"Vale para as leves também.",
+"A lei diz o oposto: as outras continuam valendo.",
+"",
+"A vítima não precisa concordar.",
+"Não há desconto de metade."
+],
 "b": "Lei 9.455/1997, art. 1º, III"
 },
 {
@@ -898,7 +1311,14 @@
 "consentimento ou aquiescência de agente público"
 ],
 "c": 4,
-"k": "A Convenção liga a tortura ao agente público, ainda que ele só instigue ou consinta.",
+"k": "O agente público pode nem encostar na vítima. Se sabe e concorda, já há tortura para a Convenção.",
+"w": [
+"O motivo não é ganhar dinheiro.",
+"Ninguém autoriza a própria tortura.",
+"A Convenção exige ligação com o Estado.",
+"Sem intenção não há tortura.",
+""
+],
 "b": "Convenção contra a Tortura, art. 1"
 },
 {
@@ -913,7 +1333,14 @@
 "é tortura, se a pena passar de dez anos"
 ],
 "c": 3,
-"k": "A Convenção exclui as consequências de sanções legítimas.",
+"k": "Prisão legal incomoda, mas é pena justa. Isso não é tortura.",
+"w": [
+"Perder a liberdade é a própria pena, prevista em lei.",
+"A razão não é essa: dor mental também contaria.",
+"Reclamar não muda a natureza da pena.",
+"",
+"O tamanho da pena não a transforma em tortura."
+],
 "b": "Convenção contra a Tortura, art. 1"
 },
 {
@@ -928,7 +1355,14 @@
 "incompatível, pois a Convenção fixa conceito único"
 ],
 "c": 0,
-"k": "É o caso da lei brasileira, que pune também o particular.",
+"k": "Proteger mais nunca é problema. A própria Convenção deixa.",
+"w": [
+"",
+"A lei vale em qualquer tempo.",
+"Cada país faz a própria lei penal.",
+"A ONU não precisa aprovar leis nacionais.",
+"Ela não fecha o conceito para os países."
+],
 "b": "Convenção contra a Tortura, art. 1, item 2"
 },
 {
@@ -943,7 +1377,14 @@
 "I e II, apenas"
 ],
 "c": 2,
-"k": "Se só agente público pudesse praticar, não haveria sentido no aumento do § 4º, I.",
+"k": "A II é falsa. Se só agente público torturasse, não faria sentido aumentar a pena dele.",
+"w": [
+"Não podem ser as três, porque a II é falsa.",
+"Inclui a II, que é falsa, e esquece a I.",
+"",
+"A III está certa, mas a I também está.",
+"Inclui a II, que é falsa, e esquece a III."
+],
 "b": "Lei 9.455/1997, art. 1º"
 },
 {
@@ -958,7 +1399,14 @@
 "I, II e III"
 ],
 "c": 1,
-"k": "Imprescritíveis na Constituição são o racismo e a ação de grupos armados contra a ordem constitucional.",
+"k": "A II é falsa: a tortura prescreve. Quem nunca prescreve é o racismo e a ação de grupos armados.",
+"w": [
+"Inclui a II, que é falsa, e esquece a I.",
+"",
+"Inclui a II, que é falsa, e esquece a III.",
+"A I está certa, mas a III também está.",
+"Não podem ser as três, porque a II é falsa."
+],
 "b": "CF, art. 5º, XLII a XLIV"
 },
 {
@@ -973,7 +1421,14 @@
 "consequência não desejada da tortura"
 ],
 "c": 4,
-"k": "É crime preterdoloso. Se o autor queria matar, responde por homicídio qualificado pela tortura.",
+"k": "Ele queria fazer sofrer e acabou matando. A morte veio sem ele querer.",
+"w": [
+"Tem de haver ligação com o que ele fez.",
+"A morte vem depois, não antes.",
+"Se quisesse matar, seria homicídio.",
+"A morte precisa vir da própria tortura.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, § 3º; CP, art. 121, § 2º, III"
 },
 {
@@ -988,7 +1443,14 @@
 "maus-tratos com morte"
 ],
 "c": 1,
-"k": "O critério é a intenção: aqui a morte é o fim, e a tortura, o meio cruel.",
+"k": "O plano era matar, e a tortura foi só o jeito cruel. Então é homicídio qualificado.",
+"w": [
+"Nesse crime ele só quer ferir.",
+"",
+"Aí a morte não seria desejada.",
+"A morte era o objetivo, não dá para ignorar.",
+"Maus-tratos é exagero ao educar ou cuidar."
+],
 "b": "CP, art. 121, § 2º, III"
 },
 {
@@ -1003,7 +1465,14 @@
 "12 anos"
 ],
 "c": 3,
-"k": "Dobro da pena aplicada: 4 x 2 = 8.",
+"k": "É só dobrar: 4 vezes 2 dá 8 anos.",
+"w": [
+"2 anos seria a metade.",
+"4 anos repetiria a pena, e a lei manda dobrar.",
+"16 anos seria quatro vezes a pena.",
+"",
+"12 anos seria o triplo."
+],
 "b": "Lei 9.455/1997, art. 1º, § 5º"
 },
 {
@@ -1018,7 +1487,14 @@
 "responde pela tortura, como coautor ou partícipe"
 ],
 "c": 4,
-"k": "Quem ajuda na execução concorre para o crime. Não é simples omissão.",
+"k": "Quem segura para o outro bater está ajudando. Responde pelo mesmo crime.",
+"w": [
+"Ele agiu, não ficou só olhando.",
+"É crime, não só falta no serviço.",
+"Não precisa dar o choque para participar.",
+"O fim era arrancar confissão, então é tortura.",
+""
+],
 "b": "Lei 9.455/1997; CP, art. 29"
 },
 {
@@ -1033,7 +1509,14 @@
 "conduta lícita, por ter registrado o fato"
 ],
 "c": 0,
-"k": "Agentes de segurança têm dever de agir.",
+"k": "Filmar não é impedir. Ele tinha o dever de agir e podia ao menos comunicar.",
+"w": [
+"",
+"O dever dele era parar aquilo.",
+"Ele não defendeu ninguém.",
+"Não há nada de trânsito no caso.",
+"O vídeo não substitui o dever de evitar."
+],
 "b": "Lei 9.455/1997, art. 1º, § 2º"
 },
 {
@@ -1048,7 +1531,14 @@
 "só é tortura se a ameaça se cumprir"
 ],
 "c": 2,
-"k": "A lei fala em sofrimento \"físico ou mental\".",
+"k": "O medo de perder o filho dói mais que pancada. Sofrimento mental também é tortura.",
+"w": [
+"Laudo não é condição da lei.",
+"Contato físico não é exigido.",
+"",
+"A dor é da própria vítima, mesmo que o alvo seja o filho.",
+"O pavor já aconteceu, sem precisar cumprir a ameaça."
+],
 "b": "Lei 9.455/1997, art. 1º, I"
 },
 {
@@ -1063,7 +1553,14 @@
 "causa de isenção de pena"
 ],
 "c": 2,
-"k": "Aumento de um sexto até um terço.",
+"k": "Sequestrar para torturar aumenta a pena. A tortura existe também sem sequestro.",
+"w": [
+"Nunca reduz a pena.",
+"Dá para torturar sem sequestrar.",
+"",
+"Tem efeito: aumenta de um sexto a um terço.",
+"Piora a situação, não perdoa."
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º, III"
 },
 {
@@ -1078,7 +1575,14 @@
 "aumentada em dobro"
 ],
 "c": 3,
-"k": "Está no § 4º, II, com criança, gestante, adolescente e maior de 60.",
+"k": "Vítima mais frágil, pena maior: de um sexto a um terço.",
+"w": [
+"Nunca se reduz por isso.",
+"Metade é mais do que a lei prevê.",
+"A lei faz diferença, sim.",
+"",
+"O dobro também passa do previsto."
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º, II"
 },
 {
@@ -1093,7 +1597,14 @@
 "da vítima ou de terceira pessoa"
 ],
 "c": 4,
-"k": "Torturar a mãe para o filho confessar também é tortura-prova.",
+"k": "Pode ser torturar o pai para saber onde está o filho. A informação pode ser de qualquer um dos dois.",
+"w": [
+"Não precisa ser testemunha.",
+"Não precisa ser parente.",
+"A lei inclui também terceira pessoa.",
+"Não precisa ser cúmplice.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, I, a"
 },
 {
@@ -1108,7 +1619,14 @@
 "só é tortura se houver morte"
 ],
 "c": 3,
-"k": "O texto fala em ato que \"ela ou uma terceira pessoa tenha cometido\".",
+"k": "Torturar o irmão pelo que o outro fez também conta. O texto fala em \"ela ou uma terceira pessoa\".",
+"w": [
+"A vítima não precisa ter culpa.",
+"Castigo também é finalidade.",
+"A lei não exige parentesco.",
+"",
+"Morte não é exigida."
+],
 "b": "Convenção contra a Tortura, art. 1"
 },
 {
@@ -1123,7 +1641,14 @@
 "redução por falta de confissão"
 ],
 "c": 1,
-"k": "O monitor exerce função pública. São duas hipóteses do § 4º.",
+"k": "O monitor trabalha para o Estado, e a vítima é adolescente. Dois aumentos.",
+"w": [
+"Bater não educa nem perdoa.",
+"",
+"Nada indica motivo racial.",
+"Estar internado o deixa mais frágil, não o contrário.",
+"Castigo dispensa confissão."
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º"
 },
 {
@@ -1138,7 +1663,14 @@
 "privada subsidiária apenas"
 ],
 "c": 0,
-"k": "Não depende da vontade da vítima: o Ministério Público age de ofício.",
+"k": "O Ministério Público age sozinho, sem esperar a vítima. O crime interessa a toda a sociedade.",
+"w": [
+"",
+"A vítima não precisa entrar com queixa.",
+"O Ministro não participa.",
+"A vítima não precisa autorizar.",
+"A subsidiária só cabe se o MP ficar parado."
+],
 "b": "Lei 9.455/1997; CP, art. 100"
 },
 {
@@ -1153,7 +1685,14 @@
 "tortura para obter informação"
 ],
 "c": 3,
-"k": "A finalidade discriminatória basta.",
+"k": "O motivo foi a religião dela. Só isso já basta para a lei.",
+"w": [
+"Houve violência e sofrimento, não só ofensa.",
+"Ele fez, não deixou de impedir.",
+"O motivo religioso transforma em tortura.",
+"",
+"Ele não queria informação."
+],
 "b": "Lei 9.455/1997, art. 1º, I, c"
 },
 {
@@ -1168,7 +1707,14 @@
 "I e II, apenas."
 ],
 "c": 4,
-"k": "I está no art. 2º, que também alcança o agente que se encontre em local sob jurisdição brasileira. II está no § 3º. III é falsa: na lei brasileira a tortura é crime comum, e ser agente público apenas aumenta a pena.",
+"k": "A III é falsa: no Brasil qualquer pessoa pode torturar. Ser agente público só aumenta a pena.",
+"w": [
+"Inclui a III, que é falsa, e esquece a I.",
+"A I está certa, mas a II também está.",
+"Não podem ser as três, porque a III é falsa.",
+"Inclui a III, que é falsa, e esquece a II.",
+""
+],
 "b": "Lei 9.455/1997, arts. 1º e 2º"
 },
 {
@@ -1183,7 +1729,14 @@
 "A Convenção pune a forma culposa de tortura; a lei brasileira exige o dolo do agente em todos os casos."
 ],
 "c": 0,
-"k": "No art. 1º da Convenção, a dor é infligida por funcionário público, por sua instigação ou com seu consentimento ou aquiescência. A lei brasileira ampliou o alcance: qualquer pessoa pode ser autora. As duas abrangem o sofrimento mental e exigem intenção.",
+"k": "A Convenção pensa no Estado que tortura. A lei brasileira foi além e pune também o cidadão comum.",
+"w": [
+"",
+"A Convenção proíbe a tortura até na guerra.",
+"A Convenção protege qualquer pessoa, não só o condenado.",
+"As duas falam em sofrimento físico e mental.",
+"As duas exigem intenção, nenhuma pune o descuido."
+],
 "b": "Convenção, art. 1º; Lei 9.455/1997, art. 1º"
 },
 {
@@ -1198,7 +1751,14 @@
 "não configura tortura, pois a lei só menciona a discriminação racial."
 ],
 "c": 1,
-"k": "O art. 1º, I, tem três alíneas: obter prova, provocar ação criminosa e discriminação racial ou religiosa. Cada uma basta sozinha.",
+"k": "A lei traz três motivos, e basta um. Torturar por causa da religião é um deles.",
+"w": [
+"Houve violência e sofrimento, é muito mais que ofensa.",
+"",
+"Confissão é só um dos três motivos possíveis.",
+"Qualquer pessoa pode cometer, não só agente público.",
+"A lei fala em discriminação racial ou religiosa."
+],
 "b": "Lei 9.455/1997, art. 1º, I, c"
 },
 {
@@ -1213,7 +1773,14 @@
 "salvo se a vítima tiver mais de 60 anos."
 ],
 "c": 3,
-"k": "O § 7º ressalva a hipótese do § 2º (omissão), punida com detenção. A lei nunca vedou a progressão.",
+"k": "A regra é começar no fechado. Só escapa quem se omitiu, porque a pena dele é de detenção.",
+"w": [
+"Ser agente público piora, e ser primário não muda isso.",
+"A lei nunca proibiu progredir de regime.",
+"A omissão é justamente a exceção da lei.",
+"",
+"A idade da vítima aumenta a pena, não alivia o regime."
+],
 "b": "Lei 9.455/1997, art. 1º, § 7º"
 },
 {
@@ -1228,7 +1795,14 @@
 "lesão corporal leve, por não ter havido dano permanente à vítima."
 ],
 "c": 2,
-"k": "Art. 1º, II (castigo pessoal), com as causas do § 4º, I e II.",
+"k": "Já estava dominado, então o choque foi castigo puro. É tortura, com dois aumentos: agente público e vítima adolescente.",
+"w": [
+"Ninguém tem direito de castigar com choque.",
+"A pichação dele não reduz a pena do guarda.",
+"",
+"O sofrimento intenso vai além do abuso de autoridade.",
+"Não precisa deixar dano para ser tortura."
+],
 "b": "Lei 9.455/1997, art. 1º, II e § 4º"
 },
 {
@@ -1243,7 +1817,14 @@
 "I e II, apenas."
 ],
 "c": 1,
-"k": "É sempre inafiançável, e o § 7º ressalva o omitente do regime fechado inicial.",
+"k": "Só a I está certa. Não cabe fiança para ninguém, e quem se omite não começa no fechado.",
+"w": [
+"As duas são falsas.",
+"",
+"A III é falsa: o omitente é a exceção.",
+"Não podem ser as três, porque II e III são falsas.",
+"A II é falsa: a tortura nunca aceita fiança."
+],
 "b": "Lei 9.455/1997, art. 1º, §§ 3º, 6º e 7º"
 },
 {
@@ -1258,7 +1839,14 @@
 "A tortura é punida com detenção; o abuso de autoridade é punido com reclusão, em regime inicial fechado e sem qualquer substituição."
 ],
 "c": 3,
-"k": "Forçar o preso a exibir-se às câmeras, sob ameaça, é abuso. Agredi-lo para confessar é tortura.",
+"k": "A tortura pede sofrimento. O abuso pode ser só a humilhação, como forçar o preso a aparecer na TV.",
+"w": [
+"As duas são de ação pública, sem precisar da vítima.",
+"A tortura é que não aceita fiança.",
+"Está trocado: o abuso é que é crime de agente público.",
+"",
+"A tortura tem reclusão, e o abuso tem detenção."
+],
 "b": "Lei 9.455/1997; Lei 13.869/2019, art. 13"
 },
 {
@@ -1273,7 +1861,14 @@
 "não prejudica instrumento ou lei nacional com alcance mais amplo."
 ],
 "c": 4,
-"k": "Por isso a lei brasileira pode punir também quem não é agente público.",
+"k": "A Convenção é o piso, não o teto. O país pode proteger mais, e o Brasil fez isso.",
+"w": [
+"O país pode, sim, punir o particular.",
+"O sofrimento mental também está na definição.",
+"Ela respeita a lei que protege mais.",
+"Vale em qualquer tempo, com guerra ou sem.",
+""
+],
 "b": "Convenção contra a Tortura, art. 1º, item 2"
 },
 {
@@ -1288,7 +1883,14 @@
 "só o guarda responde, pois foi ele quem praticou o ato."
 ],
 "c": 0,
-"k": "Ordem superior não justifica tortura. O mandante também responde.",
+"k": "\"Dar um aperto\" em preso é ordem claramente ilegal. Quem manda e quem cumpre respondem.",
+"w": [
+"",
+"Ordem ilegal não protege quem obedece.",
+"É crime grave, não só falta no serviço.",
+"O bom resultado não apaga a tortura.",
+"Quem mandou é tão responsável quanto quem fez."
+],
 "b": "CF, art. 5º, XLIII; Lei 9.455/1997"
 },
 {
@@ -1303,7 +1905,14 @@
 "O crime é insuscetível de graça ou anistia."
 ],
 "c": 3,
-"k": "A condenação \"acarretará a perda do cargo\": o efeito decorre da própria condenação.",
+"k": "O comando pede a INCORRETA. A perda do cargo vem com a própria condenação, sem outro processo.",
+"w": [
+"Está correta: aumenta de um sexto a um terço.",
+"Está correta: é a letra \"c\" do inciso I.",
+"Está correta: detenção de 1 a 4 anos.",
+"",
+"Está correta: a Constituição proíbe os dois perdões."
+],
 "b": "Lei 9.455/1997, art. 1º, § 5º"
 },
 {
@@ -1318,7 +1927,14 @@
 "Queimar pessoa sob sua guarda para castigá-la."
 ],
 "c": 0,
-"k": "A força legítima e proporcional não é tortura.",
+"k": "O comando quer o que NÃO é tortura. Segurar quem está agredindo, na medida certa, é trabalho legítimo.",
+"w": [
+"",
+"É tortura por discriminação religiosa.",
+"É tortura para obter confissão.",
+"É a omissão punida no § 2º.",
+"É tortura-castigo."
+],
 "b": "Lei 9.455/1997, art. 1º"
 },
 {
@@ -1333,7 +1949,14 @@
 "é tortura por omissão, porque ninguém impediu o sofrimento da vítima"
 ],
 "c": 1,
-"k": "O inciso I exige uma das finalidades das letras a, b ou c. O sadismo puro não está na lista.",
+"k": "Parece estranho, mas a lei exige um dos motivos da lista. Pura maldade não está lá, e ele responde por outro crime.",
+"w": [
+"Ele não queria confissão nem informação.",
+"",
+"Falta poder ou autoridade sobre o vizinho.",
+"Continua sendo crime, como lesão corporal.",
+"Ele agiu, não se omitiu."
+],
 "b": "Lei 9.455/1997, art. 1º, I"
 },
 {
@@ -1348,7 +1971,14 @@
 "tortura simples, lesão grave, omissão, morte"
 ],
 "c": 3,
-"k": "1 a 4 (detenção), 2 a 8, 4 a 10 e 8 a 16 anos.",
+"k": "Do menor para o maior: 1 a 4, 2 a 8, 4 a 10, 8 a 16.",
+"w": [
+"A lesão grave pesa mais que a simples.",
+"A omissão tem pena menor que a tortura.",
+"A omissão é a primeira, a menor de todas.",
+"",
+"A omissão não pode vir depois da lesão grave."
+],
 "b": "Lei 9.455/1997, art. 1º"
 },
 {
@@ -1363,7 +1993,14 @@
 "o art. 233 do ECA, por ser lei especial"
 ],
 "c": 0,
-"k": "O art. 4º da Lei de Tortura revogou o art. 233 do ECA.",
+"k": "O ECA tinha um artigo sobre isso, mas a Lei de Tortura o revogou. Agora é tudo na 9.455, com aumento.",
+"w": [
+"",
+"A Convenção não traz penas.",
+"Há lei especial, então ela vale antes.",
+"7.716 trata de racismo.",
+"O art. 233 não existe mais."
+],
 "b": "Lei 9.455/1997, art. 4º"
 },
 {
@@ -1378,7 +2015,14 @@
 "A ordem sempre isenta quem a cumpriu."
 ],
 "c": 2,
-"k": "A obediência hierárquica só socorre quem cumpre ordem não manifestamente ilegal.",
+"k": "Torturar é tão claramente errado que ordem nenhuma salva.",
+"w": [
+"A culpa é de quem mandou e de quem fez.",
+"Continua sendo crime grave.",
+"",
+"Por escrito ou não, é ilegal.",
+"\"Sempre\" erra: só ordem que parecia legal protege."
+],
 "b": "CP, art. 22; CF, art. 5º, III"
 },
 {
@@ -1393,7 +2037,14 @@
 "correto, pois a pena de prisão já é suficiente"
 ],
 "c": 1,
-"k": "O STJ entende que o efeito é automático na Lei de Tortura.",
+"k": "A lei diz que a condenação já leva à perda do cargo. Não precisa de outro processo.",
+"w": [
+"Vale para cargo, função e emprego público.",
+"",
+"Vale para qualquer agente público.",
+"A lei não exige sindicância.",
+"A perda do cargo soma-se à prisão."
+],
 "b": "Lei 9.455/1997, art. 1º, § 5º"
 },
 {
@@ -1408,7 +2059,14 @@
 "Duas"
 ],
 "c": 4,
-"k": "Maior de 60 anos (II) e sequestro (III). Falta o agente público (I).",
+"k": "Conte: maior de 60, uma; sequestro, duas. O autor é particular, então para aí.",
+"w": [
+"Além da idade, houve sequestro.",
+"Faltou ser agente público para dar três.",
+"Há pelo menos dois motivos da lista.",
+"A lista nem chega a esse número no caso.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, § 4º"
 },
 {
@@ -1423,7 +2081,14 @@
 "definido pela autoridade policial no flagrante"
 ],
 "c": 0,
-"k": "Atenção: a letra da lei diz regime fechado, mas há decisões que afastam a obrigatoriedade. Se a banca pedir \"segundo a Lei 9.455\", marque fechado.",
+"k": "Os tribunais deixam o juiz olhar cada caso. Mas, se a questão disser \"segundo a lei\", marque fechado.",
+"w": [
+"",
+"O aberto depende da pena, não é regra.",
+"O condenado não escolhe.",
+"Os tribunais afastaram o \"sempre\".",
+"Regime é decisão do juiz, não da polícia."
+],
 "b": "STJ, com base no HC 111.840 do STF"
 },
 {
@@ -1438,7 +2103,14 @@
 "Ambos são afiançáveis e imprescritíveis."
 ],
 "c": 1,
-"k": "Os dois são inafiançáveis. A diferença está no resto.",
+"k": "Os dois não têm fiança. O que muda: tortura sem perdão, racismo sem prazo para punir.",
+"w": [
+"Os dois são tratados com rigor, sem fiança.",
+"",
+"A tortura também não tem fiança.",
+"Está trocado, e o racismo não tem fiança.",
+"Nenhum dos dois tem fiança."
+],
 "b": "CF, art. 5º, XLII e XLIII"
 },
 {
@@ -1453,7 +2125,14 @@
 "art. 1º, § 1º, da Lei nº 9.455/1997"
 ],
 "c": 4,
-"k": "O § 1º protege quem está preso ou em medida de segurança.",
+"k": "Medida de segurança é o \"preso\" do hospital. O § 1º protege os dois.",
+"w": [
+"O art. 2º é sobre fato no exterior.",
+"O § 2º é para quem se omite.",
+"O inciso III é sobre a mulher em casa.",
+"A letra \"c\" é discriminação.",
+""
+],
 "b": "Lei 9.455/1997, art. 1º, § 1º"
 },
 {
@@ -1468,7 +2147,14 @@
 "o § 1º alcança vítima em liberdade"
 ],
 "c": 3,
-"k": "Só o § 2º, dentre as opções, está bem descrito.",
+"k": "Só responde por se omitir quem tinha obrigação de agir. As outras inverteram as regras.",
+"w": [
+"No inciso I o autor pode ser qualquer um.",
+"O inciso II exige poder sobre a vítima.",
+"O inciso III protege a mulher.",
+"",
+"O § 1º é para quem está preso ou internado."
+],
 "b": "Lei 9.455/1997, art. 1º"
 },
 {
@@ -1483,7 +2169,14 @@
 "há apenas infração de trânsito"
 ],
 "c": 2,
-"k": "A tortura do inciso II pede intenso sofrimento e finalidade de castigo ou prevenção. Pode ser lesão, vias de fato ou abuso de autoridade.",
+"k": "Bater em preso é errado, mas nem todo tapa é tortura. Falta o sofrimento intenso e o fim de castigar.",
+"w": [
+"\"Sempre\" erra: depende da intensidade.",
+"Nada indica motivo religioso.",
+"",
+"Preso legal também não pode apanhar.",
+"Agressão não é infração de trânsito."
+],
 "b": "Lei 9.455/1997, art. 1º, II"
 },
 {
@@ -1498,7 +2191,14 @@
 "a exigência de resultado morte"
 ],
 "c": 4,
-"k": "A Convenção não exige morte nem lesão.",
+"k": "O comando pede a exceção. Ninguém precisa morrer para haver tortura.",
+"w": [
+"Está na definição: há sempre um objetivo.",
+"Está na definição: o Estado participa ou consente.",
+"Está na definição: dor aguda, física ou mental.",
+"Está na definição: tem de ser de propósito.",
+""
+],
 "b": "Convenção contra a Tortura, art. 1"
 }
 ]
