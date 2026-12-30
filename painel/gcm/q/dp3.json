@@ -13,7 +13,14 @@
 "extorsão."
 ],
 "c": 0,
-"k": "A violência ou a grave ameaça transformam a subtração em roubo. Na apropriação indébita, o agente já tinha a posse lícita da coisa.",
+"k": "Pegou o que era do outro, sem tocar nem ameaçar ninguém: furto.",
+"w": [
+"",
+"Roubo tem violência ou ameaça contra a pessoa.",
+"Na apropriação, a pessoa já estava com a coisa de forma lícita.",
+"Receptação é ficar com coisa que outro furtou.",
+"Na extorsão, a vítima é forçada a colaborar."
+],
 "b": "CP, art. 155"
 },
 {
@@ -28,7 +35,14 @@
 "a prática da subtração durante a noite, em casa habitada ou estabelecimento comercial."
 ],
 "c": 1,
-"k": "Concurso de pessoas e rompimento de obstáculo qualificam o furto, mas não o tornam roubo. Dopar a vítima, sim, é roubo.",
+"k": "Furto é na surdina. Roubo é na força, na ameaça ou deixando a vítima sem reação.",
+"w": [
+"O valor não separa um do outro.",
+"",
+"Ter comparsa não transforma furto em roubo.",
+"Arrombar porta é contra a coisa, não contra a pessoa.",
+"A noite só aumenta a pena do furto."
+],
 "b": "CP, arts. 155 e 157"
 },
 {
@@ -43,7 +57,14 @@
 "estelionato."
 ],
 "c": 2,
-"k": "O dano é punido a título de dolo. Dano culposo gera apenas o dever civil de indenizar.",
+"k": "Quebrou, estragou ou inutilizou: dano. Ele não quis levar, quis destruir.",
+"w": [
+"Furto é levar a coisa.",
+"Usurpação é mexer em limite ou água alheia.",
+"",
+"Esbulho é tomar a posse de imóvel.",
+"Estelionato é enganar para lucrar."
+],
 "b": "CP, art. 163"
 },
 {
@@ -58,7 +79,14 @@
 "receptação."
 ],
 "c": 4,
-"k": "O verbo pode ser adquirir, receber, transportar, conduzir ou ocultar. Se a pessoa não sabia, mas devia presumir a origem, pode haver receptação culposa (§ 3º).",
+"k": "Comprou sabendo que era roubado? É receptação. Quem compra alimenta quem furta.",
+"w": [
+"Ele não enganou ninguém.",
+"Apropriação é ficar com o que lhe foi confiado.",
+"Favorecimento pessoal é ajudar o criminoso a fugir.",
+"Ele comprou, não subtraiu.",
+""
+],
 "b": "CP, art. 180"
 },
 {
@@ -73,7 +101,14 @@
 "a ideia ainda não registrada pelo autor."
 ],
 "c": 3,
-"k": "É o § 3º do art. 155. Por isso o \"gato\" de luz direto da rede, sem passar pelo medidor, é tratado como furto.",
+"k": "A luz não se pega na mão, mas tem preço. A lei trata como coisa móvel.",
+"w": [
+"Crédito é um direito, não uma coisa.",
+"Honra não tem valor de coisa.",
+"Terreno é imóvel, não se leva embora.",
+"",
+"Ideia não é coisa móvel."
+],
 "b": "CP, art. 155, § 3º"
 },
 {
@@ -88,7 +123,14 @@
 "um a seis anos, e multa."
 ],
 "c": 0,
-"k": "A Lei 15.397/2026 elevou o mínimo de 4 para 6 anos.",
+"k": "Roubo simples: 6 a 10 anos desde 2026.",
+"w": [
+"",
+"4 a 10 era a pena antiga.",
+"2 a 8 é o furto qualificado.",
+"Passa do máximo do roubo simples.",
+"1 a 6 é o furto simples."
+],
 "b": "CP, art. 157"
 },
 {
@@ -103,7 +145,14 @@
 "um a quatro anos, e multa."
 ],
 "c": 2,
-"k": "A receptação qualificada (comércio) tem 3 a 8 anos.",
+"k": "Receptação simples: 2 a 6 anos.",
+"w": [
+"3 a 8 é a qualificada.",
+"1 a 6 é o furto simples.",
+"",
+"6 a 10 é o roubo.",
+"1 a 4 era a pena antiga."
+],
 "b": "CP, art. 180"
 },
 {
@@ -118,7 +167,14 @@
 "24 a 30 anos, e multa."
 ],
 "c": 4,
-"k": "Lesão grave no roubo: 7 a 18 anos. Morte: 24 a 30.",
+"k": "Matar para roubar: 24 a 30 anos.",
+"w": [
+"20 a 30 era a pena antiga.",
+"20 a 40 é o feminicídio.",
+"12 a 30 é o homicídio qualificado.",
+"7 a 18 é o roubo com lesão grave.",
+""
+],
 "b": "CP, art. 157, § 3º, II"
 },
 {
@@ -133,7 +189,14 @@
 "seis a dez anos, e multa."
 ],
 "c": 1,
-"k": "É a pena de todas as hipóteses do § 4º.",
+"k": "Com comparsa: 2 a 8 anos.",
+"w": [
+"4 a 10 é o de celular, arma ou animal.",
+"",
+"3 a 8 é a receptação qualificada.",
+"1 a 4 era o furto simples antigo.",
+"6 a 10 é o roubo."
+],
 "b": "CP, art. 155, § 4º, IV"
 },
 {
@@ -148,7 +211,14 @@
 "com posterior confissão."
 ],
 "c": 3,
-"k": "Também rompimento de obstáculo, abuso de confiança, fraude, escalada, destreza e concurso de pessoas.",
+"k": "Grampo, chave copiada, gazua: chave falsa qualifica.",
+"w": [
+"Não conhecer a vítima não importa.",
+"O horário do dia não qualifica.",
+"Ser primário ajuda o réu.",
+"",
+"Confessar ajuda o réu."
+],
 "b": "CP, art. 155, § 4º, III"
 },
 {
@@ -163,7 +233,14 @@
 "um a seis meses, ou multa."
 ],
 "c": 2,
-"k": "Art. 180-A, com pena elevada em 2026.",
+"k": "Comprar gado furtado para vender: 3 a 8 anos.",
+"w": [
+"6 a 10 é o roubo.",
+"1 a 4 é baixo demais.",
+"",
+"2 a 5 era a pena antiga.",
+"1 a 6 meses é o dano simples."
+],
 "b": "CP, art. 180-A"
 },
 {
@@ -178,7 +255,14 @@
 "detenção de seis meses a três anos, e multa."
 ],
 "c": 0,
-"k": "A pena de seis meses a três anos é a do dano qualificado.",
+"k": "O mais leve do patrimônio: 1 a 6 meses, ou multa.",
+"w": [
+"",
+"1 a 6 anos é o furto.",
+"2 a 8 é o furto qualificado.",
+"Há prisão ou multa previstas.",
+"6 meses a 3 anos é o dano qualificado."
+],
 "b": "CP, art. 163"
 },
 {
@@ -193,7 +277,14 @@
 "qualificado."
 ],
 "c": 4,
-"k": "Patrimônio da União, Estado, DF, Município, autarquia, empresa pública etc. A pichação tem tipo próprio na Lei 9.605, art. 65; quebrar vidraças é dano qualificado.",
+"k": "Quebrou o que é do povo: dano qualificado.",
+"w": [
+"É crime, e com pena maior.",
+"Ele teve intenção de destruir.",
+"Não existe dano privilegiado.",
+"Bem público não fica no simples.",
+""
+],
 "b": "CP, art. 163, parágrafo único, III"
 },
 {
@@ -208,7 +299,14 @@
 "roubo simples, pois faca não é considerada arma."
 ],
 "c": 1,
-"k": "Arma branca: aumento de um terço até metade. Arma de fogo: dois terços.",
+"k": "Faca é arma branca. Ameaçou com ela, é roubo com aumento.",
+"w": [
+"Ele tomou, não comprou.",
+"",
+"Ele levou o celular, não só ameaçou.",
+"Ameaçar pessoa não é furto.",
+"Faca conta como arma branca."
+],
 "b": "CP, art. 157, § 2º, VII"
 },
 {
@@ -223,7 +321,14 @@
 "privilegiado."
 ],
 "c": 3,
-"k": "Escalada é entrar por via anormal, com esforço incomum: pular muro alto, por exemplo.",
+"k": "Pulou muro alto, usou esforço fora do comum: qualifica.",
+"w": [
+"Se levou, consumou.",
+"Furto de uso é pegar e devolver logo.",
+"A escalada piora o furto.",
+"",
+"Privilégio é ser primário e coisa barata."
+],
 "b": "CP, art. 155, § 4º, II"
 },
 {
@@ -238,7 +343,14 @@
 "180"
 ],
 "c": 2,
-"k": "157 roubo, 163 dano, 180 receptação, 312 peculato.",
+"k": "155 é furto, e o roubo vem logo depois, no 157.",
+"w": [
+"312 é peculato.",
+"163 é dano.",
+"",
+"157 é roubo.",
+"180 é receptação."
+],
 "b": "CP, art. 155"
 },
 {
@@ -253,7 +365,14 @@
 "155"
 ],
 "c": 0,
-"k": "158 é extorsão; 171, estelionato.",
+"k": "157, o famoso \"um cinco sete\".",
+"w": [
+"",
+"163 é dano.",
+"158 é extorsão.",
+"171 é estelionato.",
+"155 é furto."
+],
 "b": "CP, art. 157"
 },
 {
@@ -268,7 +387,14 @@
 "afasta o crime"
 ],
 "c": 1,
-"k": "Aumento de metade, na redação atual.",
+"k": "De noite ninguém vigia. Pena maior.",
+"w": [
+"Nunca reduz.",
+"",
+"O efeito é aumentar de metade.",
+"Só vira roubo com violência ou ameaça.",
+"Continua crime."
+],
 "b": "CP, art. 155, § 1º"
 },
 {
@@ -283,7 +409,14 @@
 "receptação"
 ],
 "c": 3,
-"k": "A energia equipara-se à coisa móvel.",
+"k": "Pegou a luz antes do relógio: furto de energia.",
+"w": [
+"Peculato é de funcionário público.",
+"Não houve ameaça a ninguém.",
+"Ele não quis estragar.",
+"",
+"Ele não comprou de ladrão."
+],
 "b": "CP, art. 155, § 3º"
 },
 {
@@ -298,7 +431,14 @@
 "aumento de um terço até metade"
 ],
 "c": 4,
-"k": "§ 2º, II, do art. 157.",
+"k": "Dois contra um assusta mais. De um terço a metade.",
+"w": [
+"Nunca reduz.",
+"A pena continua.",
+"O triplo não existe aqui.",
+"Dobro é da arma restrita.",
+""
+],
 "b": "CP, art. 157, § 2º, II"
 },
 {
@@ -313,7 +453,14 @@
 "um sexto"
 ],
 "c": 2,
-"k": "A arma de fogo aumenta de dois terços.",
+"k": "Faca: um terço a metade. Revólver: dois terços.",
+"w": [
+"Dois terços é arma de fogo.",
+"Um oitavo também não.",
+"",
+"Dobro é arma restrita.",
+"Um sexto não é a fração."
+],
 "b": "CP, art. 157, § 2º, VII"
 },
 {
@@ -328,7 +475,14 @@
 "concussão"
 ],
 "c": 1,
-"k": "É o art. 157, § 3º, II.",
+"k": "Matar para roubar: latrocínio.",
+"w": [
+"Feminicídio é por razão de gênero.",
+"",
+"Privilegiado é por motivo nobre ou emoção.",
+"Receptação é comprar coisa furtada.",
+"Concussão é exigir vantagem pelo cargo."
+],
 "b": "CP, art. 157, § 3º, II"
 },
 {
@@ -343,7 +497,14 @@
 "culposo"
 ],
 "c": 0,
-"k": "Se o fato não for crime mais grave, como incêndio.",
+"k": "Usou gasolina para estragar. O perigo é maior: qualifica.",
+"w": [
+"",
+"É crime, sim.",
+"Dano não tem forma privilegiada.",
+"A substância muda o crime.",
+"Ele agiu de propósito."
+],
 "b": "CP, art. 163, p.ú., II"
 },
 {
@@ -358,7 +519,14 @@
 "seis meses a três anos, e multa"
 ],
 "c": 4,
-"k": "Além da pena correspondente à violência.",
+"k": "Dano qualificado: 6 meses a 3 anos.",
+"w": [
+"1 a 4 anos é de outros crimes.",
+"1 a 6 meses é o simples.",
+"2 a 8 é o furto qualificado.",
+"Fica abaixo do previsto.",
+""
+],
 "b": "CP, art. 163, p.ú."
 },
 {
@@ -373,7 +541,14 @@
 "esportiva"
 ],
 "c": 3,
-"k": "Inclui comércio clandestino e feito em casa.",
+"k": "É para quem faz negócio com coisa furtada.",
+"w": [
+"Religião e política não entram.",
+"Estudo não entra.",
+"Vida militar não entra.",
+"",
+"Esporte não entra."
+],
 "b": "CP, art. 180, §§ 1º e 2º"
 },
 {
@@ -388,7 +563,14 @@
 "escalada"
 ],
 "c": 2,
-"k": "Chave falsa é qualquer instrumento que abra a fechadura sem arrombar.",
+"k": "Abriu sem quebrar, com algo que não era a chave. É chave falsa.",
+"w": [
+"Não houve explosão.",
+"Destreza é tirar sem a vítima notar.",
+"",
+"Ninguém confiou nada a ele.",
+"Escalada é subir ou pular."
+],
 "b": "CP, art. 155, § 4º, III"
 },
 {
@@ -403,7 +585,14 @@
 "furto qualificado, pelo rompimento de obstáculo e pelo concurso de pessoas."
 ],
 "c": 4,
-"k": "Violência contra a coisa não faz roubo: a violência do art. 157 é contra a pessoa. As duas qualificadoras estão no § 4º, I e IV.",
+"k": "A violência foi contra a porta, não contra gente. Então é furto, com duas qualificadoras.",
+"w": [
+"Eles queriam levar, e quebrar foi só o meio.",
+"No roubo impróprio se agride a pessoa depois.",
+"Roubo exige violência contra pessoa.",
+"Arrombar e agir em dupla qualificam.",
+""
+],
 "b": "CP, art. 155, § 4º"
 },
 {
@@ -418,7 +607,14 @@
 "furto consumado em concurso com lesão corporal, pois a subtração já havia terminado."
 ],
 "c": 1,
-"k": "No roubo próprio, a violência vem antes ou durante; no impróprio (§ 1º), logo depois, para garantir a impunidade ou a detenção da coisa.",
+"k": "Pegou primeiro e bateu depois, para não perder a bolsa. Essa ordem é a do roubo impróprio.",
+"w": [
+"A agressão mudou o crime.",
+"",
+"No próprio, a violência vem antes ou durante.",
+"Extorsão exige que a vítima colabore.",
+"A agressão logo em seguida junta tudo em roubo."
+],
 "b": "CP, art. 157, § 1º"
 },
 {
@@ -433,7 +629,14 @@
 "dois a oito anos, e multa."
 ],
 "c": 2,
-"k": "Antes era de 1 a 4 anos. Material antigo ainda traz a pena velha, então atenção.",
+"k": "Desde 2026: 1 a 6 anos. Apostila velha ainda traz 1 a 4.",
+"w": [
+"Fica abaixo do previsto.",
+"4 a 10 é o de celular e arma, por exemplo.",
+"",
+"1 a 4 era a pena antiga.",
+"2 a 8 é o furto qualificado."
+],
 "b": "CP, art. 155; Lei 15.397/2026"
 },
 {
@@ -448,7 +651,14 @@
 "reduzida de um a dois terços."
 ],
 "c": 0,
-"k": "A Lei 15.397/2026 trocou o antigo aumento de 1/3 por metade (§ 1º).",
+"k": "De noite, com todos dormindo, a pena sobe metade.",
+"w": [
+"",
+"O aumento não chega ao dobro.",
+"A noite pesa, sim.",
+"Um terço era a regra antiga.",
+"Reduzir é no furto privilegiado."
+],
 "b": "CP, art. 155, § 1º"
 },
 {
@@ -463,7 +673,14 @@
 "a coisa furtada pertence a pessoa jurídica de grande porte."
 ],
 "c": 3,
-"k": "São dois requisitos somados: primariedade e pequeno valor.",
+"k": "Dois requisitos juntos: primeira vez e coisa barata.",
+"w": [
+"O perdão da vítima não decide.",
+"Confessar não substitui os dois requisitos.",
+"Reincidente não tem esse benefício.",
+"",
+"O tamanho da vítima não importa."
+],
 "b": "CP, art. 155, § 2º"
 },
 {
@@ -478,7 +695,14 @@
 "qualificado, com ação penal pública."
 ],
 "c": 4,
-"k": "O dano contra bens da União, Estados, Municípios, autarquias e outras entidades é qualificado (parágrafo único, III). Danificar câmera ou viatura da Guarda entra aqui.",
+"k": "O que é do Município é de todos. Estragar qualifica, e o MP processa.",
+"w": [
+"Há prisão prevista também.",
+"Sendo público, não depende de queixa.",
+"É crime, e mais sério.",
+"O bem público qualifica o dano.",
+""
+],
 "b": "CP, arts. 163, parágrafo único, III, e 167"
 },
 {
@@ -493,7 +717,14 @@
 "furto por equiparação."
 ],
 "c": 1,
-"k": "O § 3º pune quem, pela natureza da coisa, pela desproporção entre valor e preço ou pela condição de quem oferece, deve presumir a origem criminosa. É um dos poucos crimes patrimoniais culposos.",
+"k": "Barato demais, na rua, sem nota. Ele devia desconfiar: receptação culposa.",
+"w": [
+"A lei pune essa falta de cuidado.",
+"",
+"Qualificada é para quem faz comércio.",
+"Favorecimento real é ajudar a guardar o produto para o ladrão.",
+"Ele não furtou nem participou."
+],
 "b": "CP, art. 180, § 3º"
 },
 {
@@ -508,7 +739,14 @@
 "arma branca."
 ],
 "c": 2,
-"k": "Arma de fogo: 2/3 (§ 2º-A). Arma branca: 1/3 até metade (§ 2º, VII). Arma de fogo de uso restrito ou proibido: pena em dobro (§ 2º-B).",
+"k": "Arma de fogo comum: dois terços a mais.",
+"w": [
+"Força física já faz parte do roubo.",
+"Sonífero é outra forma de roubo, sem esse aumento.",
+"",
+"Arma falsa ameaça, mas não aumenta.",
+"Arma branca aumenta de um terço a metade."
+],
 "b": "CP, art. 157, §§ 2º, 2º-A e 2º-B"
 },
 {
@@ -523,7 +761,14 @@
 "adquira pelo menos três animais do mesmo rebanho."
 ],
 "c": 3,
-"k": "O tipo pune quem adquire, recebe, transporta, conduz, oculta, tem em depósito ou vende o animal com essa finalidade, devendo saber ser produto de crime.",
+"k": "Só entra aqui quem quer produzir ou vender. Para criar em casa, é a receptação comum.",
+"w": [
+"Maus-tratos é outro crime.",
+"Não precisa ter registro.",
+"Se participou, responde pelo furto.",
+"",
+"Não há número mínimo."
+],
 "b": "CP, art. 180-A"
 },
 {
@@ -538,7 +783,14 @@
 "quatro a dez anos, e multa."
 ],
 "c": 4,
-"k": "É preciso que o veículo seja efetivamente levado a outro Estado ou ao exterior.",
+"k": "Carro que atravessa a divisa é difícil de achar: 4 a 10 anos.",
+"w": [
+"6 a 12 é de roubo mais grave.",
+"2 a 8 é do furto qualificado comum.",
+"1 a 6 é o furto simples.",
+"3 a 8 era a pena antiga.",
+""
+],
 "b": "CP, art. 155, § 5º"
 },
 {
@@ -553,7 +805,14 @@
 "três a oito anos, e multa."
 ],
 "c": 3,
-"k": "A regra vale também para computador, tablet e dispositivos semelhantes.",
+"k": "Celular guarda a vida da pessoa. A pena subiu para 4 a 10.",
+"w": [
+"1 a 6 é o furto simples.",
+"6 a 10 é o roubo.",
+"2 a 8 é o qualificado comum.",
+"",
+"3 a 8 é a receptação qualificada."
+],
 "b": "CP, art. 155, § 6º, II"
 },
 {
@@ -568,7 +827,14 @@
 "seis a doze anos, e multa."
 ],
 "c": 1,
-"k": "§ 8º: energia, telefonia, transferência de dados e material ferroviário ou metroviário.",
+"k": "Levou o cabo, deixou o bairro sem serviço: 2 a 8 anos.",
+"w": [
+"1 a 4 é pena antiga.",
+"",
+"4 a 10 é o de celular ou arma.",
+"1 a 6 é o furto simples.",
+"6 a 12 é de roubo mais grave."
+],
 "b": "CP, art. 155, § 8º"
 },
 {
@@ -583,7 +849,14 @@
 "seis a dez anos, e multa."
 ],
 "c": 0,
-"k": "Não importa se o aparelho estava ou não conectado à rede.",
+"k": "Golpe pelo celular ou computador: 4 a 10 anos.",
+"w": [
+"",
+"3 a 6 não é dessa conduta.",
+"1 a 4 é pena antiga.",
+"2 a 8 é a fraude sem aparelho.",
+"6 a 10 é o roubo."
+],
 "b": "CP, art. 155, § 4º-B"
 },
 {
@@ -598,7 +871,14 @@
 "dois a oito anos, e multa."
 ],
 "c": 2,
-"k": "Caso típico: explosão de caixa eletrônico sem ninguém por perto. Com ameaça a pessoas, vira roubo.",
+"k": "Explodir caixa eletrônico: 4 a 10 anos.",
+"w": [
+"1 a 6 é o furto simples.",
+"6 a 10 é o roubo.",
+"",
+"8 a 15 não está nesse crime.",
+"2 a 8 é o qualificado comum."
+],
 "b": "CP, art. 155, § 4º-A"
 },
 {
@@ -613,7 +893,14 @@
 "o concurso de duas ou mais pessoas."
 ],
 "c": 1,
-"k": "Arma de fogo aumenta mais: dois terços (§ 2º-A).",
+"k": "Arma de fogo aumenta mais: dois terços. Por isso está fora dessa faixa.",
+"w": [
+"Prender a vítima está na faixa.",
+"",
+"Levar celular está na faixa.",
+"Faca está na faixa.",
+"Agir em grupo está na faixa."
+],
 "b": "CP, art. 157, §§ 2º e 2º-A"
 },
 {
@@ -628,7 +915,14 @@
 "aplica-se em dobro a pena do caput."
 ],
 "c": 4,
-"k": "Uso permitido: mais dois terços. Uso restrito ou proibido: em dobro.",
+"k": "Arma mais perigosa, pena dobrada.",
+"w": [
+"Um sexto não aparece no roubo.",
+"Essa faixa é da arma branca.",
+"Latrocínio exige morte.",
+"A arma sempre muda a pena.",
+""
+],
 "b": "CP, art. 157, § 2º-B"
 },
 {
@@ -643,7 +937,14 @@
 "seis a dez anos, e multa."
 ],
 "c": 3,
-"k": "É roubo qualificado pelo resultado.",
+"k": "Roubou e feriu gravemente: 7 a 18 anos.",
+"w": [
+"4 a 12 é a lesão seguida de morte.",
+"2 a 8 é o furto qualificado.",
+"24 a 30 é quando há morte.",
+"",
+"6 a 10 é o roubo simples."
+],
 "b": "CP, art. 157, § 3º, I"
 },
 {
@@ -658,7 +959,14 @@
 "transforma o fato em furto qualificado."
 ],
 "c": 0,
-"k": "Inciso V do § 2º: manter a vítima em seu poder, restringindo sua liberdade.",
+"k": "Trancar a vítima é tirar dela a liberdade. A pena sobe.",
+"w": [
+"",
+"Roubo não precisa trancar ninguém.",
+"Prender não é favor.",
+"Ele não quis destruir nada.",
+"Houve domínio sobre a pessoa, não furto."
+],
 "b": "CP, art. 157, § 2º, V"
 },
 {
@@ -673,7 +981,14 @@
 "receptação, pois a vítima entregou a bebida."
 ],
 "c": 2,
-"k": "É a \"violência imprópria\": reduzir a vítima, por qualquer meio, à impossibilidade de resistir.",
+"k": "Dormindo, ela não podia reagir. Dopar vale como violência.",
+"w": [
+"Dopar tira a defesa, e isso leva a roubo.",
+"Ela não percebeu porque foi dopada.",
+"",
+"O alvo era o patrimônio.",
+"Ele tomou a carteira."
+],
 "b": "CP, art. 157, caput"
 },
 {
@@ -688,7 +1003,14 @@
 "privilegiado, pela relação de emprego."
 ],
 "c": 3,
-"k": "A chave era verdadeira. A confiança depositada facilitou a subtração.",
+"k": "Deram a ela a chave e a confiança. Ela traiu as duas.",
+"w": [
+"O acesso veio da confiança, e isso qualifica.",
+"A chave era verdadeira, dada pela família.",
+"Não houve violência.",
+"",
+"O emprego piora, não alivia."
+],
 "b": "CP, art. 155, § 4º, II"
 },
 {
@@ -703,7 +1025,14 @@
 "qualificado pela escalada."
 ],
 "c": 0,
-"k": "Destreza é a habilidade especial que faz a vítima não notar a subtração.",
+"k": "Mão leve é habilidade. A lei chama de destreza.",
+"w": [
+"",
+"Sem violência é furto, mas a habilidade qualifica.",
+"Rapidez não é benefício.",
+"O horário não foi citado.",
+"Escalada é pular ou subir."
+],
 "b": "CP, art. 155, § 4º, II"
 },
 {
@@ -718,7 +1047,14 @@
 "contra vizinho ou parente que more na mesma residência."
 ],
 "c": 1,
-"k": "As outras: violência ou grave ameaça à pessoa, substância inflamável ou explosiva e patrimônio público.",
+"k": "Por puro egoísmo ou com grande prejuízo: qualifica.",
+"w": [
+"Confiança e fraude são do furto.",
+"",
+"Noite é do furto.",
+"Passado do réu não qualifica.",
+"Vizinho ou parente não está na lista."
+],
 "b": "CP, art. 163, parágrafo único"
 },
 {
@@ -733,7 +1069,14 @@
 "furto qualificado."
 ],
 "c": 2,
-"k": "Também no dano por motivo egoístico ou com prejuízo considerável. Os demais são de ação pública.",
+"k": "Estragou coisa particular, sem nada mais grave. A vítima é que decide processar.",
+"w": [
+"Receptação é com o MP.",
+"Bem público é com o MP.",
+"",
+"Roubo é com o MP.",
+"Furto é com o MP."
+],
 "b": "CP, art. 167"
 },
 {
@@ -748,7 +1091,14 @@
 "não é crime de dano, pois a lei não prevê a forma culposa."
 ],
 "c": 4,
-"k": "O crime culposo depende de previsão expressa. Resta o dever civil de indenizar.",
+"k": "Sem querer não é crime de dano. É só pagar o vidro.",
+"w": [
+"O dano exige intenção.",
+"Prejuízo não substitui a intenção.",
+"Ninguém perturbou o sossego.",
+"Essa forma não existe na lei.",
+""
+],
 "b": "CP, arts. 18, parágrafo único, e 163"
 },
 {
@@ -763,7 +1113,14 @@
 "aumenta-se de um sexto."
 ],
 "c": 2,
-"k": "§ 6º: bens da União, Estados, DF, Municípios, autarquias, empresas públicas, concessionárias etc.",
+"k": "Comprar o que foi furtado do povo: pena dobrada.",
+"w": [
+"Nunca reduz.",
+"O bem público muda a pena.",
+"",
+"Um terço também é pouco.",
+"Um sexto é pouco."
+],
 "b": "CP, art. 180, § 6º"
 },
 {
@@ -778,7 +1135,14 @@
 "aumentada de um sexto."
 ],
 "c": 3,
-"k": "§ 7º do art. 180: fios, cabos e equipamentos de energia, telefonia, dados e cargas ferroviárias.",
+"k": "Quem compra o cabo faz o bairro ficar sem luz. Pena em dobro.",
+"w": [
+"Dano é outro crime.",
+"Há prisão também.",
+"Nunca reduz.",
+"",
+"Um sexto é pouco."
+],
 "b": "CP, art. 180, § 7º"
 },
 {
@@ -793,7 +1157,14 @@
 "configura receptação."
 ],
 "c": 4,
-"k": "É a receptação imprópria, segunda parte do art. 180, caput. O terceiro de boa-fé não comete crime.",
+"k": "Ele empurrou a coisa roubada para um inocente. Também é receptação.",
+"w": [
+"Há crime, não só dívida.",
+"A lei prevê essa forma.",
+"Ele não subtraiu.",
+"Ele não estragou nada.",
+""
+],
 "b": "CP, art. 180, caput"
 },
 {
@@ -808,7 +1179,14 @@
 "cause lesão grave."
 ],
 "c": 0,
-"k": "O inciso III exige \"e o agente conhece tal circunstância\".",
+"k": "Só paga mais quem sabia que era transporte de valores.",
+"w": [
+"",
+"Não há valor mínimo.",
+"A arma é outra causa de aumento.",
+"Não precisa ter trabalhado lá.",
+"Lesão grave é outra regra."
+],
 "b": "CP, art. 157, § 2º, III"
 },
 {
@@ -823,7 +1201,14 @@
 "um a seis anos, e multa."
 ],
 "c": 1,
-"k": "A mesma pena alcança a subtração de animal doméstico. A receptação de animal é que tem 3 a 8.",
+"k": "Boi inteiro ou em pedaços: 4 a 10 anos.",
+"w": [
+"3 a 8 é de quem compra o animal.",
+"",
+"2 a 5 era a pena antiga.",
+"2 a 8 é o qualificado comum.",
+"1 a 6 é o furto simples."
+],
 "b": "CP, art. 155, § 6º, I"
 },
 {
@@ -838,7 +1223,14 @@
 "roubo, pela violência contra a pessoa"
 ],
 "c": 4,
-"k": "Se a violência atinge a pessoa, não é furto.",
+"k": "O puxão derrubou a pessoa. A violência chegou nela, então é roubo.",
+"w": [
+"Ele quis levar a bolsa.",
+"Na destreza ela nem perceberia.",
+"Rapidez não apaga a violência.",
+"Ele não estava com a bolsa antes.",
+""
+],
 "b": "CP, art. 157"
 },
 {
@@ -853,7 +1245,14 @@
 "furto, pois não havia arma"
 ],
 "c": 0,
-"k": "A simulação intimida, mas não gera o aumento da arma de fogo.",
+"k": "A vítima acreditou na arma e teve medo. Medo assim é grave ameaça.",
+"w": [
+"",
+"Ele levou o celular.",
+"Ela entregou por medo, não por engano.",
+"Sem arma de verdade não há esse aumento.",
+"A ameaça já afasta o furto."
+],
 "b": "CP, art. 157"
 },
 {
@@ -868,7 +1267,14 @@
 "gera o aumento de dois terços, como a arma de fogo"
 ],
 "c": 1,
-"k": "A antiga Súmula 174 do STJ, que admitia o aumento, foi cancelada.",
+"k": "Assusta igual, mas não atira. É roubo, sem o aumento.",
+"w": [
+"O medo causado basta para o crime.",
+"",
+"Dobro é da arma restrita.",
+"A ameaça mantém o roubo.",
+"O aumento exige arma que possa ferir."
+],
 "b": "CP, art. 157; STJ"
 },
 {
@@ -883,7 +1289,14 @@
 "confissão do autor"
 ],
 "c": 3,
-"k": "Não importa se há perseguição imediata e recuperação do bem.",
+"k": "A coisa mudou de mão, acabou. Mesmo que ele seja preso na esquina.",
+"w": [
+"Não precisa sair da cidade.",
+"Não precisa ficar tranquilo com a coisa.",
+"Não precisa vender.",
+"",
+"Confessar não completa crime."
+],
 "b": "Súmula 582 do STJ"
 },
 {
@@ -898,7 +1311,14 @@
 "peculato"
 ],
 "c": 3,
-"k": "Abuso de confiança. Não é peculato porque ele não é funcionário público.",
+"k": "Traiu a confiança do patrão: qualifica.",
+"w": [
+"Não houve ameaça.",
+"Ele tirou, não comprou.",
+"Ele não estragou nada.",
+"",
+"Peculato é de funcionário público."
+],
 "b": "CP, art. 155, § 4º, II"
 },
 {
@@ -913,7 +1333,14 @@
 "furto mediante fraude"
 ],
 "c": 4,
-"k": "Na fraude do furto, engana-se para tirar. No estelionato, a própria vítima entrega o bem.",
+"k": "Enganou para se aproximar e tirar. A vítima não entregou nada.",
+"w": [
+"Não houve ameaça.",
+"Concussão é de funcionário público.",
+"O notebook não foi confiado a ele.",
+"No estelionato a própria vítima entrega.",
+""
+],
 "b": "CP, art. 155, § 4º, II"
 },
 {
@@ -928,7 +1355,14 @@
 "receptação"
 ],
 "c": 2,
-"k": "Não houve subtração. O prazo de entrega é de 15 dias.",
+"k": "Achado não é roubado, mas também não é seu. Tem 15 dias para devolver.",
+"w": [
+"Ficar com ela é crime, sim.",
+"Não houve ameaça.",
+"",
+"Ele não tirou de ninguém.",
+"Não veio de um crime."
+],
 "b": "CP, art. 169, p.ú., II"
 },
 {
@@ -943,7 +1377,14 @@
 "privilegiada"
 ],
 "c": 0,
-"k": "Atividade comercial e \"deve saber\".",
+"k": "É para a oficina, que é comércio. Qualificada.",
+"w": [
+"",
+"São peças, não bichos.",
+"A atividade comercial agrava.",
+"No comércio, \"devendo saber\" leva à qualificada.",
+"Não há privilégio aqui."
+],
 "b": "CP, art. 180, § 1º"
 },
 {
@@ -958,7 +1399,14 @@
 "punido em dobro"
 ],
 "c": 1,
-"k": "É a escusa absolutória. Não vale com violência nem contra vítima de 60 anos ou mais.",
+"k": "Assunto de pai e filho, sem violência: a lei não aplica pena.",
+"w": [
+"Nem multa penal ele recebe.",
+"",
+"Não houve ameaça.",
+"Ele furtou, não comprou.",
+"Não há dobra entre parentes."
+],
 "b": "CP, arts. 181 e 183"
 },
 {
@@ -973,7 +1421,14 @@
 "responde pelo furto"
 ],
 "c": 4,
-"k": "A isenção não se estende ao estranho.",
+"k": "A proteção é da família. O amigo paga.",
+"w": [
+"Ele participou, não só ajudou depois.",
+"Ele não é filho.",
+"É o contrário: por não ser parente, responde.",
+"Ele responde pelo crime inteiro.",
+""
+],
 "b": "CP, art. 183, II"
 },
 {
@@ -988,7 +1443,14 @@
 "2 a 8 anos, e multa"
 ],
 "c": 3,
-"k": "§ 7º, II, na redação de 2026.",
+"k": "Arma furtada vai parar no crime. 4 a 10 anos.",
+"w": [
+"1 a 6 é o furto simples.",
+"6 a 10 é o roubo.",
+"1 a 6 meses é o dano.",
+"",
+"2 a 8 é o qualificado comum."
+],
 "b": "CP, art. 155, § 7º, II"
 },
 {
@@ -1003,7 +1465,14 @@
 "3 a 8 anos, e multa"
 ],
 "c": 0,
-"k": "O § 6º, I, inclui o animal doméstico.",
+"k": "Bicho de estimação é da família. 4 a 10 anos.",
+"w": [
+"",
+"2 a 8 é o qualificado comum.",
+"1 a 6 é o furto simples.",
+"6 a 10 é o roubo.",
+"3 a 8 é de quem compra animal furtado."
+],
 "b": "CP, art. 155, § 6º, I"
 },
 {
@@ -1018,7 +1487,14 @@
 "1 a 6 anos, e multa"
 ],
 "c": 2,
-"k": "Se houver duas ou mais pessoas, aumenta de um terço (§ 11).",
+"k": "Furar duto pode explodir um bairro. 4 a 10 anos, e mais se for em grupo.",
+"w": [
+"2 a 8 é o qualificado comum.",
+"24 a 30 é o latrocínio.",
+"",
+"6 a 12 é de roubo mais grave.",
+"1 a 6 é o furto simples."
+],
 "b": "CP, art. 155, §§ 10 e 11"
 },
 {
@@ -1033,7 +1509,14 @@
 "dobra a pena"
 ],
 "c": 1,
-"k": "Inciso IX do § 2º do art. 157.",
+"k": "Celular virou alvo preferido. A pena sobe.",
+"w": [
+"Com ameaça continua roubo.",
+"",
+"Hoje altera, desde 2026.",
+"Nunca reduz.",
+"Dobro é da arma restrita."
+],
 "b": "CP, art. 157, § 2º, IX"
 },
 {
@@ -1048,7 +1531,14 @@
 "furto de uso"
 ],
 "c": 0,
-"k": "Conduzir e transportar são verbos do tipo.",
+"k": "Sabia que era roubado e dirigiu. \"Conduzir\" está no artigo.",
+"w": [
+"",
+"Dirigir coisa roubada é crime.",
+"Ele não estragou nada.",
+"Ele não participou do roubo.",
+"Ele não furtou o carro."
+],
 "b": "CP, art. 180"
 },
 {
@@ -1063,7 +1553,14 @@
 "responde por receptação qualificada"
 ],
 "c": 2,
-"k": "É desdobramento do furto. Pode haver estelionato contra o comprador de boa-fé.",
+"k": "Vender é o fim natural do furto. Não paga duas vezes.",
+"w": [
+"Receptador é outra pessoa, não o ladrão.",
+"Ele não estragou nada.",
+"",
+"Não existe dobra por vender.",
+"Nem na forma qualificada."
+],
 "b": "CP, arts. 155 e 180"
 },
 {
@@ -1078,7 +1575,14 @@
 "pública condicionada"
 ],
 "c": 3,
-"k": "Dano simples: queixa.",
+"k": "Coisa particular, sem nada mais grave. O dono decide.",
+"w": [
+"O MP só age no dano mais grave.",
+"Existe, só que depende do dono.",
+"Ministro não participa disso.",
+"",
+"Aqui é queixa, não representação."
+],
 "b": "CP, arts. 163 e 167"
 },
 {
@@ -1093,7 +1597,14 @@
 "I e III, apenas"
 ],
 "c": 1,
-"k": "Não há dano culposo no Código Penal.",
+"k": "A III é falsa: sem querer, dano não é crime.",
+"w": [
+"Não podem ser as três, porque a III é falsa.",
+"",
+"Inclui a III, que é falsa, e esquece a I.",
+"A II está certa, mas a I também está.",
+"Inclui a III, que é falsa, e esquece a II."
+],
 "b": "CP, arts. 155, 157 e 163"
 },
 {
@@ -1108,7 +1619,14 @@
 "furto qualificado por rompimento de obstáculo"
 ],
 "c": 4,
-"k": "A violência contra coisa não gera roubo.",
+"k": "O vidro protegia a mochila. Quebrar foi vencer o obstáculo.",
+"w": [
+"O rompimento qualifica.",
+"Ele tirou, não comprou.",
+"Quebrar foi só o meio de furtar.",
+"Vidro não é pessoa.",
+""
+],
 "b": "CP, art. 155, § 4º, I"
 },
 {
@@ -1123,7 +1641,14 @@
 "não haja prova de que a coisa provém de fato criminoso."
 ],
 "c": 0,
-"k": "É o § 4º. Exige-se, porém, prova de que a coisa é produto de crime. Quem furtou e guarda a coisa responde só pelo furto.",
+"k": "Não precisa saber quem furtou. Basta provar que a coisa é furtada.",
+"w": [
+"",
+"Coisa de origem lícita não gera receptação.",
+"A lei fala em crime, não em contravenção.",
+"Quem furtou responde só pelo furto.",
+"Essa prova é indispensável."
+],
 "b": "CP, art. 180, § 4º"
 },
 {
@@ -1138,7 +1663,14 @@
 "roubo majorado tentado em concurso com homicídio culposo."
 ],
 "c": 3,
-"k": "Súmula 610 do STF: há crime de latrocínio quando o homicídio se consuma, ainda que o agente não realize a subtração. O julgamento cabe ao juiz singular, não ao júri.",
+"k": "A morte aconteceu, então o latrocínio está completo, mesmo sem levar nada.",
+"w": [
+"O ataque era ao patrimônio.",
+"O que decide é a morte, não o dinheiro.",
+"A morte foi no assalto, então é latrocínio.",
+"",
+"Ele matou no roubo, não por descuido."
+],
 "b": "CP, art. 157, § 3º, II; Súmula 610 do STF"
 },
 {
@@ -1153,7 +1685,14 @@
 "I, apenas."
 ],
 "c": 2,
-"k": "A Lei 15.397/2026 criou qualificadoras de 4 a 10 anos para celular e aparelhos semelhantes, arma de fogo e animal, inclusive o doméstico. III é falsa por isso.",
+"k": "A III é falsa: furtar bicho de estimação também tem pena maior.",
+"w": [
+"Inclui a III, que é falsa, e esquece a II.",
+"Não podem ser as três, porque a III é falsa.",
+"",
+"Inclui a III, que é falsa, e esquece a I.",
+"A I está certa, mas a II também está."
+],
 "b": "CP, art. 155, §§ 6º e 7º"
 },
 {
@@ -1168,7 +1707,14 @@
 "receptação qualificada, que alcança também o comércio irregular ou clandestino."
 ],
 "c": 4,
-"k": "O § 1º pune mais gravemente a atividade comercial ou industrial, e o § 2º equipara a ela qualquer comércio irregular, até o exercido em residência.",
+"k": "Ele vive disso. No comércio, a receptação é qualificada, mesmo em loja clandestina.",
+"w": [
+"Há crime, além de problema com o alvará.",
+"Ele não participou do furto.",
+"A atividade piora, não alivia.",
+"No comércio, \"deve saber\" leva à qualificada.",
+""
+],
 "b": "CP, art. 180, §§ 1º e 2º"
 },
 {
@@ -1183,7 +1729,14 @@
 "Concurso de duas ou mais pessoas."
 ],
 "c": 1,
-"k": "Arma usada para ameaçar leva ao roubo. As demais são qualificadoras do furto, ao lado do rompimento de obstáculo e da fraude.",
+"k": "Mostrou arma para alguém? Já é roubo. As outras quatro são do furto.",
+"w": [
+"Pular muro ou ser habilidoso qualifica.",
+"",
+"Trair a confiança qualifica o furto.",
+"Chave falsa qualifica o furto.",
+"Agir com comparsa qualifica."
+],
 "b": "CP, art. 155, § 4º"
 },
 {
@@ -1198,7 +1751,14 @@
 "furto qualificado, pois o motorista não sofreu lesão corporal em nenhum momento."
 ],
 "c": 0,
-"k": "No roubo, arma e concurso são majorantes (frações sobre a pena). Qualificadoras são os resultados do § 3º, lesão grave e morte, que têm pena própria.",
+"k": "No roubo, comparsa e arma aumentam a pena. Não mudam o nome do crime.",
+"w": [
+"",
+"Ninguém foi levado como refém.",
+"Qualificado é quando há lesão grave ou morte.",
+"A ameaça veio antes, então é o próprio.",
+"Apontar arma é ameaça: roubo."
+],
 "b": "CP, art. 157, §§ 2º, 2º-A e 3º"
 },
 {
@@ -1213,7 +1773,14 @@
 "No próprio, o agente leva o bem; no impróprio, foge sem levar nada da vítima."
 ],
 "c": 0,
-"k": "No impróprio, a violência serve para garantir a impunidade ou a posse da coisa.",
+"k": "Próprio: bate para pegar. Impróprio: pega e bate para ficar.",
+"w": [
+"",
+"O tipo de vítima não define isso.",
+"A arma não define isso.",
+"Está trocado.",
+"Nos dois ele quer ficar com a coisa."
+],
 "b": "CP, art. 157, caput e § 1º"
 },
 {
@@ -1228,7 +1795,14 @@
 "receptação e ameaça, pois a bicicleta já estava na posse do agente."
 ],
 "c": 3,
-"k": "Falta a imediatidade (\"logo depois de subtraída a coisa\") exigida no § 1º do art. 157.",
+"k": "Passaram dias. \"Logo depois\" acabou, então são dois crimes.",
+"w": [
+"A violência não foi para pegar.",
+"Ele não tentou matar.",
+"Roubo impróprio exige violência na sequência.",
+"",
+"Quem furtou não é receptador, e ele agrediu."
+],
 "b": "CP, art. 157, § 1º"
 },
 {
@@ -1243,7 +1817,14 @@
 "não pode aplicar benefício, por ser furto noturno."
 ],
 "c": 2,
-"k": "Primariedade e pequeno valor: art. 155, § 2º. O benefício não é absolvição automática.",
+"k": "Primeira vez e R$ 40. Cabe o furto privilegiado, até de noite.",
+"w": [
+"O juiz tem mais opções.",
+"Nada qualificou o furto.",
+"",
+"A lei diminui, não absolve.",
+"O furto noturno não impede o benefício."
+],
 "b": "CP, art. 155, § 2º"
 },
 {
@@ -1258,7 +1839,14 @@
 "I e II, apenas."
 ],
 "c": 4,
-"k": "III é falsa: é punível ainda que desconhecido ou isento de pena o autor do crime anterior.",
+"k": "A III é falsa: não precisa nem saber quem furtou.",
+"w": [
+"A II está certa, mas a I também está.",
+"Inclui a III, que é falsa, e esquece a I.",
+"Inclui a III, que é falsa, e esquece a II.",
+"Não podem ser as três, porque a III é falsa.",
+""
+],
 "b": "CP, art. 180, §§ 2º a 4º"
 },
 {
@@ -1273,7 +1861,14 @@
 "seis a dez anos, e multa."
 ],
 "c": 1,
-"k": "§ 1º-A: bens que comprometam o funcionamento de órgãos públicos ou de estabelecimentos que prestem serviços essenciais.",
+"k": "Parar um hospital põe vidas em risco. O roubo sobe para 6 a 12.",
+"w": [
+"4 a 10 era a pena antiga.",
+"",
+"7 a 18 é quando há lesão grave.",
+"2 a 8 é o furto qualificado.",
+"6 a 10 é o roubo simples."
+],
 "b": "CP, art. 157, § 1º-A"
 },
 {
@@ -1288,7 +1883,14 @@
 "atípico, pois bem público não pode ser objeto de furto."
 ],
 "c": 3,
-"k": "§ 4º, V. Soma-se ainda o concurso de duas pessoas (IV).",
+"k": "O semáforo apagou e a cidade ficou em risco. Isso qualifica.",
+"w": [
+"Ninguém foi ameaçado.",
+"Eles queriam levar, não quebrar.",
+"A bateria tem dono: o Município.",
+"",
+"Bem público pode ser furtado, sim."
+],
 "b": "CP, art. 155, § 4º, IV e V"
 },
 {
@@ -1303,7 +1905,14 @@
 "fato atípico, pois animal não é coisa para o direito penal."
 ],
 "c": 0,
-"k": "O art. 180-A exige \"finalidade de produção ou de comercialização\". Sem ela, resta a receptação comum.",
+"k": "Era para carinho, não para comércio. Fica na receptação comum.",
+"w": [
+"",
+"O 180-A exige produzir ou vender.",
+"Ela comprou, não furtou.",
+"Ela sabia da origem, não foi descuido.",
+"Para a lei penal, animal conta como coisa."
+],
 "b": "CP, arts. 180 e 180-A"
 },
 {
@@ -1318,7 +1927,14 @@
 "Dano, furto, roubo."
 ],
 "c": 4,
-"k": "Dano: 6 meses. Furto: 6 anos. Roubo: 10 anos.",
+"k": "Suba a escada: dano (meses), furto (6 anos), roubo (10 anos).",
+"w": [
+"Roubo é maior que furto.",
+"O dano é menor que o furto.",
+"Está de cima para baixo.",
+"O dano é o menor de todos.",
+""
+],
 "b": "CP, arts. 155, 157 e 163"
 },
 {
@@ -1333,7 +1949,14 @@
 "furto qualificado, por rompimento de obstáculo."
 ],
 "c": 2,
-"k": "A lei qualifica o dano ao patrimônio público. O STJ tem decisões que exigem a vontade específica de causar prejuízo, o que afasta o crime na fuga.",
+"k": "Parede de delegacia é bem público: qualifica. Mas há juiz que exige vontade de causar prejuízo.",
+"w": [
+"Ele quebrou de propósito.",
+"Fugir não é um direito que autorize quebrar.",
+"",
+"O bem público tem proteção maior.",
+"Ele não levou nada."
+],
 "b": "CP, art. 163, parágrafo único, III"
 },
 {
@@ -1348,7 +1971,14 @@
 "nenhuma, pois as três situações são elementos do roubo simples."
 ],
 "c": 1,
-"k": "Incisos II e IX do § 2º e inciso I do § 2º-A. A arma de um se comunica ao outro que sabia dela.",
+"k": "Conte: dois agentes, um celular e um revólver. São três aumentos.",
+"w": [
+"No roubo, o celular também aumenta.",
+"",
+"As outras não somem.",
+"Revólver é arma de fogo.",
+"Todas vão além do roubo simples."
+],
 "b": "CP, art. 157, §§ 2º e 2º-A"
 },
 {
@@ -1363,7 +1993,14 @@
 "10 anos"
 ],
 "c": 4,
-"k": "Dois terços de 6 é 4.",
+"k": "6 vezes dois terços dá 4. Total: 10.",
+"w": [
+"7 seria aumentar um sexto.",
+"9 seria aumentar metade.",
+"8 seria aumentar um terço.",
+"12 seria o dobro, da arma restrita.",
+""
+],
 "b": "CP, art. 157, § 2º-A, I"
 },
 {
@@ -1378,7 +2015,14 @@
 "18 anos"
 ],
 "c": 0,
-"k": "Aplica-se em dobro.",
+"k": "Dobro de 6: 12.",
+"w": [
+"",
+"10 é com arma de uso comum.",
+"9 seria aumentar metade.",
+"8 seria aumentar um terço.",
+"18 seria o triplo."
+],
 "b": "CP, art. 157, § 2º-B"
 },
 {
@@ -1393,7 +2037,14 @@
 "1 ano e 4 meses"
 ],
 "c": 2,
-"k": "Aumento de metade.",
+"k": "Metade de 1 ano são 6 meses. Total: 1 ano e 6 meses.",
+"w": [
+"2 anos seria o dobro.",
+"1 ano e 2 meses seria um sexto.",
+"",
+"3 anos seria o triplo.",
+"1 ano e 4 meses era o antigo um terço."
+],
 "b": "CP, art. 155, § 1º"
 },
 {
@@ -1408,7 +2059,14 @@
 "roubo tentado"
 ],
 "c": 1,
-"k": "\"Há crime de latrocínio, quando o homicídio se consuma, ainda que não realize o agente a subtração.\"",
+"k": "Morreu? Consumado. O dinheiro não importa.",
+"w": [
+"Tudo aconteceu no mesmo roubo.",
+"",
+"A morte já completa o crime.",
+"Ele atirou, não foi descuido.",
+"A morte pesa no crime."
+],
 "b": "Súmula 610 do STF"
 },
 {
@@ -1423,7 +2081,14 @@
 "Tribunal Militar"
 ],
 "c": 3,
-"k": "É crime contra o patrimônio. Súmula 603 do STF.",
+"k": "O alvo do ladrão era o bem. Por isso não vai ao júri.",
+"w": [
+"Juizado é para pena de até 2 anos.",
+"O STF não julga caso comum desde o início.",
+"Júri é para crime doloso contra a vida.",
+"",
+"Militar julga crime militar."
+],
 "b": "Súmula 603 do STF"
 },
 {
@@ -1438,7 +2103,14 @@
 "não há ameaça"
 ],
 "c": 0,
-"k": "Ex.: obrigar a vítima a passar a senha. No roubo, o agente pode tomar o bem.",
+"k": "Sem a vítima ajudar, como passar a senha, a extorsão não dá certo.",
+"w": [
+"",
+"Pode ser dinheiro ou coisa.",
+"A idade não define.",
+"Há vantagem nos dois.",
+"Há ameaça nos dois."
+],
 "b": "CP, arts. 157 e 158"
 },
 {
@@ -1453,7 +2125,14 @@
 "Só há receptação se o autor do furto for condenado."
 ],
 "c": 4,
-"k": "A receptação é autônoma: vale mesmo com autor desconhecido ou isento.",
+"k": "O comando pede a INCORRETA. O autor do furto pode até ser desconhecido.",
+"w": [
+"Está correta: bem público dobra a pena.",
+"Está correta: quem devia desconfiar responde.",
+"Está correta: loja em casa também conta.",
+"Está correta: ocultar é verbo da lei.",
+""
+],
 "b": "CP, art. 180, § 4º"
 },
 {
@@ -1468,7 +2147,14 @@
 "só reduz a pena pela metade"
 ],
 "c": 2,
-"k": "Analisam-se valor, ofensividade e histórico. Não se aplica ao roubo, pela violência ou ameaça.",
+"k": "Coisa mínima, sem violência, pode não valer um processo. Depende do caso.",
+"w": [
+"Não existe esse valor fixo.",
+"No roubo há violência, então não cabe.",
+"",
+"O STF já aplicou a furtos.",
+"Ele afasta o crime, não reduz."
+],
 "b": "STF, HC 84.412"
 },
 {
@@ -1483,7 +2169,14 @@
 "de ordem subjetiva"
 ],
 "c": 1,
-"k": "Exige também primariedade e pequeno valor.",
+"k": "Se a qualificadora é sobre o COMO, convive. Se é sobre a intenção, não.",
+"w": [
+"Abuso de confiança é visto como subjetivo.",
+"",
+"Só a objetiva serve.",
+"Reincidente nem tem o privilégio.",
+"De intenção não convive."
+],
 "b": "Súmula 511 do STJ"
 },
 {
@@ -1498,7 +2191,14 @@
 "receptação simples"
 ],
 "c": 3,
-"k": "Art. 180-A: finalidade de comercialização e \"sabe ou deve saber\".",
+"k": "Queria revender e devia desconfiar: artigo próprio para animais.",
+"w": [
+"O 180-A já pune quem devia saber.",
+"Não houve crueldade.",
+"Ele comprou, não furtou.",
+"",
+"Há artigo mais específico."
+],
 "b": "CP, art. 180-A"
 }
 ]

@@ -13,7 +13,14 @@
 "costume anterior que o reconheça."
 ],
 "c": 1,
-"k": "É o princípio da legalidade, com dois lados: reserva legal (só a lei cria crime) e anterioridade (a lei vem antes do fato).",
+"k": "Primeiro a lei avisa que é crime, depois alguém pode ser punido. Sem aviso antes, não há crime.",
+"w": [
+"A sentença vem no fim, para punir.",
+"",
+"O inquérito investiga, não cria crime.",
+"Queixa é só o começo de alguns processos.",
+"Costume não cria crime no Brasil."
+],
 "b": "CP, art. 1º"
 },
 {
@@ -28,7 +35,14 @@
 "absoluta impropriedade do objeto."
 ],
 "c": 0,
-"k": "Se quem impede a consumação é o próprio agente, há desistência voluntária ou arrependimento eficaz, e não tentativa.",
+"k": "Ele queria ir até o fim, mas algo de fora impediu. Isso é tentativa.",
+"w": [
+"",
+"Sem dolo não há o que tentar.",
+"Se ele parou porque quis, é desistência.",
+"Se ele mesmo evitou o resultado, é arrependimento eficaz.",
+"Objeto impróprio leva ao crime impossível."
+],
 "b": "CP, art. 14, II"
 },
 {
@@ -43,7 +57,14 @@
 "quis o resultado ou assumiu o risco de produzi-lo."
 ],
 "c": 4,
-"k": "Querer é dolo direto; assumir o risco é dolo eventual. Prever e confiar que não ocorrerá é culpa consciente.",
+"k": "Dolo tem dois rostos: \"eu quero\" e \"se acontecer, tanto faz\".",
+"w": [
+"Imprudência é culpa, não dolo.",
+"Não prever o previsível é culpa inconsciente.",
+"Negligência e imperícia também são culpa.",
+"Prever e confiar que evita é culpa consciente.",
+""
+],
 "b": "CP, art. 18, I"
 },
 {
@@ -58,7 +79,14 @@
 "culpabilidade."
 ],
 "c": 1,
-"k": "A primeira parte do art. 1º trata do crime (\"lei anterior que o defina\"); a segunda, da pena.",
+"k": "Se a pena não estava na lei antes, não pode ser aplicada. É a legalidade.",
+"w": [
+"Publicidade é o processo aberto a todos.",
+"",
+"Insignificância é para lesão muito pequena.",
+"Humanidade proíbe pena cruel.",
+"Culpabilidade é punir só quem merece reprovação."
+],
 "b": "CP, art. 1º"
 },
 {
@@ -73,7 +101,14 @@
 "o agente confessa o fato perante a autoridade."
 ],
 "c": 0,
-"k": "Consumação não depende de prisão nem de processo: basta que o tipo se complete.",
+"k": "Faça uma lista do que a lei exige. Marcou tudo? Consumou.",
+"w": [
+"",
+"A sentença só reconhece o que já houve.",
+"Quem desiste não completa o crime.",
+"O crime existe mesmo sem registro.",
+"Confessar não muda o que já aconteceu."
+],
 "b": "CP, art. 14, I"
 },
 {
@@ -88,7 +123,14 @@
 "imprudência, negligência ou imperícia."
 ],
 "c": 4,
-"k": "Imprudência é agir sem cautela; negligência, deixar de tomar cautela; imperícia, falta de aptidão técnica.",
+"k": "Culpa é descuido, em três formas: agir demais, cuidar de menos ou não saber fazer.",
+"w": [
+"Motivo fútil ou torpe agrava crime doloso.",
+"Ordem de superior é outro tema, o da culpabilidade.",
+"Emoção e bebida não definem culpa.",
+"Vontade consciente é dolo.",
+""
+],
 "b": "CP, art. 18, II"
 },
 {
@@ -103,7 +145,14 @@
 "crime impossível."
 ],
 "c": 2,
-"k": "A interrupção veio de fora, por circunstância alheia à vontade dele.",
+"k": "A guarda chegou e ele não pôde continuar. Queria, mas não pôde: tentativa.",
+"w": [
+"Ele não parou por vontade própria.",
+"Ninguém morreu, então não consumou.",
+"",
+"Não houve reparação de dano.",
+"O disparo podia matar."
+],
 "b": "CP, art. 14, II"
 },
 {
@@ -118,7 +167,14 @@
 "alcança fatos ocorridos até um ano antes."
 ],
 "c": 3,
-"k": "A irretroatividade só cede em favor do agente.",
+"k": "Lei que cria crime só olha para a frente.",
+"w": [
+"Hediondo não abre exceção.",
+"Pressão do povo não muda a regra.",
+"O fato anterior não era crime.",
+"",
+"Nem um ano, nem um dia para trás."
+],
 "b": "CP, arts. 1º e 2º; CF, art. 5º, XL"
 },
 {
@@ -133,7 +189,14 @@
 "territorialidade da lei penal"
 ],
 "c": 3,
-"k": "A lei penal só retroage para beneficiar.",
+"k": "Lei que piora não anda para trás.",
+"w": [
+"É o oposto: a mais severa não volta.",
+"Individualizar é ajustar a pena a cada um.",
+"Insignificância trata de lesão mínima.",
+"",
+"Territorialidade trata de onde a lei vale."
+],
 "b": "CP, arts. 1º e 2º; CF, art. 5º, XL"
 },
 {
@@ -148,7 +211,14 @@
 "diminui a pena do crime"
 ],
 "c": 0,
-"k": "Se só reduz a pena, é lei mais benéfica, não abolitio.",
+"k": "O que era crime deixou de ser. O nome bonito é abolitio criminis.",
+"w": [
+"",
+"Aumentar a pena é lei mais severa.",
+"Qualificadora nova também piora.",
+"Mudar só o nome mantém o crime.",
+"Diminuir a pena é lei mais branda, mas o crime fica."
+],
 "b": "CP, art. 2º"
 },
 {
@@ -163,7 +233,14 @@
 "imperícia"
 ],
 "c": 4,
-"k": "São as três modalidades do art. 18, II.",
+"k": "O trio da culpa: imprudência, negligência e imperícia.",
+"w": [
+"Intenção é dolo.",
+"Malícia também indica dolo.",
+"Ganância é motivo, não forma de culpa.",
+"Premeditar é planejar, e isso é dolo.",
+""
+],
 "b": "CP, art. 18, II"
 },
 {
@@ -178,7 +255,14 @@
 "dolo eventual"
 ],
 "c": 2,
-"k": "Negligência é não fazer o que o cuidado exigia.",
+"k": "Ele devia cuidar do freio e deixou para lá. Negligência é o \"não fiz\".",
+"w": [
+"Imprudência é fazer com exagero.",
+"Ele não quis o acidente.",
+"",
+"Imperícia é não saber fazer.",
+"Ele não aceitou o resultado."
+],
 "b": "CP, art. 18, II"
 },
 {
@@ -193,7 +277,14 @@
 "caso fortuito"
 ],
 "c": 3,
-"k": "Imprudência é agir com excesso, de forma arriscada.",
+"k": "Ele fez, e fez com exagero. Imprudência é o \"fiz demais\".",
+"w": [
+"Imperícia é não ter técnica.",
+"Ele não quis atropelar.",
+"Negligência é deixar de fazer.",
+"",
+"Era previsível, não foi azar."
+],
 "b": "CP, art. 18, II"
 },
 {
@@ -208,7 +299,14 @@
 "não prevê o resultado"
 ],
 "c": 2,
-"k": "\"Quis o resultado\" é dolo direto; \"assumiu o risco\" é dolo eventual.",
+"k": "Direto porque ele mira no resultado e quer aquilo.",
+"w": [
+"Quem é coagido não age por vontade livre.",
+"Confiar que nada ocorre é culpa consciente.",
+"",
+"Descuido é culpa.",
+"Quem não prevê age com culpa inconsciente."
+],
 "b": "CP, art. 18, I"
 },
 {
@@ -223,7 +321,14 @@
 "o crime e a pena"
 ],
 "c": 1,
-"k": "Sem nexo, o resultado não pode ser atribuído ao agente.",
+"k": "É a corda que liga o que a pessoa fez ao que aconteceu.",
+"w": [
+"Vítima e autor são pessoas, não causa e efeito.",
+"",
+"Lei e decreto são normas.",
+"Juiz e réu são partes do processo.",
+"Crime e pena se ligam pela sentença."
+],
 "b": "CP, art. 13"
 },
 {
@@ -238,7 +343,14 @@
 "praticada por agente público em serviço"
 ],
 "c": 0,
-"k": "É a teoria da equivalência dos antecedentes.",
+"k": "Apague a conduta da história. O resultado sumiu? Então era causa.",
+"w": [
+"",
+"Confissão é prova, não causa.",
+"Gravidade não define causa.",
+"Ser a última não a torna causa.",
+"Qualquer pessoa pode causar."
+],
 "b": "CP, art. 13"
 },
 {
@@ -253,7 +365,14 @@
 "só pelos atos já praticados"
 ],
 "c": 4,
-"k": "Se os atos já praticados forem crime, por eles responde.",
+"k": "A lei abre uma porta para quem volta atrás. Ele paga só o que já fez.",
+"w": [
+"Desistir nunca aumenta.",
+"Tentativa não, porque parou por vontade própria.",
+"Se já feriu ou invadiu, responde por isso.",
+"O crime não se completou.",
+""
+],
 "b": "CP, art. 15"
 },
 {
@@ -268,7 +387,14 @@
 "um a dois terços"
 ],
 "c": 4,
-"k": "É a mesma fração da tentativa.",
+"k": "Um a dois terços, igual à tentativa. Um número para dois institutos.",
+"w": [
+"Um oitavo é usado em outros cálculos.",
+"Essa fração não aparece na lei.",
+"A lei dá faixa, não metade.",
+"Um sexto a um terço é menos do que a lei dá.",
+""
+],
 "b": "CP, art. 16"
 },
 {
@@ -283,7 +409,14 @@
 "desistência voluntária, pela falta de morte"
 ],
 "c": 1,
-"k": "O meio nunca produziria o resultado.",
+"k": "Camomila não mata ninguém. O meio nunca daria certo.",
+"w": [
+"Intenção sem meio não basta.",
+"",
+"Ninguém morreu.",
+"Ele quis matar, não foi descuido.",
+"Ele não desistiu, deu o chá."
+],
 "b": "CP, art. 17"
 },
 {
@@ -298,7 +431,14 @@
 "desistido"
 ],
 "c": 3,
-"k": "Iniciada a execução e interrompida por fator externo, há tentativa.",
+"k": "Começou, mas algo de fora não deixou terminar: tentado.",
+"w": [
+"Impossível é quando nunca daria certo.",
+"Consumado é quando nada falta.",
+"Culposo é sem intenção.",
+"",
+"Desistir é parar porque quis."
+],
 "b": "CP, art. 14, II"
 },
 {
@@ -313,7 +453,14 @@
 "a denúncia"
 ],
 "c": 0,
-"k": "Fato típico: conduta, resultado, nexo e tipicidade.",
+"k": "Quatro peças: conduta, resultado, nexo e tipicidade. Faltava a ligação.",
+"w": [
+"",
+"Confissão é prova.",
+"Pena é a consequência.",
+"Reincidência é sobre o passado do réu.",
+"Denúncia é o começo da ação."
+],
 "b": "CP, art. 13; doutrina"
 },
 {
@@ -328,7 +475,14 @@
 "é punido com multa"
 ],
 "c": 2,
-"k": "A culpa só é punida quando a lei prevê expressamente.",
+"k": "Se a lei não previu a forma sem querer, não há crime.",
+"w": [
+"Sem intenção não é doloso.",
+"Não existe esse desconto.",
+"",
+"Pode haver indenização, mas isso é civil.",
+"Sem crime não há multa penal."
+],
 "b": "CP, art. 18, p.ú."
 },
 {
@@ -343,7 +497,14 @@
 "apenas fatos futuros"
 ],
 "c": 1,
-"k": "É o que diz o parágrafo único do art. 2º.",
+"k": "A lei boa alcança até quem já foi condenado sem recurso.",
+"w": [
+"Vale também para os já julgados.",
+"",
+"O tipo de crime não importa.",
+"Reincidente também se beneficia.",
+"A que só olha o futuro é a que piora."
+],
 "b": "CP, art. 2º, p.ú."
 },
 {
@@ -358,7 +519,14 @@
 "não é punida"
 ],
 "c": 4,
-"k": "O art. 17 é direto: \"não se pune a tentativa\".",
+"k": "Se nunca daria certo, não há perigo, e a lei não pune.",
+"w": [
+"Medida de segurança é para doente mental perigoso.",
+"Nada se consumou.",
+"A vítima não muda isso.",
+"Redução é para tentativa verdadeira.",
+""
+],
 "b": "CP, art. 17"
 },
 {
@@ -373,7 +541,14 @@
 "anterior à sentença"
 ],
 "c": 3,
-"k": "Não há crime sem lei anterior.",
+"k": "O nome já diz: a lei tem de vir antes do fato.",
+"w": [
+"Antes da denúncia também.",
+"Depois do fato é o que se proíbe.",
+"A prisão não é o marco.",
+"",
+"Antes da sentença ainda seria tarde."
+],
 "b": "CP, art. 1º"
 },
 {
@@ -388,7 +563,14 @@
 "retroatividade da lei favorável"
 ],
 "c": 4,
-"k": "Art. 2º, parágrafo único.",
+"k": "É a força da lei boa: passa por cima até da decisão final.",
+"w": [
+"Prescrição é perda do prazo de punir.",
+"Não trata de multa.",
+"Não trata de recurso.",
+"Perda do cargo é efeito da condenação.",
+""
+],
 "b": "CP, art. 2º, p.ú."
 },
 {
@@ -403,7 +585,14 @@
 "acidental"
 ],
 "c": 0,
-"k": "Dolo é vontade consciente.",
+"k": "Quem quer, tem dolo.",
+"w": [
+"",
+"Culposo é sem querer.",
+"Impossível é o que nunca daria certo.",
+"Negligente é descuidado.",
+"Acidental não tem intenção."
+],
 "b": "CP, art. 18, I"
 },
 {
@@ -418,7 +607,14 @@
 "doloso"
 ],
 "c": 4,
-"k": "Art. 18, I.",
+"k": "Querer ou aceitar o risco: doloso.",
+"w": [
+"Culposo é imprudência, negligência ou imperícia.",
+"Tentado é o que não terminou.",
+"Consumado é o que se completou.",
+"Impossível é o que nunca daria certo.",
+""
+],
 "b": "CP, art. 18, I"
 },
 {
@@ -433,7 +629,14 @@
 "a denúncia já foi recebida"
 ],
 "c": 2,
-"k": "Art. 14, I.",
+"k": "No consumado não falta nenhuma peça.",
+"w": [
+"O registro não completa o crime.",
+"Confessar não completa o crime.",
+"",
+"Prisão não completa o crime.",
+"Denúncia não completa o crime."
+],
 "b": "CP, art. 14, I"
 },
 {
@@ -448,7 +651,14 @@
 "dolo eventual"
 ],
 "c": 3,
-"k": "Arts. 14, p.ú., e 16 têm a mesma fração.",
+"k": "Os dois descontam de um a dois terços.",
+"w": [
+"No impossível não há pena.",
+"Culposo tem pena própria.",
+"No eficaz ele responde só pelo já feito.",
+"",
+"Dolo eventual é forma de querer."
+],
 "b": "CP, arts. 14 e 16"
 },
 {
@@ -463,7 +673,14 @@
 "permanente"
 ],
 "c": 0,
-"k": "Culpa é falta de cuidado.",
+"k": "Não quis, mas não cuidou: culposo.",
+"w": [
+"",
+"Impossível é o que nunca daria certo.",
+"Doloso é querer ou aceitar.",
+"Tentado exige querer.",
+"Permanente é o que se prolonga no tempo."
+],
 "b": "CP, art. 18, II"
 },
 {
@@ -478,7 +695,14 @@
 "apenas a multa ainda não paga"
 ],
 "c": 2,
-"k": "Os efeitos civis, como indenizar, continuam.",
+"k": "Acaba a pena e limpa a ficha penal. Só a dívida com a vítima fica.",
+"w": [
+"Vale para qualquer regime.",
+"Indenizar é civil e continua.",
+"",
+"A coisa julgada não impede.",
+"Vai muito além da multa."
+],
 "b": "CP, art. 2º"
 },
 {
@@ -493,7 +717,14 @@
 "a pena é reduzida de um a dois terços, conforme o caso."
 ],
 "c": 3,
-"k": "É a abolitio criminis. Ela apaga os efeitos penais, inclusive a reincidência, mas não os civis: o dever de indenizar permanece.",
+"k": "A lei mudou e o fato deixou de ser crime. Acaba a pena e some a ficha criminal, mas a conta com a vítima fica.",
+"w": [
+"O dever de indenizar é civil e continua.",
+"A reincidência também some.",
+"A sentença final não segura essa mudança.",
+"",
+"Não é redução, a pena acaba de vez."
+],
 "b": "CP, art. 2º, caput"
 },
 {
@@ -508,7 +739,14 @@
 "não se aplica se o condenado já tiver iniciado o cumprimento da pena."
 ],
 "c": 2,
-"k": "A retroatividade benéfica alcança até a coisa julgada. O erro mais cobrado é condicioná-la à ausência de trânsito em julgado.",
+"k": "Lei boa para o réu volta no tempo e alcança até quem já foi condenado de vez.",
+"w": [
+"A vítima não decide qual lei se aplica.",
+"A sentença definitiva não impede.",
+"",
+"A lei que só vale para frente é a que piora.",
+"Quem já cumpre pena também é beneficiado."
+],
 "b": "CP, art. 2º, parágrafo único"
 },
 {
@@ -523,7 +761,14 @@
 "responde por tentativa de homicídio, com pena reduzida."
 ],
 "c": 1,
-"k": "Ele podia prosseguir e não quis: desistência voluntária, art. 15. Regra prática: \"posso, mas não quero\" é desistência; \"quero, mas não posso\" é tentativa.",
+"k": "Ele podia continuar e não quis. É a desistência voluntária, e só paga pelo que já fez.",
+"w": [
+"A arma funcionava, e a vítima estava viva.",
+"",
+"Ele quis matar, e culpa não admite tentativa.",
+"Arrependimento posterior é devolver ou pagar o dano.",
+"Tentativa seria se algo o impedisse."
+],
 "b": "CP, art. 15"
 },
 {
@@ -538,7 +783,14 @@
 "até o oferecimento da denúncia, em crime cometido com ou sem violência."
 ],
 "c": 2,
-"k": "São dois filtros: crime sem violência ou grave ameaça e reparação até o recebimento (não o oferecimento) da denúncia ou queixa. No roubo, portanto, não cabe.",
+"k": "Dois filtros: sem violência e até o juiz RECEBER a denúncia. Passou nos dois, a pena cai.",
+"w": [
+"Grave ameaça exclui o benefício.",
+"O prazo acaba bem antes da sentença.",
+"",
+"O trânsito em julgado é tarde demais.",
+"É recebimento, não oferecimento, e com violência não cabe."
+],
 "b": "CP, art. 16"
 },
 {
@@ -553,7 +805,14 @@
 "crime impossível, por absoluta impropriedade do objeto."
 ],
 "c": 4,
-"k": "A arma (meio) era eficaz; o problema é o objeto: não há vida a tirar. Seria ineficácia do meio se a arma não tivesse condição alguma de disparar.",
+"k": "Não se mata quem já está morto. A arma era boa, o alvo é que não servia.",
+"w": [
+"Ele não desistiu, atirou de fato.",
+"A intenção sozinha não basta.",
+"O meio funcionava, a falha está no objeto.",
+"Quando ele atirou, não havia vida.",
+""
+],
 "b": "CP, art. 17"
 },
 {
@@ -568,7 +827,14 @@
 "soube do fato depois de consumado o resultado."
 ],
 "c": 3,
-"k": "O art. 13, § 2º, prevê três garantidores: dever legal, quem assumiu a responsabilidade de impedir o resultado e quem criou o risco. Quem apenas presencia pode responder por omissão de socorro.",
+"k": "Quem tem por lei o dever de cuidar, como pai e policial, não pode cruzar os braços.",
+"w": [
+"Interesse em dinheiro não cria dever.",
+"Quem só passava pode responder por omissão de socorro.",
+"Ser parente do autor não cria esse dever.",
+"",
+"Depois do resultado já não há o que evitar."
+],
 "b": "CP, art. 13, § 2º"
 },
 {
@@ -583,7 +849,14 @@
 "arrependimento eficaz, e ele responde só pelos atos já praticados."
 ],
 "c": 4,
-"k": "A execução terminou e ele impediu o resultado: arrependimento eficaz. Na desistência, o agente para no meio.",
+"k": "O veneno já estava dado, e ele mesmo salvou. Arrependimento que funcionou é o eficaz.",
+"w": [
+"Na tentativa, quem impede é algo de fora.",
+"O veneno podia matar.",
+"O posterior vem depois do crime pronto, com reparação.",
+"Ele já tinha terminado, não dava para só parar.",
+""
+],
 "b": "CP, art. 15"
 },
 {
@@ -598,7 +871,14 @@
 "sem diminuição."
 ],
 "c": 1,
-"k": "Quanto mais perto da consumação, menor a redução.",
+"k": "De um a dois terços a menos. Quanto mais perto do fim, menor o desconto.",
+"w": [
+"A pena diminui, mas não vira multa.",
+"",
+"Um sexto a um terço é fração de outros casos.",
+"A lei dá uma faixa, não metade fixa.",
+"A regra é ter desconto."
+],
 "b": "CP, art. 14, parágrafo único"
 },
 {
@@ -613,7 +893,14 @@
 "não responde pelo furto, por desistência voluntária."
 ],
 "c": 0,
-"k": "O furto já se consumou, sem violência. A devolução voluntária antes do recebimento da denúncia reduz a pena de um a dois terços.",
+"k": "O furto já tinha acontecido. Devolver logo diminui a pena, mas não apaga o crime.",
+"w": [
+"",
+"O furto se completou.",
+"O eficaz evita o resultado, e aqui ele já ocorreu.",
+"Ela tem direito à redução.",
+"Desistência só cabe antes de terminar."
+],
 "b": "CP, art. 16"
 },
 {
@@ -628,7 +915,14 @@
 "dano simples."
 ],
 "c": 2,
-"k": "O art. 16 exige crime sem violência ou grave ameaça à pessoa.",
+"k": "Roubo tem violência ou ameaça. Aí devolver não dá esse desconto.",
+"w": [
+"Apropriação indébita também não tem.",
+"Furto não tem violência, então cabe.",
+"",
+"Receptação também não tem.",
+"Dano simples também não tem."
+],
 "b": "CP, art. 16"
 },
 {
@@ -643,7 +937,14 @@
 "responde só por omissão de socorro, como qualquer pessoa."
 ],
 "c": 2,
-"k": "É a omissão imprópria: o garante que devia e podia agir responde pelo resultado.",
+"k": "Salvar era o trabalho dele. Quem deve e pode agir, e não age, responde pela morte.",
+"w": [
+"O dever vem da função, não só de contrato.",
+"Não agir, para ele, vale como causar.",
+"",
+"Há crime, além da falta no serviço.",
+"Ele não é um qualquer, é garantidor."
+],
 "b": "CP, art. 13, § 2º, a"
 },
 {
@@ -658,7 +959,14 @@
 "ser o único presente, o que gera dever para qualquer pessoa."
 ],
 "c": 1,
-"k": "É a alínea \"c\": a chamada ingerência.",
+"k": "Ele criou o perigo, então tinha de resolver. Quem empurra tem de puxar.",
+"w": [
+"Amizade não cria obrigação legal.",
+"",
+"Não houve combinação de cuidado.",
+"Confessar não cria dever.",
+"Estar presente gera só omissão de socorro."
+],
 "b": "CP, art. 13, § 2º, c"
 },
 {
@@ -673,7 +981,14 @@
 "de outra forma, assumiu a responsabilidade de impedi-lo."
 ],
 "c": 4,
-"k": "É a alínea \"b\" do art. 13, § 2º. A lei não exige contrato formal.",
+"k": "Ela aceitou cuidar. Quem assume o cuidado assume o dever.",
+"w": [
+"Cidadão comum responde só por omissão de socorro.",
+"O poder familiar continua com os pais.",
+"Ela não criou o risco, só aceitou cuidar.",
+"A lei não cita a profissão.",
+""
+],
 "b": "CP, art. 13, § 2º, b"
 },
 {
@@ -688,7 +1003,14 @@
 "responde por homicídio consumado, pois deu causa à internação."
 ],
 "c": 3,
-"k": "Causa superveniente relativamente independente que, por si só, produziu o resultado. Restam os fatos anteriores (tentativa ou lesão).",
+"k": "O tiro o levou ao hospital, mas quem matou foi o incêndio, sozinho. Ele paga só pelo tiro.",
+"w": [
+"Ninguém prevê o incêndio do hospital.",
+"A morte não veio da lesão.",
+"O tiro continua sendo crime.",
+"",
+"O incêndio não é consequência normal do tiro."
+],
 "b": "CP, art. 13, § 1º"
 },
 {
@@ -703,7 +1025,14 @@
 "prevê o resultado e confia que não ocorrerá."
 ],
 "c": 0,
-"k": "Na dúvida entre dolo eventual e culpa consciente, pergunte: ele aceitou o resultado (\"tanto faz\") ou confiou que evitaria?",
+"k": "\"Pode acontecer, e daí?\" Esse é o dolo eventual.",
+"w": [
+"",
+"Não prever é culpa inconsciente.",
+"Querer diretamente é dolo direto.",
+"Falta de técnica é imperícia.",
+"Confiar que não ocorre é culpa consciente."
+],
 "b": "CP, art. 18, I"
 },
 {
@@ -718,7 +1047,14 @@
 "tentativa de homicídio, com redução de pena."
 ],
 "c": 3,
-"k": "Meio ineficaz: o instrumento nunca mataria. Objeto impróprio: a vítima já estava morta, por exemplo.",
+"k": "Arma de brinquedo nunca mataria. O instrumento é que não serve.",
+"w": [
+"Ele apertou o gatilho, não desistiu.",
+"Ele quis matar, não foi descuido.",
+"O alvo estava vivo, então o objeto era bom.",
+"",
+"Tentativa exige um meio que possa funcionar."
+],
 "b": "CP, art. 17"
 },
 {
@@ -733,7 +1069,14 @@
 "crime impossível, pois o tiro não saiu."
 ],
 "c": 1,
-"k": "O art. 17 exige ineficácia absoluta. Se o meio podia funcionar, há tentativa.",
+"k": "Falhou por azar, mas podia ter funcionado. Então é tentativa.",
+"w": [
+"Tentar também é crime.",
+"",
+"Ele quis, não foi falta de técnica.",
+"Quem parou foi a arma, não ele.",
+"Para ser impossível, o meio nunca poderia funcionar."
+],
 "b": "CP, art. 17"
 },
 {
@@ -748,7 +1091,14 @@
 "válido, se publicado com antecedência"
 ],
 "c": 0,
-"k": "É a reserva legal, e a competência é da União.",
+"k": "Crime só nasce de lei, e lei federal. Decreto de prefeito não cria.",
+"w": [
+"",
+"O tamanho da pena não resolve.",
+"Plebiscito também não resolve.",
+"Crime não é assunto local.",
+"Publicar antes não resolve."
+],
 "b": "CP, art. 1º; CF, arts. 5º, XXXIX, e 22, I"
 },
 {
@@ -763,7 +1113,14 @@
 "aplica-se só após metade da pena"
 ],
 "c": 2,
-"k": "A coisa julgada não impede a retroatividade benéfica.",
+"k": "A pena ficou menor, e isso vale para ele também.",
+"w": [
+"A coisa julgada não barra lei melhor.",
+"Lei melhor volta no tempo.",
+"",
+"Confessar não é condição.",
+"Não precisa cumprir metade."
+],
 "b": "CP, art. 2º, p.ú."
 },
 {
@@ -778,7 +1135,14 @@
 "nenhum crime"
 ],
 "c": 3,
-"k": "O acidente, por si só, causou a morte. Ficam os atos anteriores.",
+"k": "O tiro não matou. Quem matou foi a batida. Fica a tentativa.",
+"w": [
+"Ele quis matar, não só ferir.",
+"A morte veio do acidente.",
+"Ele atirou de propósito.",
+"",
+"O tiro já é crime."
+],
 "b": "CP, art. 13, § 1º"
 },
 {
@@ -793,7 +1157,14 @@
 "lesão corporal grave"
 ],
 "c": 3,
-"k": "A infecção é desdobramento natural da facada; não produziu o resultado \"por si só\".",
+"k": "A infecção veio da ferida que ele fez. A morte é dele.",
+"w": [
+"Ele quis matar.",
+"Ele agiu, não apenas se omitiu.",
+"A vítima morreu por causa da facada.",
+"",
+"Houve morte e intenção de matar."
+],
 "b": "CP, art. 13, § 1º"
 },
 {
@@ -808,7 +1179,14 @@
 "homicídio, por omissão"
 ],
 "c": 4,
-"k": "O pai é garantidor por lei. A omissão equivale à ação.",
+"k": "Pai tem dever de proteger. Podia salvar e quis a morte: é homicídio, mesmo parado.",
+"w": [
+"Omissão de socorro é para quem não tem esse dever.",
+"Ele quis a morte, não só abandonar.",
+"Não agir, para ele, vale como agir.",
+"Ele desejou o resultado.",
+""
+],
 "b": "CP, art. 13, § 2º, a"
 },
 {
@@ -823,7 +1201,14 @@
 "homicídio culposo"
 ],
 "c": 2,
-"k": "Sem ser garantidor, responde só pelo crime omissivo próprio.",
+"k": "Ele não tinha dever especial, mas todos têm o dever de ajudar sem risco.",
+"w": [
+"Para responder pela morte teria de ser garantidor.",
+"Ele não tentou matar.",
+"",
+"Ajudar quem está em perigo é dever de todos.",
+"Também não responde pela morte por culpa."
+],
 "b": "CP, arts. 13, § 2º, e 135"
 },
 {
@@ -838,7 +1223,14 @@
 "tem mais idade que os demais"
 ],
 "c": 0,
-"k": "É a letra b do § 2º: assumiu, de outra forma, a responsabilidade.",
+"k": "Ele prometeu cuidar. Prometeu, assumiu.",
+"w": [
+"",
+"Guia particular não é servidor.",
+"Não há parentesco.",
+"Ser o último a ver não cria dever.",
+"Idade não cria dever."
+],
 "b": "CP, art. 13, § 2º, b"
 },
 {
@@ -853,7 +1245,14 @@
 "assumiu contrato de proteção"
 ],
 "c": 1,
-"k": "É a letra c do § 2º, chamada ingerência.",
+"k": "Acendeu, tem de apagar. Quem cria o risco cuida dele.",
+"w": [
+"O dever veio do que ele fez, não da lei.",
+"",
+"O aviso não é o motivo.",
+"A mata nem precisa ser dele.",
+"Não houve contrato."
+],
 "b": "CP, art. 13, § 2º, c"
 },
 {
@@ -868,7 +1267,14 @@
 "interesse econômico"
 ],
 "c": 2,
-"k": "O texto exige que ele \"devia e podia agir\".",
+"k": "\"Devia e podia\". Ninguém é obrigado ao impossível.",
+"w": [
+"Não precisa de papel.",
+"Não precisa conhecer a lei.",
+"",
+"Arma não é condição.",
+"Dinheiro não entra na regra."
+],
 "b": "CP, art. 13, § 2º"
 },
 {
@@ -883,7 +1289,14 @@
 "desistência voluntária, pois fugiu"
 ],
 "c": 1,
-"k": "Ele não prosseguiu porque não pôde, e não porque não quis.",
+"k": "Ele fugiu porque o dono chegou. Queria, mas não pôde.",
+"w": [
+"Havia o que furtar.",
+"",
+"Ele não evitou resultado, só escapou.",
+"Não houve reparação.",
+"Fugir por medo não é desistir por vontade."
+],
 "b": "CP, art. 14, II"
 },
 {
@@ -898,7 +1311,14 @@
 "arrependimento posterior"
 ],
 "c": 0,
-"k": "Ele podia continuar e não quis. Responde só pelos atos já praticados, como a violação de domicílio.",
+"k": "Ninguém o viu e ele podia levar tudo. Parou porque quis.",
+"w": [
+"",
+"Ele não levou nada.",
+"Os bens estavam ali.",
+"Nada de fora o impediu.",
+"Posterior é depois do crime pronto."
+],
 "b": "CP, art. 15"
 },
 {
@@ -913,7 +1333,14 @@
 "o dolo eventual"
 ],
 "c": 3,
-"k": "A da tentativa é \"quero prosseguir, mas não posso\" (fórmula de Frank).",
+"k": "Posso e não quero: a decisão é minha, então é desistência.",
+"w": [
+"A tentativa é \"quero, mas não posso\".",
+"No impossível, nunca daria certo.",
+"Culpa consciente é \"vai dar tudo certo\".",
+"",
+"Dolo eventual é \"tanto faz\"."
+],
 "b": "CP, arts. 14 e 15"
 },
 {
@@ -928,7 +1355,14 @@
 "não gera a redução do art. 16"
 ],
 "c": 4,
-"k": "O limite é o recebimento da denúncia. Depois, pode servir como atenuante.",
+"k": "Perdeu o prazo. Era até o juiz receber a denúncia.",
+"w": [
+"O crime já aconteceu.",
+"O golpe já estava completo.",
+"Devolver não apaga o crime.",
+"O prazo já tinha passado.",
+""
+],
 "b": "CP, arts. 16 e 65, III, b"
 },
 {
@@ -943,7 +1377,14 @@
 "feito em 24 horas"
 ],
 "c": 1,
-"k": "Voluntário é sem coação. Não precisa partir de ideia própria.",
+"k": "Ninguém o obrigou. A ideia até pode ter sido de outro, como a mãe.",
+"w": [
+"Não precisa ser ideia dele nem ser em público.",
+"",
+"O juiz não precisa autorizar.",
+"Advogado não é exigido.",
+"O prazo é até o recebimento da denúncia."
+],
 "b": "CP, art. 16"
 },
 {
@@ -958,7 +1399,14 @@
 "a coisa roubada nunca pode ser devolvida"
 ],
 "c": 3,
-"k": "A regra vale para crimes como furto e apropriação.",
+"k": "Quem ameaça uma pessoa não ganha esse desconto.",
+"w": [
+"O roubo se consuma com a posse.",
+"Vale para crimes dolosos, como o furto.",
+"Roubo é crime grave.",
+"",
+"Devolver é possível, só não dá o benefício."
+],
 "b": "CP, art. 16"
 },
 {
@@ -973,7 +1421,14 @@
 "dano culposo ao manequim"
 ],
 "c": 0,
-"k": "Não há pessoa viva: o objeto é absolutamente impróprio.",
+"k": "Manequim não tem vida. O alvo é que era impossível.",
+"w": [
+"",
+"Ele quis matar.",
+"Não foi pontaria, era boneco.",
+"Ele atirou, não desistiu.",
+"Dano sem querer não é crime."
+],
 "b": "CP, art. 17"
 },
 {
@@ -988,7 +1443,14 @@
 "não torna, por si só, o crime impossível"
 ],
 "c": 4,
-"k": "Súmula 567 do STJ. A ineficácia do meio é relativa.",
+"k": "Câmera dificulta, mas não impede. Muito ladrão passa por ela.",
+"w": [
+"\"Sempre\" erra: às vezes o furto dá certo.",
+"Continua havendo crime.",
+"Não houve violência.",
+"Furto é crime, não só dívida.",
+""
+],
 "b": "Súmula 567 do STJ"
 },
 {
@@ -1003,7 +1465,14 @@
 "dolo direto"
 ],
 "c": 2,
-"k": "Ele prevê, mas acredita sinceramente que evitará.",
+"k": "Ele viu o risco e confiou na própria mira. Culpa consciente.",
+"w": [
+"Ele não aceitou o resultado.",
+"Era previsível.",
+"",
+"Ele previu, então é consciente.",
+"Ele não quis atingir o refém."
+],
 "b": "CP, art. 18, II"
 },
 {
@@ -1018,7 +1487,14 @@
 "imperícia"
 ],
 "c": 3,
-"k": "A indiferença diante do resultado previsto indica dolo eventual.",
+"k": "\"Tanto faz\" é a senha do dolo eventual.",
+"w": [
+"Ele não mirou nas pessoas.",
+"Ele não confiou em evitar, não se importou.",
+"Ele previu o resultado.",
+"",
+"Não foi falta de técnica."
+],
 "b": "CP, art. 18, I"
 },
 {
@@ -1033,7 +1509,14 @@
 "inconsciente"
 ],
 "c": 4,
-"k": "Na consciente, o agente prevê. Na inconsciente, nem chega a prever.",
+"k": "Nem passou pela cabeça dele, mas devia ter passado.",
+"w": [
+"Direta também se usa para dolo.",
+"Culpa não se presume.",
+"Na consciente ele prevê.",
+"Eventual é tipo de dolo.",
+""
+],
 "b": "CP, art. 18, II"
 },
 {
@@ -1048,7 +1531,14 @@
 "é crime com pena reduzida"
 ],
 "c": 1,
-"k": "O art. 163 só prevê a forma dolosa. Resta a responsabilidade civil.",
+"k": "Quebrou sem querer? Paga o conserto, mas não é crime.",
+"w": [
+"O valor não muda isso.",
+"",
+"Não pagar é problema civil.",
+"Ser público não muda isso.",
+"Não existe essa forma no Código Penal."
+],
 "b": "CP, arts. 18, p.ú., e 163"
 },
 {
@@ -1063,7 +1553,14 @@
 "II e III, apenas"
 ],
 "c": 0,
-"k": "Quem não quer o resultado não pode \"tentar\" alcançá-lo.",
+"k": "A III é falsa: ninguém tenta o que não quer. As outras são a regra.",
+"w": [
+"",
+"Inclui a III, que é falsa, e esquece a II.",
+"A I está certa, mas a II também está.",
+"Não podem ser as três, porque a III é falsa.",
+"Inclui a III, que é falsa, e esquece a I."
+],
 "b": "CP, art. 14"
 },
 {
@@ -1078,7 +1575,14 @@
 "é homicídio culposo"
 ],
 "c": 2,
-"k": "A tentativa só começa com a execução.",
+"k": "Comprar é preparar. A lei só pune quando começa a execução.",
+"w": [
+"A faca poderia funcionar.",
+"Não havia execução para desistir.",
+"",
+"Ele ainda não atacou ninguém.",
+"Ninguém morreu."
+],
 "b": "CP, art. 14, II"
 },
 {
@@ -1093,7 +1597,14 @@
 "cogitação, execução, preparação e consumação"
 ],
 "c": 0,
-"k": "É o chamado iter criminis. A cogitação nunca é punida.",
+"k": "Pensa, prepara, faz, termina. É o caminho do crime.",
+"w": [
+"",
+"A execução vem depois do preparo.",
+"Ninguém prepara antes de pensar.",
+"Pensar é sempre o primeiro passo.",
+"Preparar vem antes de executar."
+],
 "b": "CP, art. 14; doutrina"
 },
 {
@@ -1108,7 +1619,14 @@
 "crime impossível"
 ],
 "c": 1,
-"k": "O furto já se consumou. Por isso não pode ser desistência nem arrependimento eficaz.",
+"k": "A bicicleta já era dele, na prática. Devolver depois é o posterior.",
+"w": [
+"O furto se completou.",
+"",
+"Só desiste quem não terminou.",
+"O eficaz evita o resultado, e ele já houve.",
+"O furto era possível e deu certo."
+],
 "b": "CP, art. 16"
 },
 {
@@ -1123,7 +1641,14 @@
 "fato atípico, pela falta de lesão"
 ],
 "c": 3,
-"k": "Meio que às vezes funciona é relativamente ineficaz.",
+"k": "As outras balas funcionavam. Foi azar, não impossibilidade.",
+"w": [
+"Ele não parou por vontade própria.",
+"Ele quis matar.",
+"O meio podia funcionar.",
+"",
+"Tentar já é crime."
+],
 "b": "CP, arts. 14 e 17"
 },
 {
@@ -1138,7 +1663,14 @@
 "tentativa de homicídio"
 ],
 "c": 2,
-"k": "Fica o que já foi praticado: as lesões.",
+"k": "Ele evitou a morte, mas o ferimento ficou. Responde por ele.",
+"w": [
+"Ele socorreu.",
+"A vítima não morreu.",
+"",
+"Ferir já é crime.",
+"O arrependimento eficaz afasta a tentativa."
+],
 "b": "CP, art. 15"
 },
 {
@@ -1153,7 +1685,14 @@
 "III, apenas"
 ],
 "c": 1,
-"k": "O arrependimento posterior só reduz a pena.",
+"k": "A II é falsa: o arrependimento posterior só diminui a pena. Pensar não é crime.",
+"w": [
+"Não podem ser as três, porque a II é falsa.",
+"",
+"Inclui a II, que é falsa, e esquece a I.",
+"Inclui a II, que é falsa, e esquece a III.",
+"A III está certa, mas a I também está."
+],
 "b": "CP, arts. 13, 14 e 16"
 },
 {
@@ -1168,7 +1707,14 @@
 "não é conduta, por faltar vontade"
 ],
 "c": 4,
-"k": "Sem voluntariedade não há conduta penal.",
+"k": "O corpo se mexeu sozinho. Sem vontade, não há conduta.",
+"w": [
+"Ele não deixou de cumprir dever.",
+"Ele não quis nada.",
+"Não houve descuido no ataque.",
+"Tentar exige querer.",
+""
+],
 "b": "Doutrina; CP, art. 13"
 },
 {
@@ -1183,7 +1729,14 @@
 "não lhe pode ser imputado"
 ],
 "c": 4,
-"k": "Ex.: A envenena B, que morre antes por infarto sem relação. A responde por tentativa.",
+"k": "Se aconteceria de qualquer jeito, por outra causa, não foi ele.",
+"w": [
+"Intenção sem ligação não basta.",
+"Só responde quem deu causa.",
+"Culpa também exige ligação.",
+"Não se divide resultado.",
+""
+],
 "b": "CP, art. 13"
 },
 {
@@ -1198,7 +1751,14 @@
 "caso fortuito, pois o resultado foi involuntário."
 ],
 "c": 0,
-"k": "A previsão existe tanto na culpa consciente quanto no dolo eventual. O que separa é a atitude: confiar que não ocorrerá (culpa) ou aceitar que ocorra (dolo).",
+"k": "Ele previu, mas pensou \"eu consigo evitar\". Confiou demais: culpa consciente.",
+"w": [
+"",
+"Querer correr não é querer matar.",
+"No dolo eventual ele pensaria \"se acontecer, paciência\".",
+"Ele previu, então não é inconsciente.",
+"Era previsível, logo não é caso fortuito."
+],
 "b": "CP, art. 18"
 },
 {
@@ -1213,7 +1773,14 @@
 "II e III, apenas."
 ],
 "c": 3,
-"k": "III é falsa: a pena da tentativa é a do consumado diminuída de um a dois terços (art. 14, parágrafo único). I e II reproduzem o art. 13, caput e § 1º.",
+"k": "A III é falsa: a tentativa tem desconto de um a dois terços. As outras são texto da lei.",
+"w": [
+"Inclui a III, que é falsa, e esquece a II.",
+"A I está certa, mas a II também está.",
+"Não podem ser as três, porque a III é falsa.",
+"",
+"Inclui a III, que é falsa, e esquece a I."
+],
 "b": "CP, arts. 13 e 14"
 },
 {
@@ -1228,7 +1795,14 @@
 "I e III, apenas."
 ],
 "c": 0,
-"k": "O art. 2º fala em efeitos \"penais\". Os civis, como indenizar, permanecem.",
+"k": "A III é falsa: a lei nova apaga a parte penal, não a dívida com a vítima.",
+"w": [
+"",
+"A II está certa, mas a I também está.",
+"Não podem ser as três, porque a III é falsa.",
+"Inclui a III, que é falsa, e esquece a I.",
+"Inclui a III, que é falsa, e esquece a II."
+],
 "b": "CP, art. 2º"
 },
 {
@@ -1243,7 +1817,14 @@
 "Na desistência, o agente pode prosseguir, mas não quer; na tentativa, quer, mas não pode."
 ],
 "c": 4,
-"k": "É a fórmula de Frank. Na desistência, ele responde só pelos atos já praticados.",
+"k": "Macete: \"posso, mas não quero\" é desistência. \"Quero, mas não posso\" é tentativa.",
+"w": [
+"A desistência só existe depois de começar.",
+"Nos dois casos o resultado não acontece.",
+"Está trocado.",
+"Quem tem a pena reduzida é a tentativa.",
+""
+],
 "b": "CP, arts. 14 e 15"
 },
 {
@@ -1258,7 +1839,14 @@
 "imprudência, por omissão de cautela."
 ],
 "c": 2,
-"k": "Imperícia: falta de aptidão técnica. Dirigir em alta velocidade seria imprudência; não revisar os freios, negligência.",
+"k": "Faltou saber dirigir caminhão. Falta de técnica é imperícia.",
+"w": [
+"Negligência é deixar de tomar um cuidado.",
+"Essa categoria não existe no Código Penal.",
+"",
+"Aceitar o resultado seria dolo eventual.",
+"Imprudência é agir com excesso, não omitir."
+],
 "b": "CP, art. 18, II"
 },
 {
@@ -1273,7 +1861,14 @@
 "o crime culposo é punido como o doloso."
 ],
 "c": 1,
-"k": "Por isso, quebrar sem querer a janela do vizinho não é crime de dano, só ilícito civil.",
+"k": "Sem querer só é crime quando a lei diz. Se ela se cala, não há crime.",
+"w": [
+"É o contrário: a forma culposa é exceção.",
+"",
+"O dano sem querer não é crime no Código Penal.",
+"Culpa tem de ser provada.",
+"O doloso é sempre tratado com mais rigor."
+],
 "b": "CP, art. 18, parágrafo único"
 },
 {
@@ -1288,7 +1883,14 @@
 "homicídio culposo, pelo arrependimento"
 ],
 "c": 3,
-"k": "O arrependimento precisa impedir o resultado. O esforço pode servir como atenuante.",
+"k": "O esforço foi bonito, mas não funcionou. \"Eficaz\" exige que dê certo.",
+"w": [
+"A morte aconteceu, então não é tentativa.",
+"A boa intenção veio tarde.",
+"Houve morte, não só lesão.",
+"",
+"Ele deu o veneno de propósito."
+],
 "b": "CP, art. 15"
 },
 {
@@ -1303,7 +1905,14 @@
 "ambos exigem reparação do dano até a denúncia"
 ],
 "c": 1,
-"k": "Os dois levam a responder só pelos atos praticados.",
+"k": "Desistir é parar no meio. Arrepender-se é desfazer depois de terminar.",
+"w": [
+"Valem até para crime violento.",
+"",
+"Redução é da tentativa e do posterior.",
+"Nos dois casos o resultado não acontece.",
+"Reparar até a denúncia é o posterior."
+],
 "b": "CP, art. 15"
 },
 {
@@ -1318,7 +1927,14 @@
 "omissão dolosa"
 ],
 "c": 2,
-"k": "Imperícia é falta de aptidão técnica no exercício de profissão, arte ou ofício.",
+"k": "Era o ofício dele e faltou aptidão: imperícia.",
+"w": [
+"Não houve engano proposital.",
+"Ele não aceitou o resultado.",
+"",
+"Imprudência é arriscar demais.",
+"Ele não quis prejudicar."
+],
 "b": "CP, art. 18, II"
 },
 {
@@ -1333,7 +1949,14 @@
 "é preciso apurar qual dose causou a morte"
 ],
 "c": 4,
-"k": "É a autoria colateral. Se incerta a causa, os dois respondem por tentativa.",
+"k": "São dois autores que não se conhecem. É preciso saber qual dose matou.",
+"w": [
+"Só quem matou responde pelo consumado.",
+"Os dois ao menos tentaram.",
+"A ordem das doses não decide.",
+"Confessar não decide.",
+""
+],
 "b": "CP, art. 13; doutrina"
 },
 {
@@ -1348,7 +1971,14 @@
 "a lei A, por ser a do fato"
 ],
 "c": 0,
-"k": "A lei intermediária mais benéfica também se aplica.",
+"k": "Entre as três, vence a melhor para o réu, mesmo a do meio.",
+"w": [
+"",
+"Não se misturam pedaços de leis.",
+"Sempre há uma lei a aplicar.",
+"A atual é a pior delas.",
+"A do fato era mais dura que a do meio."
+],
 "b": "CP, art. 2º, p.ú."
 },
 {
@@ -1363,7 +1993,14 @@
 "extingue-se a punibilidade"
 ],
 "c": 1,
-"k": "Súmula 711 do STF. O crime ainda está sendo cometido.",
+"k": "O crime ainda estava acontecendo quando a lei mudou. Então vale a lei nova.",
+"w": [
+"Aqui o crime continua, por isso não é a mais branda.",
+"",
+"Não se tira média de pena.",
+"A anterior deixou de valer durante o crime.",
+"Mudar a lei não perdoa."
+],
 "b": "Súmula 711 do STF"
 },
 {
@@ -1378,7 +2015,14 @@
 "Atirar em cadáver, pensando ser pessoa viva, é exemplo."
 ],
 "c": 2,
-"k": "Se a ineficácia é relativa, há tentativa.",
+"k": "O comando pede a INCORRETA. Se o meio podia funcionar, há punição por tentativa.",
+"w": [
+"Está correta: é o texto da lei.",
+"Está correta: alvo impossível não dá crime.",
+"",
+"Está correta: meio que nunca funciona também.",
+"Está correta: não há vida a tirar."
+],
 "b": "CP, art. 17"
 },
 {
@@ -1393,7 +2037,14 @@
 "Vizinho que ouve pedido de ajuda na casa ao lado"
 ],
 "c": 3,
-"k": "A enfermeira assumiu o cuidado. Os outros respondem, no máximo, por omissão de socorro.",
+"k": "Ela aceitou cuidar do paciente. Dever é isso.",
+"w": [
+"O turista também.",
+"O pedestre só tem o dever geral de ajudar.",
+"O cliente também.",
+"",
+"O vizinho também."
+],
 "b": "CP, art. 13, § 2º"
 },
 {
@@ -1408,7 +2059,14 @@
 "pelo resultado, por ter o dever legal de proteção"
 ],
 "c": 4,
-"k": "Agente de segurança tem dever legal de proteção. Responde pela lesão por omissão.",
+"k": "Guarda em serviço tem o dever de proteger. Deixar bater é como bater.",
+"w": [
+"Há crime, além da falta no serviço.",
+"Além de indenizar, responde pelo crime.",
+"Quem deve agir responde por não agir.",
+"Omissão de socorro é para quem não tem dever especial.",
+""
+],
 "b": "CP, art. 13, § 2º, a"
 },
 {
@@ -1423,7 +2081,14 @@
 "1 ano"
 ],
 "c": 1,
-"k": "Redução máxima de dois terços: 6 menos 4 é 2.",
+"k": "Dois terços de 6 são 4. Sobram 2 anos.",
+"w": [
+"5 tiraria menos que o mínimo.",
+"",
+"4 seria tirar só um terço.",
+"3 seria tirar metade.",
+"1 tiraria mais que o permitido."
+],
 "b": "CP, art. 14, p.ú."
 },
 {
@@ -1438,7 +2103,14 @@
 "2 anos"
 ],
 "c": 0,
-"k": "Redução mínima de um terço: 6 menos 2 é 4. Quanto mais perto da consumação, menor a redução.",
+"k": "Um terço de 6 são 2. Sobram 4 anos.",
+"w": [
+"",
+"3 seria tirar metade.",
+"1 passa do desconto máximo.",
+"5 tiraria menos que um terço.",
+"2 seria a redução máxima."
+],
 "b": "CP, art. 14, p.ú."
 },
 {
@@ -1453,7 +2125,14 @@
 "tentativa de furto, pela intenção do agente"
 ],
 "c": 2,
-"k": "Súmula 145: não há crime quando a preparação do flagrante torna impossível a consumação.",
+"k": "Armaram tudo e o furto nunca daria certo. É teatro, não crime.",
+"w": [
+"Ele não evitou nada.",
+"A equipe não deixaria acontecer.",
+"",
+"Ele não parou por vontade própria.",
+"Não havia chance de consumar."
+],
 "b": "Súmula 145 do STF; CP, art. 17"
 },
 {
@@ -1468,7 +2147,14 @@
 "territorialidade"
 ],
 "c": 3,
-"k": "O STF exige mínima ofensividade, nenhuma periculosidade, reduzida reprovabilidade e lesão inexpressiva.",
+"k": "Uma folha de papel não move a máquina penal. É a bagatela.",
+"w": [
+"Legalidade é ter lei antes.",
+"Culpabilidade é merecer reprovação.",
+"Anterioridade é a lei vir antes do fato.",
+"",
+"Territorialidade é onde a lei vale."
+],
 "b": "STF, HC 84.412"
 },
 {
@@ -1483,7 +2169,14 @@
 "verdadeira, para crimes graves"
 ],
 "c": 0,
-"k": "O que importa é a data do fato, não a fase do processo.",
+"k": "Lei que piora só vale para fatos futuros. O andamento do processo não importa.",
+"w": [
+"",
+"A falta de sentença não autoriza.",
+"Reincidente tem a mesma proteção.",
+"O marco é o fato, não a prisão.",
+"Crime grave não abre exceção."
+],
 "b": "CF, art. 5º, XL"
 },
 {
@@ -1498,7 +2191,14 @@
 "homicídio doloso, por dever de garantidor"
 ],
 "c": 1,
-"k": "O garantidor também pode responder por culpa. O juiz pode até conceder perdão judicial.",
+"k": "Ele devia olhar e se distraiu. Não quis, mas falhou no cuidado: culpa.",
+"w": [
+"Pai responde pela morte, não só pela omissão.",
+"",
+"Não há tentativa sem querer.",
+"Ser pai aumenta o dever, não isenta.",
+"Ele não quis nem aceitou a morte."
+],
 "b": "CP, arts. 13, § 2º, 18, II, e 121, §§ 3º e 5º"
 }
 ]
