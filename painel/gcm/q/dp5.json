@@ -13,7 +13,14 @@
 "estado de necessidade, obediência hierárquica, prescrição e perdão."
 ],
 "c": 0,
-"k": "Coação moral irresistível, obediência hierárquica e menoridade atuam na culpabilidade, não na ilicitude.",
+"k": "São quatro situações em que a lei diz \"aqui pode\": necessidade, defesa, dever e direito. O fato até parece crime, mas é permitido.",
+"w": [
+"",
+"Menoridade e doença mental tratam da pessoa, não do fato, e emoção nem isenta.",
+"Esses institutos reduzem a pena ou mudam o crime, não tornam o fato permitido.",
+"Só a legítima defesa está certa; coação e menoridade mexem na culpa do agente.",
+"Só o estado de necessidade serve; prescrição e perdão apagam a punição depois."
+],
 "b": "CP, art. 23"
 },
 {
@@ -28,7 +35,14 @@
 "21 anos."
 ],
 "c": 1,
-"k": "O art. 27 repete a regra do art. 228 da Constituição. O critério é puramente biológico: basta a idade na data do fato.",
+"k": "A conta é simples: não fez 18 anos no dia do fato, não responde pelo Código Penal. Responde pelo ECA.",
+"w": [
+"14 anos aparece em outros crimes, como idade da vítima.",
+"",
+"Com 16 já se pode votar, mas não responder como adulto.",
+"12 anos é quando a criança passa a adolescente no ECA.",
+"21 anos era a maioridade civil antiga, não a penal."
+],
 "b": "CP, art. 27"
 },
 {
@@ -43,7 +57,14 @@
 "sempre em partes iguais."
 ],
 "c": 2,
-"k": "É a regra do concurso de pessoas. Não se exige acordo prévio: basta aderir à vontade do outro.",
+"k": "Todos entram no mesmo crime, mas a pena de cada um depende de quanta culpa teve. Quem fez mais responde por mais.",
+"w": [
+"Não há desconto automático para quem não executou.",
+"Quem ajuda também responde, mesmo sem praticar o verbo.",
+"",
+"Ninguém assina contrato de crime: basta aderir à ideia.",
+"A pena não é dividida em fatias iguais: olha-se cada pessoa."
+],
 "b": "CP, art. 29"
 },
 {
@@ -58,7 +79,14 @@
 "legítima defesa."
 ],
 "c": 4,
-"k": "Legítima defesa responde a uma agressão humana injusta; estado de necessidade, a um perigo.",
+"k": "A palavra-chave é \"agressão\". Viu agressão injusta e reação moderada, marque legítima defesa.",
+"w": [
+"É usar um direito que a lei dá, como no esporte.",
+"Aqui o que se enfrenta é um perigo, não uma agressão.",
+"É o agente público cumprindo o que a lei manda.",
+"É quando a pessoa não sabe que a conduta é proibida.",
+""
+],
 "b": "CP, art. 25"
 },
 {
@@ -73,7 +101,14 @@
 "arrependimento eficaz."
 ],
 "c": 0,
-"k": "Há perigo atual, não provocado e inevitável de outro modo, com sacrifício razoável.",
+"k": "O fogo é um perigo, não uma pessoa atacando. Ele sacrificou uma porta para salvar a vida: estado de necessidade.",
+"w": [
+"",
+"O vizinho não o agrediu, então não há defesa.",
+"Nenhuma lei o obrigava a quebrar a porta.",
+"Seria um crime que jamais poderia dar certo.",
+"Isso é impedir o resultado de um crime já feito."
+],
 "b": "CP, art. 24"
 },
 {
@@ -88,7 +123,14 @@
 "A menoridade."
 ],
 "c": 1,
-"k": "Emoção e paixão não excluem a imputabilidade, mas podem reduzir a pena em alguns crimes, como o homicídio privilegiado.",
+"k": "O comando quer a que NÃO exclui. Ficar com raiva não tira de ninguém a responsabilidade.",
+"w": [
+"Exclui, desde que tire toda a compreensão.",
+"",
+"Exclui, porque a pessoa não entendia nada do que fazia.",
+"Exclui, porque a pessoa não teve culpa de se embriagar.",
+"Exclui: menor de 18 responde pelo ECA."
+],
 "b": "CP, art. 28, I"
 },
 {
@@ -103,7 +145,14 @@
 "é imputável e responde pelo fato."
 ],
 "c": 4,
-"k": "A embriaguez voluntária ou culposa não exclui a imputabilidade. Só a completa e acidental isenta.",
+"k": "Bebeu porque quis, responde pelo que fez. A lei não premia a bebedeira.",
+"w": [
+"Beber não muda a idade nem o tratamento da lei.",
+"Responde já na primeira vez.",
+"A isenção é só para embriaguez acidental e completa.",
+"Essa redução é da embriaguez acidental que tira parte da noção.",
+""
+],
 "b": "CP, art. 28, II"
 },
 {
@@ -118,7 +167,14 @@
 "crime de constrangimento ilegal."
 ],
 "c": 3,
-"k": "É o dever imposto por lei ao agente público que afasta a ilicitude. O excesso continua punível.",
+"k": "Prender com mandado é o trabalho dele, imposto por lei. Cumprir o dever não é crime.",
+"w": [
+"Não há perigo a evitar sacrificando algo.",
+"Ele não praticou crime do qual se arrepender.",
+"Ninguém está sendo agredido nessa hora.",
+"",
+"A prisão tem ordem do juiz, então é permitida."
+],
 "b": "CP, art. 23, III"
 },
 {
@@ -133,7 +189,14 @@
 "13"
 ],
 "c": 2,
-"k": "23 lista as causas; 24 define estado de necessidade; 25, legítima defesa.",
+"k": "Decore a sequência: 23 lista, 24 necessidade, 25 legítima defesa.",
+"w": [
+"O 29 fala de quem participa do crime.",
+"O 27 fala dos menores de 18 anos.",
+"",
+"O 18 define dolo e culpa.",
+"O 13 trata da relação entre conduta e resultado."
+],
 "b": "CP, art. 23"
 },
 {
@@ -148,7 +211,14 @@
 "atual"
 ],
 "c": 4,
-"k": "O art. 24 fala em perigo atual. Na legítima defesa, a agressão pode ser atual ou iminente.",
+"k": "O perigo tem de estar acontecendo agora. Nem ontem, nem talvez amanhã.",
+"w": [
+"Perigo distante dá tempo de buscar outra saída.",
+"Se já passou, não há mais do que se salvar.",
+"Quem cria o perigo de propósito perde a desculpa.",
+"Imaginado é erro da pessoa, não perigo real.",
+""
+],
 "b": "CP, art. 24"
 },
 {
@@ -163,7 +233,14 @@
 "legal e previsível"
 ],
 "c": 1,
-"k": "São os adjetivos do art. 25.",
+"k": "Duas perguntas: é injusta? Está acontecendo ou prestes a acontecer? Se sim, pode se defender.",
+"w": [
+"Se é justa ou já acabou, não cabe defesa.",
+"",
+"Ofensa antiga não se repele com força hoje.",
+"Contra o futuro incerto, procure a polícia.",
+"O que é legal não é agressão injusta."
+],
 "b": "CP, art. 25"
 },
 {
@@ -178,7 +255,14 @@
 "máximo"
 ],
 "c": 2,
-"k": "Usar moderadamente os meios necessários.",
+"k": "Use o que precisa, na dose que precisa. Passou da dose, é excesso.",
+"w": [
+"O que conta é a agressão, não o tamanho do medo.",
+"Há limite, e quem passa dele responde.",
+"",
+"Pode usar arma ou objeto, se for o meio necessário.",
+"A lei pede só o suficiente, não o máximo."
+],
 "b": "CP, art. 25"
 },
 {
@@ -193,7 +277,14 @@
 "legítima defesa"
 ],
 "c": 3,
-"k": "A prática esportiva regular é o exemplo clássico.",
+"k": "O boxe é permitido e tem regras. Quem bate dentro delas exerce um direito.",
+"w": [
+"Não há perigo a evitar no ringue.",
+"Ele sabe que a luta é permitida, não se enganou.",
+"Ninguém o obrigou a lutar.",
+"",
+"O adversário não o agride injustamente: é o jogo."
+],
 "b": "CP, art. 23, III"
 },
 {
@@ -208,7 +299,14 @@
 "exercício arbitrário"
 ],
 "c": 0,
-"k": "Ele cumpre dever imposto pela lei.",
+"k": "O juiz mandou e a lei obriga. Ele só cumpre o dever.",
+"w": [
+"",
+"Não há perigo que o obrigue a sacrificar algo.",
+"A ordem judicial aqui é legal.",
+"Não há agressão contra ele.",
+"Esse é um crime: fazer justiça por conta própria."
+],
 "b": "CP, art. 23, III"
 },
 {
@@ -223,7 +321,14 @@
 "punido como menor"
 ],
 "c": 1,
-"k": "Art. 26, caput. Pode receber medida de segurança.",
+"k": "Se não entendia nada do que fazia, não dá para culpar. Fica isento, mas pode ir para tratamento.",
+"w": [
+"Semi é quem entendia uma parte.",
+"",
+"Multa também é pena, e ele não recebe pena.",
+"A doença não aumenta a pena.",
+"Regra de menor é só para quem tem menos de 18."
+],
 "b": "CP, art. 26"
 },
 {
@@ -238,7 +343,14 @@
 "exclui a imputabilidade"
 ],
 "c": 3,
-"k": "Art. 28, II: voluntária ou culposa, não exclui.",
+"k": "Bebeu demais por descuido? Continua responsável.",
+"w": [
+"Isenção é para quem não teve culpa de se embriagar.",
+"Não há desconto para quem se descuidou.",
+"Estar bêbado não torna permitido o que é crime.",
+"",
+"Só a acidental e completa exclui."
+],
 "b": "CP, art. 28, II"
 },
 {
@@ -253,7 +365,14 @@
 "vítima"
 ],
 "c": 2,
-"k": "Partícipe auxilia, induz ou instiga.",
+"k": "Ele ajuda por fora: dá a ideia, incentiva, empresta a arma. É o partícipe.",
+"w": [
+"Ofendido é outro nome da vítima.",
+"Autor mediato usa outra pessoa como ferramenta.",
+"",
+"Testemunha só viu, não ajudou.",
+"Vítima é quem sofre o crime."
+],
 "b": "CP, art. 29"
 },
 {
@@ -268,7 +387,14 @@
 "reincidência"
 ],
 "c": 0,
-"k": "Art. 29, caput.",
+"k": "A pena é individual: cada um paga pela culpa que teve.",
+"w": [
+"",
+"Confessar atenua, mas não é a regra do art. 29.",
+"O dinheiro serve para calcular multa, não a culpa.",
+"Idade pode atenuar, mas não é a medida da lei.",
+"Reincidência agrava, mas é outra regra."
+],
 "b": "CP, art. 29"
 },
 {
@@ -283,7 +409,14 @@
 "ao Estatuto da Criança e do Adolescente"
 ],
 "c": 4,
-"k": "É a \"legislação especial\" do art. 27.",
+"k": "Adolescente tem lei própria: o ECA. Lá se fala em medida socioeducativa, não em pena.",
+"w": [
+"A 9.099 é dos Juizados, para adultos.",
+"O Código Civil cuida de contratos e família.",
+"Não é pena menor: é outro sistema.",
+"Código Militar é para crimes militares.",
+""
+],
 "b": "CP, art. 27; Lei 8.069/1990"
 },
 {
@@ -298,7 +431,14 @@
 "21 anos"
 ],
 "c": 1,
-"k": "Regra do Código Penal e da Constituição.",
+"k": "Fez 18 anos, passa a responder como adulto.",
+"w": [
+"16 anos é a idade do voto facultativo.",
+"",
+"Com 12 a pessoa vira adolescente no ECA.",
+"14 não é idade penal no Brasil.",
+"21 era a antiga maioridade civil."
+],
 "b": "CP, art. 27; CF, art. 228"
 },
 {
@@ -313,7 +453,14 @@
 "torna o réu inimputável"
 ],
 "c": 3,
-"k": "Emoção e paixão estão no art. 28, I.",
+"k": "\"Matei por amor\" não cola. Paixão não tira a responsabilidade.",
+"w": [
+"A lei não isenta apaixonado.",
+"Ele quis agir, então há dolo.",
+"Paixão não torna o fato permitido.",
+"",
+"Ele continua entendendo o que faz."
+],
 "b": "CP, art. 28, I"
 },
 {
@@ -328,7 +475,14 @@
 "só é permitida a parentes"
 ],
 "c": 2,
-"k": "\"Direito seu ou de outrem\".",
+"k": "Pode defender um desconhecido na rua. A lei fala em direito seu ou de outra pessoa.",
+"w": [
+"Se for moderada, não é crime.",
+"Ninguém precisa pedir licença para salvar alguém.",
+"",
+"Qualquer pessoa pode defender outra.",
+"Não é preciso ter parentesco."
+],
 "b": "CP, art. 25"
 },
 {
@@ -343,7 +497,14 @@
 "doloso ou culposo"
 ],
 "c": 4,
-"k": "Art. 23, parágrafo único.",
+"k": "Exagerou de propósito ou por descuido: responde dos dois jeitos.",
+"w": [
+"O descuido também conta.",
+"O lugar do fato não importa.",
+"A lei não exige que seja grave.",
+"O exagero de propósito conta, e é até pior.",
+""
+],
 "b": "CP, art. 23, p.ú."
 },
 {
@@ -358,7 +519,14 @@
 "estado de necessidade"
 ],
 "c": 4,
-"k": "Art. 24, caput.",
+"k": "\"Direito próprio ou alheio\" está no art. 24. Salvar o outro também vale.",
+"w": [
+"É enganar-se sobre o próprio fato.",
+"Crime impossível é o que nunca daria certo.",
+"É reparar o dano depois do crime.",
+"É um ato só que gera vários crimes.",
+""
+],
 "b": "CP, art. 24"
 },
 {
@@ -373,7 +541,14 @@
 "passada"
 ],
 "c": 3,
-"k": "Atual ou iminente.",
+"k": "Iminente é o que está para acontecer já. Não precisa esperar o primeiro soco.",
+"w": [
+"Agressão não dura para sempre.",
+"Remota está longe demais no tempo.",
+"Hipotética é só suposição.",
+"",
+"Passada já virou vingança."
+],
 "b": "CP, art. 25"
 },
 {
@@ -388,7 +563,14 @@
 "exercício regular de direito"
 ],
 "c": 4,
-"k": "A atividade é autorizada e regulada pelo Estado.",
+"k": "O corte é parte de uma profissão autorizada, e o paciente aceitou.",
+"w": [
+"O paciente não está agredindo o médico.",
+"Estado de sítio é medida de crise do país.",
+"Ninguém forçou a mão dele.",
+"Não é crime se está dentro das regras.",
+""
+],
 "b": "CP, art. 23, III"
 },
 {
@@ -403,7 +585,14 @@
 "uma pessoa várias vezes"
 ],
 "c": 2,
-"k": "Exige pluralidade e vínculo.",
+"k": "Precisa de mais de uma pessoa e da mesma intenção. Sozinho não há concurso.",
+"w": [
+"Um agente só não forma concurso.",
+"O menor sozinho também é uma pessoa só.",
+"",
+"Uma só pessoa, mesmo com várias vítimas, não é concurso.",
+"Aí são vários crimes, não várias pessoas."
+],
 "b": "CP, art. 29"
 },
 {
@@ -418,7 +607,14 @@
 "econômico"
 ],
 "c": 1,
-"k": "Só importa a idade. Para a doença mental, o critério é biopsicológico.",
+"k": "A lei só olha a certidão de nascimento. Não interessa se ele é maduro.",
+"w": [
+"Psicológico seria medir a compreensão dele.",
+"",
+"A situação da família também não.",
+"Série na escola não conta.",
+"Renda não define idade penal."
+],
 "b": "CP, arts. 26 e 27"
 },
 {
@@ -433,7 +629,14 @@
 "doloso"
 ],
 "c": 2,
-"k": "Falta de cuidado é culpa.",
+"k": "Exagerou por falta de cuidado: a palavra é culpa, então culposo.",
+"w": [
+"Eventual é um tipo de dolo.",
+"Impossível não é tipo de excesso.",
+"",
+"Se fosse justificado, não responderia.",
+"Doloso é exagerar de propósito."
+],
 "b": "CP, art. 23, p.ú."
 },
 {
@@ -448,7 +651,14 @@
 "é sempre crime"
 ],
 "c": 1,
-"k": "O art. 24 fala em \"direito próprio ou alheio\".",
+"k": "Se o perigo é agora, dá para salvar o que é do outro sem esperar ele autorizar.",
+"w": [
+"Pode salvar até desconhecido.",
+"",
+"Qualquer pessoa pode agir.",
+"O perigo não espera o juiz.",
+"A lei afasta o crime nesse caso."
+],
 "b": "CP, art. 24"
 },
 {
@@ -463,7 +673,14 @@
 "executa ou domina a realização do crime"
 ],
 "c": 4,
-"k": "Partícipe contribui sem ter esse domínio.",
+"k": "Autor é quem faz ou quem comanda. Tem o crime nas mãos.",
+"w": [
+"Investigar é função da polícia.",
+"Comprar o produto é receptação.",
+"Denunciar é colaborar com a Justiça.",
+"Quem só assiste não participa.",
+""
+],
 "b": "CP, art. 29"
 },
 {
@@ -478,7 +695,14 @@
 "excludente do estado de necessidade, por haver perigo atual."
 ],
 "c": 3,
-"k": "A legítima defesa cabe contra agressão atual ou iminente e protege direito seu ou de outra pessoa. O estado de necessidade pressupõe perigo, não agressão injusta.",
+"k": "Alguém agride injustamente e o guarda reage na medida certa. É legítima defesa, e ela vale também para proteger outra pessoa.",
+"w": [
+"A agressão pode estar prestes a acontecer; não é preciso esperar o golpe.",
+"A conduta é permitida por lei, então nem se discute culpa.",
+"Ninguém deu ordem a ele: ele reagiu a uma agressão.",
+"",
+"Estado de necessidade é contra perigo; aqui há agressão de gente."
+],
 "b": "CP, art. 25"
 },
 {
@@ -493,7 +717,14 @@
 "repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes."
 ],
 "c": 4,
-"k": "A regra veio com o Pacote Anticrime e exige os requisitos do caput: meios necessários, moderação, agressão injusta. Não é licença geral para atirar.",
+"k": "A lei deixou claro o caso do refém: o agente que age contra o risco à vítima está em legítima defesa. Mas ainda precisa ser necessário e moderado.",
+"w": [
+"Fugir não é agredir, então ordenar a parada não libera o tiro.",
+"Força para arrancar informação é abuso, nunca defesa.",
+"Furar bloqueio, sozinho, não autoriza atirar no veículo.",
+"Ofensa em palavras não se responde com força.",
+""
+],
 "b": "CP, art. 25, parágrafo único"
 },
 {
@@ -508,7 +739,14 @@
 "agiu para salvar direito alheio."
 ],
 "c": 2,
-"k": "É o art. 24, § 1º. Bombeiro e policial, por exemplo, não podem fugir do risco próprio da função sacrificando direito de terceiro.",
+"k": "Quem é pago para enfrentar o risco não pode fugir dele à custa dos outros. Pense no bombeiro diante do fogo.",
+"w": [
+"Salvar o bem maior sacrificando o menor é o caso típico permitido.",
+"Quem não criou o perigo pode, sim, alegar.",
+"",
+"Perigo atual e inevitável é justamente o que a lei exige.",
+"A lei permite salvar também direito de outra pessoa."
+],
 "b": "CP, art. 24, § 1º"
 },
 {
@@ -523,7 +761,14 @@
 "fica extinta se o partícipe confessar."
 ],
 "c": 2,
-"k": "Não confunda com quem quis participar de crime menos grave, que recebe a pena desse crime.",
+"k": "Ajudou pouquinho? O juiz pode baixar a pena de um sexto a um terço.",
+"w": [
+"A lei fala em diminuir, não em trocar a pena.",
+"Justamente por ter ajudado pouco, pode ser menor.",
+"",
+"Um a dois terços é a redução da tentativa.",
+"Confessar atenua, mas não apaga a punição."
+],
 "b": "CP, art. 29, § 1º"
 },
 {
@@ -538,7 +783,14 @@
 "Pode ser alegada contra agressão justa."
 ],
 "c": 0,
-"k": "Agressão atual ou iminente, injusta, com meios necessários e uso moderado. Qualquer direito pode ser defendido.",
+"k": "Você pode defender a si ou a outra pessoa. \"Direito seu ou de outrem\" é o texto da lei.",
+"w": [
+"",
+"Qualquer direito vale, inclusive o patrimônio.",
+"Se já terminou, reagir é vingança.",
+"A moderação é sempre exigida.",
+"Contra quem age dentro da lei não cabe defesa."
+],
 "b": "CP, art. 25"
 },
 {
@@ -553,7 +805,14 @@
 "há legítima defesa, com excesso apenas culposo."
 ],
 "c": 1,
-"k": "Defesa contra agressão passada é vingança. A lei exige agressão atual ou iminente.",
+"k": "Passaram horas e Caio dormia. Não havia mais o que repelir: isso é vingança.",
+"w": [
+"A lei exige perigo atual, e ali não havia nenhum.",
+"",
+"Não existe direito de resposta a tiros.",
+"Ter sido agredido antes não dá crédito para revidar depois.",
+"Não há excesso de uma defesa que nem começou."
+],
 "b": "CP, art. 25"
 },
 {
@@ -568,7 +827,14 @@
 "provocou o perigo por sua vontade."
 ],
 "c": 4,
-"k": "O art. 24 exige perigo atual \"que não provocou por sua vontade\". Também não pode quem tem o dever legal de enfrentá-lo.",
+"k": "Quem põe fogo não pode reclamar do incêndio. Se criou o perigo de propósito, perde a desculpa.",
+"w": [
+"O perigo atual é exatamente o que a lei pede.",
+"Não ter outra saída é uma das exigências, e ele a cumpre.",
+"A lei permite salvar direito de outra pessoa.",
+"Salvar o próprio bem também é permitido.",
+""
+],
 "b": "CP, art. 24"
 },
 {
@@ -583,7 +849,14 @@
 "será aumentada de um terço."
 ],
 "c": 3,
-"k": "Não há exclusão do crime, mas a pena pode ser reduzida.",
+"k": "Ele deveria ter aguentado o prejuízo. Então há crime, mas o juiz pode baixar a pena de um a dois terços.",
+"w": [
+"Só há exclusão quando não era razoável exigir o sacrifício.",
+"Medida de segurança é para doença mental.",
+"O juiz pode reduzir, está no art. 24, § 2º.",
+"",
+"A lei alivia, não agrava."
+],
 "b": "CP, art. 24, § 2º"
 },
 {
@@ -598,7 +871,14 @@
 "não sofre consequência alguma."
 ],
 "c": 2,
-"k": "Vale a idade na data do fato. Aplica-se o ECA.",
+"k": "Falta um mês para os 18? Ainda é menor. Vale o dia do fato, e quem cuida é o ECA.",
+"w": [
+"A gravidade do crime não muda a idade penal.",
+"Fazer 18 depois não puxa o fato antigo para o Código Penal.",
+"",
+"Estar perto da idade não é ter a idade.",
+"Há consequência, sim: medida socioeducativa."
+],
 "b": "CP, art. 27; ECA, art. 104"
 },
 {
@@ -613,7 +893,14 @@
 "extinção do processo sem julgamento."
 ],
 "c": 1,
-"k": "\"Não era inteiramente capaz\": semi-imputável, pena reduzida. \"Era inteiramente incapaz\": inimputável, isento.",
+"k": "Repare: \"não era INTEIRAMENTE capaz\". Tinha um pouco de noção, então tem pena, só que menor.",
+"w": [
+"A lei prevê a redução, então algo muda.",
+"",
+"A doença não serve para aumentar a pena.",
+"A isenção exige que ele não entendesse nada.",
+"O processo segue até o julgamento."
+],
 "b": "CP, art. 26, parágrafo único"
 },
 {
@@ -628,7 +915,14 @@
 "responde pelo excesso doloso."
 ],
 "c": 4,
-"k": "A justificativa cobre só o necessário. Cessada a resistência, o que excede é crime.",
+"k": "O suspeito já estava dominado. Dali em diante cada golpe é excesso, e de propósito.",
+"w": [
+"Culpado ou não, ninguém pode apanhar depois de preso.",
+"O dever acaba quando a pessoa está contida.",
+"Responde também no crime, além da corregedoria.",
+"Já não havia agressão a repelir.",
+""
+],
 "b": "CP, art. 23, parágrafo único"
 },
 {
@@ -643,7 +937,14 @@
 "responde por omissão de socorro."
 ],
 "c": 0,
-"k": "\"Quem, de qualquer modo, concorre para o crime\" incide nas penas dele.",
+"k": "Quem vigia faz parte do time. Responde pelo mesmo furto, na medida da sua culpa.",
+"w": [
+"",
+"Quem combina o crime não é testemunha dele.",
+"Não precisa pegar o objeto para participar.",
+"Receptação é comprar ou guardar coisa roubada por outro.",
+"Omissão de socorro é não ajudar quem está em perigo."
+],
 "b": "CP, art. 29"
 },
 {
@@ -658,7 +959,14 @@
 "exercício regular de direito"
 ],
 "c": 0,
-"k": "Agressão, na legítima defesa, é humana. Ataque espontâneo de animal é perigo.",
+"k": "O cão agiu sozinho. Bicho não comete agressão, comete perigo: estado de necessidade.",
+"w": [
+"",
+"Seria defesa se alguém tivesse atiçado o cão.",
+"Nenhuma lei obriga o pedestre a isso.",
+"O perigo atual afasta o crime.",
+"Não existe direito de matar cães por esporte ou vontade."
+],
 "b": "CP, arts. 24 e 25"
 },
 {
@@ -673,7 +981,14 @@
 "estado de necessidade"
 ],
 "c": 2,
-"k": "O cão é instrumento da agressão humana.",
+"k": "Agora o cão é a arma do dono. Há uma pessoa agredindo por trás, então é legítima defesa.",
+"w": [
+"Ele se defendeu na hora, não foi cobrar direito.",
+"Ele não tem dever legal de matar o cão.",
+"",
+"Ele só repeliu o ataque, sem exagero descrito.",
+"Seria isso se o cão atacasse por conta própria."
+],
 "b": "CP, art. 25"
 },
 {
@@ -688,7 +1003,14 @@
 "pode, com redução de pena"
 ],
 "c": 3,
-"k": "§ 1º do art. 24. O dever não exige sacrifício inútil, mas exige enfrentar o risco normal da função.",
+"k": "O fogo era controlável e ele tinha equipamento. Esse risco faz parte da profissão.",
+"w": [
+"A lei não fala em civis armados.",
+"O instinto existe, mas o dever fala mais alto.",
+"Ordem de chefe não apaga o dever da lei.",
+"",
+"Esse caso não dá direito nem à redução."
+],
 "b": "CP, art. 24, § 1º"
 },
 {
@@ -703,7 +1025,14 @@
 "coação irresistível"
 ],
 "c": 0,
-"k": "Dois interesses legítimos em conflito diante de perigo atual.",
+"k": "Os dois têm direito de viver e só cabe um. Não há agressor, há um perigo comum.",
+"w": [
+"",
+"Nenhuma lei manda empurrar.",
+"Não há um direito de empurrar alguém.",
+"O outro náufrago não é agressor injusto.",
+"Ninguém o obrigou: foi a situação de perigo."
+],
 "b": "CP, art. 24"
 },
 {
@@ -718,7 +1047,14 @@
 "é lícito por exercício regular de direito"
 ],
 "c": 1,
-"k": "Direito alheio também pode ser salvo.",
+"k": "Vida do filho contra o preço de um remédio, sem outra saída. A lei entende e afasta o crime.",
+"w": [
+"A desculpa vale para qualquer crime, inclusive furto.",
+"",
+"Nada na lei dobra essa pena.",
+"A farmácia não agrediu ninguém.",
+"Furtar não é um direito, é uma saída extrema."
+],
 "b": "CP, art. 24"
 },
 {
@@ -733,7 +1069,14 @@
 "responde por excesso doloso"
 ],
 "c": 4,
-"k": "Cessada a agressão, acaba a defesa.",
+"k": "Amarrado, o ladrão já não ataca. As pauladas são raiva, e isso é excesso de propósito.",
+"w": [
+"Ter sido vítima antes não libera a surra.",
+"Não havia mais perigo nenhum.",
+"A defesa acabou quando ele foi dominado.",
+"Responde no crime também.",
+""
+],
 "b": "CP, art. 23, p.ú."
 },
 {
@@ -748,7 +1091,14 @@
 "existe, pela agressão iminente"
 ],
 "c": 3,
-"k": "Iminente é o que está prestes a acontecer.",
+"k": "\"Mês que vem\" não é agora. Dá tempo de procurar a polícia, então não cabe revidar.",
+"w": [
+"Sem defesa, não há o que exceder.",
+"O lugar não muda o tempo da agressão.",
+"Ameaça é crime, mas se resolve com denúncia.",
+"",
+"Iminente é o soco que já está vindo."
+],
 "b": "CP, art. 25"
 },
 {
@@ -763,7 +1113,14 @@
 "recíproca"
 ],
 "c": 1,
-"k": "Putativa é a que só existe na mente do agente. A situação é tratada como erro.",
+"k": "A agressão só existia na cabeça dele. Putativa quer dizer imaginária.",
+"w": [
+"Preordenada é preparada antes, como a cerca elétrica.",
+"",
+"Sucessiva é reagir ao excesso do outro.",
+"Real é quando a agressão existe de verdade.",
+"Dois se defendendo ao mesmo tempo não existe."
+],
 "b": "CP, art. 20, § 1º"
 },
 {
@@ -778,7 +1135,14 @@
 "é legítima defesa contra o Estado"
 ],
 "c": 0,
-"k": "Só há legítima defesa contra agressão injusta.",
+"k": "Só se defende de agressão injusta. A prisão era legal, então ele não pode reagir a socos.",
+"w": [
+"",
+"É relevante, sim: resistência e lesão.",
+"Ninguém tem direito de socar o guarda.",
+"Prisão legal não é perigo que autorize agredir.",
+"O Estado agiu dentro da lei."
+],
 "b": "CP, arts. 25 e 329"
 },
 {
@@ -793,7 +1157,14 @@
 "prédio abandonado"
 ],
 "c": 2,
-"k": "Vale durante a prática de crimes e exige os requisitos do caput.",
+"k": "Lembre da cena: refém na mira e o agente que intervém. É disso que o parágrafo trata.",
+"w": [
+"Patrimônio cabe na defesa comum, não nesse parágrafo.",
+"Colega de folga cabe na regra geral, não nessa.",
+"",
+"O texto fala de vítima, pessoa.",
+"Um prédio não pode ser feito refém."
+],
 "b": "CP, art. 25, p.ú."
 },
 {
@@ -808,7 +1179,14 @@
 "observar os requisitos do caput"
 ],
 "c": 4,
-"k": "O texto começa com \"observados os requisitos previstos no caput\".",
+"k": "A regra do refém não é um passe livre. Valem os mesmos requisitos do começo do artigo.",
+"w": [
+"Vale para agente de segurança em geral.",
+"Refém na mira não espera papel assinado.",
+"A vítima não precisa autorizar o socorro.",
+"Tempo de carreira não aparece na lei.",
+""
+],
 "b": "CP, art. 25, p.ú."
 },
 {
@@ -823,7 +1201,14 @@
 "isenção de pena"
 ],
 "c": 4,
-"k": "Se a capacidade foi só diminuída, a pena pode ser reduzida de um a dois terços.",
+"k": "Foi obrigado a beber e perdeu toda a noção. Sem culpa, sem pena.",
+"w": [
+"Não é justo punir quem não teve escolha.",
+"Multa também é pena, e ele é isento.",
+"Redução só quando sobra alguma noção, e é de um a dois terços.",
+"Nada justifica aumentar.",
+""
+],
 "b": "CP, art. 28, §§ 1º e 2º"
 },
 {
@@ -838,7 +1223,14 @@
 "exclui a ilicitude"
 ],
 "c": 1,
-"k": "É a embriaguez preordenada, agravante genérica.",
+"k": "Beber para criar coragem é planejar o crime. Em vez de ajudar, piora a pena.",
+"w": [
+"Essa redução é da embriaguez acidental.",
+"",
+"Ele quis se embriagar e quis o crime.",
+"Ele planejou, então é doloso.",
+"Beber não torna a agressão permitida."
+],
 "b": "CP, arts. 28, II, e 61, II, l"
 },
 {
@@ -853,7 +1245,14 @@
 "é punido sem qualquer redução, por ser maior de idade"
 ],
 "c": 2,
-"k": "É o semi-imputável do parágrafo único do art. 26.",
+"k": "Tinha só parte da noção: responde, com pena de um a dois terços menor.",
+"w": [
+"O fato continua sendo crime na lei.",
+"Isento é quem não entendia nada.",
+"",
+"A doença não dá direito de cometer crime.",
+"A lei prevê a redução, mesmo sendo adulto."
+],
 "b": "CP, art. 26, p.ú."
 },
 {
@@ -868,7 +1267,14 @@
 "da prisão"
 ],
 "c": 0,
-"k": "Vale o momento do fato.",
+"k": "O que importa é a cabeça dele na hora do fato, não meses depois.",
+"w": [
+"",
+"Na sentença ele pode já estar curado ou pior.",
+"O interrogatório também vem depois.",
+"A denúncia é só o começo do processo.",
+"A prisão pode vir bem depois."
+],
 "b": "CP, art. 26"
 },
 {
@@ -883,7 +1289,14 @@
 "semi-imputável, pela idade"
 ],
 "c": 3,
-"k": "A maioridade penal começa no primeiro instante do dia do aniversário.",
+"k": "No dia do aniversário, já tem 18 desde a meia-noite. Não importa a hora em que nasceu.",
+"w": [
+"Não existe mês de tolerância.",
+"Com 18 anos, emancipação não faz diferença.",
+"A idade vale desde o começo do dia.",
+"",
+"Semi-imputável é por saúde mental, não por idade."
+],
 "b": "CP, arts. 10 e 27"
 },
 {
@@ -898,7 +1311,14 @@
 "imputável, se tiver emprego"
 ],
 "c": 0,
-"k": "O critério penal é só a idade.",
+"k": "Emancipar serve para assinar contrato, não para ir preso. Aos 17, continua no ECA.",
+"w": [
+"",
+"Não há meio-termo por idade.",
+"Casar também não conta.",
+"Os pais não podem mudar a idade penal.",
+"Ter emprego não conta."
+],
 "b": "CP, art. 27"
 },
 {
@@ -913,7 +1333,14 @@
 "coautor com a criança imputável"
 ],
 "c": 1,
-"k": "Ele se serve de pessoa inimputável como instrumento.",
+"k": "A criança foi só a ferramenta. O verdadeiro autor é quem a usou.",
+"w": [
+"A criança não comete crime no sentido penal, então ele é o principal.",
+"",
+"Usar a mão dos outros não livra ninguém.",
+"Ele planejou tudo, não apenas viu.",
+"A criança é inimputável."
+],
 "b": "CP, arts. 29 e 62, III"
 },
 {
@@ -928,7 +1355,14 @@
 "responde por infração de trânsito"
 ],
 "c": 3,
-"k": "Quem de qualquer modo concorre responde pelo crime.",
+"k": "Sem o carro, não havia fuga. Ele faz parte do plano e responde pelo roubo.",
+"w": [
+"Não precisa entrar: ajudar já basta.",
+"Receber a parte dele é irrelevante.",
+"Favorecimento é ajudar depois, sem combinar antes.",
+"",
+"É muito mais que uma multa."
+],
 "b": "CP, art. 29"
 },
 {
@@ -943,7 +1377,14 @@
 "não é partícipe, pela falta de contribuição"
 ],
 "c": 4,
-"k": "Mera ciência, sem ajuda nem dever de impedir, não é participação.",
+"k": "Saber não é participar. Ele não ajudou nem tinha obrigação de impedir.",
+"w": [
+"Sem participação, não há pena alguma.",
+"O silêncio só pesa em quem tem dever de agir.",
+"Omissão exige dever, e ele não tinha.",
+"Ele não usou ninguém como ferramenta.",
+""
+],
 "b": "CP, arts. 13, § 2º, 29 e 31"
 },
 {
@@ -958,7 +1399,14 @@
 "omissão sem relevância"
 ],
 "c": 2,
-"k": "Ele contribuiu e aderiu à vontade do outro.",
+"k": "Deixar o portão aberto é ajudar com um meio prático. É auxílio.",
+"w": [
+"Ele não desistiu, ele colaborou.",
+"Ele não impediu o furto.",
+"",
+"Ele não repeliu agressão nenhuma.",
+"Tem muita relevância: facilitou a entrada."
+],
 "b": "CP, art. 29"
 },
 {
@@ -973,7 +1421,14 @@
 "induzimento"
 ],
 "c": 4,
-"k": "Induzir cria a ideia; instigar reforça; auxiliar fornece meios.",
+"k": "Induzir é plantar a semente; instigar é regar a que já existe.",
+"w": [
+"Favorecer é ajudar depois do crime.",
+"Auxílio material é emprestar meios, como arma ou carro.",
+"Instigar é reforçar ideia que a pessoa já tinha.",
+"Coautor executa junto.",
+""
+],
 "b": "CP, arts. 29 e 31"
 },
 {
@@ -988,7 +1443,14 @@
 "coautor que executa o fato"
 ],
 "c": 2,
-"k": "Art. 29, § 1º.",
+"k": "Contribuiu pouco, pena menor. É o prêmio da participação pequena.",
+"w": [
+"Ser reincidente agrava, não reduz.",
+"O autor mediato domina tudo.",
+"",
+"O mandante é peça central.",
+"Quem executa não teve papel pequeno."
+],
 "b": "CP, art. 29, § 1º"
 },
 {
@@ -1003,7 +1465,14 @@
 "é punível pela metade"
 ],
 "c": 3,
-"k": "Art. 31: ajuste, determinação e auxílio não são puníveis se o crime não chega a ser tentado.",
+"k": "Plano que não saiu do papel, em regra, não é crime. Precisa começar a execução.",
+"w": [
+"Multa também depende de crime.",
+"Nada foi consumado.",
+"Tentativa exige ter começado.",
+"",
+"Não há meia pena para plano."
+],
 "b": "CP, art. 31"
 },
 {
@@ -1018,7 +1487,14 @@
 "encontro prévio"
 ],
 "c": 0,
-"k": "Basta aderir à vontade do outro. Não precisa haver acordo anterior.",
+"k": "É a sintonia entre eles: cada um sabe que colabora com o outro.",
+"w": [
+"",
+"Ninguém registra acordo de crime.",
+"Um pode agir até de graça.",
+"Desconhecidos também podem agir juntos.",
+"A adesão pode surgir na hora."
+],
 "b": "CP, art. 29; doutrina"
 },
 {
@@ -1033,7 +1509,14 @@
 "I, apenas"
 ],
 "c": 1,
-"k": "Quem provoca o perigo por vontade própria não pode alegá-lo.",
+"k": "A II é falsa: quem cria o perigo de propósito não pode usar essa desculpa.",
+"w": [
+"Inclui a II, que é falsa, e esquece a III.",
+"",
+"Inclui a II, que é falsa, e esquece a I.",
+"Não podem ser as três, porque a II é falsa.",
+"A I está certa, mas a III também está."
+],
 "b": "CP, arts. 23 a 25"
 },
 {
@@ -1048,7 +1531,14 @@
 "I e III, apenas"
 ],
 "c": 2,
-"k": "Emoção pode atenuar ou reduzir pena em casos previstos, nunca isentar por si só.",
+"k": "A I é falsa: emoção pode até aliviar a pena, mas não isenta.",
+"w": [
+"Inclui a I, que é falsa, e esquece a III.",
+"Não podem ser as três, porque a I é falsa.",
+"",
+"A III está certa, mas a II também está.",
+"Inclui a I, que é falsa, e esquece a II."
+],
 "b": "CP, arts. 27 e 28"
 },
 {
@@ -1063,7 +1553,14 @@
 "continua, pelo perigo passado"
 ],
 "c": 3,
-"k": "Agressão passada não autoriza defesa: é vingança.",
+"k": "Largou a faca e foi embora: acabou. Correr atrás é virar o agressor.",
+"w": [
+"Ter sido vítima antes não dá licença.",
+"Sem defesa, tudo é agressão nova.",
+"Imediata seria reagir durante o ataque.",
+"",
+"Perigo que passou não autoriza nada."
+],
 "b": "CP, art. 25"
 },
 {
@@ -1078,7 +1575,14 @@
 "turista estrangeiro"
 ],
 "c": 0,
-"k": "Profissões de segurança e salvamento têm dever legal.",
+"k": "O guarda foi treinado e é pago para enfrentar o risco. A lei cobra isso dele.",
+"w": [
+"",
+"O comerciante pode se salvar primeiro.",
+"O pedestre não tem esse dever.",
+"Estudar Direito não cria o dever.",
+"O turista também não."
+],
 "b": "CP, art. 24, § 1º"
 },
 {
@@ -1093,7 +1597,14 @@
 "lícita só se houver mandado"
 ],
 "c": 1,
-"k": "Qualquer do povo pode prender em flagrante.",
+"k": "Ele parou o ladrão sem exagero e esperou a guarda. Qualquer pessoa pode prender em flagrante.",
+"w": [
+"Ele repeliu um ataque na hora, não foi cobrar dívida.",
+"",
+"Trancar para entregar logo à guarda não é cárcere.",
+"Abuso de autoridade é de agente público.",
+"Flagrante dispensa mandado."
+],
 "b": "CP, arts. 23 e 25; CPP, art. 301"
 },
 {
@@ -1108,7 +1619,14 @@
 "afasta sempre a legítima defesa"
 ],
 "c": 0,
-"k": "Meio necessário é o disponível e suficiente naquele momento.",
+"k": "Se só havia o revólver, é ele o meio necessário. O que se exige é usar com moderação.",
+"w": [
+"",
+"Ninguém pede licença ao juiz para se defender.",
+"Não há crime se era o único meio.",
+"O tamanho do agressor não é requisito.",
+"\"Sempre\" erra: depende do que havia à mão."
+],
 "b": "CP, art. 25"
 },
 {
@@ -1123,7 +1641,14 @@
 "crime impossível"
 ],
 "c": 2,
-"k": "Agentes de segurança devem prender em flagrante.",
+"k": "Ele tinha de prender e usou só a força necessária. A lesão leve faz parte do dever cumprido.",
+"w": [
+"Perdão judicial é quando há crime e o juiz não pune.",
+"Arrepender-se é impedir o resultado do próprio crime.",
+"",
+"Sítio é medida de crise nacional.",
+"É o crime que não tinha como dar certo."
+],
 "b": "CP, art. 23, III; CPP, art. 301"
 },
 {
@@ -1138,7 +1663,14 @@
 "responderá apenas pelo excesso doloso."
 ],
 "c": 1,
-"k": "O parágrafo único do art. 23 vale para todas as excludentes. A conduta começa lícita e passa a ser punível no ponto em que ultrapassa o necessário.",
+"k": "A defesa começa certa, mas o que passa do necessário é crime. Vale para quem exagerou de propósito e para quem exagerou por descuido.",
+"w": [
+"O começo lícito não perdoa o exagero do final.",
+"",
+"Qualquer excesso conta, não só o que mata.",
+"A lei não dá esse desconto; ela manda responder pelo excesso.",
+"O excesso por descuido também é punido."
+],
 "b": "CP, art. 23, parágrafo único"
 },
 {
@@ -1153,7 +1685,14 @@
 "será aplicada a pena do crime mais grave, reduzida de um sexto a um terço."
 ],
 "c": 0,
-"k": "É a cooperação dolosamente distinta (art. 29, § 2º). A redução de 1/6 a 1/3 pertence à participação de menor importância (§ 1º).",
+"k": "Ele combinou o menor, então recebe a pena do menor. Se dava para prever o pior, ela sobe até a metade.",
+"w": [
+"",
+"O aumento vai até a metade e depende de ser previsível.",
+"Ele não fica isento, porque quis um crime, só que menor.",
+"Seria injusto punir pelo que ele não quis.",
+"A redução de um sexto a um terço é de quem teve participação pequena."
+],
 "b": "CP, art. 29, §§ 1º e 2º"
 },
 {
@@ -1168,7 +1707,14 @@
 "A doença mental isenta de pena, ainda que o agente entenda o caráter ilícito do fato."
 ],
 "c": 3,
-"k": "O art. 28 diz que emoção, paixão e embriaguez voluntária ou culposa não excluem a imputabilidade. A doença mental só isenta se o agente era inteiramente incapaz de entender ou de se determinar. Emancipação civil não muda a idade penal.",
+"k": "Ficou bêbado sem culpa nenhuma e perdeu toda a noção? A lei isenta. É o caso do sujeito dopado sem saber.",
+"w": [
+"Quem bebe porque quer assume o que faz depois.",
+"Casar muda a vida civil, não a idade penal.",
+"Emoção e paixão nunca excluem a imputabilidade, nem com laudo.",
+"",
+"Se ele entendia o que fazia, a doença não isenta."
+],
 "b": "CP, arts. 26 a 28"
 },
 {
@@ -1183,7 +1729,14 @@
 "responde pelo latrocínio, com a mesma pena do comparsa."
 ],
 "c": 2,
-"k": "É a cooperação dolosamente distinta. Se o resultado não fosse previsível, não haveria o aumento.",
+"k": "Rui topou só o furto. Recebe a pena do furto, e como o pior era previsível, ela sobe até a metade.",
+"w": [
+"Ele não matou por descuido: aderiu a um furto.",
+"O aumento existe porque o resultado era previsível.",
+"",
+"Quem ajuda responde, mesmo estando longe.",
+"Ele não quis a morte, então não leva a pena do comparsa."
+],
 "b": "CP, art. 29, § 2º"
 },
 {
@@ -1198,7 +1751,14 @@
 "responde em dobro, por embriaguez preordenada."
 ],
 "c": 3,
-"k": "Embriaguez completa por caso fortuito ou força maior e incapacidade total: isenção. Se a incapacidade fosse parcial, redução.",
+"k": "Foi dopado sem saber e não entendia nada. Não teve culpa nenhuma, então é isento.",
+"w": [
+"Culposa é quando a pessoa exagera na bebida por descuido.",
+"Ele não bebeu porque quis.",
+"Não faltou cuidado dele: foi vítima do outro.",
+"",
+"Preordenada é beber para criar coragem."
+],
 "b": "CP, art. 28, §§ 1º e 2º"
 },
 {
@@ -1213,7 +1773,14 @@
 "depende dos requisitos do caput do art. 25."
 ],
 "c": 4,
-"k": "O parágrafo único começa com \"observados os requisitos previstos no caput\": necessidade e moderação continuam exigidas.",
+"k": "O caso do refém não é cheque em branco. Continuam valendo as regras de sempre: agressão injusta, meio necessário, moderação.",
+"w": [
+"A lei fala em agente de segurança pública, não só em PM.",
+"O fato será apurado normalmente.",
+"A moderação continua obrigatória.",
+"Rendeu-se, acabou a agressão e a defesa.",
+""
+],
 "b": "CP, art. 25, parágrafo único"
 },
 {
@@ -1228,7 +1795,14 @@
 "comete dano culposo, por imprudência."
 ],
 "c": 3,
-"k": "Perigo atual, sacrifício de bem de menor valor para salvar a vida. Não há agressão humana a repelir.",
+"k": "Uma vida vale mais que um muro. Ele sacrificou o bem menor porque não tinha saída.",
+"w": [
+"Ninguém o agrediu, então não é legítima defesa.",
+"Não houve egoísmo: ele salvou uma vida.",
+"Se há estado de necessidade, não há crime nem pena.",
+"",
+"Não existe dano culposo no Código Penal."
+],
 "b": "CP, art. 24"
 },
 {
@@ -1243,7 +1817,14 @@
 "procedente, pois a fuga caracteriza agressão atual."
 ],
 "c": 0,
-"k": "A Lei 13.060 considera ilegítimo o uso de arma contra pessoa em fuga desarmada que não represente risco.",
+"k": "Nenhuma lei manda atirar em quem foge desarmado e sem perigo. Sem dever, não há essa desculpa.",
+"w": [
+"",
+"O passado do suspeito não autoriza tiro.",
+"Agentes públicos em geral também cumprem dever legal.",
+"Ordem ilegal do comandante não torna o tiro lícito.",
+"Correr de costas não é agredir."
+],
 "b": "CP, art. 23, III; Lei 13.060/2014, art. 2º, parágrafo único"
 },
 {
@@ -1258,7 +1839,14 @@
 "O excesso culposo na legítima defesa é punível."
 ],
 "c": 1,
-"k": "Emoção e paixão não excluem a imputabilidade (art. 28, I).",
+"k": "O comando pede a INCORRETA. Paixão não tira a responsabilidade de ninguém.",
+"w": [
+"Está correta: lei melhor para o réu volta no tempo.",
+"",
+"Está correta: quem devia agir e não agiu pode responder.",
+"Está correta: tentativa reduz de um a dois terços.",
+"Está correta: exagerar por descuido também é punido."
+],
 "b": "CP, arts. 2º, 13, 14, 23 e 28"
 },
 {
@@ -1273,7 +1861,14 @@
 "o ampara, se houver aviso prévio"
 ],
 "c": 1,
-"k": "A lei proíbe arma de fogo contra pessoa em fuga desarmada e sem risco imediato.",
+"k": "O dever do guarda é prender, não atirar em quem corre sem ameaçar. Sem dever, sem amparo.",
+"w": [
+"Vale para agentes públicos, não só juízes.",
+"",
+"O flagrante autoriza prender, não atirar.",
+"Fugir não é agredir.",
+"Avisar antes não torna o tiro necessário."
+],
 "b": "CP, art. 23, III; Lei 13.060/2014, art. 2º"
 },
 {
@@ -1288,7 +1883,14 @@
 "ninguém"
 ],
 "c": 0,
-"k": "Coação moral irresistível exclui a culpabilidade do coagido.",
+"k": "Com arma na cabeça do filho, ninguém escolhe. A culpa é de quem segura a arma.",
+"w": [
+"",
+"A empresa é a vítima do prejuízo.",
+"Não se podia exigir dela outra atitude.",
+"Só um deles agiu por vontade própria.",
+"Alguém responde: quem fez a ameaça."
+],
 "b": "CP, art. 22"
 },
 {
@@ -1303,7 +1905,14 @@
 "ambos, sempre"
 ],
 "c": 3,
-"k": "Obediência hierárquica a ordem não manifestamente ilegal.",
+"k": "A ordem parecia normal. Quem responde é quem mandou, não quem confiou.",
+"w": [
+"O corregedor não participou.",
+"O chefe sabia o que mandava.",
+"Ele não tinha como perceber o erro.",
+"",
+"Os dois só respondem se a ordem for claramente ilegal."
+],
 "b": "CP, art. 22"
 },
 {
@@ -1318,7 +1927,14 @@
 "reage a agressão humana injusta"
 ],
 "c": 4,
-"k": "No estado de necessidade há perigo e conflito entre direitos.",
+"k": "Pessoa atacando: legítima defesa. Perigo em geral: estado de necessidade.",
+"w": [
+"Agressão passada não serve.",
+"A moderação é exigida nela.",
+"O perigo é do estado de necessidade, e nem precisa ser natural.",
+"Vale para qualquer direito, próprio ou alheio.",
+""
+],
 "b": "CP, arts. 24 e 25"
 },
 {
@@ -1333,7 +1949,14 @@
 "a pena do homicídio inteira"
 ],
 "c": 2,
-"k": "Art. 29, § 2º, parte final.",
+"k": "Combinou lesão, leva pena de lesão. Como a morte era previsível, sobe até a metade.",
+"w": [
+"Ele quis bater, então responde.",
+"Um sexto é da participação pequena.",
+"",
+"O aumento vem porque dava para prever.",
+"Ele não quis matar, então não leva a pena inteira."
+],
 "b": "CP, art. 29, § 2º"
 },
 {
@@ -1348,7 +1971,14 @@
 "a pena da lesão combinada"
 ],
 "c": 4,
-"k": "Sem previsibilidade, não há o aumento.",
+"k": "Não dava para imaginar a morte. Fica só com a pena do que combinou.",
+"w": [
+"Seria punir pelo que ele não quis nem previu.",
+"Ele quis a lesão e responde por ela.",
+"Não existe média entre penas.",
+"Nada na lei dobra essa pena.",
+""
+],
 "b": "CP, art. 29, § 2º"
 },
 {
@@ -1363,7 +1993,14 @@
 "estado de necessidade, por perigo atual causado pelo invasor"
 ],
 "c": 0,
-"k": "Meios visíveis e moderados de proteção são aceitos. O excesso é punível.",
+"k": "São defesas prontas antes do ataque: cerca, caco de vidro no muro. Visíveis e moderadas, são aceitas.",
+"w": [
+"",
+"Ele quis proteger a casa, não ferir alguém.",
+"Ele instalou dentro das regras, sem descuido.",
+"Nenhum juiz mandou instalar.",
+"Não havia perigo atual na hora da instalação."
+],
 "b": "CP, arts. 23 e 25; doutrina"
 },
 {
@@ -1378,7 +2015,14 @@
 "O dever legal deve ser cumprido nos limites da lei."
 ],
 "c": 3,
-"k": "O perigo deve ser atual.",
+"k": "O comando pede a INCORRETA. O perigo tem de ser atual, não futuro.",
+"w": [
+"Está correta: vale defender outra pessoa.",
+"Está correta: usa-se só o meio que resolve.",
+"Está correta: descuido no exagero também conta.",
+"",
+"Está correta: passou do limite, vira excesso."
+],
 "b": "CP, arts. 23 a 25"
 },
 {
@@ -1393,7 +2037,14 @@
 "recíproca"
 ],
 "c": 1,
-"k": "O excesso é agressão injusta e permite reação. Duas legítimas defesas reais ao mesmo tempo não existem.",
+"k": "Uma vem depois da outra, por isso sucessiva. O primeiro agressor passa a poder se defender do exagero.",
+"w": [
+"Antecipada seria reagir antes da agressão.",
+"",
+"Não é um nome usado para esse caso.",
+"Putativa é a imaginária.",
+"As duas ao mesmo tempo não são possíveis."
+],
 "b": "CP, art. 25; doutrina"
 },
 {
@@ -1408,7 +2059,14 @@
 "advertência"
 ],
 "c": 1,
-"k": "A absolvição é chamada imprópria, porque impõe medida de segurança.",
+"k": "Ele precisa de tratamento, não de castigo. Por isso, medida de segurança.",
+"w": [
+"Multa é pena, e ele não recebe pena.",
+"",
+"Pena reduzida é para quem tinha parte da noção.",
+"Também é pena, só que alternativa.",
+"Advertência aparece no ECA e na lei de drogas."
+],
 "b": "CP, arts. 26 e 97"
 },
 {
@@ -1423,7 +2081,14 @@
 "a injustiça da agressão"
 ],
 "c": 0,
-"k": "Havia agressão ao patrimônio, mas o meio foi muito além do necessário.",
+"k": "Arma contra galinha furtada é canhão para matar mosca. Faltou o meio certo e a dose certa.",
+"w": [
+"",
+"Estava acontecendo naquele momento.",
+"Terceiro não é exigido na defesa.",
+"O patrimônio é um direito protegido.",
+"O furto era injusto, isso existia."
+],
 "b": "CP, art. 25"
 },
 {
@@ -1438,7 +2103,14 @@
 "não existe sem reunião prévia"
 ],
 "c": 2,
-"k": "O vínculo pode surgir na hora.",
+"k": "Na confusão, um adere ao outro sem combinar. Isso já basta para o concurso.",
+"w": [
+"Não existe papel nesse assunto.",
+"Cada um pode fazer uma parte diferente.",
+"",
+"A idade penal é 18, e não 21.",
+"A reunião prévia não é exigida."
+],
 "b": "CP, art. 29"
 },
 {
@@ -1453,7 +2125,14 @@
 "inimputabilidade e coação moral irresistível"
 ],
 "c": 4,
-"k": "Na culpabilidade o fato é ilícito, mas o agente não é censurável.",
+"k": "Na culpabilidade, o fato é errado, mas a pessoa não merece censura: é menor, doente ou foi forçada.",
+"w": [
+"As duas também estão na lista do art. 23.",
+"As duas excluem a ilicitude.",
+"As duas tornam o fato permitido.",
+"As duas excluem a ilicitude.",
+""
+],
 "b": "CP, arts. 22, 23 e 26"
 },
 {
@@ -1468,7 +2147,14 @@
 "estado de necessidade próprio"
 ],
 "c": 3,
-"k": "O dever legal é típico de agente público; ao particular cabe a defesa de outrem.",
+"k": "Ele protegeu outra pessoa de uma agressão. É defesa de terceiro.",
+"w": [
+"Ninguém lhe deu ordem de autoridade pública.",
+"Poder de polícia é da Administração.",
+"Dever legal é de agente público.",
+"",
+"Havia agressão humana, não simples perigo."
+],
 "b": "CP, art. 25"
 },
 {
@@ -1483,7 +2169,14 @@
 "no momento da sentença"
 ],
 "c": 0,
-"k": "É a teoria da actio libera in causa: livre na causa.",
+"k": "Ele escolheu beber já pensando no crime. A lei olha para aquele momento, em que era livre.",
+"w": [
+"",
+"O exame só mede o álcool.",
+"O interrogatório vem muito depois.",
+"Na prisão o crime já aconteceu.",
+"A sentença também é tarde demais."
+],
 "b": "CP, art. 28, II; doutrina"
 },
 {
@@ -1498,7 +2191,14 @@
 "admitida como atenuante"
 ],
 "c": 3,
-"k": "ADPF 779: a tese viola a dignidade, a vida e a igualdade.",
+"k": "Honra não se lava com sangue. O STF proibiu essa tese em qualquer fase.",
+"w": [
+"Nem no júri pode ser usada.",
+"Traição não autoriza matar.",
+"Não é excesso de defesa: não há defesa nenhuma.",
+"",
+"Também não serve para baixar pena."
+],
 "b": "STF, ADPF 779"
 }
 ]

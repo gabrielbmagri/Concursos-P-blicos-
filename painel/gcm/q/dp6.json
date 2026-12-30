@@ -13,7 +13,14 @@
 "maus-tratos."
 ],
 "c": 0,
-"k": "Se houver risco pessoal, o dever passa a ser pedir o socorro da autoridade pública.",
+"k": "Viu alguém ferido e podia ajudar sem se arriscar? Então tem de ajudar. Virar as costas é omissão de socorro.",
+"w": [
+"",
+"Prevaricação é de funcionário público, por interesse pessoal.",
+"Abandono é largar quem está sob o seu cuidado, como o próprio filho.",
+"Lesão culposa é machucar por descuido; aqui ele não machucou ninguém.",
+"Maus-tratos são de quem tem a pessoa sob sua guarda ou autoridade."
+],
 "b": "CP, art. 135"
 },
 {
@@ -28,7 +35,14 @@
 "violação de domicílio."
 ],
 "c": 2,
-"k": "É o \"stalking\" do art. 147-A. A palavra que decide é \"reiteradamente\": um ato isolado pode ser ameaça, mas não perseguição.",
+"k": "A palavra que decide é \"reiteradamente\". Seguir, vigiar e mandar mensagem sem parar é perseguição, o famoso stalking.",
+"w": [
+"A ameaça pode ser uma vez só; aqui há repetição.",
+"Sequestro é prender a pessoa num lugar.",
+"",
+"Constranger é obrigar alguém a fazer algo que a lei não manda.",
+"Violar domicílio é entrar na casa sem permissão."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -43,7 +57,14 @@
 "ameaça."
 ],
 "c": 3,
-"k": "Atinge o corpo ou a saúde, física ou mental. Dano recai sobre coisa.",
+"k": "Machucou o corpo ou prejudicou a saúde de alguém: lesão corporal.",
+"w": [
+"Dano é estragar coisa, não gente.",
+"Omissão é deixar de ajudar quem já está ferido.",
+"Perseguição atinge a liberdade, com repetição.",
+"",
+"Ameaça só promete o mal, não o faz."
+],
 "b": "CP, art. 129"
 },
 {
@@ -58,7 +79,14 @@
 "dano."
 ],
 "c": 2,
-"k": "O mal precisa ser injusto e grave. Dizer \"vou te processar\" não é ameaça.",
+"k": "Prometeu um mal injusto e grave, a sério: ameaça.",
+"w": [
+"Desacato é humilhar funcionário público no serviço.",
+"Lesão exige que a pessoa seja machucada.",
+"",
+"Omissão é não socorrer, e aqui ele prometeu fazer mal.",
+"Dano é estragar coisa alheia."
+],
 "b": "CP, art. 147"
 },
 {
@@ -73,7 +101,14 @@
 "pedir o socorro da autoridade pública."
 ],
 "c": 4,
-"k": "\"Ou não pedir, nesses casos, o socorro da autoridade pública\" também é crime.",
+"k": "Não dá para entrar no rio? Então ligue para o socorro. A lei aceita isso como ajuda.",
+"w": [
+"Foto não salva ninguém.",
+"A lei não obriga ninguém a arriscar a vida.",
+"Ir embora calado é justamente o crime.",
+"A família pode demorar, e o perigo é agora.",
+""
+],
 "b": "CP, art. 135"
 },
 {
@@ -88,7 +123,14 @@
 "129"
 ],
 "c": 0,
-"k": "129 é lesão; 147, ameaça.",
+"k": "135 é o artigo do socorro. Macete: 1-3-5, mão estendida para quem precisa.",
+"w": [
+"",
+"147 é a ameaça.",
+"121 é o homicídio.",
+"163 é o dano.",
+"129 é a lesão corporal."
+],
 "b": "CP, art. 135"
 },
 {
@@ -103,7 +145,14 @@
 "quinze dias a um mês"
 ],
 "c": 3,
-"k": "Se houver lesão grave, aumenta de metade; se houver morte, triplica.",
+"k": "É pena pequena: 1 a 6 meses, ou só multa. Ela cresce se houver lesão grave ou morte.",
+"w": [
+"6 meses a 2 anos é a pena da perseguição.",
+"2 a 5 anos é pena de crime bem mais grave.",
+"1 a 3 anos é muito acima do que a lei prevê.",
+"",
+"15 dias é o mínimo da desobediência, não deste crime."
+],
 "b": "CP, art. 135"
 },
 {
@@ -118,7 +167,14 @@
 "triplicada"
 ],
 "c": 4,
-"k": "Metade é para lesão grave.",
+"k": "Morreu porque ninguém ajudou? A pena triplica.",
+"w": [
+"A morte sempre pesa na pena.",
+"O dobro não aparece nesse artigo.",
+"Um terço não aparece nesse artigo.",
+"Metade é o aumento da lesão grave.",
+""
+],
 "b": "CP, art. 135, p.ú."
 },
 {
@@ -133,7 +189,14 @@
 "desconforto"
 ],
 "c": 2,
-"k": "Mesmo assim, é preciso pedir socorro à autoridade.",
+"k": "Você não é obrigado a virar herói. Havendo risco para si, basta pedir socorro.",
+"w": [
+"A lei não exige plateia para ajudar.",
+"Chuva incomoda, mas não põe você em risco.",
+"",
+"Pressa não é desculpa diante de uma vida.",
+"Desconforto não é perigo."
+],
 "b": "CP, art. 135"
 },
 {
@@ -148,7 +211,14 @@
 "apenas testemunha"
 ],
 "c": 1,
-"k": "Deixar uma bala na porta, por exemplo.",
+"k": "Uma bala deixada na porta fala mais que mil palavras. É um meio simbólico.",
+"w": [
+"Ninguém ameaça por documento oficial apenas.",
+"",
+"Telefone é só um exemplo de meio falado.",
+"Gravação é um meio possível, mas não o único.",
+"Testemunha é prova, não meio de ameaçar."
+],
 "b": "CP, art. 147"
 },
 {
@@ -163,7 +233,14 @@
 "leve"
 ],
 "c": 2,
-"k": "Injusto e grave.",
+"k": "O par é \"injusto e grave\". Se for bobagem ou direito de quem fala, não é ameaça.",
+"w": [
+"Pode ser dita em particular.",
+"Pode ser contra o corpo, a vida ou outro bem.",
+"",
+"Pode ser para depois, não só para já.",
+"Mal leve não assusta a ponto de ser crime."
+],
 "b": "CP, art. 147"
 },
 {
@@ -178,7 +255,14 @@
 "bullying"
 ],
 "c": 1,
-"k": "Bullying é intimidação sistemática (art. 146-A).",
+"k": "Stalking vem do inglês e quer dizer seguir à espreita. É a nossa perseguição.",
+"w": [
+"Hacking é invadir sistemas.",
+"",
+"Spoofing é fingir ser outro número ou endereço.",
+"Phishing é golpe para pescar senhas.",
+"Bullying é intimidação repetida, crime do art. 146-A."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -193,7 +277,14 @@
 "seis meses a dois anos, e multa"
 ],
 "c": 4,
-"k": "A violência psicológica tem a mesma pena.",
+"k": "Guarde: perseguição e violência psicológica têm a mesma pena, 6 meses a 2 anos e multa.",
+"w": [
+"1 a 3 anos é a ameaça no crime organizado.",
+"4 a 10 anos é pena de crimes como o roubo antigo.",
+"2 a 5 anos passa do previsto na forma simples.",
+"1 a 6 meses é a ameaça comum.",
+""
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -208,7 +299,14 @@
 "única"
 ],
 "c": 3,
-"k": "Um só ato não basta.",
+"k": "Perseguir é insistir. Tem de haver repetição.",
+"w": [
+"Ninguém precisa pagar para que seja crime.",
+"Muitas vezes é feita às claras.",
+"Ele persegue porque quer, não por descuido.",
+"",
+"Um ato só não forma perseguição."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -223,7 +321,14 @@
 "só a criança"
 ],
 "c": 0,
-"k": "O tipo diz \"causar dano emocional à mulher\".",
+"k": "O artigo é direto: dano emocional \"à mulher\". Só ela pode ser vítima.",
+"w": [
+"",
+"O idoso tem o Estatuto da Pessoa Idosa.",
+"O texto não fala em qualquer pessoa.",
+"Ser servidor não importa aqui.",
+"Criança tem proteção em outras leis."
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -238,7 +343,14 @@
 "aumentada de um sexto"
 ],
 "c": 1,
-"k": "§ 1º do art. 147.",
+"k": "Por ser contra a mulher em razão do gênero, a pena dobra.",
+"w": [
+"Era igual antes de 2024, mudou.",
+"",
+"Não vira multa: a pena fica mais pesada.",
+"A lei endureceu, não aliviou.",
+"Um sexto não aparece nesse artigo."
+],
 "b": "CP, art. 147, § 1º"
 },
 {
@@ -253,7 +365,14 @@
 "perseguição"
 ],
 "c": 4,
-"k": "Há reiteração e invasão da liberdade.",
+"k": "\"Todos os dias\" mostra a repetição, e o medo mostra o estrago. É perseguição.",
+"w": [
+"Receptação é ficar com coisa roubada.",
+"Desacato é ofender funcionário público.",
+"Dano é estragar coisa.",
+"Furto é levar coisa dos outros.",
+""
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -268,7 +387,14 @@
 "infratora"
 ],
 "c": 0,
-"k": "O artigo cita criança abandonada ou extraviada.",
+"k": "Extraviada é a criança perdida. Quem a vê precisa ajudar.",
+"w": [
+"",
+"O texto fala de estar perdida, não de abuso.",
+"Tutelada é a que tem tutor nomeado pelo juiz.",
+"Emancipada é a que ganhou capacidade civil antes dos 18.",
+"Infratora seria quem praticou ato proibido."
+],
 "b": "CP, art. 135"
 },
 {
@@ -283,7 +409,14 @@
 "ameaça simples"
 ],
 "c": 2,
-"k": "Art. 147-B.",
+"k": "Dano emocional à mulher é o coração do art. 147-B: violência psicológica.",
+"w": [
+"Roubo atinge o patrimônio, com violência ou ameaça.",
+"Omissão é deixar de socorrer.",
+"",
+"Prevaricação é de funcionário público.",
+"A ameaça não exige esse dano emocional."
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -298,7 +431,14 @@
 "a Administração Pública"
 ],
 "c": 3,
-"k": "Está no capítulo dos crimes contra a liberdade individual.",
+"k": "Quem vive ameaçado não dorme nem anda livre. A lei protege essa paz.",
+"w": [
+"Patrimônio é protegido no furto e no roubo.",
+"Fé pública é protegida contra falsificações.",
+"Meio ambiente tem lei própria, a 9.605.",
+"",
+"Administração é protegida contra corrupção e desacato."
+],
 "b": "CP, art. 147"
 },
 {
@@ -313,7 +453,14 @@
 "omissão de socorro"
 ],
 "c": 4,
-"k": "O tipo cita também quem está em grave e iminente perigo.",
+"k": "Ferido e sem ninguém por perto: é quem a lei do socorro protege.",
+"w": [
+"Receptação envolve coisa roubada.",
+"Dano atinge coisa, não pessoa.",
+"Resistência é contra ato legal de funcionário.",
+"Peculato envolve bem do serviço público.",
+""
+],
 "b": "CP, art. 135"
 },
 {
@@ -328,7 +475,14 @@
 "dano"
 ],
 "c": 1,
-"k": "O art. 147-A cita locomoção, integridade, liberdade e privacidade.",
+"k": "Ela nem consegue sair de casa em paz por causa dele. Com repetição, é perseguição.",
+"w": [
+"Concussão é funcionário exigir vantagem.",
+"",
+"Furto atinge o patrimônio.",
+"Desobediência é não cumprir ordem legal.",
+"Dano é estragar coisa."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -343,7 +497,14 @@
 "prisão simples"
 ],
 "c": 0,
-"k": "Caput do art. 147.",
+"k": "É das menores do Código: 1 a 6 meses, ou só multa.",
+"w": [
+"",
+"1 a 2 anos passa do previsto.",
+"1 a 3 anos é a do crime organizado.",
+"2 a 5 anos é pena de crime grave.",
+"Prisão simples é de contravenção."
+],
 "b": "CP, art. 147"
 },
 {
@@ -358,7 +519,14 @@
 "dobra"
 ],
 "c": 1,
-"k": "Concurso de duas ou mais pessoas.",
+"k": "Duas pessoas já formam o concurso. Metade a mais.",
+"w": [
+"Muda, sim: em grupo assusta mais.",
+"",
+"O triplo é da omissão de socorro com morte.",
+"Agir em dupla nunca diminui.",
+"O dobro não aparece nesse artigo."
+],
 "b": "CP, art. 147-A, § 1º, III"
 },
 {
@@ -373,7 +541,14 @@
 "omissão de socorro"
 ],
 "c": 2,
-"k": "A chantagem está na lista do art. 147-B.",
+"k": "\"Se me deixar, eu mostro as fotos.\" Chantagem está na lista do art. 147-B.",
+"w": [
+"Resistência é contra ato de funcionário.",
+"Lesão culposa é machucar por descuido.",
+"",
+"Receptação envolve coisa roubada.",
+"Omissão é não socorrer."
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -388,7 +563,14 @@
 "prestar assistência"
 ],
 "c": 4,
-"k": "A regra vale para qualquer pessoa.",
+"k": "Pode ajudar sem se arriscar? Então tem de ajudar.",
+"w": [
+"Ir embora é o próprio crime.",
+"O perigo é iminente, não dá para esperar.",
+"Socorrer é dever, não serviço pago.",
+"Filmar não tira ninguém do perigo.",
+""
+],
 "b": "CP, art. 135"
 },
 {
@@ -403,7 +585,14 @@
 "presumido"
 ],
 "c": 1,
-"k": "Grave e iminente perigo.",
+"k": "Iminente é o que está para acontecer já. O texto diz \"grave e iminente perigo\".",
+"w": [
+"Antigo já passou.",
+"",
+"Fiscal tem a ver com impostos.",
+"Remoto é distante, daria tempo de esperar.",
+"O perigo tem de ser real, não suposto."
+],
 "b": "CP, art. 135"
 },
 {
@@ -418,7 +607,14 @@
 "peculato"
 ],
 "c": 3,
-"k": "Esfera de liberdade ou privacidade.",
+"k": "\"Repetidamente\" e \"qualquer meio\" entregam a resposta: perseguição.",
+"w": [
+"Resistência é usar força contra ato legal.",
+"Roubo é tomar com violência ou ameaça.",
+"Dano é estragar coisa.",
+"",
+"Peculato é de funcionário com bem do cargo."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -433,7 +629,14 @@
 "perda da casa"
 ],
 "c": 0,
-"k": "6 meses a 2 anos, e multa.",
+"k": "Reclusão e multa juntas, igual à perseguição.",
+"w": [
+"",
+"Prisão simples é de contravenção.",
+"Advertência aparece no ECA e na lei de drogas.",
+"Expulsão não é pena do Código Penal para isso.",
+"Perder a casa não é pena desse crime."
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -448,7 +651,14 @@
 "permanente"
 ],
 "c": 3,
-"k": "Omissiva é a que consiste em não fazer.",
+"k": "O crime está em não fazer. Omitir é ficar parado quando devia agir.",
+"w": [
+"Ele ignora porque quer, não por descuido.",
+"Comissiva é o contrário: é fazer algo proibido.",
+"Omissão de socorro não admite tentativa.",
+"",
+"Permanente é o crime que dura no tempo."
+],
 "b": "CP, art. 135"
 },
 {
@@ -463,7 +673,14 @@
 "147-B"
 ],
 "c": 4,
-"k": "Violência psicológica contra a mulher.",
+"k": "147-B é a violência psicológica. Macete: 147 ameaça, 147-A persegue, 147-B abala.",
+"w": [
+"163 é o dano.",
+"329 é a resistência.",
+"135 é a omissão de socorro.",
+"155 é o furto.",
+""
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -478,7 +695,14 @@
 "profissional"
 ],
 "c": 2,
-"k": "\"Integridade física ou psicológica.\"",
+"k": "O medo atinge o corpo e a mente. A lei cita os dois: física ou psicológica.",
+"w": [
+"Dinheiro não está nesse artigo.",
+"Política não está nesse artigo.",
+"",
+"Religião não está nesse artigo.",
+"Carreira não está nesse artigo."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -493,7 +717,14 @@
 "a ameaça só pode ser praticada por escrito ou por meio eletrônico."
 ],
 "c": 1,
-"k": "O mal prometido deve ser injusto e grave. O crime é formal: consuma-se quando a vítima toma conhecimento, sem precisar que o mal ocorra.",
+"k": "Ameaça não precisa de fala. Um bilhete ou um gesto de arma já assusta do mesmo jeito.",
+"w": [
+"Processar alguém é um direito, então não é mal injusto.",
+"",
+"Pode ser por telefone, e testemunha não é exigida.",
+"Basta a vítima saber da ameaça; o mal não precisa acontecer.",
+"Vale falada também, não só escrita."
+],
 "b": "CP, art. 147"
 },
 {
@@ -508,7 +739,14 @@
 "a pena é aplicada em dobro, mas a ação penal depende de representação."
 ],
 "c": 3,
-"k": "Mudança da Lei 14.994/2024. Na ameaça comum, a ação continua dependendo de representação.",
+"k": "Contra a mulher, por ser mulher, a lei endureceu em 2024: pena em dobro e o caso anda sem depender da vítima.",
+"w": [
+"Não é um terço, e a ação nunca foi privada.",
+"Continua crime, e não vai para o Juizado Especial.",
+"Essa é a regra da ameaça comum.",
+"",
+"A pena está certa, mas a representação deixou de ser exigida."
+],
 "b": "CP, art. 147, §§ 1º e 2º"
 },
 {
@@ -523,7 +761,14 @@
 "violência psicológica contra a mulher, crime do art. 147-B do Código Penal."
 ],
 "c": 4,
-"k": "O art. 147-B lista ainda ameaça, constrangimento, manipulação, ridicularização e limitação do direito de ir e vir. É crime autônomo, além de forma de violência na Lei Maria da Penha.",
+"k": "Bater na alma também é crime. Humilhar e isolar a mulher até abalar o emocional dela é violência psicológica, art. 147-B.",
+"w": [
+"Injúria ofende a honra; aqui o alvo é o emocional da mulher.",
+"É crime desde 2021, não só caso de medida protetiva.",
+"Tortura exige sofrimento intenso com finalidades próprias da lei.",
+"Perseguição exige repetição e invasão da vida da vítima.",
+""
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -538,7 +783,14 @@
 "contra vizinho ou colega de trabalho."
 ],
 "c": 0,
-"k": "Também aumentam: contra mulher por razões da condição do sexo feminino e mediante concurso de duas ou mais pessoas ou com emprego de arma.",
+"k": "Vítimas mais frágeis, pena maior. Criança, adolescente e idoso aumentam a pena de metade.",
+"w": [
+"",
+"Horário e lugar não aumentam.",
+"A internet é um meio comum do crime e não aumenta.",
+"A situação do agente não conta.",
+"Ser vizinho ou colega não aparece na lista."
+],
 "b": "CP, art. 147-A, § 1º"
 },
 {
@@ -553,7 +805,14 @@
 "prejuízo financeiro."
 ],
 "c": 3,
-"k": "Com morte, a pena é triplicada.",
+"k": "São dois degraus: lesão grave, metade a mais; morte, o triplo.",
+"w": [
+"Com morte a pena triplica, não é metade.",
+"Lesão leve não está entre as causas de aumento.",
+"Ir embora já faz parte do próprio crime.",
+"",
+"Prejuízo em dinheiro não aumenta esse crime."
+],
 "b": "CP, art. 135, parágrafo único"
 },
 {
@@ -568,7 +827,14 @@
 "é infração administrativa, apurada pela guarda municipal."
 ],
 "c": 2,
-"k": "\"Reiteradamente e por qualquer meio\". Pena de reclusão de 6 meses a 2 anos e multa.",
+"k": "Duas marcas do stalking: tem de repetir e, em regra, a vítima precisa pedir o processo.",
+"w": [
+"Homem também pode ser vítima, e violência não é exigida.",
+"Pode ser na rua também, e por desconhecido.",
+"",
+"Um ato só não basta, e a representação é exigida.",
+"É crime, com reclusão, apurado pela polícia."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -583,7 +849,14 @@
 "contra servidor público, no exercício de sua função."
 ],
 "c": 1,
-"k": "As outras duas hipóteses: contra criança, adolescente ou idoso e contra mulher por razões da condição do sexo feminino.",
+"k": "Perseguir em grupo ou com arma assusta muito mais. Por isso aumenta de metade.",
+"w": [
+"Rede social é só um dos meios possíveis.",
+"",
+"Condenação anterior pesa como reincidência, não aqui.",
+"Noite e pouca luz não estão na lista.",
+"Servidor público não aparece entre as causas."
+],
 "b": "CP, art. 147-A, § 1º"
 },
 {
@@ -598,7 +871,14 @@
 "aumenta a pena de metade."
 ],
 "c": 4,
-"k": "Vale para IA ou outro recurso tecnológico que altere imagem ou som da vítima.",
+"k": "A tecnologia piora o estrago. Usar IA para mudar imagem ou voz da vítima aumenta a pena de metade.",
+"w": [
+"Muda, sim: há um aumento só para isso.",
+"A imagem é falsa, mas a humilhação é verdadeira.",
+"Dano qualificado é estragar coisa, não abalar pessoa.",
+"Contato físico não é exigido, e nada reduz a pena.",
+""
+],
 "b": "CP, art. 147-B, parágrafo único"
 },
 {
@@ -613,7 +893,14 @@
 "requisição do Ministro da Justiça."
 ],
 "c": 0,
-"k": "A exceção é a ameaça contra a mulher por razões da condição do sexo feminino.",
+"k": "Na ameaça comum, a vítima decide se quer o processo. Esse \"eu quero\" se chama representação.",
+"w": [
+"",
+"O delegado não autoriza nem impede a ação.",
+"Queixa é para crimes de ação privada, como a injúria.",
+"Incondicionada é só a ameaça contra a mulher por ser mulher.",
+"Ministro só entra em casos como crime contra o Presidente."
+],
 "b": "CP, art. 147, § 2º"
 },
 {
@@ -628,7 +915,14 @@
 "não configura ameaça, que exige palavras ditas ou escritas."
 ],
 "c": 2,
-"k": "\"Por palavra, escrito ou gesto, ou qualquer outro meio simbólico\".",
+"k": "Passar o dedo no pescoço olhando para alguém diz tudo sem palavras. Gesto também ameaça.",
+"w": [
+"Perseguição exige repetição, e foi uma vez só.",
+"É crime, não simples falta administrativa.",
+"",
+"O gesto assusta, mas não machuca o corpo.",
+"A lei aceita gesto e qualquer meio simbólico."
+],
 "b": "CP, art. 147"
 },
 {
@@ -643,7 +937,14 @@
 "omissão de socorro"
 ],
 "c": 4,
-"k": "Não se envolveu no acidente: aplica-se o CP.",
+"k": "Ele não causou nada, mas podia ajudar sem risco. Ir embora é omissão de socorro.",
+"w": [
+"É crime, sim: ajudar é dever de todos.",
+"Ele não feriu a vítima.",
+"Ele não prometeu mal nenhum.",
+"Ele não provocou a morte de ninguém.",
+""
+],
 "b": "CP, art. 135"
 },
 {
@@ -658,7 +959,14 @@
 "Código Eleitoral"
 ],
 "c": 2,
-"k": "O art. 304 do CTB trata do condutor envolvido no acidente.",
+"k": "Envolvido no acidente responde pela lei do trânsito, o art. 304 do CTB. Quem só passa responde pelo Código Penal.",
+"w": [
+"O Civil cuida da indenização, não do crime.",
+"O Tributário trata de impostos.",
+"",
+"O Desarmamento trata de armas.",
+"O Eleitoral trata de eleições."
+],
 "b": "CTB, art. 304"
 },
 {
@@ -673,7 +981,14 @@
 "comete lesão por omissão"
 ],
 "c": 3,
-"k": "Sem poder agir sem risco, cumpriu o dever de acionar a autoridade.",
+"k": "Ninguém é obrigado a entrar no meio de facas. Ele ligou para o 190 e fez a parte dele.",
+"w": [
+"Prevaricação é de funcionário público.",
+"Pedir ajuda à autoridade cumpre o dever.",
+"Favorecer é ajudar o criminoso a escapar.",
+"",
+"Ele não tinha dever especial nem causou a lesão."
+],
 "b": "CP, art. 135"
 },
 {
@@ -688,7 +1003,14 @@
 "há crime, pois todas deviam tocar no ferido"
 ],
 "c": 0,
-"k": "O dever é solidário: cumprido por um, aproveita aos demais.",
+"k": "O dever é de todos, mas basta que alguém o cumpra bem. A vítima já foi atendida.",
+"w": [
+"",
+"Esse crime não admite tentativa.",
+"Omissão de socorro não existe por descuido.",
+"Não há crime, então nada dobra.",
+"A lei quer o socorro feito, não que todos toquem nela."
+],
 "b": "CP, art. 135; doutrina"
 },
 {
@@ -703,7 +1025,14 @@
 "filmar e publicar a cena"
 ],
 "c": 1,
-"k": "A vida é bem indisponível.",
+"k": "Ela pode dizer não na hora do susto, mas a vida corre risco. O mínimo é chamar o socorro.",
+"w": [
+"Sair calado pode ser omissão.",
+"",
+"Papel assinado não resolve a emergência.",
+"Esperar o desmaio é arriscar a vida dela.",
+"Filmar não ajuda e ainda expõe a pessoa."
+],
 "b": "CP, art. 135"
 },
 {
@@ -718,7 +1047,14 @@
 "Não, por ser crime omissivo próprio"
 ],
 "c": 4,
-"k": "Ou a pessoa se omite, e o crime está consumado, ou ajuda.",
+"k": "Ou você ajuda, ou se omite. Não existe \"quase se omitiu\".",
+"w": [
+"Em nenhum caso há tentativa.",
+"A morte só aumenta a pena.",
+"O risco não cria a tentativa.",
+"A resposta é não, mas o motivo está errado: o crime é doloso.",
+""
+],
 "b": "CP, art. 135; doutrina"
 },
 {
@@ -733,7 +1069,14 @@
 "é extorsão"
 ],
 "c": 0,
-"k": "Buscar a Justiça é direito.",
+"k": "Ir à Justiça é direito de todos. Pode até assustar, mas não é um mal injusto.",
+"w": [
+"",
+"Sem ameaça, não há pena para dobrar.",
+"Foi dito uma vez, e é um direito.",
+"O medo sozinho não basta: o mal tem de ser injusto.",
+"Extorsão exige violência ou ameaça para ganho indevido."
+],
 "b": "CP, art. 147"
 },
 {
@@ -748,7 +1091,14 @@
 "independe de representação"
 ],
 "c": 1,
-"k": "Regra do § 2º. A exceção é a ameaça contra a mulher por razões de gênero.",
+"k": "É ameaça comum. O processo só anda se a vizinha quiser, por meio da representação.",
+"w": [
+"O dobro é só quando há razão de gênero.",
+"",
+"Não houve repetição, então não é perseguição.",
+"Áudio, bilhete ou fala: todos servem.",
+"Só dispensa quando é contra a mulher por ser mulher."
+],
 "b": "CP, art. 147, § 2º"
 },
 {
@@ -763,7 +1113,14 @@
 "condicionada, e a pena, reduzida"
 ],
 "c": 3,
-"k": "§§ 1º e 2º do art. 147.",
+"k": "Casa, ex-marido e ameaça: é violência de gênero. Pena em dobro e o processo não depende dela.",
+"w": [
+"Nunca é privada, e a pena não é simples.",
+"A pena está certa, mas a representação não é mais exigida.",
+"A ação está certa, mas a pena dobra.",
+"",
+"As duas partes estão erradas."
+],
 "b": "CP, art. 147"
 },
 {
@@ -778,7 +1135,14 @@
 "é arquivado na hora"
 ],
 "c": 2,
-"k": "Exceção criada pela Lei 14.994/2024.",
+"k": "A lei tirou esse peso das costas da vítima. O caso segue mesmo que ela não queira.",
+"w": [
+"Juizado cível não julga crime.",
+"Seis meses é o prazo da ameaça comum.",
+"",
+"Queixa é para crimes de ação privada.",
+"O arquivamento não depende da vontade dela."
+],
 "b": "CP, art. 147, § 2º"
 },
 {
@@ -793,7 +1157,14 @@
 "a vítima registra ocorrência"
 ],
 "c": 2,
-"k": "É crime formal. O mal não precisa se realizar.",
+"k": "Chegou ao ouvido da vítima, está consumado. O mal nem precisa acontecer.",
+"w": [
+"A prisão vem depois do crime.",
+"Se o mal acontecer, haverá outro crime.",
+"",
+"A denúncia é passo do processo.",
+"Registrar é só avisar a polícia."
+],
 "b": "CP, art. 147; doutrina"
 },
 {
@@ -808,7 +1179,14 @@
 "sem alteração"
 ],
 "c": 3,
-"k": "§ 1º, I: criança, adolescente ou idoso.",
+"k": "Adolescente está entre as vítimas que aumentam a pena de metade.",
+"w": [
+"Dobro é da ameaça contra a mulher.",
+"Vítima frágil nunca reduz.",
+"Um terço não aparece nesse artigo.",
+"",
+"A idade da vítima pesa, sim."
+],
 "b": "CP, art. 147-A, § 1º, I"
 },
 {
@@ -823,7 +1201,14 @@
 "pública incondicionada"
 ],
 "c": 0,
-"k": "§ 3º do art. 147-A.",
+"k": "Quem conduz é o Ministério Público, mas só depois que a vítima diz que quer.",
+"w": [
+"",
+"A Defensoria defende, não acusa.",
+"Na privada a própria vítima entra com a queixa.",
+"O juiz não começa processo sozinho.",
+"Incondicionada dispensaria a vontade da vítima."
+],
 "b": "CP, art. 147-A, § 3º"
 },
 {
@@ -838,7 +1223,14 @@
 "pela perseguição e pela violência"
 ],
 "c": 4,
-"k": "§ 2º: \"sem prejuízo das correspondentes à violência\".",
+"k": "São dois estragos: o sossego e o corpo. A lei manda somar.",
+"w": [
+"A agressão não fica de graça.",
+"Os dois fatos são crimes.",
+"As semanas de perseguição também contam.",
+"Ele foi muito além de ameaçar.",
+""
+],
 "b": "CP, art. 147-A, § 2º"
 },
 {
@@ -853,7 +1245,14 @@
 "Sim, só entre ex-companheiros"
 ],
 "c": 1,
-"k": "Mensagens, perfis falsos e ligações repetidas contam.",
+"k": "\"Por qualquer meio\" inclui o celular. Perfil falso e mensagens sem parar contam.",
+"w": [
+"O Código Penal vale também na internet.",
+"",
+"Contato físico não é exigido.",
+"Basta insistir, sem precisar invadir conta.",
+"Pode ser até um desconhecido."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -868,7 +1267,14 @@
 "configura ameaça"
 ],
 "c": 3,
-"k": "O núcleo do crime é a repetição.",
+"k": "Um e-mail chato não é perseguição. Falta a repetição.",
+"w": [
+"Para consumar, precisa haver repetição.",
+"Um ato isolado e inocente nem chega à tentativa.",
+"Não houve humilhação nem dano emocional.",
+"",
+"Ele não prometeu mal nenhum."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -883,7 +1289,14 @@
 "afasta o crime"
 ],
 "c": 2,
-"k": "§ 1º, III, junto do concurso de duas ou mais pessoas.",
+"k": "Arma na mão, medo dobrado, mas pena aumentada de metade.",
+"w": [
+"O dobro é da ameaça contra a mulher.",
+"Um sexto não aparece nesse artigo.",
+"",
+"A arma altera, sim, a pena.",
+"A arma piora, nunca afasta."
+],
 "b": "CP, art. 147-A, § 1º, III"
 },
 {
@@ -898,7 +1311,14 @@
 "violência psicológica contra a mulher"
 ],
 "c": 4,
-"k": "Art. 147-B, se não constituir crime mais grave.",
+"k": "Ele não deixou marca no corpo, deixou na mente. É violência psicológica.",
+"w": [
+"Há crime previsto, então não é fato sem punição.",
+"Não houve dano ao corpo descrito.",
+"Ele causou o mal, não deixou de socorrer.",
+"Foi muito mais que prometer um mal.",
+""
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -913,7 +1333,14 @@
 "afasta a ação penal"
 ],
 "c": 0,
-"k": "Parágrafo único: IA ou outro recurso que altere imagem ou som.",
+"k": "Voz clonada por IA engana e humilha. A lei aumenta a pena de metade.",
+"w": [
+"",
+"Tecnologia para humilhar nunca reduz.",
+"A lei criou um aumento só para isso.",
+"Continua violência psicológica, só que mais grave.",
+"A ação penal segue normalmente."
+],
 "b": "CP, art. 147-B, p.ú."
 },
 {
@@ -928,7 +1355,14 @@
 "culposo"
 ],
 "c": 1,
-"k": "Só se aplica quando não houver crime mais grave.",
+"k": "Subsidiário é o crime reserva: só entra em campo se não houver um mais grave.",
+"w": [
+"Hediondo depende de estar na lista da Lei 8.072.",
+"",
+"Militar está em outro Código.",
+"Permanente é o que dura no tempo, como o sequestro.",
+"Ele age de propósito, não por descuido."
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -943,7 +1377,14 @@
 "chantagem"
 ],
 "c": 2,
-"k": "O artigo cita também manipulação, ridicularização e limitação do direito de ir e vir.",
+"k": "O comando pede a exceção. Cobrar dívida na Justiça é direito, não violência.",
+"w": [
+"Está na lista: rebaixar a mulher.",
+"Está na lista: assustar para dominar.",
+"",
+"Está na lista: afastar dela amigos e família.",
+"Está na lista: \"se você sair, eu publico\"."
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -958,7 +1399,14 @@
 "I e II, apenas"
 ],
 "c": 3,
-"k": "Basta a promessa séria do mal.",
+"k": "A II é falsa: basta a promessa séria, o mal não precisa acontecer.",
+"w": [
+"A I está certa, mas a III também está.",
+"Não podem ser as três, porque a II é falsa.",
+"Inclui a II, que é falsa, e esquece a I.",
+"",
+"Inclui a II, que é falsa, e esquece a III."
+],
 "b": "CP, art. 147"
 },
 {
@@ -973,7 +1421,14 @@
 "II e III, apenas"
 ],
 "c": 4,
-"k": "É crime comum: qualquer pessoa pode cometer.",
+"k": "A I é falsa: qualquer pessoa pode cometer, não só médico.",
+"w": [
+"A II está certa, mas a III também está.",
+"Não podem ser as três, porque a I é falsa.",
+"Inclui a I, que é falsa, e esquece a III.",
+"Inclui a I, que é falsa, e esquece a II.",
+""
+],
 "b": "CP, art. 135"
 },
 {
@@ -988,7 +1443,14 @@
 "registrar a ocorrência e sair"
 ],
 "c": 1,
-"k": "Preserva-se a vida, sem agravar a lesão.",
+"k": "Primeiro a vida. Deixe o local seguro e chame o socorro médico.",
+"w": [
+"Documento se procura depois do atendimento.",
+"",
+"Esperar parente pode custar a vida dele.",
+"Mexer sem avaliar pode piorar uma fratura.",
+"Registrar e sair é deixá-lo sem ajuda."
+],
 "b": "CP, art. 135; Código de Conduta da ONU, art. 6"
 },
 {
@@ -1003,7 +1465,14 @@
 "perseguição ao consumidor"
 ],
 "c": 3,
-"k": "Condicionamento de atendimento emergencial. Fora do edital, mas aparece para confundir.",
+"k": "Primeiro atende, depois cobra. Exigir cheque na emergência tem crime só para isso, o 135-A.",
+"w": [
+"Existe um artigo especial para o hospital.",
+"Nenhuma liberdade de empresa vale mais que a vida.",
+"Ele condiciona o atendimento, não promete mal.",
+"",
+"Não há repetição nem vigilância."
+],
 "b": "CP, art. 135-A"
 },
 {
@@ -1018,7 +1487,14 @@
 "fato atípico, por falta de palavras"
 ],
 "c": 0,
-"k": "\"Qualquer outro meio simbólico.\"",
+"k": "Caixão com o nome dela na porta: o recado está dado, sem uma palavra.",
+"w": [
+"",
+"Ele criou o medo, não deixou de ajudar.",
+"\"Em qualquer caso\" erra: esse crime exige mulher e dano emocional.",
+"Nada foi estragado.",
+"Símbolo também conta."
+],
 "b": "CP, art. 147"
 },
 {
@@ -1033,7 +1509,14 @@
 "transação penal"
 ],
 "c": 1,
-"k": "Em contexto doméstico, cabem as medidas da Lei Maria da Penha.",
+"k": "Ela precisa de proteção já. A medida protetiva manda o ex ficar longe.",
+"w": [
+"Usucapião é ganhar imóvel pela posse.",
+"",
+"Fiança interessa ao preso, não à vítima.",
+"Registro de marca é assunto de empresa.",
+"Transação é acordo que não cabe nesse contexto."
+],
 "b": "CP, art. 147-A; Lei 11.340/2006, art. 22"
 },
 {
@@ -1048,7 +1531,14 @@
 "permanente, e exige reiteração da conduta"
 ],
 "c": 3,
-"k": "Se ocorre lesão grave ou morte, a pena só aumenta.",
+"k": "Basta não ajudar diante do perigo. A morte não precisa acontecer.",
+"w": [
+"Ele deixa de ajudar porque quer.",
+"Qualquer pessoa pode cometer.",
+"A morte só aumenta a pena, não é exigida.",
+"",
+"Uma omissão só já basta."
+],
 "b": "CP, art. 135"
 },
 {
@@ -1063,7 +1553,14 @@
 "o procedimento não segue"
 ],
 "c": 4,
-"k": "A representação é condição para a ação penal.",
+"k": "Sem o \"eu quero\" da vítima, o caso para. Ela precisa saber disso.",
+"w": [
+"O dobro depende do gênero, não da representação.",
+"O juiz não age sozinho.",
+"Sem representação, nem o processo começa.",
+"Desacato é ofensa a funcionário.",
+""
+],
 "b": "CP, art. 147, § 2º; CPP, art. 5º, § 4º"
 },
 {
@@ -1078,7 +1575,14 @@
 "exercício de direito"
 ],
 "c": 2,
-"k": "O socorro deve ser imediato e útil.",
+"k": "Ajudar tarde de propósito é quase não ajudar. O socorro tem de ser imediato.",
+"w": [
+"Ele não repeliu agressão.",
+"Arrepender-se é reparar o dano de um crime.",
+"",
+"Desistir é parar um crime no meio.",
+"Atrasar socorro não é direito de ninguém."
+],
 "b": "CP, art. 135"
 },
 {
@@ -1093,7 +1597,14 @@
 "apenas homem maior"
 ],
 "c": 1,
-"k": "A lei não limita o autor.",
+"k": "A vítima é só a mulher, mas quem agride pode ser qualquer um, até a sogra ou a chefe.",
+"w": [
+"Cargo público não é exigido.",
+"",
+"Não se limita ao pai.",
+"Não se limita ao casamento.",
+"Mulher também pode ser autora."
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -1108,7 +1619,14 @@
 "alcança o caso, pois cita criança extraviada"
 ],
 "c": 4,
-"k": "Se não puder cuidar, deve acionar a autoridade.",
+"k": "Criança perdida é criança extraviada. Quem vê tem de ajudar ou chamar quem ajude.",
+"w": [
+"Qualquer pessoa responde, não só servidor.",
+"O tempo não importa.",
+"O dever é de todos, não só de parentes.",
+"A criança perdida não precisa estar ferida.",
+""
+],
 "b": "CP, art. 135"
 },
 {
@@ -1123,7 +1641,14 @@
 "omissão de socorro"
 ],
 "c": 0,
-"k": "Recurso que altera imagem: aumento de metade. Pode haver outro crime mais grave conforme o conteúdo.",
+"k": "Houve dano emocional e imagem falsa feita por computador: violência psicológica com metade a mais.",
+"w": [
+"",
+"Ele não prometeu mal, ele já o causou.",
+"Perseguição exige repetição.",
+"Dano é estragar coisa.",
+"Ele agiu contra ela, não deixou de socorrer."
+],
 "b": "CP, art. 147-B, p.ú."
 },
 {
@@ -1138,7 +1663,14 @@
 "não responde, pois estava de folga e sem dever funcional de agir."
 ],
 "c": 1,
-"k": "O dever do art. 135 é de qualquer pessoa. A pena aumenta de metade se resulta lesão grave e triplica se resulta morte.",
+"k": "Ajudar é dever de todo mundo, de farda ou de folga. Como a vítima morreu, a pena triplica.",
+"w": [
+"Ele não causou a morte por descuido, ele deixou de ajudar.",
+"",
+"Metade é quando resulta lesão grave; com morte, triplica.",
+"Não precisa conhecer a vítima nem ter causado o fato.",
+"A folga não tira o dever que é de qualquer pessoa."
+],
 "b": "CP, art. 135, parágrafo único"
 },
 {
@@ -1153,7 +1685,14 @@
 "multa, apenas."
 ],
 "c": 3,
-"k": "É a ameaça especial, incluída em 2026 pelo marco legal do combate ao crime organizado.",
+"k": "Ameaça ligada ao crime organizado é muito mais grave que a de vizinho. Por isso, 1 a 3 anos de reclusão.",
+"w": [
+"Essa é a pena da ameaça comum.",
+"6 a 12 é pena de crime bem mais pesado.",
+"Detenção curta não combina com crime organizado.",
+"",
+"Há prisão prevista, não só multa."
+],
 "b": "CP, art. 147-C"
 },
 {
@@ -1168,7 +1707,14 @@
 "O crime exige que a vítima morra ou sofra lesão corporal de natureza grave."
 ],
 "c": 1,
-"k": "Garante: art. 13, § 2º. Pessoa comum: art. 135. Por isso o guarda em serviço, com dever de agir, pode ter responsabilidade maior.",
+"k": "Quem tem o dever de agir, como o guarda em serviço, pode responder pela própria morte da vítima. O art. 135 é para o cidadão comum.",
+"w": [
+"Qualquer pessoa pode cometer esse crime.",
+"",
+"A lei cita, sim, a criança extraviada.",
+"Se há risco, chamar a autoridade cumpre o dever.",
+"Basta não ajudar; a morte só aumenta a pena."
+],
 "b": "CP, arts. 13, § 2º, e 135"
 },
 {
@@ -1183,7 +1729,14 @@
 "homicídio consumado."
 ],
 "c": 0,
-"k": "O que define é a intenção: havia vontade de matar, e o resultado não veio por circunstância alheia.",
+"k": "Olhe a intenção. Queriam matar e não conseguiram: tentativa de homicídio.",
+"w": [
+"",
+"Esse crime não admite tentativa, e a vítima não morreu.",
+"A lesão foi o que sobrou, mas a vontade era matar.",
+"Eles atacaram, não deixaram de socorrer.",
+"Consumado só com a morte."
+],
 "b": "CP, arts. 14, II, e 121"
 },
 {
@@ -1198,7 +1751,14 @@
 "configura perseguição, por perturbar de forma reiterada a liberdade e a privacidade."
 ],
 "c": 4,
-"k": "Basta, \"de qualquer forma\", invadir ou perturbar a esfera de liberdade ou privacidade, reiteradamente. Sendo mulher por razões da condição do sexo feminino, há aumento.",
+"k": "Semanas de mensagens, vigília e perseguição tiram o sossego de qualquer um. Não precisa ameaça nem tapa.",
+"w": [
+"É crime: basta perturbar a liberdade de forma repetida.",
+"Lesão exige dano ao corpo ou à saúde comprovado.",
+"Desobediência é contra ordem de funcionário público.",
+"Omissão é não ajudar quem está em perigo.",
+""
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -1213,7 +1773,14 @@
 "ameaça por omissão"
 ],
 "c": 0,
-"k": "O garantidor responde pelo resultado, não pelo art. 135.",
+"k": "O guarda é garantidor: a lei conta com ele. Se deixa morrer aceitando isso, responde pela morte.",
+"w": [
+"",
+"Ele aceitou a morte, não foi só descuido.",
+"Esse é o crime do cidadão comum.",
+"Morreu alguém: é muito mais que falhar no serviço.",
+"Ele não prometeu mal nenhum."
+],
 "b": "CP, arts. 13, § 2º, e 121"
 },
 {
@@ -1228,7 +1795,14 @@
 "a ameaça exige reiteração; a perseguição pode ser ato único"
 ],
 "c": 1,
-"k": "Ameaça: 1 a 6 meses ou multa. Perseguição: 6 meses a 2 anos e multa.",
+"k": "Ameaça cabe em uma frase. Perseguição é novela, precisa de capítulos.",
+"w": [
+"É o contrário: a perseguição tem pena maior.",
+"",
+"Pode ser entre desconhecidos.",
+"Nenhuma das duas exige ferimento.",
+"Está invertido."
+],
 "b": "CP, arts. 147 e 147-A"
 },
 {
@@ -1243,7 +1817,14 @@
 "Vítima estrangeira"
 ],
 "c": 4,
-"k": "A nacionalidade não aparece no § 1º.",
+"k": "O comando quer a que NÃO aumenta. Ser estrangeiro não está na lista.",
+"w": [
+"Está na lista, junto com criança e adolescente.",
+"Está na lista, junto com o concurso de pessoas.",
+"Está na lista, ligada à violência de gênero.",
+"Está na lista: duas pessoas já bastam.",
+""
+],
 "b": "CP, art. 147-A, § 1º"
 },
 {
@@ -1258,7 +1839,14 @@
 "perseguição com aumento"
 ],
 "c": 2,
-"k": "Ato único, com promessa de mal grave, por razões de gênero.",
+"k": "Uma vez só e com promessa de morte: ameaça. Como é por ser mulher, pena em dobro.",
+"w": [
+"Ele não deixou de socorrer ninguém.",
+"Não ficou provado o dano emocional.",
+"",
+"Não houve sofrimento intenso com fim de tortura.",
+"Faltou a repetição para ser perseguição."
+],
 "b": "CP, art. 147, § 1º"
 },
 {
@@ -1273,7 +1861,14 @@
 "2 anos"
 ],
 "c": 3,
-"k": "Pena em dobro.",
+"k": "Conta fácil: 6 meses vezes 2 dá 12 meses, 1 ano.",
+"w": [
+"7 meses seria aumento de um sexto.",
+"9 meses seria aumento de metade.",
+"8 meses seria aumento de um terço.",
+"",
+"2 anos seria quatro vezes a pena."
+],
 "b": "CP, art. 147, § 1º"
 },
 {
@@ -1288,7 +1883,14 @@
 "7 meses"
 ],
 "c": 0,
-"k": "Metade de 6 é 3. Total de 9 meses.",
+"k": "Metade de 6 é 3. Some: 9 meses.",
+"w": [
+"",
+"12 meses seria o dobro.",
+"18 meses seria o triplo.",
+"8 meses seria aumento de um terço.",
+"7 meses seria aumento de um sexto."
+],
 "b": "CP, art. 147-A, § 1º"
 },
 {
@@ -1303,7 +1905,14 @@
 "24 meses"
 ],
 "c": 0,
-"k": "Triplica 6 meses.",
+"k": "Com morte triplica: 6 vezes 3 dá 18 meses.",
+"w": [
+"",
+"6 meses é a pena sem aumento.",
+"9 meses é o caso de lesão grave.",
+"12 meses seria o dobro.",
+"24 meses seria quatro vezes."
+],
 "b": "CP, art. 135, p.ú."
 },
 {
@@ -1318,7 +1927,14 @@
 "9 meses"
 ],
 "c": 4,
-"k": "Aumento de metade: 6 mais 3.",
+"k": "Lesão grave aumenta de metade: 6 mais 3 dá 9 meses.",
+"w": [
+"12 meses seria o dobro.",
+"8 meses seria aumento de um terço.",
+"7 meses seria aumento de um sexto.",
+"18 meses é o caso de morte.",
+""
+],
 "b": "CP, art. 135, p.ú."
 },
 {
@@ -1333,7 +1949,14 @@
 "entre vizinhos de condomínio"
 ],
 "c": 1,
-"k": "A ameaça comum tem detenção de 1 a 6 meses.",
+"k": "O 147-C nasceu em 2026 para a ameaça ligada ao crime organizado.",
+"w": [
+"Colega que ameaça colega cai na ameaça comum.",
+"",
+"No trânsito vale a regra comum ou o CTB.",
+"Menor de 18 responde pelo ECA.",
+"Briga de vizinho também é ameaça comum."
+],
 "b": "CP, art. 147-C"
 },
 {
@@ -1348,7 +1971,14 @@
 "ambos tratam só de medidas protetivas"
 ],
 "c": 3,
-"k": "O art. 7º, II, conceitua. A pena está no art. 147-B.",
+"k": "A Maria da Penha explica o que é a violência; o Código Penal diz qual é a pena.",
+"w": [
+"Eles se completam, não brigam.",
+"A lei continua valendo inteira.",
+"Está invertido.",
+"",
+"O Código cria crime e pena."
+],
 "b": "CP, art. 147-B; Lei 11.340/2006, art. 7º, II"
 },
 {
@@ -1363,7 +1993,14 @@
 "transforma o fato em injúria"
 ],
 "c": 2,
-"k": "O tipo inclui \"de qualquer forma, invadindo ou perturbando sua esfera de liberdade ou privacidade\".",
+"k": "Ela pediu para parar e ele continuou. Mesmo com palavras doces, a insistência tira o sossego.",
+"w": [
+"Deixa de ser elogio quando ela já disse não.",
+"A lei não exige ameaça, muito menos escrita.",
+"",
+"A arma só aumenta a pena, não é exigida.",
+"Ele não ofendeu a honra dela."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -1378,7 +2015,14 @@
 "30 dias, contados do fato"
 ],
 "c": 3,
-"k": "É prazo decadencial.",
+"k": "São 6 meses, e o relógio só começa quando a vítima descobre quem foi.",
+"w": [
+"1 ano não é o prazo, e não conta do fato.",
+"2 anos não existe para a representação.",
+"3 meses é errado, e a denúncia vem depois dela.",
+"",
+"30 dias não é o prazo da lei."
+],
 "b": "CP, arts. 103 e 147, § 2º"
 },
 {
@@ -1393,7 +2037,14 @@
 "exige exame psiquiátrico"
 ],
 "c": 2,
-"k": "A emoção não exclui a imputabilidade, e a intenção de intimidar pode existir.",
+"k": "Raiva explica, mas não desculpa. Se assustou de verdade, pode ser crime.",
+"w": [
+"Emoção não isenta de pena.",
+"Desacato é contra funcionário público.",
+"",
+"\"Sempre\" erra: a raiva não apaga o crime.",
+"Raiva não é doença mental."
+],
 "b": "CP, arts. 28, I, e 147"
 },
 {
@@ -1408,7 +2059,14 @@
 "por omissão e por ameaça"
 ],
 "c": 2,
-"k": "Quem quer ferir ou matar não responde também por não socorrer a própria vítima.",
+"k": "Ele quis atingir a pessoa. Não ajudar é parte do mesmo plano, então não se soma.",
+"w": [
+"Foi de propósito, não por descuido.",
+"Ele fez muito mais que não ajudar.",
+"",
+"Se viver, ainda há lesão ou tentativa.",
+"Ele não prometeu: ele fez."
+],
 "b": "CP, arts. 121, 129 e 135; doutrina"
 },
 {
@@ -1423,7 +2081,14 @@
 "a qualquer tempo"
 ],
 "c": 0,
-"k": "Regra geral do CP e do CPP. Na Lei Maria da Penha, a renúncia é perante o juiz, antes do recebimento da denúncia.",
+"k": "A vítima pode voltar atrás só até a denúncia ser oferecida. Depois, o processo segue sozinho.",
+"w": [
+"",
+"A prisão não é o marco da lei.",
+"Pode, desde que seja antes da denúncia.",
+"Na sentença já é tarde.",
+"Há limite de tempo."
+],
 "b": "CP, art. 102; CPP, art. 25"
 },
 {
@@ -1438,7 +2103,14 @@
 "A violência psicológica do art. 147-B pode ter homem como vítima."
 ],
 "c": 4,
-"k": "O art. 147-B protege só a mulher.",
+"k": "O comando pede a INCORRETA. O art. 147-B protege só a mulher.",
+"w": [
+"Está correta: homem também pode ser ameaçado.",
+"Está correta: basta estar em perigo.",
+"Está correta: qualquer um pode ser ferido.",
+"Está correta: qualquer pessoa pode ser perseguida.",
+""
+],
 "b": "CP, art. 147-B"
 },
 {
@@ -1453,7 +2125,14 @@
 "isenta por ser em grupo"
 ],
 "c": 2,
-"k": "O dolo é perseguir reiteradamente. O grupo ainda aumenta a pena.",
+"k": "Brincadeira só tem graça quando os dois riem. Eles sabiam que incomodavam e continuaram.",
+"w": [
+"\"Sempre\" erra: eles tinham consciência.",
+"Eles agiram porque quiseram, não por descuido.",
+"",
+"Perseguição é crime, não contravenção.",
+"Estar em grupo aumenta a pena."
+],
 "b": "CP, art. 147-A"
 },
 {
@@ -1468,7 +2147,14 @@
 "aplica-se só a multa"
 ],
 "c": 0,
-"k": "A ameaça é um dos meios listados no art. 147-B. O caso concreto pode mudar a solução.",
+"k": "A ameaça foi só a ferramenta. O crime maior, a violência psicológica, engole o menor.",
+"w": [
+"",
+"Continua havendo crime.",
+"\"Sempre\" erra: a ameaça aqui foi só o meio.",
+"O 135 é omissão de socorro.",
+"Há pena de reclusão, não só multa."
+],
 "b": "CP, arts. 147 e 147-B"
 },
 {
@@ -1483,7 +2169,14 @@
 "o aumento por uso de arma"
 ],
 "c": 3,
-"k": "A exceção é a ameaça contra mulher por razões de gênero.",
+"k": "Nas duas, em regra, a vítima precisa pedir o processo.",
+"w": [
+"A ameaça comum tem detenção.",
+"Homem também pode ser vítima das duas.",
+"Só a perseguição exige repetição.",
+"",
+"A arma só aumenta a perseguição."
+],
 "b": "CP, arts. 147, § 2º, e 147-A, § 3º"
 },
 {
@@ -1498,7 +2191,14 @@
 "por ameaça"
 ],
 "c": 1,
-"k": "Sem culpa pelo acidente, resta a omissão.",
+"k": "Ele não teve culpa do acidente, mas tinha de ajudar ou chamar ajuda. Fugiu, omitiu socorro.",
+"w": [
+"Não há repetição nem vigilância.",
+"",
+"Ele não quis ferir ninguém.",
+"Sem culpa, não há lesão culposa.",
+"Ele não prometeu mal a ninguém."
+],
 "b": "CP, art. 135"
 }
 ]
