@@ -13,7 +13,14 @@
 "igual (=)."
 ],
 "c": 4,
-"k": "O cifrão serve para fixar linha ou coluna na referência absoluta.",
+"k": "O igual é o \"ei, Excel, faça a conta!\". Sem ele, o que você digitou vira só texto.",
+"w": [
+"O arroba não abre fórmula na prova.",
+"O cifrão trava linha ou coluna.",
+"A porcentagem só divide o número por 100.",
+"A cerquilha aparece quando a coluna está estreita.",
+""
+],
 "b": "Excel"
 },
 {
@@ -28,7 +35,14 @@
 "célula."
 ],
 "c": 4,
-"k": "O endereço junta coluna e linha: B3 é coluna B, linha 3.",
+"k": "Como na batalha naval: B com 3 dá a casinha B3.",
+"w": [
+"Guia é a aba de uma planilha ou de comandos.",
+"Faixa é um grupo de várias células.",
+"Pasta é o arquivo inteiro.",
+"Gráfico é o desenho dos dados.",
+""
+],
 "b": "Excel, conceitos"
 },
 {
@@ -43,7 +57,14 @@
 "símbolos."
 ],
 "c": 3,
-"k": "E as linhas, por números.",
+"k": "Coluna é letra, em cima: A, B, C.",
+"w": [
+"Número é das linhas, na lateral.",
+"Você pode escrever um nome na célula, mas a coluna segue com letra.",
+"Cor é só enfeite que você aplica.",
+"",
+"Símbolo não identifica coluna."
+],
 "b": "Excel, conceitos"
 },
 {
@@ -58,7 +79,14 @@
 "$5C."
 ],
 "c": 2,
-"k": "Primeiro a coluna, depois a linha.",
+"k": "Primeiro a letra, depois o número: C5. Como no jogo de batalha naval.",
+"w": [
+"Dois-pontos é para intervalo, como C1:C5.",
+"Inverteu: a letra vem antes.",
+"",
+"Esse formato não é o padrão do Excel.",
+"O cifrão não corrige a ordem trocada."
+],
 "b": "Excel, endereços"
 },
 {
@@ -73,7 +101,14 @@
 "MAIOR."
 ],
 "c": 1,
-"k": "=MÁXIMO(A1:A10). A função MAIOR existe, mas pede também a posição desejada.",
+"k": "Quer o maior? MÁXIMO.",
+"w": [
+"TOPO não é função do Excel.",
+"",
+"MÉDIA dá o valor do meio da conta.",
+"SOMA junta todos os valores.",
+"MAIOR existe, mas você precisa dizer se quer o 1º, o 2º..."
+],
 "b": "Excel, funções"
 },
 {
@@ -88,7 +123,14 @@
 "BASE."
 ],
 "c": 3,
-"k": "=MÍNIMO(A1:A10).",
+"k": "Quer o menor? MÍNIMO.",
+"w": [
+"SOMASE soma com condição.",
+"CONT.NÚM conta quantos números há.",
+"MENOS não é função do Excel.",
+"",
+"BASE converte números, não acha o menor."
+],
 "b": "Excel, funções"
 },
 {
@@ -103,7 +145,14 @@
 ".xlsx."
 ],
 "c": 4,
-"k": ".xlsm é a versão com macros.",
+"k": "\"xls\" é a planilha do Excel; o x final marca o formato novo.",
+"w": [
+".docx é texto do Word.",
+".txt é texto simples.",
+".exe é programa.",
+".pptx é apresentação do PowerPoint.",
+""
+],
 "b": "Excel, arquivos"
 },
 {
@@ -118,7 +167,14 @@
 "/"
 ],
 "c": 0,
-"k": "/ divide, ^ eleva à potência e & junta textos.",
+"k": "O asterisco é o vezes do Excel.",
+"w": [
+"",
+"O circunflexo é potência.",
+"A letra x é lida como texto.",
+"O & junta textos.",
+"A barra é divisão."
+],
 "b": "Excel, operadores"
 },
 {
@@ -133,7 +189,14 @@
 ":"
 ],
 "c": 2,
-"k": "Os dois-pontos indicam intervalo (A1:A5).",
+"k": "A barra inclinada é o dividido, como numa fração escrita na linha.",
+"w": [
+"Esse sinal não funciona em fórmula.",
+"Porcentagem divide só por 100.",
+"",
+"A barra invertida é de caminho de pasta.",
+"Dois-pontos quer dizer \"até\"."
+],
 "b": "Excel, operadores"
 },
 {
@@ -148,7 +211,14 @@
 "8."
 ],
 "c": 4,
-"k": "O ^ é potência: 2 × 2 × 2.",
+"k": "2 elevado a 3 é 2 × 2 × 2 = 8. Não é 2 vezes 3.",
+"w": [
+"23 só encostou os algarismos.",
+"5 é 2 + 3.",
+"9 é 3 elevado a 2, invertido.",
+"6 é 2 × 3, erro mais comum.",
+""
+],
 "b": "Excel, operadores"
 },
 {
@@ -163,7 +233,14 @@
 "9 células."
 ],
 "c": 0,
-"k": "Duas colunas por três linhas.",
+"k": "Conte como azulejos: 2 colunas × 3 linhas = 6.",
+"w": [
+"",
+"5 somou 2 + 3 em vez de multiplicar.",
+"2 conta só as colunas.",
+"3 conta só uma coluna.",
+"9 seria 3 colunas por 3 linhas."
+],
 "b": "Excel, intervalos"
 },
 {
@@ -178,7 +255,14 @@
 "somente as células entre A1 e A5."
 ],
 "c": 1,
-"k": "Ponto e vírgula é \"e\"; dois-pontos é \"até\".",
+"k": "Ponto e vírgula é \"e\": A1 e A5, só as duas.",
+"w": [
+"De A1 até A5 pediria dois-pontos.",
+"",
+"A coluna inteira seria A:A.",
+"SOMA não multiplica.",
+"As do meio nem entram na conta."
+],
 "b": "Excel, intervalos"
 },
 {
@@ -193,7 +277,14 @@
 "cabeçalho."
 ],
 "c": 3,
-"k": "Fica na guia Inserir.",
+"k": "Gráfico transforma número em desenho, para ver de relance.",
+"w": [
+"Filtro esconde linhas que não interessam.",
+"Formato muda a aparência do número.",
+"Comentário é um recado na célula.",
+"",
+"Cabeçalho é o texto do alto da folha."
+],
 "b": "Excel, gráficos"
 },
 {
@@ -208,7 +299,14 @@
 "Quebrar Texto."
 ],
 "c": 2,
-"k": "Ao mesclar, só o conteúdo da primeira célula é mantido.",
+"k": "Mesclar é derrubar as paredes entre as células e pôr o texto no meio.",
+"w": [
+"Classificar põe em ordem.",
+"Congelar mantém o título à vista.",
+"",
+"Filtrar esconde linhas.",
+"Quebrar Texto faz caber em várias linhas na mesma célula."
+],
 "b": "Excel, formatação"
 },
 {
@@ -223,7 +321,14 @@
 "texto."
 ],
 "c": 1,
-"k": "O valor continua 0,25: muda só a exibição.",
+"k": "0,25 é 25 em cada 100. O formato só troca a roupa do número.",
+"w": [
+"Data mostraria um dia qualquer.",
+"",
+"Moeda mostraria R$ 0,25.",
+"Científico mostraria 2,50E-01.",
+"Texto mostraria 0,25 igual."
+],
 "b": "Excel, formatação"
 },
 {
@@ -238,7 +343,14 @@
 "MÉDIA."
 ],
 "c": 4,
-"k": "=MÉDIA(B2:B10) ignora células vazias.",
+"k": "O nome da função é o da conta: MÉDIA.",
+"w": [
+"MODO acha o valor que mais se repete.",
+"SOMA só junta, não divide.",
+"DIVIDIR não é função de média.",
+"CONT.SE conta com condição.",
+""
+],
 "b": "Excel, funções"
 },
 {
@@ -253,7 +365,14 @@
 "planilhas eletrônicas."
 ],
 "c": 4,
-"k": "Trabalha com células, fórmulas e gráficos.",
+"k": "Excel é o caderno quadriculado que faz conta.",
+"w": [
+"Desenho é com o Paint.",
+"Vírus é com o antivírus.",
+"Vídeo se edita em outro programa.",
+"Navegar é com o Edge ou o Chrome.",
+""
+],
 "b": "Excel"
 },
 {
@@ -268,7 +387,14 @@
 "símbolos."
 ],
 "c": 2,
-"k": "Colunas: letras. Linhas: números.",
+"k": "Linha é número, na lateral: 1, 2, 3.",
+"w": [
+"Letra é das colunas.",
+"Mês pode ser escrito na célula, mas não nomeia a linha.",
+"",
+"Cor é só aparência.",
+"Símbolo não identifica linha."
+],
 "b": "Células"
 },
 {
@@ -283,7 +409,14 @@
 "J2."
 ],
 "c": 0,
-"k": "Primeiro a coluna, depois a linha.",
+"k": "Letra e depois número: B10.",
+"w": [
+"",
+"B1 é a linha 1, não a 10.",
+"A ordem está trocada.",
+"A é a primeira coluna, e pede-se a B.",
+"J é a décima coluna; inverteu tudo."
+],
 "b": "Células"
 },
 {
@@ -298,7 +431,14 @@
 "&."
 ],
 "c": 0,
-"k": "O asterisco multiplica, e a barra divide.",
+"k": "Somar é o + de sempre.",
+"w": [
+"",
+"O asterisco multiplica.",
+"A barra divide.",
+"O circunflexo é potência.",
+"O & junta textos."
+],
 "b": "Operadores"
 },
 {
@@ -313,7 +453,14 @@
 "/."
 ],
 "c": 1,
-"k": "=3^2 resulta em 9.",
+"k": "O chapeuzinho sobe o número: potência.",
+"w": [
+"O asterisco multiplica.",
+"",
+"Porcentagem divide por 100.",
+"O & junta textos.",
+"A barra divide."
+],
 "b": "Operadores"
 },
 {
@@ -328,7 +475,14 @@
 "1,25."
 ],
 "c": 3,
-"k": "O asterisco indica multiplicação.",
+"k": "O asterisco é vezes: 5 × 4 = 20.",
+"w": [
+"1 é a subtração, 5 − 4.",
+"54 só encostou os algarismos.",
+"9 é a soma, 5 + 4.",
+"",
+"1,25 é a divisão, 5 ÷ 4."
+],
 "b": "Fórmulas"
 },
 {
@@ -343,7 +497,14 @@
 "5."
 ],
 "c": 4,
-"k": "A barra indica divisão.",
+"k": "A barra é dividir: 20 ÷ 4 = 5.",
+"w": [
+"24 é a soma.",
+"4 é o divisor, não o resultado.",
+"16 é a subtração.",
+"80 é a multiplicação.",
+""
+],
 "b": "Fórmulas"
 },
 {
@@ -358,7 +519,14 @@
 "75."
 ],
 "c": 2,
-"k": "15 menos 5.",
+"k": "Troque os nomes pelos valores: 15 − 5 = 10.",
+"w": [
+"3 é a divisão.",
+"−10 fez ao contrário, 5 − 15.",
+"",
+"20 é a soma.",
+"75 é a multiplicação."
+],
 "b": "Fórmulas"
 },
 {
@@ -373,7 +541,14 @@
 "4 células."
 ],
 "c": 0,
-"k": "Linhas 2, 3, 4, 5 e 6.",
+"k": "Conte nos dedos: B2, B3, B4, B5, B6. São 5, porque a primeira também conta.",
+"w": [
+"",
+"6 contaria desde a B1.",
+"2 conta só as pontas.",
+"3 conta só as do meio.",
+"4 é 6 − 2, esquecendo a primeira."
+],
 "b": "Intervalos"
 },
 {
@@ -388,7 +563,14 @@
 "ou."
 ],
 "c": 3,
-"k": "O ponto e vírgula separa itens, com sentido de \"e\".",
+"k": "B1 até B9. Dois-pontos é \"até\".",
+"w": [
+"\"E\" é o ponto e vírgula.",
+"Menos é o hífen.",
+"Vezes é o asterisco.",
+"",
+"\"Ou\" é a função OU."
+],
 "b": "Intervalos"
 },
 {
@@ -403,7 +585,14 @@
 "SOMA."
 ],
 "c": 4,
-"k": "O símbolo é a letra grega sigma (Σ).",
+"k": "AutoSoma faz o que diz: soma sozinho.",
+"w": [
+"MÍNIMO acha o menor valor.",
+"HOJE mostra a data.",
+"SE faz perguntas.",
+"PROCV procura em tabela.",
+""
+],
 "b": "Funções"
 },
 {
@@ -418,7 +607,14 @@
 "CONT.SE."
 ],
 "c": 2,
-"k": "Escreve-se =HOJE(). A função AGORA traz data e hora.",
+"k": "Que dia é hoje? =HOJE().",
+"w": [
+"MÁXIMO acha o maior.",
+"SOMA junta valores.",
+"",
+"SE faz perguntas.",
+"CONT.SE conta com condição."
+],
 "b": "Funções"
 },
 {
@@ -433,7 +629,14 @@
 "F12."
 ],
 "c": 1,
-"k": "A mesma tecla renomeia arquivos no Explorador do Windows.",
+"k": "F2 entra na célula para consertar sem apagar tudo.",
+"w": [
+"Esc cancela a edição.",
+"",
+"F7 verifica a ortografia.",
+"F5 abre o Ir para.",
+"F12 abre o Salvar como."
+],
 "b": "Edição"
 },
 {
@@ -448,7 +651,14 @@
 "Esc."
 ],
 "c": 1,
-"k": "Tab confirma e vai para a direita; Esc cancela.",
+"k": "Enter desce, como pular linha.",
+"w": [
+"Home vai ao começo da linha.",
+"",
+"Alt mostra as teclas dos menus.",
+"Tab confirma, mas vai para a direita.",
+"Esc cancela o que você digitou."
+],
 "b": "Edição"
 },
 {
@@ -463,7 +673,14 @@
 "a célula abaixo."
 ],
 "c": 2,
-"k": "Enter vai para baixo.",
+"k": "Tab anda para o lado; Enter anda para baixo.",
+"w": [
+"Para cima é Shift + Enter.",
+"Tab não sai do arquivo.",
+"",
+"Início da planilha é Ctrl + Home.",
+"Para baixo é o Enter."
+],
 "b": "Edição"
 },
 {
@@ -478,7 +695,14 @@
 "pizza."
 ],
 "c": 4,
-"k": "Cada fatia representa uma parte do total.",
+"k": "Pizza inteira é o total; cada fatia é uma parte.",
+"w": [
+"Radar compara vários critérios.",
+"Linhas mostram evolução no tempo.",
+"Dispersão compara duas medidas.",
+"Ações mostra preços da bolsa.",
+""
+],
 "b": "Gráficos"
 },
 {
@@ -493,7 +717,14 @@
 "pizza."
 ],
 "c": 0,
-"k": "A linha mostra tendência no tempo.",
+"k": "A linha sobe e desce como a temperatura ao longo do ano.",
+"w": [
+"",
+"Caixa mostra a distribuição dos valores.",
+"Mapa mostra lugares.",
+"Rosca é uma pizza com furo.",
+"Pizza mostra partes de um total."
+],
 "b": "Gráficos"
 },
 {
@@ -508,7 +739,14 @@
 "Mesclar."
 ],
 "c": 3,
-"k": "Ordena de A a Z ou de Z a A.",
+"k": "Classificar é pôr em fila, de A a Z.",
+"w": [
+"Congelar mantém o título à vista.",
+"Imprimir põe no papel.",
+"Proteger impede alterações.",
+"",
+"Mesclar junta células."
+],
 "b": "Dados"
 },
 {
@@ -523,7 +761,14 @@
 "Fração."
 ],
 "c": 3,
-"k": "O formato Contábil também mostra o símbolo.",
+"k": "Tem R$, é dinheiro: Moeda.",
+"w": [
+"Científico usa potência de 10.",
+"Data mostra dia, mês e ano.",
+"Texto trata tudo como palavra.",
+"",
+"Fração mostra 1/2, 1/4."
+],
 "b": "Formatação"
 },
 {
@@ -538,7 +783,14 @@
 "modelo de texto."
 ],
 "c": 2,
-"k": "Cada guia é uma planilha.",
+"k": "O arquivo é o fichário (pasta de trabalho); as folhas são as planilhas.",
+"w": [
+"Página de rosto é capa de documento.",
+"Caixa de entrada é do e-mail.",
+"",
+"Banco de fontes não é nome do arquivo.",
+"Modelo é um arquivo pronto para reutilizar."
+],
 "b": "Excel"
 },
 {
@@ -553,7 +805,14 @@
 "no sinal de mais, ao lado das guias."
 ],
 "c": 4,
-"k": "O atalho é Shift + F11.",
+"k": "O + acrescenta mais uma folha ao fichário.",
+"w": [
+"A barra de fórmulas mostra o conteúdo da célula.",
+"Fechar encerra o arquivo.",
+"A alça copia ou continua séries.",
+"A caixa de nome mostra o endereço da célula.",
+""
+],
 "b": "Excel"
 },
 {
@@ -568,7 +827,14 @@
 "barra de rolagem."
 ],
 "c": 1,
-"k": "Na célula, aparece o resultado; na barra, a fórmula.",
+"k": "Na célula você vê o bolo; na barra de fórmulas, a receita.",
+"w": [
+"A de tarefas é do Windows.",
+"",
+"A régua é mais comum no Word.",
+"A de status mostra soma e média rápidas.",
+"A de rolagem anda pela planilha."
+],
 "b": "Excel"
 },
 {
@@ -583,7 +849,14 @@
 "=SOMA(A1;A5)"
 ],
 "c": 3,
-"k": "Dois-pontos indicam intervalo (\"até\"); ponto e vírgula indicam \"e\", somando só A1 e A5. Sem o \"=\", vira texto.",
+"k": "Dois-pontos é \"até\": de A1 até A5. E não esqueça o igual na frente.",
+"w": [
+"Sem o igual, vira texto e nada é calculado.",
+"O hífen é menos: faria A1 menos A5.",
+"ADICIONAR não é função de soma do Excel.",
+"",
+"Ponto e vírgula é \"e\": somaria só A1 e A5."
+],
 "b": "Excel"
 },
 {
@@ -598,7 +871,14 @@
 "30."
 ],
 "c": 1,
-"k": "(10 + 20 + 30) ÷ 3 = 20.",
+"k": "Some tudo e divida pela quantidade: 60 ÷ 3 = 20.",
+"w": [
+"15 é a média só de 10 e 20.",
+"",
+"10 é o menor valor, não a média.",
+"60 é só a soma, faltou dividir por 3.",
+"30 é o maior valor, não a média."
+],
 "b": "Excel"
 },
 {
@@ -613,7 +893,14 @@
 "5."
 ],
 "c": 3,
-"k": "A célula vazia é ignorada: 15 ÷ 2. Se tivesse zero, daria 5.",
+"k": "Célula vazia é aluno que faltou à prova: não entra na conta. 15 ÷ 2 = 7,5.",
+"w": [
+"7 não é resultado exato da conta.",
+"Há dois números, então não divide por zero.",
+"15 é a soma, sem dividir.",
+"",
+"5 dividiu por 3, contando a vazia."
+],
 "b": "Excel, funções"
 },
 {
@@ -628,7 +915,14 @@
 "SOMA."
 ],
 "c": 0,
-"k": "CONT.VALORES conta todas as não vazias, inclusive textos.",
+"k": "NÚM de número: conta só as células com número.",
+"w": [
+"",
+"Essa conta tudo que não está vazio, até texto.",
+"CONTAR.TUDO não existe no Excel.",
+"NÚM.CARACT conta as letras de um texto.",
+"SOMA junta os valores, não conta."
+],
 "b": "Excel, funções"
 },
 {
@@ -643,7 +937,14 @@
 "SOMASE."
 ],
 "c": 2,
-"k": "=CONT.SE(B2:B20;\"Presente\"). A SOMASE soma, em vez de contar.",
+"k": "CONT de contar, SE de condição: conta se...",
+"w": [
+"MÁXIMO acha o maior.",
+"SE sozinho só responde uma pergunta.",
+"",
+"Sem o SE, não há condição.",
+"SOMASE soma os valores, não conta."
+],
 "b": "Excel, funções"
 },
 {
@@ -658,7 +959,14 @@
 "=CONT.SE(A2:A10;\"Centro\";C2:C10)"
 ],
 "c": 0,
-"k": "Ordem: onde procurar, o critério e o que somar.",
+"k": "A ordem é uma frase: procure aqui (A), por isto (Centro), some ali (C).",
+"w": [
+"",
+"SOMA não aceita condição.",
+"SE dá resposta, não soma o intervalo.",
+"Está invertido: procura Centro na coluna dos valores.",
+"CONT.SE conta, e só aceita dois argumentos."
+],
 "b": "Excel, funções"
 },
 {
@@ -673,7 +981,14 @@
 "10."
 ],
 "c": 3,
-"k": "Os parênteses vêm primeiro: 10 ÷ 2. Sem eles, seria 4 + 3 = 7.",
+"k": "Parêntese fura a fila: 4 + 6 = 10, dividido por 2 dá 5.",
+"w": [
+"8 não sai de nenhuma ordem da conta.",
+"3 dividiu só o 6.",
+"7 ignora o parêntese: 4 + 6 ÷ 2.",
+"",
+"10 esqueceu de dividir."
+],
 "b": "Excel, precedência"
 },
 {
@@ -688,7 +1003,14 @@
 "4."
 ],
 "c": 4,
-"k": "A multiplicação vem antes da subtração.",
+"k": "Vezes antes do menos: 2 × 3 = 6, e 10 − 6 = 4.",
+"w": [
+"24 subtraiu primeiro: 8 × 3.",
+"8 é só 10 − 2, sem o vezes 3.",
+"6 é só a parte da multiplicação.",
+"16 somou em vez de subtrair.",
+""
+],
 "b": "Excel, precedência"
 },
 {
@@ -703,7 +1025,14 @@
 "#VALOR!"
 ],
 "c": 2,
-"k": "O & junta textos, e as aspas acrescentam o espaço.",
+"k": "O & é cola de texto. O espaço entre aspas é o que separa as palavras.",
+"w": [
+"O & é comando e não aparece no resultado.",
+"Faltou contar o espaço entre as aspas.",
+"",
+"Ele mostra o conteúdo, não o endereço.",
+"Juntar textos não dá erro."
+],
 "b": "Excel, operadores"
 },
 {
@@ -718,7 +1047,14 @@
 "coluna e linha mudam."
 ],
 "c": 1,
-"k": "$B2 fixa a coluna; B$2 fixa a linha.",
+"k": "Dois cifrões, duas colas: nem a letra nem o número andam.",
+"w": [
+"Só a linha presa seria B$2.",
+"",
+"Só a coluna presa seria $B2.",
+"Continua sendo referência de célula.",
+"Tudo solto seria B2."
+],
 "b": "Excel, referências"
 },
 {
@@ -733,7 +1069,14 @@
 "=D1+E1"
 ],
 "c": 3,
-"k": "Desceu três linhas na mesma coluna: as linhas somam três.",
+"k": "De C1 para C4 desceu 3. As linhas descem 3 também: 1 vira 4.",
+"w": [
+"Sem cifrão, não pode ficar parada.",
+"Desceu 3 linhas, não 2.",
+"Só o número muda; a letra fica.",
+"",
+"Não andou para o lado, então as letras não mudam."
+],
 "b": "Excel, referências"
 },
 {
@@ -748,7 +1091,14 @@
 "=B$2*2"
 ],
 "c": 1,
-"k": "A linha está fixa; a coluna A anda uma posição e vira B.",
+"k": "De B2 para C3 andou um para o lado e um para baixo. A letra está solta e vira B; o 1 está colado.",
+"w": [
+"O 2 da conta é número fixo, não muda.",
+"",
+"A coluna A não tem cifrão, então anda.",
+"Trocou: a letra anda e o número fica.",
+"A linha 1 está presa e não vira 2."
+],
 "b": "Excel, referências"
 },
 {
@@ -763,7 +1113,14 @@
 "a Mesclagem."
 ],
 "c": 0,
-"k": "As outras linhas ficam ocultas. Classificar só muda a ordem.",
+"k": "É peneira: passa só o que interessa, e o resto fica guardado.",
+"w": [
+"",
+"Classificar só muda a ordem.",
+"Subtotal calcula por grupos.",
+"Validação controla o que se pode digitar.",
+"Mesclagem junta células."
+],
 "b": "Excel, dados"
 },
 {
@@ -778,7 +1135,14 @@
 "Proteger Planilha."
 ],
 "c": 2,
-"k": "Fica na guia Exibir.",
+"k": "Congele o título e role à vontade: ele fica lá em cima.",
+"w": [
+"Área de Impressão diz o que vai para o papel.",
+"Mesclar só junta células.",
+"",
+"Quebrar Texto só ajeita o texto na célula.",
+"Proteger impede alterações."
+],
 "b": "Excel, exibição"
 },
 {
@@ -793,7 +1157,14 @@
 "os dias seguintes da semana."
 ],
 "c": 4,
-"k": "O Excel reconhece séries de dias, meses, datas e números.",
+"k": "O Excel conhece o calendário: puxe segunda e ele escreve terça, quarta...",
+"w": [
+"Arrastar não soma nada.",
+"Ele segue os nomes, não troca por números.",
+"Copiar igual acontece com texto comum.",
+"É série conhecida, não dá erro.",
+""
+],
 "b": "Excel, preenchimento"
 },
 {
@@ -808,7 +1179,14 @@
 "a coluna é estreita para exibir o valor."
 ],
 "c": 4,
-"k": "Basta alargar a coluna.",
+"k": "São as cerquilhas pedindo espaço: \"não caibo aqui!\". Alargue a coluna.",
+"w": [
+"Nome errado mostra #NOME?.",
+"Senha não muda o que aparece.",
+"Divisão por zero mostra #DIV/0!.",
+"Não é vírus, é só falta de largura.",
+""
+],
 "b": "Excel, erros"
 },
 {
@@ -823,7 +1201,14 @@
 "coluna estreita demais para o número."
 ],
 "c": 3,
-"k": "Exemplo: =SOMMA(A1:A3). Célula excluída gera #REF!.",
+"k": "#NOME?: \"que nome é esse?\". Você digitou algo que ele não conhece.",
+"w": [
+"Isso é #N/D.",
+"Isso é #DIV/0!.",
+"Isso é #REF!.",
+"",
+"Isso aparece como #####."
+],
 "b": "Excel, erros"
 },
 {
@@ -838,7 +1223,14 @@
 "está em coluna estreita."
 ],
 "c": 2,
-"k": "A referência deixou de existir.",
+"k": "REF de referência: a fórmula aponta para uma casa demolida.",
+"w": [
+"Isso é #DIV/0!.",
+"Isso é #NOME?.",
+"",
+"Somar decimais é conta normal.",
+"Isso aparece como #####."
+],
 "b": "Excel, erros"
 },
 {
@@ -853,7 +1245,14 @@
 "impedir a digitação de valores inválidos."
 ],
 "c": 0,
-"k": "Exemplo: pintar de vermelho os prazos vencidos.",
+"k": "É semáforo: a cor muda sozinha conforme o valor.",
+"w": [
+"",
+"Somar com condição é SOMASE.",
+"Salvar sozinho é o Salvamento Automático.",
+"Esconder ou travar é com proteção.",
+"Impedir digitação é Validação de Dados."
+],
 "b": "Excel, formatação"
 },
 {
@@ -868,7 +1267,14 @@
 "fórmulas da barra."
 ],
 "c": 1,
-"k": "O arquivo é a pasta de trabalho; cada guia, uma planilha.",
+"k": "São como divisórias do fichário, lá embaixo.",
+"w": [
+"Células mescladas são só células juntas.",
+"",
+"Colunas finais são parte da mesma planilha.",
+"A coluna A guarda dados, não planilhas.",
+"A barra mostra a fórmula da célula ativa."
+],
 "b": "Excel, conceitos"
 },
 {
@@ -883,7 +1289,14 @@
 "=SE(B2>=7;\"Aprovado\";\"Reprovado\")"
 ],
 "c": 4,
-"k": "A ordem é teste; valor se verdadeiro; valor se falso. O sinal > excluiria a nota 7.",
+"k": "Leia: SE B2 for maior ou igual a 7, \"Aprovado\"; senão, \"Reprovado\".",
+"w": [
+"CONT.SE conta, não responde.",
+"As respostas estão trocadas.",
+"O teste tem de vir primeiro.",
+"Sem o igual, quem tirou 7 seria reprovado.",
+""
+],
 "b": "Excel, função SE"
 },
 {
@@ -898,7 +1311,14 @@
 "4."
 ],
 "c": 0,
-"k": "(2 + 4 + 9) ÷ 3.",
+"k": "2 + 4 + 9 = 15, dividido por 3 dá 5.",
+"w": [
+"",
+"15 é a soma, faltou dividir.",
+"7,5 dividiu por 2 em vez de 3.",
+"9 é o maior valor.",
+"4 é o número do meio (mediana)."
+],
 "b": "Funções"
 },
 {
@@ -913,7 +1333,14 @@
 "16."
 ],
 "c": 3,
-"k": "8 − 3.",
+"k": "Maior menos menor: 8 − 3 = 5.",
+"w": [
+"3 é só o mínimo.",
+"11 somou em vez de subtrair.",
+"8 é só o máximo.",
+"",
+"16 é a soma dos três."
+],
 "b": "Funções"
 },
 {
@@ -928,7 +1355,14 @@
 "14."
 ],
 "c": 2,
-"k": "A soma é 20; dividida por 2, dá 10.",
+"k": "Primeiro a soma, 20; depois a metade, 10.",
+"w": [
+"5 dividiu por 4 em vez de 2.",
+"7 não é metade da soma.",
+"",
+"20 esqueceu de dividir.",
+"14 não é resultado dessa conta."
+],
 "b": "Funções"
 },
 {
@@ -943,7 +1377,14 @@
 "26."
 ],
 "c": 1,
-"k": "O parêntese é calculado primeiro.",
+"k": "O parêntese passa na frente: 10 × 3 = 30.",
+"w": [
+"14 ignora o parêntese: 8 + 6.",
+"",
+"24 é só 8 × 3.",
+"13 somou os três números.",
+"26 fez 8 × 3 + 2."
+],
 "b": "Fórmulas"
 },
 {
@@ -958,7 +1399,14 @@
 "14."
 ],
 "c": 4,
-"k": "A multiplicação vem antes da soma.",
+"k": "Sem parêntese, o vezes manda: 6 + 8 = 14.",
+"w": [
+"16 é 8 × 2, sinal trocado.",
+"48 multiplicou tudo.",
+"30 somou primeiro, como se houvesse parêntese.",
+"13 somou os três números.",
+""
+],
 "b": "Fórmulas"
 },
 {
@@ -973,7 +1421,14 @@
 "10."
 ],
 "c": 0,
-"k": "Potência primeiro: 3^2 = 9; depois 2 + 9.",
+"k": "Fila da conta: potência, vezes, mais. 3² = 9, e 9 + 2 = 11.",
+"w": [
+"",
+"8 fez 3 × 2 em vez de 3².",
+"13 fez 2² + 3², elevando os dois.",
+"25 somou antes: 5².",
+"10 não sai de nenhuma ordem correta."
+],
 "b": "Fórmulas"
 },
 {
@@ -988,7 +1443,14 @@
 "20."
 ],
 "c": 4,
-"k": "20% vale 0,2.",
+"k": "20% de 100 é 20. O % já divide por 100.",
+"w": [
+"120 seria aumentar 20%.",
+"5 é 100 dividido por 20.",
+"80 seria descontar 20%.",
+"2.000 esqueceu o sinal de %.",
+""
+],
 "b": "Fórmulas"
 },
 {
@@ -1003,7 +1465,14 @@
 "6."
 ],
 "c": 0,
-"k": "Soma o intervalo e mais a célula A4.",
+"k": "A1 até A3 dá 6; mais A4, que é 4, dá 10.",
+"w": [
+"",
+"5 somou só A1 e A4.",
+"7 somou só A3 e A4.",
+"4 é só a A4.",
+"6 esqueceu a A4."
+],
 "b": "Funções"
 },
 {
@@ -1018,7 +1487,14 @@
 "4."
 ],
 "c": 3,
-"k": "Ponto e vírgula soma só as duas células citadas.",
+"k": "Ponto e vírgula é \"e\": A1 e A4, 1 + 4 = 5.",
+"w": [
+"6 somou de A1 até A3.",
+"10 somou tudo, como se fosse \"até\".",
+"3 é a diferença entre elas.",
+"",
+"4 é só a A4."
+],
 "b": "Funções"
 },
 {
@@ -1033,7 +1509,14 @@
 "5"
 ],
 "c": 2,
-"k": "A condição é verdadeira.",
+"k": "A pergunta é \"A1 vale 5?\". Vale. Então Sim.",
+"w": [
+"Não apareceria se fosse outro número.",
+"Como há resposta escrita, não mostra VERDADEIRO.",
+"",
+"SE é nome conhecido, sem erro.",
+"Ele mostra a resposta, não o valor."
+],
 "b": "Função SE"
 },
 {
@@ -1048,7 +1531,14 @@
 "30."
 ],
 "c": 1,
-"k": "3 não é maior que 5: vale a segunda opção.",
+"k": "3 passa de 5? Não. Então vale a segunda resposta: 20.",
+"w": [
+"3 é o valor testado.",
+"",
+"10 é a resposta do sim.",
+"5 é o número da comparação.",
+"SE escolhe uma, não soma as duas."
+],
 "b": "Função SE"
 },
 {
@@ -1063,7 +1553,14 @@
 "vazia, apenas."
 ],
 "c": 2,
-"k": "A é o teste; B, o resultado se verdadeiro.",
+"k": "Pergunta, sim, não. O C é o \"não\".",
+"w": [
+"O tipo do dado não importa.",
+"Verdadeira é a parte B.",
+"",
+"Repetição não é o que SE avalia.",
+"Não é só para vazia; é todo caso falso."
+],
 "b": "Função SE"
 },
 {
@@ -1078,7 +1575,14 @@
 "=C5*B5"
 ],
 "c": 0,
-"k": "A referência relativa acompanha a linha.",
+"k": "Desceu de 2 para 5, então tudo desce: A5 e B5.",
+"w": [
+"",
+"Para o lado mudariam as letras, mas ela desceu.",
+"Sem cifrão, não fica parada.",
+"O B também está solto e desce.",
+"Não andou para o lado, a letra A fica."
+],
 "b": "Referências"
 },
 {
@@ -1093,7 +1597,14 @@
 "=C2*D2"
 ],
 "c": 1,
-"k": "Ao copiar para a direita, mudam as colunas.",
+"k": "Andou uma coluna para a direita: A vira B, B vira C.",
+"w": [
+"Mudou a coluna, mas a linha segue 2.",
+"",
+"A linha não mudou, continua 2.",
+"Sem cifrão, não fica parada.",
+"Andou uma coluna, não duas."
+],
 "b": "Referências"
 },
 {
@@ -1108,7 +1619,14 @@
 "=$A$1+A3"
 ],
 "c": 4,
-"k": "Só a referência sem cifrão se ajusta.",
+"k": "$A$1 está colada; A2 está solta e desce para A3.",
+"w": [
+"Não andou para o lado, a letra não muda.",
+"Está trocado: quem desce é a solta.",
+"A parte sem cifrão precisa descer.",
+"A parte com cifrão não pode mudar.",
+""
+],
 "b": "Referências"
 },
 {
@@ -1123,7 +1641,14 @@
 "a linha fica fixa, e a coluna varia."
 ],
 "c": 3,
-"k": "O cifrão fixa o elemento que vem logo depois dele.",
+"k": "O cifrão está grudado no A: a letra não sai. O número corre solto.",
+"w": [
+"Isso seria $A$1.",
+"Isso seria A1, sem cifrão.",
+"Copiar não apaga valor.",
+"",
+"Isso seria A$1."
+],
 "b": "Referências"
 },
 {
@@ -1138,7 +1663,14 @@
 "F12."
 ],
 "c": 3,
-"k": "Cada toque muda o tipo de referência.",
+"k": "F4 vai passando a cola: os dois, só linha, só coluna, nenhum.",
+"w": [
+"F9 recalcula a planilha.",
+"F7 verifica a ortografia.",
+"F2 entra na edição da célula.",
+"",
+"F12 abre o Salvar como."
+],
 "b": "Referências"
 },
 {
@@ -1153,7 +1685,14 @@
 "2."
 ],
 "c": 4,
-"k": "Só conta números.",
+"k": "Só número entra: 10 e 20. São 2 células.",
+"w": [
+"3 contaria também a palavra folga.",
+"1 esqueceu um dos números.",
+"30 é a soma, não a contagem.",
+"4 contaria até a vazia.",
+""
+],
 "b": "Funções"
 },
 {
@@ -1168,7 +1707,14 @@
 "4."
 ],
 "c": 0,
-"k": "Conta todas as células não vazias.",
+"k": "Tem algo escrito? Conta: 10, folga e 20. A vazia fica fora.",
+"w": [
+"",
+"1 deixou dois de fora.",
+"2 é o que CONT.NÚM daria.",
+"30 é a soma dos números.",
+"4 contaria até a vazia."
+],
 "b": "Funções"
 },
 {
@@ -1183,7 +1729,14 @@
 "3."
 ],
 "c": 1,
-"k": "Só 12 e 20 são maiores que 8. O 8 não entra.",
+"k": "Maior que 8: 12 e 20. O próprio 8 não é maior que ele mesmo.",
+"w": [
+"1 esqueceu o 12 ou o 20.",
+"",
+"32 é a soma, e ela só conta.",
+"4 contou todas.",
+"3 incluiu o 8, que pediria >=."
+],
 "b": "Funções"
 },
 {
@@ -1198,7 +1751,14 @@
 "4."
 ],
 "c": 2,
-"k": "8, 12 e 20 atendem ao critério.",
+"k": "Com o igual, o 8 entra: 8, 12 e 20.",
+"w": [
+"1 contou só um deles.",
+"2 esqueceu o 8, que agora vale.",
+"",
+"40 é a soma deles.",
+"4 incluiria o 5, que é menor."
+],
 "b": "Funções"
 },
 {
@@ -1213,7 +1773,14 @@
 "32."
 ],
 "c": 4,
-"k": "Soma 12 + 20.",
+"k": "SOMASE soma os que passam: 12 + 20 = 32.",
+"w": [
+"12 esqueceu o 20.",
+"2 é quantos são, não a soma.",
+"45 somou todos, sem condição.",
+"20 esqueceu o 12.",
+""
+],
 "b": "Funções"
 },
 {
@@ -1228,7 +1795,14 @@
 "contar textos."
 ],
 "c": 1,
-"k": "=ARRED(3,146;2) resulta em 3,15.",
+"k": "ARRED de arredondar. Você diz com quantas casas.",
+"w": [
+"Hora é com AGORA.",
+"",
+"Erro se trata com SEERRO.",
+"Unir células é Mesclar.",
+"Contar textos é com CONT.VALORES."
+],
 "b": "Funções"
 },
 {
@@ -1243,7 +1817,14 @@
 "7,87."
 ],
 "c": 2,
-"k": "Uma casa decimal: 7,864 passa a 7,9.",
+"k": "Uma casa só: olhe o próximo número, 6. De 5 para cima, sobe: 7,8 vira 7,9.",
+"w": [
+"7,86 deixou duas casas.",
+"7,8 só cortou, sem arredondar.",
+"",
+"8 arredondou sem nenhuma casa.",
+"7,87 tem duas casas e ainda subiu errado."
+],
 "b": "Funções"
 },
 {
@@ -1258,7 +1839,14 @@
 "=A1*$D$1"
 ],
 "c": 2,
-"k": "A referência relativa A1 vira A2; os cifrões travam coluna e linha de D1.",
+"k": "O cifrão é cola. A1 está solta e desce para A2; $D$1 está colada e não sai do lugar.",
+"w": [
+"Copiou para baixo, então a coluna A não muda.",
+"D1 está travada, não pode virar D2.",
+"",
+"Trocou: quem anda é A1, não D1.",
+"A1 não tem cifrão, então precisa descer."
+],
 "b": "Excel, referências"
 },
 {
@@ -1273,7 +1861,14 @@
 "7"
 ],
 "c": 0,
-"k": "SE(teste; valor se verdadeiro; valor se falso). 7 é maior que 6.",
+"k": "SE é pergunta: 7 é maior ou igual a 6? Sim, então vale a primeira resposta.",
+"w": [
+"",
+"VERDADEIRO só apareceria sem as respostas escritas.",
+"Inapto sairia se a nota fosse menor que 6.",
+"O teste usa número, então não há erro.",
+"Ele mostra a resposta, não a nota."
+],
 "b": "Excel, função SE"
 },
 {
@@ -1288,7 +1883,14 @@
 "24."
 ],
 "c": 0,
-"k": "Multiplicação vem antes da soma: 3 × 4 = 12, mais 2. Para somar antes, use parênteses.",
+"k": "Vezes passa na frente do mais: 3 × 4 = 12, e 12 + 2 = 14.",
+"w": [
+"",
+"10 fez 2 × 3 + 4, trocando os sinais.",
+"20 somou primeiro: (2 + 3) × 4.",
+"9 somou os três números.",
+"24 multiplicou os três números."
+],
 "b": "Excel, precedência"
 },
 {
@@ -1303,7 +1905,14 @@
 "a coluna está estreita demais para o número."
 ],
 "c": 1,
-"k": "Coluna estreita mostra",
+"k": "DIV/0 é \"dividido por zero\". Não dá para repartir pizza entre ninguém.",
+"w": [
+"Nome errado mostra #NOME?.",
+"",
+"Célula excluída mostra #REF!.",
+"A conta não depende de internet.",
+"Coluna estreita mostra #####."
+],
 "b": "###; nome errado, #NOME?; célula excluída, #REF!. ## Excel, erros"
 },
 {
@@ -1318,7 +1927,14 @@
 "VERDADEIRO"
 ],
 "c": 1,
-"k": "Falhou o primeiro teste; no segundo, 8 é maior que 7.",
+"k": "São duas perguntas em fila: 8 passa de 9? Não. Passa de 7? Sim: B.",
+"w": [
+"C exigiria falhar nas duas perguntas.",
+"",
+"A exigiria valor maior que 9.",
+"Um SE dentro do outro é permitido.",
+"Há respostas escritas, então não mostra VERDADEIRO."
+],
 "b": "Excel, função SE"
 },
 {
@@ -1333,7 +1949,14 @@
 "#VALOR!"
 ],
 "c": 0,
-"k": "A SOMA de um intervalo ignora textos.",
+"k": "Para o Excel, esse \"30\" é palavra, não número. A SOMA pula: 10 + 20 = 30.",
+"w": [
+"",
+"Há dois números para somar.",
+"60 contaria o texto como número.",
+"50 seria 20 + 30, e o 30 não conta.",
+"SOMA de intervalo ignora texto, sem erro."
+],
 "b": "Excel, funções"
 },
 {
@@ -1348,7 +1971,14 @@
 "=A1+15%"
 ],
 "c": 3,
-"k": "=A1+15% somaria só 0,15. Também vale =A1+A1*15%.",
+"k": "Aumentar 15% é ficar com 115%: vezes 1,15. Dá R$ 230.",
+"w": [
+"Dá só o aumento, R$ 30.",
+"Dividir por 1,15 diminui o valor.",
+"Circunflexo é potência, não aumento.",
+"",
+"Soma só 0,15 ao valor, ou seja, 15 centavos."
+],
 "b": "Excel, porcentagem"
 },
 {
@@ -1363,7 +1993,14 @@
 "somente em outra pasta de trabalho que esteja aberta."
 ],
 "c": 2,
-"k": "O V é de vertical. A PROCH busca na primeira linha.",
+"k": "V de vertical: desce a primeira coluna, acha e anda para o lado na mesma linha. Como cardápio: acha o prato, lê o preço.",
+"w": [
+"Isso é a PROCH, de horizontal.",
+"Ela devolve o dado, não o endereço.",
+"",
+"Procura na primeira, não na última coluna.",
+"Funciona na mesma planilha."
+],
 "b": "Excel, PROCV"
 },
 {
@@ -1378,7 +2015,14 @@
 "I e III, apenas."
 ],
 "c": 1,
-"k": "III é falsa: o cifrão antes da letra fixa a coluna.",
+"k": "A III é falsa: o cifrão cola em quem vem logo depois. Em $A1, prende o A, que é a coluna.",
+"w": [
+"Inclui a III, que é falsa, e deixa a I de fora.",
+"",
+"Não podem ser as três, porque a III é falsa.",
+"A I está certa, mas a II também está.",
+"Inclui a III, que é falsa, e deixa a II de fora."
+],
 "b": "Excel, fórmulas"
 },
 {
@@ -1393,7 +2037,14 @@
 "=MÁXIMO(B2:B31;12)"
 ],
 "c": 3,
-"k": "O critério com operador vai entre aspas. A SOMASE daria o total de horas, não de plantões.",
+"k": "\"Quantos\" é contar. Com condição, CONT.SE, e o >12 vai entre aspas.",
+"w": [
+"CONT.NÚM não aceita condição.",
+"SOMASE daria o total de horas.",
+"SE responde uma célula, não conta a lista.",
+"",
+"MÁXIMO daria o maior plantão."
+],
 "b": "Excel, funções"
 },
 {
@@ -1408,7 +2059,14 @@
 "3, 1, 2."
 ],
 "c": 0,
-"k": "#REF! é outro erro comum, por célula excluída.",
+"k": "Texto na conta é #VALOR! (3), nome errado é #NOME? (2), zero é #DIV/0! (1).",
+"w": [
+"",
+"#DIV/0! não é de texto na conta.",
+"#NOME? não é de texto, e #DIV/0! não é de nome.",
+"#NOME? não é de texto na conta.",
+"#DIV/0! não é de nome errado."
+],
 "b": "Erros"
 },
 {
@@ -1423,7 +2081,14 @@
 "3, 2, 1."
 ],
 "c": 3,
-"k": "\"SE\" no nome indica condição.",
+"k": "CONT conta (2), PROC procura (3), SOMA soma (1).",
+"w": [
+"SOMASE não procura em tabela.",
+"SOMASE soma, não conta.",
+"SOMASE soma, não conta.",
+"",
+"PROCV procura, não conta."
+],
 "b": "Funções"
 },
 {
@@ -1438,7 +2103,14 @@
 "III, apenas."
 ],
 "c": 2,
-"k": "II está errada: faltam os parênteses, pois só A3 seria dividida.",
+"k": "A II é falsa: sem parênteses, só o A3 é dividido por 3.",
+"w": [
+"Inclui a II, que é falsa, e deixa a III de fora.",
+"Inclui a II, que é falsa, e deixa a I de fora.",
+"",
+"Não podem ser as três, porque a II é falsa.",
+"A III está certa, mas a I também está."
+],
 "b": "Fórmulas"
 },
 {
@@ -1453,7 +2125,14 @@
 "=A1-B1"
 ],
 "c": 3,
-"k": "80 × 0,75 = 60.",
+"k": "Tirou 25%, sobram 75%. 1 − 25% é o que sobra: 80 × 0,75 = 60.",
+"w": [
+"Dividir por 0,75 aumenta o preço.",
+"Somar 25% seria aumento.",
+"Dá só o desconto, R$ 20.",
+"",
+"Tira só 0,25, ou seja, 25 centavos."
+],
 "b": "Fórmulas"
 },
 {
@@ -1468,7 +2147,14 @@
 "#VALOR!"
 ],
 "c": 0,
-"k": "A média é 7,5, e o sinal >= aceita a igualdade.",
+"k": "A média é 7,5, e \"maior ou igual\" aceita empate. Apto.",
+"w": [
+"",
+"15 é a soma.",
+"Inapto sairia só se fosse menor que 7,5.",
+"7,5 é a média, e não a resposta.",
+"MÉDIA dentro do SE é permitido."
+],
 "b": "Função SE"
 },
 {
@@ -1483,7 +2169,14 @@
 "Sem dado"
 ],
 "c": 4,
-"k": "O teste evita a divisão por zero.",
+"k": "Antes de dividir, ele pergunta se é zero. É, então avisa \"Sem dado\".",
+"w": [
+"O teste existe para evitar esse erro.",
+"Zero é o valor de B1, não a resposta.",
+"Todos os nomes estão certos.",
+"10 é o valor de A1.",
+""
+],
 "b": "Função SE"
 },
 {
@@ -1498,7 +2191,14 @@
 "X"
 ],
 "c": 1,
-"k": "A função E exige as duas condições; 12 não é menor que 10.",
+"k": "E é exigente: quer as duas. 5 > 3 vale, 12 < 10 não. Então Y.",
+"w": [
+"12 é só o valor de B1.",
+"",
+"O SE mostra a resposta escrita.",
+"5 é só o valor de A1.",
+"X pediria as duas verdadeiras."
+],
 "b": "Funções lógicas"
 },
 {
@@ -1513,7 +2213,14 @@
 "12"
 ],
 "c": 0,
-"k": "A função OU aceita uma condição verdadeira.",
+"k": "OU é bonzinho: uma já basta. 5 > 3 é verdade, então X.",
+"w": [
+"",
+"O SE mostra a resposta escrita.",
+"Y só se as duas fossem falsas.",
+"17 é a soma, e não há soma aqui.",
+"12 é só o valor de B1."
+],
 "b": "Funções lógicas"
 }
 ]

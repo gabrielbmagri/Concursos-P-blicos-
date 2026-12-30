@@ -1,0 +1,101 @@
+4d8f2923|O igual é o "ei, Excel, faça a conta!". Sem ele, o que você digitou vira só texto.|A cerquilha aparece quando a coluna está estreita.;;A porcentagem só divide o número por 100.;;O arroba não abre fórmula na prova.;;O cifrão trava linha ou coluna.
+d220d960|Dois-pontos é "até": de A1 até A5. E não esqueça o igual na frente.|Ponto e vírgula é "e": somaria só A1 e A5.;;O hífen é menos: faria A1 menos A5.;;ADICIONAR não é função de soma do Excel.;;Sem o igual, vira texto e nada é calculado.
+301e19e7|Some tudo e divida pela quantidade: 60 ÷ 3 = 20.|60 é só a soma, faltou dividir por 3.;;30 é o maior valor, não a média.;;10 é o menor valor, não a média.;;15 é a média só de 10 e 20.
+f8dde9db|O cifrão é cola. A1 está solta e desce para A2; $D$1 está colada e não sai do lugar.|A1 não tem cifrão, então precisa descer.;;D1 está travada, não pode virar D2.;;Copiou para baixo, então a coluna A não muda.;;Trocou: quem anda é A1, não D1.
+ede3b7aa|SE é pergunta: 7 é maior ou igual a 6? Sim, então vale a primeira resposta.|Inapto sairia se a nota fosse menor que 6.;;VERDADEIRO só apareceria sem as respostas escritas.;;Ele mostra a resposta, não a nota.;;O teste usa número, então não há erro.
+db1d72ad|Vezes passa na frente do mais: 3 × 4 = 12, e 12 + 2 = 14.|20 somou primeiro: (2 + 3) × 4.;;24 multiplicou os três números.;;9 somou os três números.;;10 fez 2 × 3 + 4, trocando os sinais.
+b33e4701|DIV/0 é "dividido por zero". Não dá para repartir pizza entre ninguém.|Coluna estreita mostra #####.;;Nome errado mostra #NOME?.;;Célula excluída mostra #REF!.;;A conta não depende de internet.
+5b40d349|Como na batalha naval: B com 3 dá a casinha B3.|Guia é a aba de uma planilha ou de comandos.;;Faixa é um grupo de várias células.;;Gráfico é o desenho dos dados.;;Pasta é o arquivo inteiro.
+b307be92|Coluna é letra, em cima: A, B, C.|Número é das linhas, na lateral.;;Cor é só enfeite que você aplica.;;Símbolo não identifica coluna.;;Você pode escrever um nome na célula, mas a coluna segue com letra.
+c485c676|Primeiro a letra, depois o número: C5. Como no jogo de batalha naval.|Inverteu: a letra vem antes.;;Dois-pontos é para intervalo, como C1:C5.;;Esse formato não é o padrão do Excel.;;O cifrão não corrige a ordem trocada.
+1d66db22|Quer o maior? MÁXIMO.|MAIOR existe, mas você precisa dizer se quer o 1º, o 2º...;;SOMA junta todos os valores.;;TOPO não é função do Excel.;;MÉDIA dá o valor do meio da conta.
+2f623d1c|Quer o menor? MÍNIMO.|MENOS não é função do Excel.;;BASE converte números, não acha o menor.;;CONT.NÚM conta quantos números há.;;SOMASE soma com condição.
+859775f9|"xls" é a planilha do Excel; o x final marca o formato novo.|.docx é texto do Word.;;.pptx é apresentação do PowerPoint.;;.txt é texto simples.;;.exe é programa.
+effb8c60|O asterisco é o vezes do Excel.|A letra x é lida como texto.;;O circunflexo é potência.;;A barra é divisão.;;O & junta textos.
+917f11bf|A barra inclinada é o dividido, como numa fração escrita na linha.|Dois-pontos quer dizer "até".;;Esse sinal não funciona em fórmula.;;A barra invertida é de caminho de pasta.;;Porcentagem divide só por 100.
+46e54442|2 elevado a 3 é 2 × 2 × 2 = 8. Não é 2 vezes 3.|6 é 2 × 3, erro mais comum.;;5 é 2 + 3.;;9 é 3 elevado a 2, invertido.;;23 só encostou os algarismos.
+c1a72597|Conte como azulejos: 2 colunas × 3 linhas = 6.|3 conta só uma coluna.;;2 conta só as colunas.;;5 somou 2 + 3 em vez de multiplicar.;;9 seria 3 colunas por 3 linhas.
+32fedeae|Ponto e vírgula é "e": A1 e A5, só as duas.|De A1 até A5 pediria dois-pontos.;;As do meio nem entram na conta.;;A coluna inteira seria A:A.;;SOMA não multiplica.
+fd9bf191|Gráfico transforma número em desenho, para ver de relance.|Filtro esconde linhas que não interessam.;;Comentário é um recado na célula.;;Formato muda a aparência do número.;;Cabeçalho é o texto do alto da folha.
+7b38eba9|Mesclar é derrubar as paredes entre as células e pôr o texto no meio.|Quebrar Texto faz caber em várias linhas na mesma célula.;;Filtrar esconde linhas.;;Congelar mantém o título à vista.;;Classificar põe em ordem.
+e95f0bf1|0,25 é 25 em cada 100. O formato só troca a roupa do número.|Moeda mostraria R$ 0,25.;;Data mostraria um dia qualquer.;;Texto mostraria 0,25 igual.;;Científico mostraria 2,50E-01.
+22ab8aac|O nome da função é o da conta: MÉDIA.|SOMA só junta, não divide.;;MODO acha o valor que mais se repete.;;CONT.SE conta com condição.;;DIVIDIR não é função de média.
+e3cfd2af|Célula vazia é aluno que faltou à prova: não entra na conta. 15 ÷ 2 = 7,5.|5 dividiu por 3, contando a vazia.;;15 é a soma, sem dividir.;;7 não é resultado exato da conta.;;Há dois números, então não divide por zero.
+7d970367|NÚM de número: conta só as células com número.|Essa conta tudo que não está vazio, até texto.;;SOMA junta os valores, não conta.;;NÚM.CARACT conta as letras de um texto.;;CONTAR.TUDO não existe no Excel.
+57671ab9|CONT de contar, SE de condição: conta se...|Sem o SE, não há condição.;;SOMASE soma os valores, não conta.;;SE sozinho só responde uma pergunta.;;MÁXIMO acha o maior.
+c89e257f|A ordem é uma frase: procure aqui (A), por isto (Centro), some ali (C).|CONT.SE conta, e só aceita dois argumentos.;;SOMA não aceita condição.;;SE dá resposta, não soma o intervalo.;;Está invertido: procura Centro na coluna dos valores.
+0d5396bc|Parêntese fura a fila: 4 + 6 = 10, dividido por 2 dá 5.|7 ignora o parêntese: 4 + 6 ÷ 2.;;10 esqueceu de dividir.;;3 dividiu só o 6.;;8 não sai de nenhuma ordem da conta.
+96cd3175|Vezes antes do menos: 2 × 3 = 6, e 10 − 6 = 4.|24 subtraiu primeiro: 8 × 3.;;16 somou em vez de subtrair.;;6 é só a parte da multiplicação.;;8 é só 10 − 2, sem o vezes 3.
+f875eb17|O & é cola de texto. O espaço entre aspas é o que separa as palavras.|Faltou contar o espaço entre as aspas.;;O & é comando e não aparece no resultado.;;Juntar textos não dá erro.;;Ele mostra o conteúdo, não o endereço.
+5c8293c4|Dois cifrões, duas colas: nem a letra nem o número andam.|Só a coluna presa seria $B2.;;Só a linha presa seria B$2.;;Tudo solto seria B2.;;Continua sendo referência de célula.
+95b16049|De C1 para C4 desceu 3. As linhas descem 3 também: 1 vira 4.|Sem cifrão, não pode ficar parada.;;Não andou para o lado, então as letras não mudam.;;Desceu 3 linhas, não 2.;;Só o número muda; a letra fica.
+396a1b02|De B2 para C3 andou um para o lado e um para baixo. A letra está solta e vira B; o 1 está colado.|A coluna A não tem cifrão, então anda.;;A linha 1 está presa e não vira 2.;;Trocou: a letra anda e o número fica.;;O 2 da conta é número fixo, não muda.
+ea81458e|É peneira: passa só o que interessa, e o resto fica guardado.|Classificar só muda a ordem.;;Mesclagem junta células.;;Subtotal calcula por grupos.;;Validação controla o que se pode digitar.
+51816edd|Congele o título e role à vontade: ele fica lá em cima.|Mesclar só junta células.;;Quebrar Texto só ajeita o texto na célula.;;Proteger impede alterações.;;Área de Impressão diz o que vai para o papel.
+bbe3bb97|O Excel conhece o calendário: puxe segunda e ele escreve terça, quarta...|Copiar igual acontece com texto comum.;;É série conhecida, não dá erro.;;Arrastar não soma nada.;;Ele segue os nomes, não troca por números.
+4ac0d489|São as cerquilhas pedindo espaço: "não caibo aqui!". Alargue a coluna.|Divisão por zero mostra #DIV/0!.;;Nome errado mostra #NOME?.;;Senha não muda o que aparece.;;Não é vírus, é só falta de largura.
+d98cbd1e|#NOME?: "que nome é esse?". Você digitou algo que ele não conhece.|Isso é #DIV/0!.;;Isso aparece como #####.;;Isso é #REF!.;;Isso é #N/D.
+28a49cd7|REF de referência: a fórmula aponta para uma casa demolida.|Isso é #DIV/0!.;;Isso é #NOME?.;;Somar decimais é conta normal.;;Isso aparece como #####.
+aacabefe|É semáforo: a cor muda sozinha conforme o valor.|Impedir digitação é Validação de Dados.;;Somar com condição é SOMASE.;;Esconder ou travar é com proteção.;;Salvar sozinho é o Salvamento Automático.
+ebb3271f|São como divisórias do fichário, lá embaixo.|A coluna A guarda dados, não planilhas.;;Colunas finais são parte da mesma planilha.;;Células mescladas são só células juntas.;;A barra mostra a fórmula da célula ativa.
+a512f254|Leia: SE B2 for maior ou igual a 7, "Aprovado"; senão, "Reprovado".|Sem o igual, quem tirou 7 seria reprovado.;;As respostas estão trocadas.;;CONT.SE conta, não responde.;;O teste tem de vir primeiro.
+841645e9|São duas perguntas em fila: 8 passa de 9? Não. Passa de 7? Sim: B.|A exigiria valor maior que 9.;;C exigiria falhar nas duas perguntas.;;Há respostas escritas, então não mostra VERDADEIRO.;;Um SE dentro do outro é permitido.
+23dce602|Para o Excel, esse "30" é palavra, não número. A SOMA pula: 10 + 20 = 30.|60 contaria o texto como número.;;SOMA de intervalo ignora texto, sem erro.;;50 seria 20 + 30, e o 30 não conta.;;Há dois números para somar.
+813663eb|Aumentar 15% é ficar com 115%: vezes 1,15. Dá R$ 230.|Soma só 0,15 ao valor, ou seja, 15 centavos.;;Dá só o aumento, R$ 30.;;Dividir por 1,15 diminui o valor.;;Circunflexo é potência, não aumento.
+31663d0a|V de vertical: desce a primeira coluna, acha e anda para o lado na mesma linha. Como cardápio: acha o prato, lê o preço.|Procura na primeira, não na última coluna.;;Ela devolve o dado, não o endereço.;;Isso é a PROCH, de horizontal.;;Funciona na mesma planilha.
+a6c39d19|A III é falsa: o cifrão cola em quem vem logo depois. Em $A1, prende o A, que é a coluna.|A I está certa, mas a II também está.;;Inclui a III, que é falsa, e deixa a I de fora.;;Inclui a III, que é falsa, e deixa a II de fora.;;Não podem ser as três, porque a III é falsa.
+b72aeabf|"Quantos" é contar. Com condição, CONT.SE, e o >12 vai entre aspas.|SOMASE daria o total de horas.;;CONT.NÚM não aceita condição.;;MÁXIMO daria o maior plantão.;;SE responde uma célula, não conta a lista.
+21d1e660|Excel é o caderno quadriculado que faz conta.|Vídeo se edita em outro programa.;;Navegar é com o Edge ou o Chrome.;;Vírus é com o antivírus.;;Desenho é com o Paint.
+2c0e7559|Linha é número, na lateral: 1, 2, 3.|Letra é das colunas.;;Cor é só aparência.;;Símbolo não identifica linha.;;Mês pode ser escrito na célula, mas não nomeia a linha.
+874a8add|Letra e depois número: B10.|A ordem está trocada.;;B1 é a linha 1, não a 10.;;J é a décima coluna; inverteu tudo.;;A é a primeira coluna, e pede-se a B.
+55611acd|Somar é o + de sempre.|O asterisco multiplica.;;A barra divide.;;O circunflexo é potência.;;O & junta textos.
+9db3f903|O chapeuzinho sobe o número: potência.|O asterisco multiplica.;;A barra divide.;;Porcentagem divide por 100.;;O & junta textos.
+0dc1ed81|O asterisco é vezes: 5 × 4 = 20.|9 é a soma, 5 + 4.;;54 só encostou os algarismos.;;1 é a subtração, 5 − 4.;;1,25 é a divisão, 5 ÷ 4.
+eef24c35|A barra é dividir: 20 ÷ 4 = 5.|80 é a multiplicação.;;16 é a subtração.;;24 é a soma.;;4 é o divisor, não o resultado.
+4fb8592b|Troque os nomes pelos valores: 15 − 5 = 10.|20 é a soma.;;3 é a divisão.;;75 é a multiplicação.;;−10 fez ao contrário, 5 − 15.
+3057126e|Conte nos dedos: B2, B3, B4, B5, B6. São 5, porque a primeira também conta.|4 é 6 − 2, esquecendo a primeira.;;6 contaria desde a B1.;;2 conta só as pontas.;;3 conta só as do meio.
+e8cb4427|B1 até B9. Dois-pontos é "até".|"E" é o ponto e vírgula.;;"Ou" é a função OU.;;Menos é o hífen.;;Vezes é o asterisco.
+76b6adf0|AutoSoma faz o que diz: soma sozinho.|SE faz perguntas.;;PROCV procura em tabela.;;HOJE mostra a data.;;MÍNIMO acha o menor valor.
+213faaee|Que dia é hoje? =HOJE().|SOMA junta valores.;;MÁXIMO acha o maior.;;SE faz perguntas.;;CONT.SE conta com condição.
+15c11317|F2 entra na célula para consertar sem apagar tudo.|F5 abre o Ir para.;;F7 verifica a ortografia.;;F12 abre o Salvar como.;;Esc cancela a edição.
+b0a5d3b8|Enter desce, como pular linha.|Esc cancela o que você digitou.;;Tab confirma, mas vai para a direita.;;Home vai ao começo da linha.;;Alt mostra as teclas dos menus.
+34bd5e55|Tab anda para o lado; Enter anda para baixo.|Para baixo é o Enter.;;Início da planilha é Ctrl + Home.;;Tab não sai do arquivo.;;Para cima é Shift + Enter.
+d897b5c5|Pizza inteira é o total; cada fatia é uma parte.|Linhas mostram evolução no tempo.;;Dispersão compara duas medidas.;;Radar compara vários critérios.;;Ações mostra preços da bolsa.
+1a332243|A linha sobe e desce como a temperatura ao longo do ano.|Pizza mostra partes de um total.;;Rosca é uma pizza com furo.;;Mapa mostra lugares.;;Caixa mostra a distribuição dos valores.
+87bd7fad|Classificar é pôr em fila, de A a Z.|Mesclar junta células.;;Congelar mantém o título à vista.;;Imprimir põe no papel.;;Proteger impede alterações.
+542d3a05|Tem R$, é dinheiro: Moeda.|Texto trata tudo como palavra.;;Data mostra dia, mês e ano.;;Fração mostra 1/2, 1/4.;;Científico usa potência de 10.
+e31feeec|O arquivo é o fichário (pasta de trabalho); as folhas são as planilhas.|Página de rosto é capa de documento.;;Banco de fontes não é nome do arquivo.;;Caixa de entrada é do e-mail.;;Modelo é um arquivo pronto para reutilizar.
+7812bc63|O + acrescenta mais uma folha ao fichário.|A barra de fórmulas mostra o conteúdo da célula.;;Fechar encerra o arquivo.;;A alça copia ou continua séries.;;A caixa de nome mostra o endereço da célula.
+54c0846b|Na célula você vê o bolo; na barra de fórmulas, a receita.|A de tarefas é do Windows.;;A de rolagem anda pela planilha.;;A de status mostra soma e média rápidas.;;A régua é mais comum no Word.
+77ffb032|2 + 4 + 9 = 15, dividido por 3 dá 5.|15 é a soma, faltou dividir.;;4 é o número do meio (mediana).;;9 é o maior valor.;;7,5 dividiu por 2 em vez de 3.
+4090d479|Maior menos menor: 8 − 3 = 5.|8 é só o máximo.;;3 é só o mínimo.;;11 somou em vez de subtrair.;;16 é a soma dos três.
+14790d11|Primeiro a soma, 20; depois a metade, 10.|20 esqueceu de dividir.;;7 não é metade da soma.;;5 dividiu por 4 em vez de 2.;;14 não é resultado dessa conta.
+2d285e9f|O parêntese passa na frente: 10 × 3 = 30.|14 ignora o parêntese: 8 + 6.;;13 somou os três números.;;24 é só 8 × 3.;;26 fez 8 × 3 + 2.
+8abcd2c5|Sem parêntese, o vezes manda: 6 + 8 = 14.|30 somou primeiro, como se houvesse parêntese.;;13 somou os três números.;;16 é 8 × 2, sinal trocado.;;48 multiplicou tudo.
+f93dd2d4|Fila da conta: potência, vezes, mais. 3² = 9, e 9 + 2 = 11.|25 somou antes: 5².;;8 fez 3 × 2 em vez de 3².;;10 não sai de nenhuma ordem correta.;;13 fez 2² + 3², elevando os dois.
+b991fd34|20% de 100 é 20. O % já divide por 100.|2.000 esqueceu o sinal de %.;;120 seria aumentar 20%.;;80 seria descontar 20%.;;5 é 100 dividido por 20.
+64dd50ea|A1 até A3 dá 6; mais A4, que é 4, dá 10.|6 esqueceu a A4.;;5 somou só A1 e A4.;;7 somou só A3 e A4.;;4 é só a A4.
+bf85b3d3|Ponto e vírgula é "e": A1 e A4, 1 + 4 = 5.|10 somou tudo, como se fosse "até".;;4 é só a A4.;;3 é a diferença entre elas.;;6 somou de A1 até A3.
+557abb87|A pergunta é "A1 vale 5?". Vale. Então Sim.|Não apareceria se fosse outro número.;;Ele mostra a resposta, não o valor.;;Como há resposta escrita, não mostra VERDADEIRO.;;SE é nome conhecido, sem erro.
+88cebdcb|3 passa de 5? Não. Então vale a segunda resposta: 20.|10 é a resposta do sim.;;3 é o valor testado.;;5 é o número da comparação.;;SE escolhe uma, não soma as duas.
+58e72b71|Pergunta, sim, não. O C é o "não".|Verdadeira é a parte B.;;Não é só para vazia; é todo caso falso.;;O tipo do dado não importa.;;Repetição não é o que SE avalia.
+16288a51|Desceu de 2 para 5, então tudo desce: A5 e B5.|Sem cifrão, não fica parada.;;Não andou para o lado, a letra A fica.;;O B também está solto e desce.;;Para o lado mudariam as letras, mas ela desceu.
+48632ad5|Andou uma coluna para a direita: A vira B, B vira C.|Sem cifrão, não fica parada.;;A linha não mudou, continua 2.;;Andou uma coluna, não duas.;;Mudou a coluna, mas a linha segue 2.
+2374cecc|$A$1 está colada; A2 está solta e desce para A3.|A parte com cifrão não pode mudar.;;A parte sem cifrão precisa descer.;;Não andou para o lado, a letra não muda.;;Está trocado: quem desce é a solta.
+71d7342a|O cifrão está grudado no A: a letra não sai. O número corre solto.|Isso seria A$1.;;Isso seria $A$1.;;Isso seria A1, sem cifrão.;;Copiar não apaga valor.
+24813b73|F4 vai passando a cola: os dois, só linha, só coluna, nenhum.|F2 entra na edição da célula.;;F7 verifica a ortografia.;;F9 recalcula a planilha.;;F12 abre o Salvar como.
+209e5f6f|Só número entra: 10 e 20. São 2 células.|3 contaria também a palavra folga.;;4 contaria até a vazia.;;1 esqueceu um dos números.;;30 é a soma, não a contagem.
+b4afd996|Tem algo escrito? Conta: 10, folga e 20. A vazia fica fora.|2 é o que CONT.NÚM daria.;;4 contaria até a vazia.;;1 deixou dois de fora.;;30 é a soma dos números.
+7998175e|Maior que 8: 12 e 20. O próprio 8 não é maior que ele mesmo.|3 incluiu o 8, que pediria >=.;;1 esqueceu o 12 ou o 20.;;32 é a soma, e ela só conta.;;4 contou todas.
+25af2079|Com o igual, o 8 entra: 8, 12 e 20.|2 esqueceu o 8, que agora vale.;;1 contou só um deles.;;40 é a soma deles.;;4 incluiria o 5, que é menor.
+f22d6b25|SOMASE soma os que passam: 12 + 20 = 32.|2 é quantos são, não a soma.;;45 somou todos, sem condição.;;20 esqueceu o 12.;;12 esqueceu o 20.
+e3e0a844|ARRED de arredondar. Você diz com quantas casas.|Contar textos é com CONT.VALORES.;;Hora é com AGORA.;;Erro se trata com SEERRO.;;Unir células é Mesclar.
+635dfd7f|Uma casa só: olhe o próximo número, 6. De 5 para cima, sobe: 7,8 vira 7,9.|7,8 só cortou, sem arredondar.;;8 arredondou sem nenhuma casa.;;7,86 deixou duas casas.;;7,87 tem duas casas e ainda subiu errado.
+0133ee03|Texto na conta é #VALOR! (3), nome errado é #NOME? (2), zero é #DIV/0! (1).|#DIV/0! não é de texto na conta.;;#NOME? não é de texto na conta.;;#DIV/0! não é de nome errado.;;#NOME? não é de texto, e #DIV/0! não é de nome.
+2e973a5b|CONT conta (2), PROC procura (3), SOMA soma (1).|SOMASE soma, não conta.;;PROCV procura, não conta.;;SOMASE não procura em tabela.;;SOMASE soma, não conta.
+de319b4b|A II é falsa: sem parênteses, só o A3 é dividido por 3.|Inclui a II, que é falsa, e deixa a III de fora.;;Inclui a II, que é falsa, e deixa a I de fora.;;A III está certa, mas a I também está.;;Não podem ser as três, porque a II é falsa.
+d9a3908b|Tirou 25%, sobram 75%. 1 − 25% é o que sobra: 80 × 0,75 = 60.|Tira só 0,25, ou seja, 25 centavos.;;Dá só o desconto, R$ 20.;;Dividir por 0,75 aumenta o preço.;;Somar 25% seria aumento.
+83317991|A média é 7,5, e "maior ou igual" aceita empate. Apto.|Inapto sairia só se fosse menor que 7,5.;;7,5 é a média, e não a resposta.;;15 é a soma.;;MÉDIA dentro do SE é permitido.
+d1f84f6a|Antes de dividir, ele pergunta se é zero. É, então avisa "Sem dado".|O teste existe para evitar esse erro.;;Zero é o valor de B1, não a resposta.;;10 é o valor de A1.;;Todos os nomes estão certos.
+9c03a4ce|E é exigente: quer as duas. 5 > 3 vale, 12 < 10 não. Então Y.|X pediria as duas verdadeiras.;;O SE mostra a resposta escrita.;;5 é só o valor de A1.;;12 é só o valor de B1.
+476fa3bd|OU é bonzinho: uma já basta. 5 > 3 é verdade, então X.|Y só se as duas fossem falsas.;;O SE mostra a resposta escrita.;;17 é a soma, e não há soma aqui.;;12 é só o valor de B1.
