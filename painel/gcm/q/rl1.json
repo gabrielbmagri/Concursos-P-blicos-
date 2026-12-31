@@ -13,7 +13,14 @@
 "\"Volte para casa, por favor.\""
 ],
 "c": 3,
-"k": "Proposição é sentença declarativa que se pode julgar verdadeira ou falsa. Ordens, perguntas e exclamações não são.",
+"k": "Faça o teste: dá para responder \"é verdade\" ou \"é mentira\"? Se der, é proposição. Aqui dá.",
+"w": [
+"É uma ordem: ninguém responde \"é verdade\" a uma ordem.",
+"É exclamação, só mostra admiração.",
+"É pergunta, e pergunta não é verdadeira nem falsa.",
+"",
+"É um pedido, funciona como ordem."
+],
 "b": "Proposições"
 },
 {
@@ -28,7 +35,14 @@
 "p se, e somente se, q."
 ],
 "c": 1,
-"k": "A disjunção só é falsa se ambas forem falsas. A condicional V → F é o único caso falso.",
+"k": "No \"ou\", basta uma ser verdadeira, e o p já é.",
+"w": [
+"Verdadeiro na frente e falso atrás é o único caso falso do \"se\".",
+"",
+"O \"e\" exige as duas, e q é falsa.",
+"p é verdadeira, então \"não p\" é falsa.",
+"Essa exige valores iguais, e eles são diferentes."
+],
 "b": "Conectivos"
 },
 {
@@ -43,7 +57,14 @@
 "O portão está fechado e a luz está acesa."
 ],
 "c": 2,
-"k": "De Morgan: nega-se cada parte e troca-se \"e\" por \"ou\".",
+"k": "Para desmentir \"A e B\", basta uma falhar. Negue as duas e troque o \"e\" pelo \"ou\".",
+"w": [
+"Trocou o conectivo, mas não negou nada.",
+"Negação de \"e\" não vira \"se, então\".",
+"",
+"Negou certo, mas esqueceu de trocar o \"e\" por \"ou\".",
+"Isso é só um dos jeitos de a frase falhar."
+],
 "b": "Leis de Morgan"
 },
 {
@@ -58,7 +79,14 @@
 "Algum guarda não é habilitado."
 ],
 "c": 4,
-"k": "Para negar \"todo\", basta um caso contrário. \"Nenhum\" é o erro mais comum.",
+"k": "Alguém diz \"todos são\". Para desmentir, você só precisa mostrar um que não é.",
+"w": [
+"Tem o mesmo exagero de \"nenhum\".",
+"Só inverteu a ordem, sem negar.",
+"Isso combina com a frase original, não a desmente.",
+"Exagera: um só já derruba a frase.",
+""
+],
 "b": "Quantificadores"
 },
 {
@@ -73,7 +101,14 @@
 "Dois mais dois é igual a cinco."
 ],
 "c": 2,
-"k": "Pergunta não pode ser classificada em verdadeira ou falsa. Frase falsa, como \"7 é par\", continua sendo proposição.",
+"k": "O comando pede o que NÃO é. Pergunta não pode ser verdadeira nem falsa.",
+"w": [
+"É proposição, e verdadeira.",
+"É proposição, e verdadeira.",
+"",
+"É proposição: pode ser verdade ou não.",
+"É proposição, só que falsa."
+],
 "b": "Lógica, proposições"
 },
 {
@@ -88,7 +123,14 @@
 "é falsa em qualquer situação possível."
 ],
 "c": 1,
-"k": "Ordens, perguntas, exclamações e frases com variável livre ficam de fora.",
+"k": "Ordem se cumpre ou não se cumpre; não é verdade nem mentira.",
+"w": [
+"Ela está na forma afirmativa.",
+"",
+"O número de palavras não importa.",
+"O portão existe, e isso nem é o critério.",
+"Para ser falsa, teria de ter valor lógico."
+],
 "b": "Lógica, proposições"
 },
 {
@@ -103,7 +145,14 @@
 "ela é sempre falsa."
 ],
 "c": 0,
-"k": "Para x = 7 é verdadeira; para outros valores, falsa. Sentença aberta não é proposição.",
+"k": "O x é uma cadeira vazia: só depois de sentar um número dá para dizer se é verdade.",
+"w": [
+"",
+"Com x = 1 ela é falsa.",
+"\"2 + 2 = 4\" também tem igual e é proposição.",
+"Número não torna a frase aberta.",
+"Com x = 7 ela é verdadeira."
+],
 "b": "Lógica, sentenças abertas"
 },
 {
@@ -118,7 +167,14 @@
 "bicondicional."
 ],
 "c": 3,
-"k": "\"E\" é conjunção, representada por ∧.",
+"k": "\"E\" junta: conjunção. Lembre de \"conjunto\".",
+"w": [
+"Negação é o \"não\".",
+"Condicional é o \"se, então\".",
+"Disjunção é o \"ou\".",
+"",
+"Bicondicional é o \"se, e somente se\"."
+],
 "b": "Lógica, conectivos"
 },
 {
@@ -133,7 +189,14 @@
 "conjunção."
 ],
 "c": 2,
-"k": "\"Ou\" é disjunção, representada por ∨.",
+"k": "\"Ou\" separa as opções: disjunção.",
+"w": [
+"Condicional é o \"se, então\".",
+"Negação é o \"não\".",
+"",
+"Bicondicional é o \"se, e somente se\".",
+"Conjunção é o \"e\"."
+],
 "b": "Lógica, conectivos"
 },
 {
@@ -148,7 +211,14 @@
 "disjunção."
 ],
 "c": 3,
-"k": "\"Se..., então...\" é representado por →.",
+"k": "Tem \"se\", tem condição: condicional.",
+"w": [
+"Conjunção é o \"e\".",
+"Bicondicional exige \"e somente se\".",
+"Negação é o \"não\".",
+"",
+"Disjunção é o \"ou\"."
+],
 "b": "Lógica, conectivos"
 },
 {
@@ -163,7 +233,14 @@
 "p é falsa e q é verdadeira."
 ],
 "c": 0,
-"k": "No \"e\", uma falsa já derruba tudo.",
+"k": "O \"e\" é exigente: quer as duas verdadeiras.",
+"w": [
+"",
+"Com as duas falsas, o \"e\" é falso.",
+"Uma falsa já derruba o \"e\".",
+"Isso basta para o \"ou\", não para o \"e\".",
+"Uma falsa já derruba o \"e\"."
+],
 "b": "Lógica, tabela-verdade"
 },
 {
@@ -178,7 +255,14 @@
 "p e q são falsas."
 ],
 "c": 4,
-"k": "No \"ou\" comum, basta uma verdadeira.",
+"k": "O \"ou\" é bonzinho: só reprova se as duas falharem.",
+"w": [
+"Se são diferentes, uma é verdadeira, e basta.",
+"Se q é verdadeira, já basta.",
+"Com as duas verdadeiras, ele é verdadeiro.",
+"Se p é verdadeira, já basta.",
+""
+],
 "b": "Lógica, tabela-verdade"
 },
 {
@@ -193,7 +277,14 @@
 "p é falsa e q é verdadeira."
 ],
 "c": 1,
-"k": "É a \"Vera Fischer é falsa\": V → F = F.",
+"k": "Pense numa promessa: \"se passar, ganha a bicicleta\". Só é mentira se passou e não ganhou. V com F dá F.",
+"w": [
+"Não passou e não ganhou: promessa mantida.",
+"",
+"Passou e ganhou: promessa cumprida.",
+"Sem cumprir a condição, a promessa nunca quebra.",
+"Se não passou e ganhou, ninguém mentiu."
+],
 "b": "Lógica, tabela-verdade"
 },
 {
@@ -208,7 +299,14 @@
 "A viatura é velha e feia."
 ],
 "c": 2,
-"k": "Nega-se com \"não\". Trocar por \"velha\" pode mudar o sentido.",
+"k": "Negar é pôr o \"não\", sem inventar outra coisa.",
+"w": [
+"Também fala de outras viaturas.",
+"Falava de uma viatura, não de todas.",
+"",
+"Só mudou o tempo do verbo.",
+"\"Feia\" nem estava na frase."
+],
 "b": "Lógica, negação"
 },
 {
@@ -223,7 +321,14 @@
 "indeterminada."
 ],
 "c": 1,
-"k": "A negação sempre inverte o valor lógico.",
+"k": "O \"não\" é interruptor: apagado vira aceso.",
+"w": [
+"Contradição é falsa em todos os casos.",
+"",
+"Continua sendo afirmação, com valor lógico.",
+"Se p é falsa, a negação não pode ser falsa também.",
+"O valor é conhecido, basta inverter."
+],
 "b": "Lógica, negação"
 },
 {
@@ -238,7 +343,14 @@
 "p e ~p."
 ],
 "c": 3,
-"k": "Negar duas vezes devolve a proposição original.",
+"k": "\"Não é verdade que não vou\" quer dizer que vou. Dois \"não\" se cancelam.",
+"w": [
+"Sobraria um \"não\", mas os dois se anulam.",
+"p pode ser verdadeira, contradição não.",
+"Isso é sempre verdadeiro, e p não é.",
+"",
+"Isso é sempre falso, e p não é."
+],
 "b": "Lógica, equivalências"
 },
 {
@@ -253,7 +365,14 @@
 "conjunção."
 ],
 "c": 0,
-"k": "Exemplo: p e não p. Tautologia é sempre verdadeira; contingência varia.",
+"k": "Contradição se contradiz: \"chove e não chove\". Nunca dá certo.",
+"w": [
+"",
+"Equivalência é ter a mesma tabela que outra.",
+"Tautologia é o contrário: sempre verdadeira.",
+"Contingência ora é verdadeira, ora é falsa.",
+"Conjunção é o conectivo \"e\"."
+],
 "b": "Lógica, tautologia e contradição"
 },
 {
@@ -268,7 +387,14 @@
 "8."
 ],
 "c": 4,
-"k": "2 elevado a 3.",
+"k": "Dobre três vezes: 2, 4, 8.",
+"w": [
+"6 é 2 × 3, mas a conta é potência.",
+"9 é 3², com a base trocada.",
+"3 é só o número de proposições.",
+"16 é para quatro proposições.",
+""
+],
 "b": "Lógica, tabela-verdade"
 },
 {
@@ -283,7 +409,14 @@
 "\"Que dia bonito!\""
 ],
 "c": 0,
-"k": "Pode ser julgada verdadeira ou falsa. Exclamação, pergunta, ordem e desejo não podem.",
+"k": "Dá para dizer \"é verdade\": 7 é ímpar mesmo.",
+"w": [
+"",
+"Desejo não é verdade nem mentira.",
+"Ordem não tem valor lógico.",
+"Pergunta não é verdadeira nem falsa.",
+"Exclamação só mostra emoção."
+],
 "b": "Proposições"
 },
 {
@@ -298,7 +431,14 @@
 "uma proposição falsa."
 ],
 "c": 4,
-"k": "Mesmo falsa, é proposição, pois tem valor lógico.",
+"k": "Mentira também é proposição. O que importa é dar para julgar.",
+"w": [
+"Ninguém está perguntando nada.",
+"Ninguém está mandando fazer nada.",
+"4 não é maior que 9.",
+"Não há variável: os números estão dados.",
+""
+],
 "b": "Proposições"
 },
 {
@@ -313,7 +453,14 @@
 "Nenhum."
 ],
 "c": 3,
-"k": "Verdadeiro ou falso, nunca os dois ao mesmo tempo.",
+"k": "É como lâmpada: acesa ou apagada. Dois estados.",
+"w": [
+"Só um valor não deixaria escolha.",
+"Não existe \"mais ou menos\" na lógica da prova.",
+"Quatro é o número de linhas com duas proposições.",
+"",
+"Toda proposição tem um valor."
+],
 "b": "Proposições"
 },
 {
@@ -328,7 +475,14 @@
 "condicional."
 ],
 "c": 2,
-"k": "Traz uma só declaração, sem conectivo.",
+"k": "Uma informação só, sem \"e\", \"ou\", \"se\". É simples.",
+"w": [
+"Não há variável esperando valor.",
+"Ela pode muito bem ser verdadeira.",
+"",
+"Composta precisa de conectivo.",
+"Condicional teria \"se, então\"."
+],
 "b": "Proposições"
 },
 {
@@ -343,7 +497,14 @@
 "imperativa."
 ],
 "c": 0,
-"k": "O conectivo \"ou\" une duas proposições.",
+"k": "O \"ou\" junta duas: Carla é guarda, Carla é professora.",
+"w": [
+"",
+"Simples não tem conectivo.",
+"Não há variável na frase.",
+"Interrogativa é pergunta.",
+"Imperativa é ordem."
+],
 "b": "Proposições"
 },
 {
@@ -358,7 +519,14 @@
 "e."
 ],
 "c": 4,
-"k": "Conjunção: p ∧ q.",
+"k": "Macete: o ∧ parece um \"A\" de \"and\", que é \"e\" em inglês.",
+"w": [
+"\"Ou\" é o ∨, virado para cima.",
+"\"Se, então\" é a seta →.",
+"\"Não\" é o ~.",
+"\"Se, e somente se\" é a seta dupla ↔.",
+""
+],
 "b": "Conectivos"
 },
 {
@@ -373,7 +541,14 @@
 "e."
 ],
 "c": 3,
-"k": "Disjunção: p ∨ q.",
+"k": "O ∨ vem do latim \"vel\", que é \"ou\".",
+"w": [
+"\"Não\" é o ~.",
+"\"Se, então\" é a seta →.",
+"\"Se, e somente se\" é a seta dupla ↔.",
+"",
+"\"E\" é o ∧."
+],
 "b": "Conectivos"
 },
 {
@@ -388,7 +563,14 @@
 "e."
 ],
 "c": 2,
-"k": "Condicional: p → q.",
+"k": "A seta leva de um lado ao outro: se isto, então aquilo.",
+"w": [
+"\"Não\" é o ~.",
+"\"Ou\" é o ∨.",
+"",
+"\"Nenhum\" não é conectivo.",
+"\"E\" é o ∧."
+],
 "b": "Conectivos"
 },
 {
@@ -403,7 +585,14 @@
 "se, então."
 ],
 "c": 1,
-"k": "Bicondicional: p ↔ q.",
+"k": "Seta para os dois lados: vai e volta.",
+"w": [
+"\"E\" é o ∧.",
+"",
+"\"Não\" é o ~.",
+"\"Ou\" é o ∨.",
+"\"Se, então\" é a seta de um lado só."
+],
 "b": "Conectivos"
 },
 {
@@ -418,7 +607,14 @@
 "conjunção."
 ],
 "c": 3,
-"k": "~p lê-se \"não p\".",
+"k": "O til na frente diz \"não\".",
+"w": [
+"Disjunção é o ∨.",
+"Igualdade é o sinal de igual.",
+"Soma é o sinal de mais.",
+"",
+"Conjunção é o ∧."
+],
 "b": "Conectivos"
 },
 {
@@ -433,7 +629,14 @@
 "consequente."
 ],
 "c": 2,
-"k": "A primeira parte é o antecedente; a segunda, o consequente.",
+"k": "\"Ante\" é antes: o que vem antes do \"então\".",
+"w": [
+"Quantificador é \"todo\", \"algum\", \"nenhum\".",
+"Conclusão é parte de argumento, não da frase.",
+"",
+"Não há \"não\" ali.",
+"Consequente é \"melhoro\", que vem depois."
+],
 "b": "Condicional"
 },
 {
@@ -448,7 +651,14 @@
 "2."
 ],
 "c": 1,
-"k": "2 elevado a 2.",
+"k": "Duas moedas, quatro resultados: VV, VF, FV, FF.",
+"w": [
+"8 é para três proposições.",
+"",
+"6 não é potência de 2.",
+"3 não é potência de 2.",
+"2 é para uma proposição só."
+],
 "b": "Tabela-verdade"
 },
 {
@@ -463,7 +673,14 @@
 "10."
 ],
 "c": 0,
-"k": "2 elevado a 5.",
+"k": "Vá dobrando: 2, 4, 8, 16, 32.",
+"w": [
+"",
+"64 é para seis.",
+"16 é para quatro.",
+"25 é 5², com a base trocada.",
+"10 é 2 × 5, e a conta é potência."
+],
 "b": "Tabela-verdade"
 },
 {
@@ -478,7 +695,14 @@
 "O rádio funciona."
 ],
 "c": 4,
-"k": "Negar uma negação devolve a afirmação.",
+"k": "Tirar o \"não\" já nega.",
+"w": [
+"\"Nunca\" reforça o não funcionar.",
+"Fala de todos os rádios, e era um só.",
+"Idade não tem nada a ver.",
+"Desligado é outra situação.",
+""
+],
 "b": "Negação"
 },
 {
@@ -493,7 +717,14 @@
 "x é diferente de 5."
 ],
 "c": 1,
-"k": "Não esqueça o caso da igualdade.",
+"k": "Não é maior que 5? Então é 5 mesmo ou menos.",
+"w": [
+"Esqueceu os menores que 5.",
+"",
+"Maior que 6 ainda é maior que 5.",
+"Esqueceu o próprio 5.",
+"7 é diferente de 5 e é maior."
+],
 "b": "Negação"
 },
 {
@@ -508,7 +739,14 @@
 "tautologia."
 ],
 "c": 2,
-"k": "Na conjunção, basta uma parte falsa.",
+"k": "O \"e\" quer as duas, e 3 não é maior que 5.",
+"w": [
+"Não há variável na frase.",
+"As duas partes podem ser julgadas.",
+"",
+"Só a primeira parte é verdadeira.",
+"Tautologia nunca seria falsa."
+],
 "b": "Conjunção"
 },
 {
@@ -523,7 +761,14 @@
 "verdadeira."
 ],
 "c": 4,
-"k": "Na disjunção, basta uma parte verdadeira.",
+"k": "O \"ou\" se contenta com uma, e 2 + 2 = 4 basta.",
+"w": [
+"Contradição é sempre falsa.",
+"Só seria falsa com as duas falsas.",
+"As duas partes podem ser julgadas.",
+"Não há variável na frase.",
+""
+],
 "b": "Disjunção"
 },
 {
@@ -538,7 +783,14 @@
 "uma tautologia."
 ],
 "c": 3,
-"k": "É falsa em todos os casos.",
+"k": "\"Estou aqui e não estou aqui.\" Impossível.",
+"w": [
+"Contingência acerta às vezes; essa nunca.",
+"Não há variável esperando valor.",
+"É sempre falsa.",
+"",
+"Tautologia é o contrário, sempre verdadeira."
+],
 "b": "Contradição"
 },
 {
@@ -553,7 +805,14 @@
 "contradição."
 ],
 "c": 0,
-"k": "Tautologia: sempre verdadeira. Contradição: sempre falsa.",
+"k": "Contingência depende do caso, como \"chove e venta\".",
+"w": [
+"",
+"Negação é só o \"não\".",
+"Axioma é verdade aceita de partida.",
+"Tautologia não depende: é sempre verdadeira.",
+"Contradição não depende: é sempre falsa."
+],
 "b": "Tabela-verdade"
 },
 {
@@ -568,7 +827,14 @@
 "Se a pista fica molhada, então chove."
 ],
 "c": 0,
-"k": "É a contrapositiva: inverte e nega. Outra equivalente: \"Não chove ou a pista fica molhada\".",
+"k": "Volte de trás para frente negando: pista seca, então não choveu. É a contrapositiva.",
+"w": [
+"",
+"Faltou negar o \"chove\" para virar \"ou\".",
+"Isso é a negação da frase, não o mesmo sentido.",
+"Negou sem inverter; a pista pode molhar de outro jeito.",
+"Inverteu sem negar; pista molhada pode ser mangueira."
+],
 "b": "Equivalências"
 },
 {
@@ -583,7 +849,14 @@
 "O alarme toca e a equipe não sai."
 ],
 "c": 4,
-"k": "Mantém a primeira E nega a segunda. Negação de condicional nunca é outra condicional.",
+"k": "Para pegar uma promessa quebrada: aconteceu a condição E não veio o resultado. \"Mantém a primeira e nega a segunda.\"",
+"w": [
+"Isso é o mesmo que a frase original, não a negação.",
+"Negação de \"se\" nunca é outro \"se\".",
+"Só inverteu a frase.",
+"Negou a parte errada: a primeira fica igual.",
+""
+],
 "b": "Negação da condicional"
 },
 {
@@ -598,7 +871,14 @@
 "12 linhas."
 ],
 "c": 1,
-"k": "O número de linhas é 2 elevado ao número de proposições: 2⁴ = 16.",
+"k": "Cada proposição dobra as linhas: 2, 4, 8, 16. São quatro, então 2⁴ = 16.",
+"w": [
+"8 é para três proposições.",
+"",
+"32 é para cinco proposições.",
+"4 é para duas proposições.",
+"12 não é potência de 2, então nunca aparece."
+],
 "b": "Tabelas-verdade"
 },
 {
@@ -613,7 +893,14 @@
 "p ou q."
 ],
 "c": 3,
-"k": "É verdadeira em todos os casos. \"p e não p\" é sempre falsa: contradição.",
+"k": "Tautologia é o que nunca falha. \"Chove ou não chove\": não tem como errar.",
+"w": [
+"É impossível ser as duas coisas: sempre falsa.",
+"Falha quando p é verdadeira e q é falsa.",
+"p e \"não p\" nunca têm o mesmo valor: sempre falsa.",
+"",
+"Falha quando as duas são falsas."
+],
 "b": "Tautologia e contradição"
 },
 {
@@ -628,7 +915,14 @@
 "Paulo não dirige e Rita pilota."
 ],
 "c": 0,
-"k": "De Morgan: nega ambas e troca \"ou\" por \"e\".",
+"k": "Para desmentir um \"ou\", as duas partes têm de falhar. Negue as duas e troque por \"e\".",
+"w": [
+"",
+"Negação de \"ou\" não vira \"se, então\".",
+"Negou certo, mas manteve o \"ou\".",
+"Só negou a segunda parte.",
+"Só negou a primeira parte."
+],
 "b": "Leis de Morgan"
 },
 {
@@ -643,7 +937,14 @@
 "Todos os guardas compareceram."
 ],
 "c": 3,
-"k": "Para derrubar \"nenhum\", basta um caso.",
+"k": "\"Ninguém faltou!\" Para desmentir, basta mostrar um que faltou.",
+"w": [
+"Exagera: um só já desmente.",
+"Diz o mesmo que \"todos faltaram\", exagero de novo.",
+"Isso combina com a frase original.",
+"",
+"Diz o mesmo que a frase original."
+],
 "b": "Lógica, negação de quantificadores"
 },
 {
@@ -658,7 +959,14 @@
 "Algum morador não reclamou."
 ],
 "c": 1,
-"k": "Negar \"algum é\" exige \"nenhum é\".",
+"k": "Disse que alguém reclamou. Para desmentir, tem de ser ninguém.",
+"w": [
+"Se um reclamou, a frase original é verdade.",
+"",
+"Também não impede que alguém tenha reclamado.",
+"Se todos reclamaram, a frase original é verdade.",
+"Pode haver um que não reclamou e outro que sim."
+],
 "b": "Lógica, negação de quantificadores"
 },
 {
@@ -673,7 +981,14 @@
 "Pelo menos uma câmera não funciona."
 ],
 "c": 4,
-"k": "Trocar por \"nenhuma\" é o erro mais comum. \"Somente uma\" também exagera.",
+"k": "\"Todas funcionam.\" Basta uma quebrada para ser mentira. Pode ser mais, por isso \"pelo menos\".",
+"w": [
+"Na prática diz o mesmo que \"nenhuma\".",
+"Exagera: não precisa que todas falhem.",
+"Podem ser duas ou mais; \"somente\" limita demais.",
+"Isso combina com a frase original.",
+""
+],
 "b": "Lógica, negação de quantificadores"
 },
 {
@@ -688,7 +1003,14 @@
 "O agente não é pontual, mas é educado."
 ],
 "c": 0,
-"k": "De Morgan: nega as duas partes e troca \"e\" por \"ou\".",
+"k": "Falhou em uma das qualidades, a frase já cai. Negue as duas e use \"ou\".",
+"w": [
+"",
+"Trocou o conectivo, mas não negou.",
+"Negação de \"e\" não vira \"se, então\".",
+"Esqueceu de trocar o \"e\" pelo \"ou\".",
+"Só trata de um dos jeitos de falhar."
+],
 "b": "Lógica, leis de De Morgan"
 },
 {
@@ -703,7 +1025,14 @@
 "Ana corre, mas não nada."
 ],
 "c": 2,
-"k": "De Morgan: troca \"ou\" por \"e\", negando tudo.",
+"k": "Para \"corre ou nada\" ser mentira, ela não pode fazer nenhum dos dois.",
+"w": [
+"Negação de \"ou\" não vira \"se, então\".",
+"Esqueceu de trocar o \"ou\" pelo \"e\".",
+"",
+"Não negou nada.",
+"Se ela corre, a frase original é verdadeira."
+],
 "b": "Lógica, leis de De Morgan"
 },
 {
@@ -718,7 +1047,14 @@
 "Se Lia passa, então estuda."
 ],
 "c": 3,
-"k": "Mantém a primeira, troca por \"e\" e nega a segunda.",
+"k": "A promessa quebrou: estudou e não passou.",
+"w": [
+"Negação de \"se\" nunca é outro \"se\".",
+"Negou a primeira, que deveria ficar igual.",
+"Diz o mesmo que a frase original.",
+"",
+"Só inverteu as partes."
+],
 "b": "Lógica, negação da condicional"
 },
 {
@@ -733,7 +1069,14 @@
 "Se fez curso, então é guarda."
 ],
 "c": 1,
-"k": "Inverte e nega as duas partes. Ela equivale à original; as outras não.",
+"k": "Olhe pelo espelho: quem não fez o curso não pode ser guarda.",
+"w": [
+"Só negou, sem inverter.",
+"",
+"Negou a segunda e mudou o sentido.",
+"Isso é a negação da frase.",
+"Só inverteu; pode haver curso sem ser guarda."
+],
 "b": "Lógica, contrapositiva"
 },
 {
@@ -748,7 +1091,14 @@
 "Não durmo pouco e fico cansado."
 ],
 "c": 0,
-"k": "p → q equivale a ~p ∨ q: nega a primeira, põe \"ou\", mantém a segunda.",
+"k": "Do \"se\" para o \"ou\": nega a primeira, mantém a segunda.",
+"w": [
+"",
+"Isso é a negação da frase original.",
+"Só inverteu as partes.",
+"Faltou negar a primeira.",
+"O conectivo tem de ser \"ou\", não \"e\"."
+],
 "b": "Lógica, equivalências"
 },
 {
@@ -763,7 +1113,14 @@
 "indiferente à existência de fumaça."
 ],
 "c": 2,
-"k": "Quem vem antes da seta é suficiente; quem vem depois é necessário.",
+"k": "Se há fogo, já basta para ter fumaça. \"Basta\" é suficiente. Macete: Se... é SuficientE.",
+"w": [
+"Para ser as duas, precisaria do \"se, e somente se\".",
+"Necessária é a fumaça, que vem depois do \"então\".",
+"",
+"A frase liga as duas, não opõe.",
+"Uma depende da outra, então não é indiferente."
+],
 "b": "Lógica, condição suficiente e necessária"
 },
 {
@@ -778,7 +1135,14 @@
 "Se tomou posse, então foi aprovado no curso."
 ],
 "c": 4,
-"k": "O necessário fica depois da seta.",
+"k": "Necessário é aquilo sem o qual não dá. Tomou posse? Então com certeza passou no curso.",
+"w": [
+"Necessária não quer dizer que baste.",
+"Pode ter sido aprovado e ainda não ter tomado posse.",
+"Isso contraria a exigência.",
+"Passar no curso não garante a posse; é só exigido.",
+""
+],
 "b": "Lógica, condição necessária"
 },
 {
@@ -793,7 +1157,14 @@
 "p é verdadeira, qualquer que seja q."
 ],
 "c": 3,
-"k": "É a disjunção exclusiva. No \"ou\" comum, as duas verdadeiras também servem.",
+"k": "\"Um ou outro, não os dois\": sobremesa OU café. Só um vale.",
+"w": [
+"\"Não ambos\" proíbe as duas juntas.",
+"Se p também for falsa, não sobra nenhuma.",
+"Alguma tem de ser verdadeira.",
+"",
+"Se q também for, viram as duas, e não pode."
+],
 "b": "Lógica, disjunção exclusiva"
 },
 {
@@ -808,7 +1179,14 @@
 "~p ∧ q"
 ],
 "c": 4,
-"k": "O \"não\" atinge só p; o \"e\" é ∧.",
+"k": "Traduza por partes: \"não faz sol\" é ~p; \"e\" é ∧; \"vou à praia\" é q.",
+"w": [
+"Aqui o \"não\" atinge a frase inteira.",
+"O \"não\" ficou na praia, e era no sol.",
+"O símbolo usado é o do \"ou\".",
+"A seta é do \"se, então\".",
+""
+],
 "b": "Lógica, linguagem simbólica"
 },
 {
@@ -823,7 +1201,14 @@
 "p ou q."
 ],
 "c": 2,
-"k": "F ∧ V é falsa. As outras são verdadeiras.",
+"k": "O \"e\" quer as duas verdadeiras, e p é falsa. Essa é a falsa que o comando pede.",
+"w": [
+"É verdadeira: as duas partes valem.",
+"É verdadeira: p é falsa, então \"não p\" vale.",
+"",
+"É verdadeira: começa com falso.",
+"É verdadeira: q já basta."
+],
 "b": "Lógica, tabela-verdade"
 },
 {
@@ -838,7 +1223,14 @@
 "p ou não q."
 ],
 "c": 0,
-"k": "V → F é falsa.",
+"k": "Verdadeiro na frente e falso atrás: o único tombo do \"se\".",
+"w": [
+"",
+"É verdadeira: começa com falso.",
+"É verdadeira: os valores são iguais.",
+"É verdadeira: as duas valem.",
+"É verdadeira: p já basta."
+],
 "b": "Lógica, tabela-verdade"
 },
 {
@@ -853,7 +1245,14 @@
 "uma contradição."
 ],
 "c": 1,
-"k": "Uma das duas é sempre verdadeira.",
+"k": "\"Chove ou não chove\": sempre acerta. É tautologia.",
+"w": [
+"Não há variável esperando número.",
+"",
+"É o contrário: sempre verdadeira.",
+"Contingência às vezes falha, e essa nunca.",
+"Contradição é sempre falsa."
+],
 "b": "Lógica, tautologia"
 },
 {
@@ -868,7 +1267,14 @@
 "Pedro não é alto e não joga vôlei."
 ],
 "c": 2,
-"k": "A bicondicional é verdadeira com valores iguais; sua negação, com valores diferentes.",
+"k": "O casal andava junto. Negar é dizer que se separaram: um sim, o outro não.",
+"w": [
+"Não garante que os valores sejam diferentes.",
+"Se os dois são verdadeiros, ainda andam juntos.",
+"",
+"Negar os dois lados dá a mesma frase.",
+"Se os dois são falsos, ainda andam juntos."
+],
 "b": "Lógica, bicondicional"
 },
 {
@@ -883,7 +1289,14 @@
 "Marta não é pontual e é atenta."
 ],
 "c": 3,
-"k": "Nega \"não é pontual\", vira \"é pontual\"; troca \"ou\" por \"e\"; nega \"é atenta\".",
+"k": "Negue as duas e troque o \"ou\" por \"e\". Atenção: negar \"não é pontual\" dá \"é pontual\".",
+"w": [
+"Faltou negar a primeira parte.",
+"Faltou negar a segunda parte.",
+"Esqueceu de trocar o \"ou\" pelo \"e\".",
+"",
+"Só trocou o conectivo, sem negar."
+],
 "b": "Lógica, leis de De Morgan"
 },
 {
@@ -898,7 +1311,14 @@
 "Se a rua alaga, então chove."
 ],
 "c": 0,
-"k": "\"Quando\", \"caso\" e \"sempre que\" introduzem a condição.",
+"k": "\"Quando chove\" é o mesmo que \"se chove\". Só muda a roupa.",
+"w": [
+"",
+"\"Ou\" muda o sentido.",
+"A frase só vale em um sentido.",
+"Não afirma que está chovendo agora.",
+"Inverteu: a rua pode alagar por cano furado."
+],
 "b": "Lógica, linguagem corrente"
 },
 {
@@ -913,7 +1333,14 @@
 "contraditória em todos os casos."
 ],
 "c": 1,
-"k": "Condicional com antecedente falso é sempre verdadeira.",
+"k": "A condição não aconteceu (3 não é par), então a promessa não foi quebrada. Verdadeira.",
+"w": [
+"A lógica não exige que as partes combinem.",
+"",
+"Falso com falso dá verdadeiro no \"se\".",
+"Os números já estão dados.",
+"Ela é verdadeira, então não é contradição."
+],
 "b": "Condicional"
 },
 {
@@ -928,7 +1355,14 @@
 "falsa, pois vai de verdadeiro a falso."
 ],
 "c": 4,
-"k": "É o único caso de condicional falsa.",
+"k": "A condição aconteceu (4 é par) e o prometido não veio (9 não é par). Falsa.",
+"w": [
+"No \"se\", uma verdadeira não basta.",
+"Tautologia nunca é falsa.",
+"Frente verdadeira exige fundo verdadeiro.",
+"Os números já estão dados.",
+""
+],
 "b": "Condicional"
 },
 {
@@ -943,7 +1377,14 @@
 "A praia está vazia ou o mar está calmo."
 ],
 "c": 2,
-"k": "Lei de De Morgan: nega as duas e troca \"ou\" por \"e\".",
+"k": "Negue as duas e troque o \"ou\" por \"e\".",
+"w": [
+"Esqueceu de trocar o \"ou\".",
+"Trocou o conectivo, mas não negou.",
+"",
+"Negação de \"ou\" não vira \"se\".",
+"Mexeu só na primeira e manteve o \"ou\"."
+],
 "b": "Leis de De Morgan"
 },
 {
@@ -958,7 +1399,14 @@
 "O guarda não viu o carro e anotou a placa."
 ],
 "c": 3,
-"k": "Lei de De Morgan: nega as duas e troca \"e\" por \"ou\".",
+"k": "Negue as duas e troque o \"e\" por \"ou\".",
+"w": [
+"Esqueceu de trocar o \"e\".",
+"Trocou o conectivo, mas não negou.",
+"Negação de \"e\" não vira \"se\".",
+"",
+"É só um dos jeitos de falhar."
+],
 "b": "Leis de De Morgan"
 },
 {
@@ -973,7 +1421,14 @@
 "Alguma rua tem iluminação."
 ],
 "c": 0,
-"k": "Para negar \"todo\", basta um caso contrário.",
+"k": "Achou uma rua escura, desmentiu o \"toda\".",
+"w": [
+"",
+"Diz mais do que é preciso para negar.",
+"Também exagera, fala de todas.",
+"Exagera: uma rua já basta.",
+"Isso combina com a frase original."
+],
 "b": "Negação de quantificadores"
 },
 {
@@ -988,7 +1443,14 @@
 "Existe candidato com nota dez."
 ],
 "c": 3,
-"k": "Nega-se \"existe\" com \"nenhum\".",
+"k": "Disseram que existe um. Para desmentir, não pode haver nenhum.",
+"w": [
+"Pode haver outro com nota zero.",
+"Se um tem, a frase é verdadeira.",
+"Se todos têm zero, a frase é verdadeira.",
+"",
+"Nota dez não impede o zero de outro."
+],
 "b": "Negação de quantificadores"
 },
 {
@@ -1003,7 +1465,14 @@
 "Todas as viaturas funcionam."
 ],
 "c": 0,
-"k": "Basta uma quebrada para tornar a frase falsa.",
+"k": "\"Nenhuma quebrada!\" Achou uma, desmentiu.",
+"w": [
+"",
+"Exagera, como se todas estivessem quebradas.",
+"Exagera: basta uma.",
+"Isso não contraria a frase original.",
+"Diz o mesmo que a frase original."
+],
 "b": "Negação de quantificadores"
 },
 {
@@ -1018,7 +1487,14 @@
 "O sinal fecha e o carro não para."
 ],
 "c": 4,
-"k": "Mantém a primeira e nega a segunda, com \"e\".",
+"k": "Sinal fechou e o carro passou: regra quebrada. Mantém a primeira, nega a segunda.",
+"w": [
+"Negação de \"se\" nunca é outro \"se\".",
+"Negou a parte errada.",
+"Diz o mesmo que a frase original.",
+"Só inverteu.",
+""
+],
 "b": "Negação da condicional"
 },
 {
@@ -1033,7 +1509,14 @@
 "Se o portão não abre, então o alarme não soa."
 ],
 "c": 2,
-"k": "Contrapositiva: inverte e nega as duas partes.",
+"k": "Está tudo em silêncio? Então o portão não abriu.",
+"w": [
+"Só inverteu; o alarme pode soar por outro motivo.",
+"Faltou negar a primeira parte.",
+"",
+"Isso é a negação da frase.",
+"Só negou, sem inverter."
+],
 "b": "Equivalências"
 },
 {
@@ -1048,7 +1531,14 @@
 "Registro no livro ou faço ronda e viajo."
 ],
 "c": 1,
-"k": "Regra: nega a primeira, usa \"ou\" e mantém a segunda.",
+"k": "Nega a primeira, põe \"ou\", mantém a segunda.",
+"w": [
+"Isso é a negação da frase.",
+"",
+"O conectivo tem de ser \"ou\".",
+"Faltou negar a primeira.",
+"Inventou a viagem e não negou a ronda."
+],
 "b": "Equivalências"
 },
 {
@@ -1063,7 +1553,14 @@
 "Se trabalho, então estudo."
 ],
 "c": 0,
-"k": "Para passar de \"ou\" para \"se\", nega-se a primeira parte.",
+"k": "Uma das duas tem de valer. Se não é trabalho, só pode ser estudo.",
+"w": [
+"",
+"O \"ou\" comum permite fazer os dois.",
+"Isso é a negação da frase.",
+"O \"ou\" comum permite os dois juntos.",
+"Trabalhar não obriga a estudar."
+],
 "b": "Equivalências"
 },
 {
@@ -1078,7 +1575,14 @@
 "Nado e não canso."
 ],
 "c": 3,
-"k": "A recíproca só inverte, e não é equivalente à original.",
+"k": "Recíproca é só trocar de lugar. Cuidado: ela não diz o mesmo que a original.",
+"w": [
+"Isso é a forma com \"ou\" da original.",
+"Inverter e negar é a contrapositiva.",
+"Só negar é a inversa.",
+"",
+"Isso é a negação."
+],
 "b": "Condicional"
 },
 {
@@ -1093,7 +1597,14 @@
 "(p → q) e (q → p)."
 ],
 "c": 4,
-"k": "A bicondicional reúne as duas condicionais.",
+"k": "Seta dupla são duas setas: a de ida e a de volta, juntas.",
+"w": [
+"Nesse caso os valores são diferentes.",
+"Esquece o caso das duas falsas.",
+"Precisa das duas, então é \"e\", não \"ou\".",
+"O \"ou\" aceita valores diferentes.",
+""
+],
 "b": "Bicondicional"
 },
 {
@@ -1108,7 +1619,14 @@
 "contradição, em qualquer caso."
 ],
 "c": 1,
-"k": "A bicondicional é verdadeira quando os valores são iguais.",
+"k": "As duas são falsas, valores iguais: o casal anda junto. Verdadeira.",
+"w": [
+"Falso com falso dá verdadeiro aqui.",
+"",
+"Os números já estão dados.",
+"A lógica não exige ligação entre os assuntos.",
+"Ela deu verdadeira."
+],
 "b": "Bicondicional"
 },
 {
@@ -1123,7 +1641,14 @@
 "Tem 18 anos e dirige."
 ],
 "c": 2,
-"k": "O necessário fica no consequente.",
+"k": "Viu alguém dirigindo dentro da lei? Tem 18. O necessário vem depois do \"então\".",
+"w": [
+"Pode ter 18 e não dirigir.",
+"Ter 18 não obriga ninguém a dirigir.",
+"",
+"Contraria a exigência.",
+"Isso só junta as duas, sem condição."
+],
 "b": "Condição necessária"
 },
 {
@@ -1138,7 +1663,14 @@
 "Se é servidor, então é guarda."
 ],
 "c": 0,
-"k": "O suficiente fica no antecedente.",
+"k": "Basta ser guarda para ser servidor. \"Basta\" vai na frente.",
+"w": [
+"",
+"Quem não é guarda pode ser outro servidor.",
+"Isso só descreve uma pessoa.",
+"\"Ou\" não traduz suficiente.",
+"O servidor pode ser professor."
+],
 "b": "Condição suficiente"
 },
 {
@@ -1153,7 +1685,14 @@
 "Leo não corre e Leo cansa."
 ],
 "c": 2,
-"k": "~ é \"não\", ∨ é \"ou\".",
+"k": "Leia na ordem: ~p \"não corre\", ∨ \"ou\", q \"cansa\".",
+"w": [
+"O \"não\" ficou no lugar errado.",
+"A seta não aparece ali.",
+"",
+"O \"não\" só está no p.",
+"O símbolo ∨ é \"ou\", não \"e\"."
+],
 "b": "Linguagem simbólica"
 },
 {
@@ -1168,7 +1707,14 @@
 "(p ∧ q) ∧ r."
 ],
 "c": 3,
-"k": "p ∧ r é verdadeira; com \"ou\", o conjunto é verdadeiro.",
+"k": "p e r são verdadeiras, então o parêntese vale. Com o \"ou\", já basta.",
+"w": [
+"\"Não p\" é falsa e q é falsa.",
+"V na frente e F atrás dá falso.",
+"q é falsa e derruba o \"e\".",
+"",
+"q é falsa e derruba o \"e\"."
+],
 "b": "Tabela-verdade"
 },
 {
@@ -1183,7 +1729,14 @@
 "Se Rui é alto, então é magro."
 ],
 "c": 1,
-"k": "É a negação da conjunção.",
+"k": "\"Não é verdade que\" nega a frase toda. Negue as duas e use \"ou\".",
+"w": [
+"Baixo e gordo não são só negações, e faltou o \"ou\".",
+"",
+"Esqueceu de trocar o \"e\" pelo \"ou\".",
+"Trocou o conectivo, mas não negou.",
+"Negação de \"e\" não vira \"se\"."
+],
 "b": "Leis de De Morgan"
 },
 {
@@ -1198,7 +1751,14 @@
 "\"Se algo é A, então é B\"."
 ],
 "c": 4,
-"k": "\"Todo\" pode ser lido como condicional.",
+"k": "\"Todo carioca é brasileiro\" é o mesmo que \"se é carioca, é brasileiro\".",
+"w": [
+"Inverteu: brasileiro pode não ser carioca.",
+"Diz o contrário da frase.",
+"Isso é a negação da frase.",
+"Inverter o \"todo\" muda o sentido.",
+""
+],
 "b": "Quantificadores"
 },
 {
@@ -1213,7 +1773,14 @@
 "Estaciono aqui e não recebo multa."
 ],
 "c": 2,
-"k": "\"Não p ou q\" equivale a \"se p, então q\". A alternativa \"Estaciono e não recebo\" é a negação.",
+"k": "Macete: \"ou\" vira \"se\" negando a primeira. \"Não estaciono OU multa\" vira \"se estaciono, multa\".",
+"w": [
+"Só trocou a ordem das partes.",
+"Faltou negar a primeira parte.",
+"",
+"Negou a segunda, que deveria ficar igual.",
+"Isso é a negação da frase."
+],
 "b": "Equivalências"
 },
 {
@@ -1228,7 +1795,14 @@
 "p e q têm o mesmo valor lógico."
 ],
 "c": 4,
-"k": "Vale também quando ambas são falsas. Valores diferentes tornam verdadeira a disjunção exclusiva (\"ou... ou...\").",
+"k": "É um casal que anda junto: os dois verdadeiros ou os dois falsos.",
+"w": [
+"Falta lembrar que as duas falsas também servem.",
+"Aí os valores são diferentes, e ela é falsa.",
+"Com valores diferentes, ela é falsa.",
+"Isso é a regra do \"ou\".",
+""
+],
 "b": "Bicondicional"
 },
 {
@@ -1243,7 +1817,14 @@
 "falso e verdadeiro."
 ],
 "c": 4,
-"k": "p é V e q é F. (~p ∨ q) equivale à condicional, logo é falsa; (p ∧ ~q) é a negação dela, logo é verdadeira.",
+"k": "Se a condicional caiu, p é V e q é F. A primeira é igual a ela (falsa); a segunda é a negação dela (verdadeira).",
+"w": [
+"A segunda é p e não q, e as duas partes valem.",
+"Está invertido: a primeira equivale à condicional falsa.",
+"A primeira não vale: ~p é F e q é F.",
+"Dá para saber: condicional falsa só tem um caso.",
+""
+],
 "b": "Lógica, equivalências"
 },
 {
@@ -1258,7 +1839,14 @@
 "Se alguém não chega cedo, a rua não fica livre."
 ],
 "c": 1,
-"k": "A primeira parte é mantida, inclusive o \"todos\". Só a segunda é negada.",
+"k": "Mantenha a primeira inteira, \"todos\" inclusive, e negue só a segunda.",
+"w": [
+"Mexeu na primeira parte, trocando por \"ninguém\".",
+"",
+"O conectivo tem de ser \"e\".",
+"Negou a primeira, que deveria ficar.",
+"Negação de \"se\" nunca é outro \"se\"."
+],
 "b": "Lógica, negação da condicional"
 },
 {
@@ -1273,7 +1861,14 @@
 "Se venço, então treino."
 ],
 "c": 4,
-"k": "Contrapositiva: inverte e nega. ~(não venço) é venço; ~(não treino) é treino.",
+"k": "Inverta e negue: \"não venço\" vira \"venço\", \"não treino\" vira \"treino\". Quem venceu treinou.",
+"w": [
+"Isso é a negação da frase.",
+"Só inverteu as partes.",
+"Só negou, sem inverter; treinar não garante vencer.",
+"Diz outra coisa: a frase não fala de quem treina.",
+""
+],
 "b": "Lógica, contrapositiva"
 },
 {
@@ -1288,7 +1883,14 @@
 "não p ou q."
 ],
 "c": 1,
-"k": "p é V e q é F. F → V é verdadeira. As outras são falsas.",
+"k": "p é V, q é F. \"Se q, então p\" começa com falso, e aí a promessa não quebra nunca.",
+"w": [
+"V na frente e F atrás dá falso.",
+"",
+"q é falsa e \"não p\" é falsa.",
+"O \"e\" exige as duas, e q é falsa.",
+"\"Não p\" é falsa e q é falsa."
+],
 "b": "Lógica, tabela-verdade"
 },
 {
@@ -1303,7 +1905,14 @@
 "I, II e III."
 ],
 "c": 0,
-"k": "I é a recíproca, que não equivale à condicional.",
+"k": "A I é falsa: só inverter muda o sentido. Todo carioca é brasileiro, mas nem todo brasileiro é carioca.",
+"w": [
+"",
+"A II está certa, mas a III também está.",
+"Inclui a I, que é falsa, e deixa a II de fora.",
+"Inclui a I, que é falsa, e deixa a III de fora.",
+"Não podem ser as três, porque a I é falsa."
+],
 "b": "Lógica, equivalências"
 },
 {
@@ -1318,7 +1927,14 @@
 "Alguns fiscais não são guardas ou todos são médicos."
 ],
 "c": 3,
-"k": "Troca \"e\" por \"ou\" e nega cada parte: \"alguns são\" vira \"nenhum é\"; \"nenhum é\" vira \"algum é\".",
+"k": "Três trocas: \"alguns são\" vira \"nenhum é\"; \"e\" vira \"ou\"; \"nenhum é\" vira \"algum é\".",
+"w": [
+"\"Todo\" exagera: para desmentir \"nenhum\", basta um.",
+"\"Todos\" não desmente \"alguns\", e a segunda não foi negada.",
+"Esqueceu de trocar o \"e\" pelo \"ou\".",
+"",
+"\"Alguns não são\" não desmente \"alguns são\"."
+],
 "b": "Lógica, negação composta"
 },
 {
@@ -1333,7 +1949,14 @@
 "Beto não é alto, Caio é magro e Davi é forte."
 ],
 "c": 2,
-"k": "A condicional falsa exige V → F. O \"ou\" falso exige as duas partes falsas.",
+"k": "Condicional falsa: frente V, fundo F. O fundo é um \"ou\", e \"ou\" falso quer as duas falsas.",
+"w": [
+"Caio magro já tornaria o \"ou\" verdadeiro.",
+"Se Beto não é alto, a frase não é falsa.",
+"",
+"Davi forte já tornaria o \"ou\" verdadeiro.",
+"Se Beto não é alto, a frase seria verdadeira."
+],
 "b": "Lógica, tabela-verdade"
 },
 {
@@ -1348,7 +1971,14 @@
 "2."
 ],
 "c": 1,
-"k": "r deve ser falsa; (p ou q) é verdadeira em 3 das 4 combinações.",
+"k": "Fixe r falsa: sobram 4 linhas, e o \"p ou q\" falha só em uma. 4 − 1 = 3.",
+"w": [
+"Contou também a linha em que p e q são falsas.",
+"",
+"Contou linhas em que r é verdadeira.",
+"6 seria \"p ou q\" sem olhar o r.",
+"Faltou contar uma das combinações do \"ou\"."
+],
 "b": "Lógica, tabela-verdade"
 },
 {
@@ -1363,7 +1993,14 @@
 "contingência."
 ],
 "c": 0,
-"k": "Se p ∧ q é verdadeira, p também é. Nunca ocorre verdadeiro com consequente falso.",
+"k": "Se tenho pão e leite, então tenho pão. Nunca falha.",
+"w": [
+"",
+"Contradição seria sempre falsa.",
+"Ela não nega p.",
+"p e q são proposições, não variáveis numéricas.",
+"Ela não falha em nenhuma linha."
+],
 "b": "Tautologia"
 },
 {
@@ -1378,7 +2015,14 @@
 "contingência."
 ],
 "c": 4,
-"k": "É falsa quando p é verdadeira e q é falsa; nos demais casos, é verdadeira.",
+"k": "Tenho pão, então tenho pão e leite? Às vezes sim, às vezes não. Contingência.",
+"w": [
+"Quando p e q são falsas, ela é verdadeira e q é falsa.",
+"Tem valor definido em cada linha.",
+"Falha quando p é V e q é F.",
+"Vale quando as duas são V.",
+""
+],
 "b": "Tabela-verdade"
 },
 {
@@ -1393,7 +2037,14 @@
 "2."
 ],
 "c": 2,
-"k": "Só é falsa em uma das quatro linhas.",
+"k": "São 4 linhas e só uma cai, a V com F. Sobram 3.",
+"w": [
+"4 seria tautologia.",
+"0 seria contradição.",
+"",
+"1 é o número de linhas falsas.",
+"2 não é a contagem do \"se\"."
+],
 "b": "Tabela-verdade"
 },
 {
@@ -1408,7 +2059,14 @@
 "6."
 ],
 "c": 3,
-"k": "Quatro linhas com r verdadeira, mais uma com p e q verdadeiras e r falsa.",
+"k": "Conte: com r verdadeira são 4 linhas. Com r falsa, só a que tem p e q verdadeiras. 4 + 1 = 5.",
+"w": [
+"4 esqueceu a linha de p e q verdadeiras.",
+"3 não conta todas as linhas com r verdadeira.",
+"7 seria com \"ou\" nos dois lugares.",
+"",
+"6 contou linhas em que r é falsa e o \"e\" falha."
+],
 "b": "Tabela-verdade"
 },
 {
@@ -1423,7 +2081,14 @@
 "Todo guarda que não faz ronda usa rádio."
 ],
 "c": 1,
-"k": "Troca \"todo\" por \"algum\" e nega só o verbo final.",
+"k": "Achou um guarda de ronda sem rádio, desmentiu. Só o final é negado.",
+"w": [
+"Exagera, como o \"nenhum\".",
+"",
+"Também mudou o grupo.",
+"Exagera: um só já basta.",
+"Mudou o grupo: fala de quem não faz ronda."
+],
 "b": "Negação de quantificadores"
 },
 {
@@ -1438,7 +2103,14 @@
 "Chove e venta, e o barco não sai."
 ],
 "c": 0,
-"k": "Mantém o antecedente inteiro e nega o consequente.",
+"k": "A condição fica inteira, com o \"ou\" e tudo. Só o fim é negado: \"não sai\" vira \"sai\".",
+"w": [
+"",
+"Negação de \"se\" nunca é outro \"se\".",
+"Negou a condição, que deveria ficar.",
+"Continua sendo \"se\" e perdeu o vento.",
+"Trocou o \"ou\" por \"e\" e não negou o final."
+],
 "b": "Negação da condicional"
 },
 {
@@ -1453,7 +2125,14 @@
 "Se não estudo ou não descanso, então não passo."
 ],
 "c": 3,
-"k": "Inverte, nega e aplica De Morgan à conjunção.",
+"k": "Inverta e negue. Ao negar \"estudo e descanso\", o \"e\" vira \"ou\".",
+"w": [
+"Isso é a negação da frase.",
+"Faltou trocar o \"e\" pelo \"ou\".",
+"Só inverteu.",
+"",
+"Negou, mas não inverteu."
+],
 "b": "Equivalências"
 },
 {
@@ -1468,7 +2147,14 @@
 "Eva não mora em Angra e não trabalha em Paraty."
 ],
 "c": 4,
-"k": "A disjunção só é falsa se as duas partes forem falsas.",
+"k": "\"Ou\" falso é raro: só quando as duas falham.",
+"w": [
+"Com as duas, a frase seria verdadeira.",
+"Trabalhar em Paraty já tornaria a frase verdadeira.",
+"Morar em Angra já tornaria a frase verdadeira.",
+"Dá para concluir: só há um caso falso no \"ou\".",
+""
+],
 "b": "Disjunção"
 },
 {
@@ -1483,7 +2169,14 @@
 "I, II e III."
 ],
 "c": 1,
-"k": "III está errada: a outra parte pode ser verdadeira.",
+"k": "A III é falsa: no \"ou\", se uma falha, a outra ainda pode salvar.",
+"w": [
+"Inclui a III, que é falsa, e deixa a II de fora.",
+"",
+"A II está certa, mas a I também está.",
+"Inclui a III, que é falsa, e deixa a I de fora.",
+"Não podem ser as três, porque a III é falsa."
+],
 "b": "Conectivos"
 },
 {
@@ -1498,7 +2191,14 @@
 "p ∨ q e p ∧ q."
 ],
 "c": 2,
-"k": "A negação da condicional mantém p e nega q.",
+"k": "É a regra \"mantém a primeira e nega a segunda\" escrita em símbolos.",
+"w": [
+"Só negar, sem inverter, muda o sentido.",
+"Só inverter muda o sentido.",
+"",
+"Faltou trocar o \"e\" pelo \"ou\" na negação.",
+"\"Ou\" e \"e\" têm tabelas diferentes."
+],
 "b": "Equivalências"
 }
 ]

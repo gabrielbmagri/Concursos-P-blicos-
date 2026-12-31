@@ -13,7 +13,14 @@
 "legalidade, finalidade, publicidade, motivo e objeto."
 ],
 "c": 0,
-"k": "Lembre da sigla Co-Fi-Fo-M-Ob. Autoexecutoriedade, imperatividade e tipicidade são atributos.",
+"k": "São as cinco peças que formam o ato. Use a sigla Co-Fi-Fo-M-Ob: Competência (quem), Finalidade (para quê), Forma (como), Motivo (por quê) e Objeto (o quê).",
+"w": [
+"",
+"Capacidade e preço lembram contrato, não ato administrativo.",
+"As três primeiras são atributos, ou seja, qualidades do ato, não suas peças.",
+"Eficiência é princípio, e prazo não é elemento.",
+"Legalidade e publicidade são princípios. Faltaram competência e forma."
+],
 "b": "Lei 4.717/1965, art. 2º"
 },
 {
@@ -28,7 +35,14 @@
 "conveniência ou oportunidade."
 ],
 "c": 4,
-"k": "Revoga-se ato válido, com efeitos daí em diante (ex nunc). Anula-se ato ilegal, com efeitos retroativos (ex tunc), em regra.",
+"k": "Revogar é mudar de ideia sobre um ato que estava certo, mas não convém mais. A dupla \"conveniência e oportunidade\" sempre aponta para revogação.",
+"w": [
+"Desvio de finalidade é ilegal: anula-se.",
+"Motivo falso também leva à anulação.",
+"Ilegalidade leva à anulação.",
+"Vício de competência é defeito, então se anula ou se corrige.",
+""
+],
 "b": "Súmula 473 do STF"
 },
 {
@@ -43,7 +57,14 @@
 "tipicidade."
 ],
 "c": 3,
-"k": "Existe quando a lei prevê ou em situação de urgência. A cobrança da multa não paga é exceção clássica: depende do Judiciário.",
+"k": "\"Auto\" + \"executar\": executa sozinha, sem ordem do juiz.",
+"w": [
+"É a margem de escolha do administrador.",
+"É a força de obrigar mesmo quem não concorda.",
+"É a qualidade de o ato ser considerado correto até prova em contrário.",
+"",
+"É o ato seguir um modelo previsto em lei."
+],
 "b": "Atos administrativos, atributos"
 },
 {
@@ -58,7 +79,14 @@
 "a forma."
 ],
 "c": 2,
-"k": "Elementos: competência, finalidade, forma, motivo e objeto (CoFiFoMoOb).",
+"k": "A pergunta \"quem pode?\" é respondida pela competência.",
+"w": [
+"Finalidade responde \"para quê?\".",
+"Objeto responde \"o quê?\".",
+"",
+"Motivo responde \"por quê?\".",
+"Forma responde \"como?\"."
+],
 "b": "Atos administrativos, elementos"
 },
 {
@@ -73,7 +101,14 @@
 "a forma."
 ],
 "c": 0,
-"k": "Exemplo: a infração cometida é o motivo da multa.",
+"k": "Motivo é o porquê: o fato que aconteceu e a norma que trata dele. O carro em local proibido é o motivo da multa.",
+"w": [
+"",
+"Publicidade é divulgar, e nem é elemento do ato.",
+"Competência é quem pode fazer.",
+"Objeto é o resultado, como a própria multa.",
+"Forma é o jeito de fazer o ato."
+],
 "b": "Atos administrativos, elementos"
 },
 {
@@ -88,7 +123,14 @@
 "o objeto."
 ],
 "c": 4,
-"k": "Na nomeação, o objeto é investir alguém no cargo.",
+"k": "Objeto é o que o ato faz na prática, ali na hora. A nomeação nomeia, a demissão desliga, a multa pune.",
+"w": [
+"Finalidade é o objetivo maior, sempre o interesse público.",
+"Competência é quem pratica.",
+"Forma é como o ato aparece.",
+"Motivo é o que levou ao ato.",
+""
+],
 "b": "Atos administrativos, elementos"
 },
 {
@@ -103,7 +145,14 @@
 "a vontade do agente."
 ],
 "c": 1,
-"k": "Fim diverso caracteriza desvio de finalidade.",
+"k": "Não importa o ato: no fim da linha, ele deve servir à coletividade. Se servir a outra coisa, há desvio de finalidade.",
+"w": [
+"Promoção do governante é proibida.",
+"",
+"A Administração não existe para lucrar.",
+"Economizar tempo é bom, mas não é o fim do ato.",
+"Vontade pessoal leva ao desvio."
+],
 "b": "Atos administrativos, elementos"
 },
 {
@@ -118,7 +167,14 @@
 "revogação."
 ],
 "c": 3,
-"k": "Ato ilegal se anula; ato legal, mas inconveniente, se revoga.",
+"k": "Guarde o par: ilegal se anula, inconveniente se revoga. Aqui o ato é ilegal.",
+"w": [
+"Delegar é passar competência.",
+"Cassar é tirar de quem descumpriu condições.",
+"Convalidar é consertar, não retirar.",
+"",
+"Revogação é para ato válido."
+],
 "b": "Lei 9.784/1999, art. 53"
 },
 {
@@ -133,7 +189,14 @@
 "prescrição."
 ],
 "c": 2,
-"k": "Só a própria Administração revoga seus atos.",
+"k": "O ato era bom, mas perdeu o sentido. Tirá-lo por conveniência é revogar.",
+"w": [
+"Anular exige ilegalidade.",
+"Contraposição é um ato novo de efeito oposto, como a exoneração em relação à nomeação.",
+"",
+"Convalidar mantém o ato, só corrige o defeito.",
+"Prescrição é perda de prazo."
+],
 "b": "Lei 9.784/1999, art. 53"
 },
 {
@@ -148,7 +211,14 @@
 "editá-los."
 ],
 "c": 0,
-"k": "O juiz controla a legalidade, não o mérito administrativo.",
+"k": "O juiz é guardião da lei. Se o ato é ilegal, ele anula. O que ele não faz é administrar no lugar do prefeito.",
+"w": [
+"",
+"Delegar é tarefa de quem tem a competência administrativa.",
+"Avocar é do superior hierárquico.",
+"Revogar envolve conveniência, assunto da Administração.",
+"O juiz não edita atos do Executivo."
+],
 "b": "Atos administrativos, controle"
 },
 {
@@ -163,7 +233,14 @@
 "valem só para o futuro."
 ],
 "c": 1,
-"k": "Efeito ex tunc: ato ilegal não gera direitos, respeitados os terceiros de boa-fé.",
+"k": "O ato nasceu errado, então o erro é apagado desde o começo. A anulação volta no tempo, protegendo quem agiu de boa-fé.",
+"w": [
+"Não precisa de lei nova.",
+"",
+"A anulação produz efeitos, sim.",
+"Não existe essa espera.",
+"Efeito só para o futuro é da revogação."
+],
 "b": "Atos administrativos, anulação"
 },
 {
@@ -178,7 +255,14 @@
 "retroagem à data do ato."
 ],
 "c": 3,
-"k": "Efeito ex nunc: o ato era legal, e o que produziu fica preservado.",
+"k": "O ato era legal enquanto valeu, então o que ele já fez fica de pé. A revogação só vale daqui para a frente.",
+"w": [
+"O passado é preservado.",
+"Quem revoga é a Administração, sem juiz.",
+"Não há suspensão de cinco anos.",
+"",
+"Retroagir é efeito da anulação."
+],
 "b": "Atos administrativos, revogação"
 },
 {
@@ -193,7 +277,14 @@
 "imperatividade."
 ],
 "c": 4,
-"k": "Não existe em atos como a autorização, que o particular pede.",
+"k": "Imperar é mandar. O ato obriga mesmo quem não concorda, como a multa.",
+"w": [
+"Publicidade é divulgar.",
+"Moralidade é princípio de honestidade.",
+"Continuidade é não parar o serviço.",
+"Tipicidade é seguir um modelo da lei.",
+""
+],
 "b": "Atos administrativos, atributos"
 },
 {
@@ -208,7 +299,14 @@
 "prazo."
 ],
 "c": 1,
-"k": "Macete: ComFiForMOb (Competência, Finalidade, Forma, Motivo, Objeto).",
+"k": "Complete o Co-Fi-Fo-M-Ob: falta o \"Ob\", de objeto, que é o que o ato produz.",
+"w": [
+"Multa é um tipo de ato.",
+"",
+"Recurso é forma de contestar o ato.",
+"Opinião aparece em parecer.",
+"Prazo pode existir, mas não é elemento."
+],
 "b": "Lei 4.717/1965, art. 2º"
 },
 {
@@ -223,7 +321,14 @@
 "finalidade."
 ],
 "c": 3,
-"k": "A forma é como o ato aparece. A regra é a escrita.",
+"k": "Forma é a roupa do ato: em geral, o papel escrito.",
+"w": [
+"Competência é quem pode fazer.",
+"Motivo é o porquê do ato.",
+"Objeto é o que o ato faz.",
+"",
+"Finalidade é o para quê: o interesse público."
+],
 "b": "Lei 4.717/1965, art. 2º"
 },
 {
@@ -238,7 +343,14 @@
 "competência."
 ],
 "c": 2,
-"k": "Macete: PATI. Elementos são outra lista.",
+"k": "Use PATI: Presunção de legitimidade, Autoexecutoriedade, Tipicidade e Imperatividade. Faltava o I.",
+"w": [
+"Finalidade também é elemento.",
+"Publicidade é princípio.",
+"",
+"Moralidade é princípio.",
+"Competência é elemento, não atributo."
+],
 "b": "Doutrina"
 },
 {
@@ -253,7 +365,14 @@
 "o prefeito o confirme."
 ],
 "c": 0,
-"k": "É presunção relativa: cabe prova em contrário.",
+"k": "Vale como certo até alguém provar o erro. É uma confiança inicial, não uma verdade eterna.",
+"w": [
+"",
+"Não existe prazo de cinco dias.",
+"Lei nova não é condição.",
+"O cidadão não precisa concordar.",
+"O prefeito não precisa confirmar."
+],
 "b": "Doutrina"
 },
 {
@@ -268,7 +387,14 @@
 "premiado."
 ],
 "c": 1,
-"k": "Ilegalidade leva à anulação. Inconveniência leva à revogação.",
+"k": "Ilegal, anula. Não há outra palavra para retirar um ato contrário à lei.",
+"w": [
+"Ampliar aumentaria o erro.",
+"",
+"A Administração não pode fingir que não viu.",
+"Revogar é para ato legal inconveniente.",
+"Não se premia ilegalidade."
+],
 "b": "Súmula 473 do STF"
 },
 {
@@ -283,7 +409,14 @@
 "O Ministério Público."
 ],
 "c": 2,
-"k": "A revogação envolve mérito, reservado a quem administra.",
+"k": "Conveniência é decisão de quem administra. Só a própria Administração revoga o que fez.",
+"w": [
+"O sindicato também só pode pedir.",
+"O cidadão pode pedir, não revogar.",
+"",
+"O juiz só anula o que é ilegal.",
+"O MP pode ir à Justiça, mas não revoga."
+],
 "b": "Súmula 473 do STF"
 },
 {
@@ -298,7 +431,14 @@
 "convalidação."
 ],
 "c": 0,
-"k": "A Administração impõe obrigação de forma unilateral.",
+"k": "Você não precisa concordar com a multa para ela valer. O ato se impõe: imperatividade.",
+"w": [
+"",
+"Gratuidade não tem relação.",
+"Complexidade fala de quantos órgãos participam.",
+"Poder ser revogado não explica a obrigação.",
+"Convalidar é consertar."
+],
 "b": "Doutrina"
 },
 {
@@ -313,7 +453,14 @@
 "vinculado."
 ],
 "c": 4,
-"k": "Cumpridos os requisitos, a Administração deve conceder.",
+"k": "Passou nas provas? O Detran tem que dar a habilitação. Não há escolha: vinculado.",
+"w": [
+"Inexistente é o que nem chega a ser ato.",
+"Discricionário deixaria o Detran decidir se quer.",
+"Nulo é o ato com defeito grave.",
+"Arbitrário é ilegal.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -328,7 +475,14 @@
 "vinculado."
 ],
 "c": 3,
-"k": "A escolha é livre, nos limites da lei e da vedação ao nepotismo.",
+"k": "Cargo de confiança, escolha da chefia. Ter escolha é ser discricionário.",
+"w": [
+"É ato público, no Diário Oficial.",
+"Juiz não nomeia por sentença aqui.",
+"Não é feitura de lei.",
+"",
+"Vinculado não dá escolha, como na aposentadoria com requisitos cumpridos."
+],
 "b": "CF, art. 37, II"
 },
 {
@@ -343,7 +497,14 @@
 "legislativo."
 ],
 "c": 3,
-"k": "O ato geral alcança todos os que estão na mesma situação, sem nomeá-los.",
+"k": "Tem nome e endereço: fulano foi nomeado. Atingiu pessoa certa, é individual.",
+"w": [
+"Normativo cria regra.",
+"Abstrato não aponta caso concreto.",
+"Geral vale para todos na mesma situação.",
+"",
+"Nomear não é fazer lei."
+],
 "b": "Doutrina"
 },
 {
@@ -358,7 +519,14 @@
 "normativo, quando regulamenta a lei."
 ],
 "c": 4,
-"k": "Os atos normativos trazem comandos gerais para a execução da lei.",
+"k": "O decreto traz regras gerais para que a lei seja cumprida. Regra geral é norma: ato normativo.",
+"w": [
+"Enunciativo só declara, como a certidão.",
+"Negocial atende a um pedido.",
+"Judicial vem do juiz.",
+"Privado não usa poder público.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -373,7 +541,14 @@
 "punir quem praticou o ato."
 ],
 "c": 0,
-"k": "Vale para vícios sanáveis, como competência não exclusiva e forma não essencial.",
+"k": "Convalidar é remendar um defeito pequeno e deixar o ato vivo.",
+"w": [
+"",
+"Isso é revogar.",
+"Republicar não conserta o vício.",
+"Não depende do Judiciário.",
+"Isso é poder disciplinar."
+],
 "b": "Lei 9.784/1999, art. 55"
 },
 {
@@ -388,7 +563,14 @@
 "competência e forma."
 ],
 "c": 1,
-"k": "Só existe nos atos discricionários, no motivo e no objeto.",
+"k": "Mérito é a parte em que o administrador pode escolher: vale a pena? É a hora certa? Conveniência e oportunidade.",
+"w": [
+"Legalidade é o que o juiz controla.",
+"",
+"São ideias de organização interna.",
+"Publicidade é princípio.",
+"São elementos vinculados."
+],
 "b": "Doutrina"
 },
 {
@@ -403,7 +585,14 @@
 "contrato de trabalho."
 ],
 "c": 2,
-"k": "O alvará é a forma; a licença e a autorização são o conteúdo.",
+"k": "Alvará é o papel. Dentro dele pode estar uma licença ou uma autorização.",
+"w": [
+"Sentença é documento próprio do juiz.",
+"Lei é publicada como lei.",
+"",
+"Flagrante é documentado em auto de prisão.",
+"Contrato tem instrumento próprio."
+],
 "b": "Doutrina"
 },
 {
@@ -418,7 +607,14 @@
 "aprovação do sindicato."
 ],
 "c": 1,
-"k": "A publicação é condição de eficácia dos atos com efeitos externos.",
+"k": "Ninguém cumpre o que não conhece. A publicação é o que faz o ato valer para todos.",
+"w": [
+"O cidadão não assina ato geral.",
+"",
+"Rádio não substitui a publicação oficial.",
+"Não há espera de um ano.",
+"Sindicato não aprova."
+],
 "b": "CF, art. 37, caput"
 },
 {
@@ -433,7 +629,14 @@
 "pendente."
 ],
 "c": 0,
-"k": "Ato consumado ou exaurido não pode ser revogado.",
+"k": "Cumpriu tudo o que tinha para cumprir. É ato consumado, e já não dá para revogar.",
+"w": [
+"",
+"Suspenso está parado.",
+"Delegado é quem recebe competência.",
+"Imperfeito não terminou de se formar.",
+"Pendente ainda espera algo."
+],
 "b": "Doutrina"
 },
 {
@@ -448,7 +651,14 @@
 "pública."
 ],
 "c": 4,
-"k": "Se o fim for pessoal, há desvio de finalidade.",
+"k": "O guarda age em nome da população. O objetivo é sempre público, e fora disso há desvio de finalidade.",
+"w": [
+"Fim pessoal é desvio.",
+"A Guarda não busca lucro.",
+"Fim partidário também.",
+"O ato público é transparente, em regra.",
+""
+],
 "b": "Lei 4.717/1965, art. 2º"
 },
 {
@@ -463,7 +673,14 @@
 "absoluta, pois o ato só pode ser desfeito pela própria Administração."
 ],
 "c": 1,
-"k": "O ato produz efeitos desde logo, e quem alega o vício deve prová-lo. Por isso o auto de infração vale até prova em contrário.",
+"k": "O ato já nasce valendo, como se estivesse certo. Mas isso pode ser derrubado: quem diz que está errado precisa provar. Por isso a presunção é relativa.",
+"w": [
+"Existe também nas multas e ordens.",
+"",
+"É relativa, mas quem prova é quem reclama, em regra.",
+"É relativa para os fatos e para o direito.",
+"Se fosse absoluta, ninguém poderia contestar uma multa."
+],
 "b": "Atos administrativos, atributos"
 },
 {
@@ -478,7 +695,14 @@
 "dois ou mais órgãos manifestam vontades que formam um só ato."
 ],
 "c": 2,
-"k": "Exemplo: a licença, devida a quem cumpre os requisitos. Autorização é exemplo de ato discricionário.",
+"k": "Vinculado é amarrado. A lei já decidiu tudo, e o administrador só confere se os requisitos estão ali. Estão? Então pratica o ato.",
+"w": [
+"Negociar condições é próprio de contrato.",
+"Avaliar conveniência é marca do ato discricionário.",
+"",
+"Contrariar a lei é arbitrariedade.",
+"Vontades somadas formam o ato complexo."
+],
 "b": "Atos administrativos, classificação"
 },
 {
@@ -493,7 +717,14 @@
 "A Administração revoga atos ilegais, com efeitos retroativos à sua edição."
 ],
 "c": 3,
-"k": "O mérito (conveniência e oportunidade) é da Administração. O Judiciário controla a legalidade quando provocado.",
+"k": "Cada um no seu papel. O juiz verifica se o ato respeita a lei e, se não, anula. Já decidir se o ato ainda convém é assunto da Administração, então só ela revoga.",
+"w": [
+"Trocou os verbos: o Judiciário anula, não revoga.",
+"Pela autotutela, ela anula sem ir ao juiz.",
+"A anulação, em regra, volta no tempo.",
+"",
+"Ato ilegal se anula, não se revoga."
+],
 "b": "Súmula 473 do STF"
 },
 {
@@ -508,7 +739,14 @@
 "cabe a quem alega a ilegalidade demonstrá-la, em regra."
 ],
 "c": 4,
-"k": "É presunção relativa: admite prova em contrário.",
+"k": "Como o ato é tido por correto, quem discorda precisa mostrar o erro. É por isso que, na multa, o motorista é que apresenta a prova.",
+"w": [
+"Anulado, ele deixa de valer.",
+"Ele vale desde logo, sem confirmação.",
+"A Justiça sempre pode examinar.",
+"Presunção não dispensa motivação.",
+""
+],
 "b": "Atos administrativos, atributos"
 },
 {
@@ -523,7 +761,14 @@
 "normativo."
 ],
 "c": 1,
-"k": "Preenchidas as exigências, a Administração deve conceder.",
+"k": "A pessoa cumpriu todos os requisitos? Então tem direito à licença, e a Prefeitura não pode dizer \"não quero\". Sem escolha, é vinculado.",
+"w": [
+"Discricionário permitiria negar por conveniência.",
+"",
+"Arbitrário é ilegal.",
+"Ato político é de governo, como sancionar lei.",
+"Normativo cria regra geral."
+],
 "b": "Atos administrativos, espécies"
 },
 {
@@ -538,7 +783,14 @@
 "vinculado e irrevogável."
 ],
 "c": 0,
-"k": "Pode ser revogada quando o interesse público exigir.",
+"k": "A Prefeitura avalia se convém ter a barraca ali: discricionário. E pode voltar atrás depois: precário.",
+"w": [
+"",
+"É para um caso concreto, não regra geral.",
+"Quem autoriza a barraca é a prefeitura, não o juiz.",
+"Se há avaliação, não é vinculado.",
+"Também pode ser revogado, então não é irrevogável."
+],
 "b": "Atos administrativos, espécies"
 },
 {
@@ -553,7 +805,14 @@
 "é dada pelo Judiciário, e a autorização, pelo Executivo."
 ],
 "c": 2,
-"k": "Memorize: licença com \"i\" de direito já existente; autorização depende de escolha.",
+"k": "Licença: cumpriu, recebe. Autorização: a Administração pensa e decide. É a diferença entre não ter escolha e ter escolha.",
+"w": [
+"As duas costumam ser escritas.",
+"As duas servem a particulares.",
+"",
+"Trocou: licença é direito de quem cumpre a lei; autorização é escolha.",
+"As duas vêm da Administração."
+],
 "b": "Atos administrativos, espécies"
 },
 {
@@ -568,7 +827,14 @@
 "bilateral."
 ],
 "c": 3,
-"k": "Mesmo órgão colegiado, como uma comissão, pratica ato simples.",
+"k": "Conte os órgãos: se é um só, o ato é simples. Mesmo que dentro dele várias pessoas votem.",
+"w": [
+"Normativo fala do conteúdo, não de quem decide.",
+"Composto tem uma vontade principal e outra que confirma.",
+"Complexo soma vontades de órgãos diferentes.",
+"",
+"Bilateral lembra contrato."
+],
 "b": "Atos administrativos, classificação"
 },
 {
@@ -583,7 +849,14 @@
 "composto."
 ],
 "c": 1,
-"k": "No composto, há um ato principal e outro que apenas o aprova.",
+"k": "Vários órgãos, um só ato. É como uma chave que só gira com duas mãos: complexo.",
+"w": [
+"Precário é o que pode ser revogado a qualquer tempo.",
+"",
+"Geral fala de quem o ato atinge.",
+"Simples tem um órgão só.",
+"No composto há dois atos, um principal e um de aprovação."
+],
 "b": "Atos administrativos, classificação"
 },
 {
@@ -598,7 +871,14 @@
 "composto."
 ],
 "c": 4,
-"k": "São dois atos: o principal e o acessório (visto, homologação).",
+"k": "Uma autoridade decide, a outra só dá o visto. São duas vontades de pesos diferentes: composto.",
+"w": [
+"Vinculado se refere à falta de escolha.",
+"No complexo, as vontades têm o mesmo peso e formam um só ato.",
+"Individual fala de quem é atingido.",
+"No simples não há segunda vontade.",
+""
+],
 "b": "Atos administrativos, classificação"
 },
 {
@@ -613,7 +893,14 @@
 "complexo."
 ],
 "c": 0,
-"k": "A nomeação de uma pessoa é ato individual.",
+"k": "Se vale para todos, sem citar nome, é geral.",
+"w": [
+"",
+"Precário fala da possibilidade de revogar.",
+"Pessoal também indicaria alguém específico.",
+"Individual aponta pessoa certa, como a nomeação.",
+"Complexo fala dos órgãos que participam."
+],
 "b": "Atos administrativos, classificação"
 },
 {
@@ -628,7 +915,14 @@
 "cassar."
 ],
 "c": 2,
-"k": "Cabe em vício de competência não exclusiva ou de forma não essencial, sem prejuízo a terceiros.",
+"k": "O ato tem um defeito pequeno e consertável. Em vez de jogar fora, conserta-se. Isso é convalidar.",
+"w": [
+"Avocar é puxar competência.",
+"Revogar tira ato válido.",
+"",
+"Anular tira ato ilegal.",
+"Cassar tira por culpa do beneficiário."
+],
 "b": "Lei 9.784/1999, art. 55"
 },
 {
@@ -643,7 +937,14 @@
 "renúncia."
 ],
 "c": 3,
-"k": "Exemplo: cassar alvará de quem mudou a atividade. Caducidade vem de lei nova incompatível.",
+"k": "O alvará era para restaurante e a pessoa abriu uma boate. Descumpriu a condição, perde. Isso é cassação, uma espécie de castigo.",
+"w": [
+"Convalidar é consertar o ato.",
+"Revogação é por conveniência, sem culpa.",
+"Caducidade vem de uma lei nova.",
+"",
+"Renúncia é a própria pessoa desistir."
+],
 "b": "Atos administrativos, extinção"
 },
 {
@@ -658,7 +959,14 @@
 "cinco anos."
 ],
 "c": 4,
-"k": "É prazo decadencial, salvo comprovada má-fé.",
+"k": "A pessoa de boa-fé não pode viver com medo de perder o que ganhou. Depois de cinco anos, a Administração perde o direito de anular.",
+"w": [
+"Trinta dias lembra prazo de decisão, não de anulação.",
+"Dez anos é mais que o dobro do previsto.",
+"Um ano é curto demais e não está na lei.",
+"Dois anos não é o prazo do art. 54.",
+""
+],
 "b": "Lei 9.784/1999, art. 54"
 },
 {
@@ -673,7 +981,14 @@
 "publicidade."
 ],
 "c": 2,
-"k": "Súmulas 346 e 473 do STF.",
+"k": "A Administração cuida dos próprios atos, sem depender de ninguém. Isso é autotutela.",
+"w": [
+"Hierarquia é chefia.",
+"Isonomia é tratar todos com igualdade.",
+"",
+"Continuidade é não interromper o serviço.",
+"Publicidade é divulgar."
+],
 "b": "STF, Súmula 473"
 },
 {
@@ -688,7 +1003,14 @@
 "todos os cinco."
 ],
 "c": 0,
-"k": "Eles formam o mérito administrativo. Os outros são sempre vinculados.",
+"k": "Quem pratica, para quê e como: a lei sempre define. A escolha pode ficar no porquê (motivo) e no quê (objeto).",
+"w": [
+"",
+"Forma e finalidade não deixam escolha.",
+"Finalidade é sempre o interesse público.",
+"Competência e forma são amarradas à lei.",
+"Três deles são sempre vinculados."
+],
 "b": "Atos administrativos, mérito"
 },
 {
@@ -703,7 +1025,14 @@
 "o desvio de finalidade."
 ],
 "c": 1,
-"k": "É o mérito. Todo o resto é controle de legalidade.",
+"k": "Escolher o melhor momento e a melhor solução é papel de quem administra. O juiz só confere a lei.",
+"w": [
+"Competência é questão de legalidade, e ele examina.",
+"",
+"Ele pode conferir se o motivo é verdadeiro.",
+"Forma está na lei, então o juiz pode conferir.",
+"Desvio de finalidade é ilegalidade."
+],
 "b": "Atos administrativos, controle judicial"
 },
 {
@@ -718,7 +1047,14 @@
 "está de acordo com a lei em todos os pontos."
 ],
 "c": 3,
-"k": "Perfeito é \"pronto\". Válido é conforme a lei. Eficaz é apto a produzir efeitos.",
+"k": "Aqui \"perfeito\" não quer dizer sem defeito. Quer dizer pronto, com todas as etapas concluídas.",
+"w": [
+"Ato perfeito pode ter ilegalidade e ser anulado.",
+"Quem esgotou os efeitos é o ato consumado.",
+"Elogio não é conceito jurídico.",
+"",
+"Estar conforme a lei é ser válido."
+],
 "b": "Atos administrativos, perfeição e validade"
 },
 {
@@ -733,7 +1069,14 @@
 "eficácia."
 ],
 "c": 4,
-"k": "Sem publicidade, o ato não produz efeitos perante terceiros.",
+"k": "O ato pode estar pronto, mas ninguém é obrigado a seguir o que não foi divulgado. A publicação faz o ato começar a produzir efeitos: eficácia.",
+"w": [
+"Motivação é explicar as razões.",
+"Finalidade é o objetivo.",
+"Competência já existe antes.",
+"Revogação é retirar o ato.",
+""
+],
 "b": "Atos administrativos; CF, art. 37"
 },
 {
@@ -748,7 +1091,14 @@
 "objeto."
 ],
 "c": 2,
-"k": "O agente não podia praticar aquele ato.",
+"k": "A pergunta é \"quem podia multar?\". Se aquele agente não podia, o defeito está na competência.",
+"w": [
+"Não se fala em intenção errada.",
+"O motivo pode até existir.",
+"",
+"Publicidade nem é elemento do ato.",
+"O objeto, a multa, é permitido."
+],
 "b": "Atos administrativos, vícios"
 },
 {
@@ -763,7 +1113,14 @@
 "sujeito."
 ],
 "c": 3,
-"k": "O fato que serviu de base não existe.",
+"k": "Puniram por algo que não aconteceu. Faltou o porquê do ato, que é o motivo.",
+"w": [
+"Prazo não está em discussão.",
+"Destinatário é o servidor, corretamente identificado.",
+"Arquivo não é elemento do ato.",
+"",
+"Sujeito é quem praticou, e nada indica erro nisso."
+],
 "b": "Atos administrativos, vícios"
 },
 {
@@ -778,7 +1135,14 @@
 "de validade apenas por trinta dias."
 ],
 "c": 0,
-"k": "A veracidade dos fatos é presumida, mas de forma relativa.",
+"k": "O relato do agente é tido como verdadeiro, mas não é intocável. Uma prova em contrário, como um vídeo, pode derrubá-lo.",
+"w": [
+"",
+"Tem valor, por ser de agente público.",
+"Absoluta impediria a defesa.",
+"Presume-se o contrário: que é verdadeiro.",
+"Não vence em trinta dias."
+],
 "b": "CF, art. 19, II"
 },
 {
@@ -793,7 +1157,14 @@
 "pendente."
 ],
 "c": 4,
-"k": "Pendente: perfeito, mas sujeito a condição ou termo para ter efeitos.",
+"k": "Está pronto, mas parado, esperando o sinal verde. É ato pendente.",
+"w": [
+"Consumado já produziu tudo.",
+"Revogado foi retirado.",
+"Cassado foi retirado por culpa do beneficiário.",
+"Nulo tem defeito grave.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -808,7 +1179,14 @@
 "imperfeito e válido."
 ],
 "c": 1,
-"k": "Perfeição: ciclo concluído. Validade: conformidade com a lei. São planos diferentes.",
+"k": "São duas perguntas. Está pronto? Sim, perfeito. Está de acordo com a lei? Não, inválido.",
+"w": [
+"Contraria a lei: não pode ser válido.",
+"",
+"Ele existe, só tem defeito.",
+"Imperfeito é o que não terminou.",
+"As fases terminaram, então não é imperfeito. E contraria a lei, então não é válido."
+],
 "b": "Doutrina"
 },
 {
@@ -823,7 +1201,14 @@
 "o Judiciário homologa a vontade do órgão."
 ],
 "c": 3,
-"k": "Composto: há uma vontade principal e outra acessória, que aprova ou ratifica.",
+"k": "No complexo, as vontades se somam e nasce um ato só. No composto, uma decide e a outra apenas confirma.",
+"w": [
+"É um ato só, não vários.",
+"Isso é ato simples.",
+"O particular não forma o ato.",
+"",
+"O Judiciário não participa."
+],
 "b": "Doutrina"
 },
 {
@@ -838,7 +1223,14 @@
 "válida, pois a revogação é livre."
 ],
 "c": 2,
-"k": "Não se revogam atos vinculados, exauridos ou que geraram direitos adquiridos.",
+"k": "Licença é vinculada: quem cumpriu tem direito. E a casa já está pronta. Não dá para revogar por achar o bairro cheio.",
+"w": [
+"\"Qualquer ato a todo tempo\" é exagero.",
+"O juiz nem revoga: ele anula.",
+"",
+"Pagar pouco não torna válido.",
+"Revogação tem limites."
+],
 "b": "Súmula 473 do STF"
 },
 {
@@ -853,7 +1245,14 @@
 "anulação e revogação."
 ],
 "c": 4,
-"k": "Tunc: retroage (anulação). Nunc: daqui para a frente (revogação).",
+"k": "TUNC bate na Testa e volta: retroage, é a anulação. NUNC bate na Nuca e vai para a frente: é a revogação.",
+"w": [
+"Convalidação salva o ato.",
+"Os termos pedem o par anulação e revogação.",
+"Trocou: a anulação volta ao passado; a revogação vale daqui em diante.",
+"Revogação é ex nunc, e viria em segundo.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -868,7 +1267,14 @@
 "anulação."
 ],
 "c": 2,
-"k": "A cassação pune o beneficiário que deixou de cumprir as condições.",
+"k": "O dono descumpriu a condição da licença. Quem dá motivo, perde: cassação.",
+"w": [
+"Revogação não depende de culpa.",
+"A lei não mudou.",
+"",
+"O ato foi retirado, não consertado.",
+"A licença nasceu legal."
+],
 "b": "Doutrina"
 },
 {
@@ -883,7 +1289,14 @@
 "renúncia."
 ],
 "c": 3,
-"k": "Na caducidade, a causa é a mudança da lei, e não a falta do beneficiário.",
+"k": "A culpa é da lei nova, não do beneficiário. O ato ficou sem base e caducou.",
+"w": [
+"Cassação exige falta do beneficiário.",
+"Não havia defeito na origem.",
+"Contraposição vem de ato oposto, não de lei.",
+"",
+"Ninguém abriu mão."
+],
 "b": "Doutrina"
 },
 {
@@ -898,7 +1311,14 @@
 "caducidade."
 ],
 "c": 0,
-"k": "Um ato posterior, de efeitos opostos, derruba o anterior.",
+"k": "Nomear põe no cargo, exonerar tira. Um ato contrário apaga os efeitos do outro: contraposição.",
+"w": [
+"",
+"Convalidar é consertar o ato, e aqui ele acabou.",
+"Anular é para ato ilegal, e a nomeação era legal.",
+"Na cassação, a pessoa descumpriu uma condição.",
+"Na caducidade, uma lei nova torna o ato impossível."
+],
 "b": "Doutrina"
 },
 {
@@ -913,7 +1333,14 @@
 "anulação."
 ],
 "c": 1,
-"k": "O próprio beneficiário abre mão da vantagem.",
+"k": "Ele tinha o direito e desistiu. Abrir mão é renunciar.",
+"w": [
+"Encampação é retomar serviço concedido.",
+"",
+"Ele não descumpriu nada.",
+"A lei não mudou.",
+"Não havia ilegalidade."
+],
 "b": "Doutrina"
 },
 {
@@ -928,7 +1355,14 @@
 "convalidado pela autoridade competente."
 ],
 "c": 4,
-"k": "A ratificação do competente corrige o vício, se não for competência exclusiva.",
+"k": "Se a competência podia ser delegada, o verdadeiro competente pode confirmar o ato. O defeito some.",
+"w": [
+"Manter sem corrigir deixaria o vício.",
+"Ato não vira lei.",
+"A vítima não confirma ato administrativo.",
+"O particular não revoga ato público.",
+""
+],
 "b": "Lei 9.784/1999, art. 55"
 },
 {
@@ -943,7 +1377,14 @@
 "servidor estável envolvido."
 ],
 "c": 2,
-"k": "São as condições do art. 55 da Lei 9.784/1999.",
+"k": "Consertar não pode machucar ninguém. Se prejudica o interesse público ou terceiros, não dá para convalidar.",
+"w": [
+"Ter beneficiário é normal e não impede.",
+"Lei sobre o tema costuma existir.",
+"",
+"Publicação não atrapalha.",
+"Servidor estável não interfere."
+],
 "b": "Lei 9.784/1999, art. 55"
 },
 {
@@ -958,7 +1399,14 @@
 "finalidade."
 ],
 "c": 1,
-"k": "Motivação é a exposição escrita dos motivos e integra a forma do ato.",
+"k": "Motivação é escrever as razões. Como é parte do \"como fazer\", faltar motivação é defeito de forma.",
+"w": [
+"Quem negou podia negar.",
+"",
+"Publicidade não é elemento.",
+"O resultado, negar, é permitido.",
+"Não se provou intenção errada."
+],
 "b": "Lei 9.784/1999, art. 50"
 },
 {
@@ -973,7 +1421,14 @@
 "elogiem servidores."
 ],
 "c": 0,
-"k": "A lista do art. 50 inclui também impor sanções, decidir concursos e recursos, anular e revogar atos.",
+"k": "Quem perde ou tem um direito limitado merece saber por quê. Por isso esses atos precisam de motivação.",
+"w": [
+"",
+"É organização interna simples.",
+"Ofício de rotina não afeta direito.",
+"Agradecer também não.",
+"Elogio não prejudica ninguém."
+],
 "b": "Lei 9.784/1999, art. 50"
 },
 {
@@ -988,7 +1443,14 @@
 "descrever um crime."
 ],
 "c": 3,
-"k": "Impede atos unilaterais inventados, sem previsão legal.",
+"k": "A Administração não inventa atos. Cada um precisa ter um modelo previsto em lei. Isso protege o cidadão de surpresas.",
+"w": [
+"Tratar todos igual é isonomia, outra ideia.",
+"Uma publicação basta, e isso é publicidade.",
+"Muitos atos valem sem data para acabar.",
+"",
+"Descrever crime é a tipicidade do Direito Penal, não esta."
+],
 "b": "Doutrina"
 },
 {
@@ -1003,7 +1465,14 @@
 "multa por infração de postura."
 ],
 "c": 1,
-"k": "Certidões, atestados e atos negociais não impõem obrigação ao particular.",
+"k": "Certidão não manda em ninguém, só informa. Sem ordem, não há imperatividade.",
+"w": [
+"Interdição obriga a fechar.",
+"",
+"Embargo obriga a parar a obra.",
+"É uma ordem ao dono.",
+"Multa impõe pagamento."
+],
 "b": "Doutrina"
 },
 {
@@ -1018,7 +1487,14 @@
 "criam norma geral."
 ],
 "c": 3,
-"k": "Não contêm ordem nem concessão.",
+"k": "Enunciar é dizer. Esses documentos dizem um fato (certidão) ou uma opinião (parecer).",
+"w": [
+"Escala é ato ordinatório.",
+"Punir é ato punitivo.",
+"Certidão não transfere bens.",
+"",
+"Regra geral é ato normativo."
+],
 "b": "Doutrina"
 },
 {
@@ -1033,7 +1509,14 @@
 "ordinatórios."
 ],
 "c": 2,
-"k": "São sanções aplicadas por infração a normas.",
+"k": "São respostas a quem infringiu a regra. Castigo administrativo é ato punitivo.",
+"w": [
+"Não apenas declaram algo.",
+"Ninguém pediu por isso.",
+"",
+"São casos concretos, não regra geral.",
+"Não organizam serviço interno."
+],
 "b": "Doutrina"
 },
 {
@@ -1048,7 +1531,14 @@
 "enunciativo."
 ],
 "c": 0,
-"k": "Os ordinatórios disciplinam o funcionamento interno e a conduta dos servidores.",
+"k": "Vale para dentro de casa e organiza o serviço. Ato ordinatório.",
+"w": [
+"",
+"Negocial atende ao particular.",
+"Padronizar formulário organiza o serviço, não castiga ninguém.",
+"É interno e municipal, não regra da União.",
+"Não é só declaração: orienta conduta."
+],
 "b": "Doutrina"
 },
 {
@@ -1063,7 +1553,14 @@
 "só produz efeito se a lei assim disser."
 ],
 "c": 4,
-"k": "O silêncio não é ato. O interessado pode exigir resposta, até na Justiça.",
+"k": "Ficar calado não é decidir. O silêncio só vira \"sim\" ou \"não\" se a lei disser. A pessoa pode exigir resposta.",
+"w": [
+"Pelo mesmo motivo, também não é sempre negativa.",
+"\"Sempre\" está errado: depende da lei.",
+"O cidadão não decide pela Administração.",
+"Não há multa automática.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -1078,7 +1575,14 @@
 "ato de gestão ou da Administração."
 ],
 "c": 4,
-"k": "Nem todo ato da Administração usa prerrogativas públicas. Nos atos de império, há imposição.",
+"k": "Na padaria, a prefeitura é uma cliente comum. Sem poder especial, é ato de gestão.",
+"w": [
+"Jurisdicional é o juiz julgando.",
+"Comprar café não é fazer lei.",
+"Polícia é fiscalizar e limitar.",
+"Império é quando ela manda, como na desapropriação.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -1093,7 +1597,14 @@
 "pedido do servidor, sem razão jurídica."
 ],
 "c": 1,
-"k": "O controle judicial é de legalidade em sentido amplo, sem trocar o mérito por preferência do juiz.",
+"k": "O juiz não troca a escolha do administrador pela dele. Mas, se a escolha foi ilegal ou absurda de tão desproporcional, ele anula.",
+"w": [
+"Crítica não é fundamento.",
+"",
+"Achar outra solução melhor é invadir o mérito.",
+"Troca de governo não torna o ato ilegal.",
+"Precisa haver razão jurídica."
+],
 "b": "CF, art. 5º, XXXV"
 },
 {
@@ -1108,7 +1619,14 @@
 "seja discricionário e ainda produza efeitos."
 ],
 "c": 0,
-"k": "Também não se revogam atos vinculados, os que geraram direito adquirido e os que integram procedimento já superado por nova etapa.",
+"k": "Não dá para desfazer o que já acabou. Se o ato já produziu tudo o que tinha para produzir, a revogação não teria efeito nenhum.",
+"w": [
+"",
+"Inconveniência é o motivo para revogar.",
+"Pouco tempo de vida não impede a revogação.",
+"Ser a mesma autoridade não impede.",
+"Esse é justamente o ato que se pode revogar."
+],
 "b": "Atos administrativos, extinção"
 },
 {
@@ -1123,7 +1641,14 @@
 "válido, pois a exoneração de cargo em comissão nunca precisa de motivação."
 ],
 "c": 2,
-"k": "A exoneração \"ad nutum\" dispensa motivação. Mas, se a autoridade declara o motivo, ele precisa ser verdadeiro.",
+"k": "A autoridade não precisava explicar, mas explicou, e a explicação era falsa. Quem declara um motivo fica preso a ele. Motivo falso, ato inválido.",
+"w": [
+"Basta provar que o motivo é falso.",
+"Não vale trocar de motivo depois que foi pego.",
+"",
+"O juiz pode conferir se o motivo declarado existe.",
+"A motivação era dispensável, mas, uma vez dada, tem que ser verdadeira."
+],
 "b": "Teoria dos motivos determinantes"
 },
 {
@@ -1138,7 +1663,14 @@
 "coletivo privado."
 ],
 "c": 1,
-"k": "No complexo, duas ou mais vontades formam um só ato. No composto, há um ato principal e outro acessório, que o aprova ou ratifica. O simples nasce de um só órgão, ainda que colegiado.",
+"k": "Um órgão indica, outro aprova, e só com os dois juntos nasce o ato. Duas vontades, um ato: complexo.",
+"w": [
+"Simples nasce da vontade de um só órgão.",
+"",
+"No composto, há uma vontade principal e outra que só confirma.",
+"Enunciativo só declara algo, como a certidão.",
+"Não envolve particulares."
+],
 "b": "Atos administrativos, classificação"
 },
 {
@@ -1153,7 +1685,14 @@
 "possível, pela autoexecutoriedade em situação de urgência, com defesa posterior do interessado."
 ],
 "c": 4,
-"k": "Em caso de risco iminente, a Administração pode adotar providência acauteladora e garantir a defesa depois. O controle judicial nunca é excluído.",
+"k": "O prédio pode cair. Esperar o juiz poderia custar vidas. Na urgência, a Administração fecha na hora e ouve o dono depois.",
+"w": [
+"O Judiciário pode controlar qualquer ato.",
+"Não é preciso o \"sim\" do dono.",
+"Restrições administrativas não dependem, em regra, de juiz.",
+"O \"sempre\" derruba: na urgência, a defesa vem depois.",
+""
+],
 "b": "Atos administrativos, autoexecutoriedade"
 },
 {
@@ -1168,7 +1707,14 @@
 "a competência para praticar o ato."
 ],
 "c": 1,
-"k": "O motivo é o fato e o direito; a motivação é a explicação.",
+"k": "Motivo é o porquê, motivação é escrever o porquê. O fato existe, e a motivação conta o fato.",
+"w": [
+"Resultado prático é o objeto.",
+"",
+"Intenção pessoal não conta para o ato.",
+"Isso é o próprio motivo. A banca troca os dois.",
+"Competência é quem pode praticar."
+],
 "b": "Lei 9.784/1999, art. 50"
 },
 {
@@ -1183,7 +1729,14 @@
 "é válido, se o ato for discricionário."
 ],
 "c": 0,
-"k": "Declarado o motivo, a Administração se prende a ele.",
+"k": "Ninguém obrigou a dizer o motivo. Mas, se disse, tem que ser verdade. Mentiu, o ato cai.",
+"w": [
+"",
+"Ser competente não conserta a mentira.",
+"Não precisa haver prejuízo em dinheiro.",
+"Motivação não é enfeite: prende a Administração.",
+"A teoria vale também para o ato discricionário."
+],
 "b": "Atos administrativos, motivos determinantes"
 },
 {
@@ -1198,7 +1751,14 @@
 "o particular concorda com a medida."
 ],
 "c": 2,
-"k": "Não está em todos os atos.",
+"k": "A Administração não executa tudo sozinha. Só quando a lei permite ou quando a urgência não deixa esperar.",
+"w": [
+"Se precisasse do juiz, não seria \"auto\".",
+"Achar conveniente não basta.",
+"",
+"A cobrança da multa é a exceção: vai à Justiça.",
+"A medida vale sem concordância."
+],
 "b": "Atos administrativos, atributos"
 },
 {
@@ -1213,7 +1773,14 @@
 "I e III, apenas."
 ],
 "c": 3,
-"k": "Revogar é exame de mérito, próprio da Administração que praticou o ato.",
+"k": "A I troca os papéis: juiz anula, não revoga. A II está certa, pois os dois podem anular. A III também: quem não teve escolha para conceder não tem para revogar.",
+"w": [
+"Não podem ser as três, porque a I é falsa.",
+"Inclui a I, falsa, e esquece a III.",
+"A II está certa, mas a III também está.",
+"",
+"Inclui a I, falsa, e esquece a II."
+],
 "b": "Atos administrativos, extinção"
 },
 {
@@ -1228,7 +1795,14 @@
 "competência delegável."
 ],
 "c": 1,
-"k": "Desvio de finalidade é insanável, assim como o motivo falso.",
+"k": "Se a intenção era errada, não há conserto: não dá para \"corrigir\" uma vingança. Vício de finalidade é insanável.",
+"w": [
+"O competente pode confirmar o ato.",
+"",
+"Forma não essencial pode ser corrigida.",
+"Número errado é detalhe corrigível.",
+"Competência delegável se resolve com ratificação."
+],
 "b": "Lei 9.784/1999, art. 55"
 },
 {
@@ -1243,7 +1817,14 @@
 "enunciativos."
 ],
 "c": 4,
-"k": "Apenas declaram um fato. Normativo: decreto. Ordinatório: ordem de serviço. Negocial: licença. Punitivo: multa.",
+"k": "Certidão e atestado só contam o que existe: \"fulano trabalhou aqui\". Enunciar é declarar.",
+"w": [
+"Punitivos aplicam sanção.",
+"Normativos criam regra geral.",
+"Negociais atendem pedido do particular, como a licença.",
+"Ordinatórios organizam o serviço interno.",
+""
+],
 "b": "Atos administrativos, espécies"
 },
 {
@@ -1258,7 +1839,14 @@
 "normativo."
 ],
 "c": 0,
-"k": "Circulares, instruções e portarias internas também são ordinatórios.",
+"k": "É uma ordem interna, para organizar o serviço. Ordinatório vem de ordenar.",
+"w": [
+"",
+"Negocial concede algo que o particular pediu.",
+"Punitivo castiga.",
+"Enunciativo só declara.",
+"Normativo detalha a lei para todos."
+],
 "b": "Atos administrativos, espécies"
 },
 {
@@ -1273,7 +1861,14 @@
 "caducidade."
 ],
 "c": 4,
-"k": "A causa é a lei nova, não falta do particular (cassação) nem ilegalidade de origem (anulação).",
+"k": "O alvará era bom, o dono era correto, mas a lei mudou. O ato ficou velho diante da lei nova: caducou.",
+"w": [
+"Convalidar é salvar o ato.",
+"Anulação exige defeito desde o início.",
+"Cassação exige falta do beneficiário.",
+"Ninguém desistiu.",
+""
+],
 "b": "Atos administrativos, extinção"
 },
 {
@@ -1288,7 +1883,14 @@
 "inválido, pois comissionado é estável."
 ],
 "c": 2,
-"k": "Pela teoria dos motivos determinantes, o motivo declarado vincula o ato, mesmo quando era dispensável.",
+"k": "Disse que era para economizar e contratou outro mais caro no mesmo dia. O motivo era falso, e motivo falso derruba o ato.",
+"w": [
+"Não precisava, mas declarou.",
+"É livre, mas o motivo declarado tem que ser verdade.",
+"",
+"A nova nomeação é a prova da mentira.",
+"Comissionado não tem estabilidade."
+],
 "b": "Doutrina"
 },
 {
@@ -1303,7 +1905,14 @@
 "3, 2, 1."
 ],
 "c": 3,
-"k": "São as três formas mais cobradas de extinção.",
+"k": "Ilegal desde o começo: anulação (2). Beneficiário descumpriu: cassação (3). Não convém mais: revogação (1). Fica 2, 3, 1.",
+"w": [
+"Acertou a primeira e trocou as outras.",
+"Começa com revogação, mas há ilegalidade.",
+"Ilegalidade não leva à revogação.",
+"",
+"A cassação vem de descumprimento, não de ilegalidade na origem."
+],
 "b": "Doutrina"
 },
 {
@@ -1318,7 +1927,14 @@
 "III, apenas."
 ],
 "c": 0,
-"k": "II está errada: a revogação só produz efeitos dali em diante.",
+"k": "A II erra: revogação só olha para a frente. A I está certa, pois os dois anulam. A III também, pois ato vinculado não tem escolha a rever.",
+"w": [
+"",
+"Inclui a II, falsa, e esquece a I.",
+"Inclui a II, falsa, e esquece a III.",
+"Não podem ser as três, porque a II é falsa.",
+"A III está certa, mas a I também está."
+],
 "b": "Súmula 473 do STF"
 },
 {
@@ -1333,7 +1949,14 @@
 "I e II, apenas."
 ],
 "c": 3,
-"k": "I está errada: motivo falso ou inexistente não se corrige por ratificação.",
+"k": "Mentira no motivo não se conserta com assinatura: I falsa. Defeito leve de forma tem conserto: II certa. Intenção errada não tem: III certa.",
+"w": [
+"Inclui a I, falsa, e esquece a II.",
+"Não podem ser as três, porque a I é falsa.",
+"A II está certa, mas a III também está.",
+"",
+"Inclui a I, falsa, e esquece a III."
+],
 "b": "Lei 9.784/1999, art. 55; Lei 4.717/1965, art. 2º"
 },
 {
@@ -1348,7 +1971,14 @@
 "A imperatividade falta nos atos enunciativos."
 ],
 "c": 1,
-"k": "Só há autoexecutoriedade quando a lei prevê ou há urgência.",
+"k": "O comando pede a INCORRETA. \"Todos os atos\" é o exagero: a cobrança de multa, por exemplo, não é autoexecutória.",
+"w": [
+"Está correta: ela vem da exigência de base legal.",
+"",
+"Está correta: todo ato nasce presumido legítimo.",
+"Está correta: a presunção é relativa.",
+"Está correta: certidão não impõe nada."
+],
 "b": "Doutrina"
 },
 {
@@ -1363,7 +1993,14 @@
 "existe, se o servidor for avisado."
 ],
 "c": 0,
-"k": "O prazo é de 5 anos para atos favoráveis ao destinatário, salvo má-fé.",
+"k": "Passaram sete anos, e o prazo é de cinco. O servidor agiu de boa-fé. A Administração perdeu o direito de anular.",
+"w": [
+"",
+"Decaiu, mas o prazo é cinco, não dois.",
+"O prazo não é de dez anos.",
+"Há prazo quando o ato favorece alguém de boa-fé.",
+"Avisar não devolve o prazo perdido."
+],
 "b": "Lei 9.784/1999, art. 54"
 },
 {
@@ -1378,7 +2015,14 @@
 "é contado em dobro a seu favor."
 ],
 "c": 2,
-"k": "O art. 54 ressalva \"comprovada má-fé\".",
+"k": "O prazo existe para proteger quem confiou. Quem enganou não merece essa proteção.",
+"w": [
+"A lei não fala em um ano.",
+"A lei separa boa-fé e má-fé.",
+"",
+"Não há relação com aposentadoria.",
+"Não se premia a má-fé com prazo maior."
+],
 "b": "Lei 9.784/1999, art. 54"
 },
 {
@@ -1393,7 +2037,14 @@
 "complexo."
 ],
 "c": 4,
-"k": "É o exemplo clássico de ato complexo, só completo com o registro.",
+"k": "O órgão concede e o Tribunal de Contas registra. Só com as duas vontades o ato fica completo. É o exemplo clássico de ato complexo.",
+"w": [
+"Normativo cria regra para todos; este é de uma pessoa.",
+"Composto tem um ato principal e outro que só confirma; o STF não vê assim.",
+"Vem de órgãos públicos, então é ato público.",
+"Simples tem um órgão só, e aqui são dois.",
+""
+],
 "b": "STF, Súmula Vinculante 3 e Tema 445"
 },
 {
@@ -1408,7 +2059,14 @@
 "destinatário, pois a loja é privada."
 ],
 "c": 0,
-"k": "O motivo tem o lado de fato e o de direito. Faltou a base jurídica.",
+"k": "O fato aconteceu, mas a lei não o proíbe. O motivo precisa de fato e de norma. Faltou a norma.",
+"w": [
+"",
+"O tempo não está em discussão.",
+"Não pagar é assunto posterior.",
+"Nada indica que ele era incompetente.",
+"Loja privada pode ser autuada."
+],
 "b": "Lei 4.717/1965, art. 2º, parágrafo único, \"d\""
 },
 {
@@ -1423,7 +2081,14 @@
 "objeto."
 ],
 "c": 4,
-"k": "O resultado do ato viola a lei. Isso é vício de objeto.",
+"k": "Quem, como e por quê estavam certos. O erro foi o quê: uma sanção que não existe na lei. Isso é objeto.",
+"w": [
+"O punido não é o problema.",
+"A autoridade era competente.",
+"Prazo não foi citado.",
+"O fato era verdadeiro.",
+""
+],
 "b": "Lei 4.717/1965, art. 2º, parágrafo único, \"c\""
 },
 {
@@ -1438,7 +2103,14 @@
 "os efeitos futuros são mantidos, e os passados, desfeitos."
 ],
 "c": 3,
-"k": "A anulação retroage, mas a segurança jurídica protege quem agiu de boa-fé.",
+"k": "O erro se apaga desde o começo. Mas quem confiou de boa-fé não paga por um defeito que não conhecia.",
+"w": [
+"O tempo, sozinho, não cura ato nulo.",
+"Boa-fé não gera devolução em dobro.",
+"A Administração também pode anular.",
+"",
+"A anulação apaga o passado e também não deixa efeito para o futuro."
+],
 "b": "Doutrina"
 },
 {
@@ -1453,7 +2125,14 @@
 "válido, pela presunção de legitimidade."
 ],
 "c": 1,
-"k": "Quem usurpa a função não é agente, nem de fato. A conduta pode ser crime do art. 328 do Código Penal.",
+"k": "Ele nunca foi servidor. Não é ato com defeito: nem chega a ser ato administrativo. Inexistente.",
+"w": [
+"Só se revoga ato válido.",
+"",
+"Não há o que consertar.",
+"Falta de lei não dá liberdade.",
+"A presunção só protege ato de quem é agente."
+],
 "b": "CP, art. 328"
 },
 {
@@ -1468,7 +2147,14 @@
 "são inexistentes, em qualquer caso."
 ],
 "c": 2,
-"k": "É o agente de fato: a aparência de legalidade protege os terceiros.",
+"k": "Para quem estava no balcão, ele parecia servidor de verdade. A teoria da aparência protege quem confiou.",
+"w": [
+"Não precisa de lei nova.",
+"O cidadão de boa-fé não cometeu crime.",
+"",
+"Não se cobra de novo.",
+"Inexistente é o ato do usurpador, que nunca foi investido."
+],
 "b": "Doutrina"
 },
 {
@@ -1483,7 +2169,14 @@
 "definiu a cor dos uniformes."
 ],
 "c": 3,
-"k": "Com o avanço do procedimento, há preclusão. Também não se revogam atos consumados, vinculados ou que geraram direito adquirido.",
+"k": "O processo já andou para a próxima etapa. Voltar atrás numa fase vencida bagunçaria tudo. Há preclusão.",
+"w": [
+"Reunião pode ser remarcada.",
+"Autorização precária é feita para poder ser revogada.",
+"Horário pode mudar.",
+"",
+"Cor de uniforme é escolha revisável."
+],
 "b": "Doutrina"
 },
 {
@@ -1498,7 +2191,14 @@
 "O muro apresenta risco de queda após a chuva."
 ],
 "c": 2,
-"k": "Motivo é o fato e o direito. Motivação é a explicação escrita.",
+"k": "Procure onde alguém escreveu a razão. No auto, o fiscal descreve o fato e cita a norma. Isso é motivação.",
+"w": [
+"Falta de alvará é a situação, não a explicação dela.",
+"Fazer aniversário é um fato, não uma explicação escrita.",
+"",
+"É só o fato acontecendo; ninguém escreveu a razão.",
+"O risco é um fato que ainda ninguém explicou no papel."
+],
 "b": "Lei 9.784/1999, art. 50"
 }
 ]

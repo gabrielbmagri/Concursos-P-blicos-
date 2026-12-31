@@ -13,7 +13,14 @@
 "24."
 ],
 "c": 1,
-"k": "Princípio fundamental da contagem: 4 × 3.",
+"k": "Cada camisa combina com 3 calças. São 4 camisas: 4 × 3 = 12 roupas.",
+"w": [
+"64 fez 4³, como se fossem 3 escolhas de 4.",
+"",
+"7 somou, mas escolhas que se combinam se multiplicam.",
+"1 é só uma das roupas possíveis.",
+"24 dobrou sem motivo."
+],
 "b": "Contagem"
 },
 {
@@ -28,7 +35,14 @@
 "1/6."
 ],
 "c": 0,
-"k": "Casos favoráveis: 5 e 6. 2/6 = 1/3.",
+"k": "Maior que 4: só 5 e 6. Dois em seis é um terço.",
+"w": [
+"",
+"1/4 não combina com um dado de 6 lados.",
+"2/3 é a chance de sair até 4.",
+"1/2 incluiu o 4, que não é maior que ele mesmo.",
+"1/6 contou só um número."
+],
 "b": "Probabilidade"
 },
 {
@@ -43,7 +57,14 @@
 "1/2."
 ],
 "c": 4,
-"k": "Um caso favorável em dois possíveis.",
+"k": "Dois lados, um é cara. Meio a meio.",
+"w": [
+"1 seria certeza, moeda com duas caras.",
+"2/3 imaginaria três lados.",
+"1/4 é duas caras em duas moedas.",
+"1/3 imaginaria três lados.",
+""
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -58,7 +79,14 @@
 "1/4."
 ],
 "c": 3,
-"k": "2, 4 e 6: três em seis.",
+"k": "Pares: 2, 4 e 6. Metade do dado.",
+"w": [
+"1/6 contou só um.",
+"1/3 contou só dois pares.",
+"2/3 contou quatro números.",
+"",
+"1/4 não combina com 6 lados."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -73,7 +101,14 @@
 "7."
 ],
 "c": 0,
-"k": "Princípio multiplicativo: 5 × 2.",
+"k": "Cada camisa vai com 2 bonés: 5 × 2 = 10.",
+"w": [
+"",
+"12 seria com 6 camisas.",
+"5 esqueceu os bonés.",
+"20 dobrou a conta.",
+"7 somou em vez de multiplicar."
+],
 "b": "Matemática, contagem"
 },
 {
@@ -88,7 +123,14 @@
 "25."
 ],
 "c": 1,
-"k": "5 × 4 × 3 × 2 × 1.",
+"k": "Fatorial é escada descendo: 5 × 4 × 3 × 2 × 1 = 120.",
+"w": [
+"15 somou em vez de multiplicar.",
+"",
+"20 parou no 4.",
+"60 parou no 3, faltou o × 2.",
+"25 é 5 ao quadrado."
+],
 "b": "Matemática, fatorial"
 },
 {
@@ -103,7 +145,14 @@
 "24."
 ],
 "c": 4,
-"k": "4! = 24.",
+"k": "O primeiro lugar tem 4 opções, o segundo 3, depois 2 e 1. Dá 24.",
+"w": [
+"4 contou só o primeiro lugar.",
+"12 parou em 4 × 3.",
+"16 fez 4 × 4.",
+"8 fez 4 × 2.",
+""
+],
 "b": "Matemática, permutação"
 },
 {
@@ -118,7 +167,14 @@
 "100%."
 ],
 "c": 2,
-"k": "A do evento certo é 1.",
+"k": "Impossível é nunca: zero. Como tirar 7 num dado comum.",
+"w": [
+"1 é o que sempre acontece.",
+"1/2 é meio a meio.",
+"",
+"Probabilidade nunca é negativa.",
+"100% é certeza."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -133,7 +189,14 @@
 "30%."
 ],
 "c": 1,
-"k": "Eventos complementares somam 100%.",
+"k": "Chove ou não chove: juntos dão 100%. 100 − 30 = 70.",
+"w": [
+"100% é a soma das duas.",
+"",
+"50% seria meio a meio, e não é.",
+"60% só dobrou.",
+"30% é a chance de chover."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -148,7 +211,14 @@
 "2/5."
 ],
 "c": 0,
-"k": "5 e 10: dois em dez.",
+"k": "Só 5 e 10. Dois em dez é um quinto.",
+"w": [
+"",
+"3/10 contou um número a mais.",
+"1/2 contou cinco números.",
+"1/10 contou só um deles.",
+"2/5 dobrou a chance."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -163,7 +233,14 @@
 "9."
 ],
 "c": 2,
-"k": "3 × 4.",
+"k": "Para cada caminho de ida ao centro, há 4 para a praia: 3 × 4 = 12.",
+"w": [
+"7 somou, mas são etapas seguidas.",
+"1 é só um dos trajetos.",
+"",
+"24 dobrou, como ida e volta.",
+"9 fez 3 × 3."
+],
 "b": "Matemática, contagem"
 },
 {
@@ -178,7 +255,14 @@
 "3/5."
 ],
 "c": 3,
-"k": "12/30 = 2/5. A fração 12/18 compara com as mulheres, não com o total.",
+"k": "O total é 30. Homens são 12: 12/30, cortando por 6, dá 2/5.",
+"w": [
+"2/3 comparou com as mulheres, não com o total.",
+"1/12 é um homem em particular entre os homens.",
+"1/2 seria se fossem 15 e 15.",
+"",
+"3/5 é a chance de mulher."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -193,7 +277,14 @@
 "9."
 ],
 "c": 4,
-"k": "3 × 3.",
+"k": "Três opções para cada lugar, porque pode repetir: 3 × 3 = 9.",
+"w": [
+"6 é sem repetir.",
+"12 usou 4 opções em um lugar.",
+"8 é 2³, conta trocada.",
+"3 contou só um lugar.",
+""
+],
 "b": "Matemática, contagem"
 },
 {
@@ -208,7 +299,14 @@
 "6."
 ],
 "c": 4,
-"k": "3 × 2.",
+"k": "Usou um, sobram dois: 3 × 2 = 6.",
+"w": [
+"12 dobrou o resultado.",
+"8 é 2³, conta trocada.",
+"9 permite repetir, como 11 e 22.",
+"3 contou só um lugar.",
+""
+],
 "b": "Matemática, contagem"
 },
 {
@@ -223,7 +321,14 @@
 "9."
 ],
 "c": 0,
-"k": "3 × 2 × 1.",
+"k": "3 × 2 × 1 = 6.",
+"w": [
+"",
+"12 é 4 × 3.",
+"27 é 3 ao cubo.",
+"3 esqueceu de multiplicar.",
+"9 é 3 ao quadrado."
+],
 "b": "Fatorial"
 },
 {
@@ -238,7 +343,14 @@
 "24."
 ],
 "c": 4,
-"k": "4 × 3 × 2 × 1.",
+"k": "4 × 3 × 2 × 1 = 24.",
+"w": [
+"12 parou no 3.",
+"20 é 5 × 4.",
+"16 é 4 ao quadrado.",
+"8 é 4 × 2.",
+""
+],
 "b": "Fatorial"
 },
 {
@@ -253,7 +365,14 @@
 "−1."
 ],
 "c": 2,
-"k": "É uma convenção da análise combinatória.",
+"k": "Só há um jeito de arrumar nada: não fazer nada. Por isso 0! = 1.",
+"w": [
+"10 não tem relação com o fatorial.",
+"Parece natural, mas a convenção é 1.",
+"",
+"2 é o valor de 2!.",
+"Fatorial nunca é negativo."
+],
 "b": "Fatorial"
 },
 {
@@ -268,7 +387,14 @@
 "20."
 ],
 "c": 0,
-"k": "3 × 5.",
+"k": "Cada sanduíche vai com 5 sucos: 3 × 5 = 15.",
+"w": [
+"",
+"8 somou em vez de multiplicar.",
+"10 é com 2 sanduíches.",
+"12 é com 4 sucos.",
+"20 é com 4 sanduíches."
+],
 "b": "Princípio fundamental da contagem"
 },
 {
@@ -283,7 +409,14 @@
 "16."
 ],
 "c": 1,
-"k": "4 opções para entrar e 3 para sair.",
+"k": "Entrou por uma, ela não vale na saída: 4 × 3 = 12.",
+"w": [
+"4 contou só a entrada.",
+"",
+"8 fez 4 × 2.",
+"7 somou 4 + 3.",
+"16 permite sair pela mesma."
+],
 "b": "Princípio fundamental da contagem"
 },
 {
@@ -298,7 +431,14 @@
 "15."
 ],
 "c": 3,
-"k": "5 × 5.",
+"k": "Pode repetir: 5 para entrar, 5 para sair. 25.",
+"w": [
+"5 contou só a entrada.",
+"20 proíbe a mesma porta.",
+"10 somou 5 + 5.",
+"",
+"15 fez 5 × 3."
+],
 "b": "Princípio fundamental da contagem"
 },
 {
@@ -313,7 +453,14 @@
 "27."
 ],
 "c": 0,
-"k": "3! = 6.",
+"k": "A primeira vaga tem 3 opções, depois 2, depois 1: 6.",
+"w": [
+"",
+"12 dobrou o resultado.",
+"9 fez 3 × 3.",
+"3 contou só a primeira vaga.",
+"27 deixou a mesma viatura em mais de uma vaga."
+],
 "b": "Permutação"
 },
 {
@@ -328,7 +475,14 @@
 "120."
 ],
 "c": 4,
-"k": "5! = 120.",
+"k": "5 × 4 × 3 × 2 × 1 = 120 arrumações.",
+"w": [
+"24 é para 4 livros.",
+"20 parou em 5 × 4.",
+"25 fez 5 × 5.",
+"60 dividiu por 2, como se houvesse livro repetido.",
+""
+],
 "b": "Permutação"
 },
 {
@@ -343,7 +497,14 @@
 "1/2."
 ],
 "c": 1,
-"k": "Evento certo sempre ocorre: 100%.",
+"k": "Certo é sempre: 1, ou 100%.",
+"w": [
+"Probabilidade não passa de 1.",
+"",
+"0 é o impossível.",
+"Probabilidade não passa de 1.",
+"1/2 é meio a meio."
+],
 "b": "Probabilidade"
 },
 {
@@ -358,7 +519,14 @@
 "1/3."
 ],
 "c": 3,
-"k": "Um caso favorável em seis.",
+"k": "Só existe um 3 entre os seis lados.",
+"w": [
+"3/6 usou o número 3 como quantidade.",
+"1/2 contaria três lados.",
+"2/3 contaria quatro lados.",
+"",
+"1/3 contaria dois lados."
+],
 "b": "Probabilidade"
 },
 {
@@ -373,7 +541,14 @@
 "5/6."
 ],
 "c": 2,
-"k": "Casos: 1 e 2, isto é, 2/6.",
+"k": "Menor que 3: 1 e 2. Dois em seis, um terço.",
+"w": [
+"1/6 contou só um.",
+"2/3 é a chance de sair 3 ou mais.",
+"",
+"1/2 incluiu o 3, que não é menor que ele mesmo.",
+"5/6 contou cinco lados."
+],
 "b": "Probabilidade"
 },
 {
@@ -388,7 +563,14 @@
 "1/2."
 ],
 "c": 3,
-"k": "2 em 10.",
+"k": "São 10 fichas ao todo, 2 pretas: 2/10 = 1/5.",
+"w": [
+"1/10 contou só uma preta.",
+"4/5 é a chance de sair vermelha.",
+"1/4 comparou com as 8 vermelhas.",
+"",
+"1/2 seria com 5 de cada."
+],
 "b": "Probabilidade"
 },
 {
@@ -403,7 +585,14 @@
 "1/3."
 ],
 "c": 2,
-"k": "Um caso favorável em seis.",
+"k": "Uma chave boa em seis.",
+"w": [
+"1/5 é a chance na segunda, se a primeira falhar.",
+"5/6 é a chance de errar.",
+"",
+"1/2 seria com duas chaves.",
+"1/3 seria com duas chaves boas."
+],
 "b": "Probabilidade"
 },
 {
@@ -418,7 +607,14 @@
 "95%."
 ],
 "c": 4,
-"k": "Evento complementar: 100% − 5%.",
+"k": "Ou falha, ou não falha: 100 − 5 = 95.",
+"w": [
+"90% tirou 5 duas vezes.",
+"50% seria meio a meio.",
+"Nenhuma chance passa de 100%.",
+"5% é a chance de falhar.",
+""
+],
 "b": "Probabilidade"
 },
 {
@@ -433,7 +629,14 @@
 "1 e 100."
 ],
 "c": 1,
-"k": "Em porcentagem, entre 0% e 100%.",
+"k": "Do nunca (0) ao sempre (1).",
+"w": [
+"Acima de 1 seria mais que certeza.",
+"",
+"Não existe chance negativa.",
+"Acima de 1 seria mais que certeza.",
+"Em porcentagem começa no 0, não no 1."
+],
 "b": "Probabilidade"
 },
 {
@@ -448,7 +651,14 @@
 "média."
 ],
 "c": 0,
-"k": "Trocar os cargos gera resultado diferente.",
+"k": "Trocou os cargos, mudou o resultado. Ordem importa: arranjo.",
+"w": [
+"",
+"Combinação é para grupo sem cargo.",
+"Porcentagem é parte de cem.",
+"Proporção compara razões.",
+"Média é soma dividida pela quantidade."
+],
 "b": "Arranjo"
 },
 {
@@ -463,7 +673,14 @@
 "permutação com repetição."
 ],
 "c": 3,
-"k": "A ordem não muda a equipe.",
+"k": "Equipe é saco de bolinhas: tanto faz a ordem. Combinação.",
+"w": [
+"Regra de três é para proporção.",
+"Arranjo é quando há cargo ou posição.",
+"Progressão é sequência de números.",
+"",
+"Permutação arruma todos em ordem."
+],
 "b": "Combinação"
 },
 {
@@ -478,7 +695,14 @@
 "4."
 ],
 "c": 0,
-"k": "C(4,2) = 4 × 3 ÷ 2.",
+"k": "4 × 3 = 12, dividido por 2: 6 duplas.",
+"w": [
+"",
+"16 incluiu a pessoa com ela mesma.",
+"8 fez 4 × 2.",
+"12 contou cada dupla duas vezes.",
+"4 é só o número de pessoas."
+],
 "b": "Combinação"
 },
 {
@@ -493,7 +717,14 @@
 "20."
 ],
 "c": 2,
-"k": "5 × 4 ÷ 2.",
+"k": "5 × 4 = 20, dividido por 2: 10.",
+"w": [
+"5 é só o número de pessoas.",
+"15 é para 6 pessoas.",
+"",
+"25 incluiu a pessoa com ela mesma.",
+"20 contou cada dupla duas vezes."
+],
 "b": "Combinação"
 },
 {
@@ -508,7 +739,14 @@
 "6."
 ],
 "c": 4,
-"k": "3! = 6, pois as letras são diferentes.",
+"k": "PAZ, PZA, APZ, AZP, ZPA, ZAP: são 6.",
+"w": [
+"4 deixou dois anagramas de fora.",
+"12 dobrou o resultado.",
+"9 fez 3 × 3.",
+"3 contou só a primeira letra.",
+""
+],
 "b": "Permutação"
 },
 {
@@ -523,7 +761,14 @@
 "28."
 ],
 "c": 4,
-"k": "A ordem não importa: C(8,2) = 8 × 7 ÷ 2 = 28. O 56 é o arranjo.",
+"k": "São 8 × 7 = 56, mas Ana e Bia é a mesma dupla que Bia e Ana. Divida por 2: 28.",
+"w": [
+"16 fez 8 × 2.",
+"64 fez 8 × 8, até alguém com ele mesmo.",
+"56 contou cada dupla duas vezes.",
+"36 é o resultado para 9 agentes.",
+""
+],
 "b": "Combinação"
 },
 {
@@ -538,7 +783,14 @@
 "15."
 ],
 "c": 2,
-"k": "Os cargos são diferentes, então a ordem importa: 6 × 5 = 30.",
+"k": "O primeiro tem 6 opções, o segundo tem 5. Os cargos são diferentes: 6 × 5 = 30.",
+"w": [
+"11 somou 6 + 5 em vez de multiplicar.",
+"12 fez 6 × 2.",
+"",
+"36 deixou a mesma pessoa nos dois cargos.",
+"15 tratou como dupla sem cargo."
+],
 "b": "Arranjo"
 },
 {
@@ -553,7 +805,14 @@
 "20%."
 ],
 "c": 3,
-"k": "3 + 2 = 5 em 10. Outro caminho: 1 − 5/10.",
+"k": "Tire as azuis: sobram 3 + 2 = 5 bolas. Cinco em dez é metade.",
+"w": [
+"30% contou só as verdes.",
+"25% não corresponde a 5 em 10.",
+"60% contaria 6 bolas, e são 5.",
+"",
+"20% contou só as brancas."
+],
 "b": "Probabilidade"
 },
 {
@@ -568,7 +827,14 @@
 "120."
 ],
 "c": 1,
-"k": "6! ÷ 2! = 720 ÷ 2.",
+"k": "Seis letras dariam 720. Mas trocar um A pelo outro não muda nada: divida por 2.",
+"w": [
+"720 contou os dois A como diferentes.",
+"",
+"180 dividiu por 4, e só há uma repetição.",
+"30 é só 6 × 5.",
+"120 é 5!, esqueceu uma letra."
+],
 "b": "Contagem com repetição"
 },
 {
@@ -583,7 +849,14 @@
 "18."
 ],
 "c": 2,
-"k": "C(6,3) = 6×5×4 ÷ 6. A ordem não importa.",
+"k": "6 × 5 × 4 = 120, mas cada trio aparece 6 vezes em ordens diferentes: 120 ÷ 6 = 20.",
+"w": [
+"30 dividiu por 4, e o certo é por 6.",
+"15 é o número de duplas.",
+"",
+"120 contou a ordem, e comissão não tem ordem.",
+"18 fez 6 × 3."
+],
 "b": "Matemática, combinação"
 },
 {
@@ -598,7 +871,14 @@
 "20."
 ],
 "c": 0,
-"k": "5 × 4 × 3. A ordem importa.",
+"k": "Ouro tem 5 opções, prata 4, bronze 3: 60. Trocar medalha muda o pódio.",
+"w": [
+"",
+"15 fez 5 × 3.",
+"10 ignorou a ordem.",
+"125 deixou o mesmo atleta em mais de um lugar.",
+"20 parou na prata."
+],
 "b": "Matemática, arranjo"
 },
 {
@@ -613,7 +893,14 @@
 "todos os elementos são usados."
 ],
 "c": 1,
-"k": "Comissão é combinação; pódio e senha são arranjo.",
+"k": "Salada de frutas é combinação: tanto faz o que entra primeiro. Senha é arranjo: a ordem muda tudo.",
+"w": [
+"Vale para qualquer quantidade.",
+"",
+"Repetir não é o que separa os dois.",
+"É o contrário: a combinação dá menos ou igual.",
+"Usar todos é permutação."
+],
 "b": "Matemática, contagem"
 },
 {
@@ -628,7 +915,14 @@
 "8."
 ],
 "c": 3,
-"k": "4 letras diferentes: 4!",
+"k": "Quatro letras diferentes: 4 × 3 × 2 × 1 = 24.",
+"w": [
+"12 seria se uma letra se repetisse.",
+"20 fez 5 × 4.",
+"16 fez 4 × 4.",
+"",
+"8 fez 4 × 2."
+],
 "b": "Matemática, permutação"
 },
 {
@@ -643,7 +937,14 @@
 "12."
 ],
 "c": 4,
-"k": "4! ÷ 2!, porque o A se repete.",
+"k": "Daria 24, mas os dois A são iguais: metade.",
+"w": [
+"6 dividiu por 4.",
+"16 fez 4 × 4.",
+"8 dividiu por 3.",
+"24 contou os A como diferentes.",
+""
+],
 "b": "Matemática, permutação com repetição"
 },
 {
@@ -658,7 +959,14 @@
 "100."
 ],
 "c": 2,
-"k": "C(10,2) = 10 × 9 ÷ 2.",
+"k": "Cada um aperta 9 mãos: 90. Mas cada aperto foi contado pelos dois: 45.",
+"w": [
+"20 fez 10 × 2.",
+"90 contou cada aperto duas vezes.",
+"",
+"50 é metade de 100, contando a si mesmo.",
+"100 incluiu a pessoa cumprimentando a si mesma."
+],
 "b": "Matemática, combinação"
 },
 {
@@ -673,7 +981,14 @@
 "3/4."
 ],
 "c": 3,
-"k": "1/2 × 1/2.",
+"k": "Metade da metade: 1/2 × 1/2 = 1/4.",
+"w": [
+"1/3 esquece que cara-coroa e coroa-cara são dois casos.",
+"1/8 é para três moedas.",
+"1/2 é para uma moeda só.",
+"",
+"3/4 é ao menos uma cara."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -688,7 +1003,14 @@
 "1/2."
 ],
 "c": 1,
-"k": "1 menos a chance de nenhuma cara (1/4).",
+"k": "\"Ao menos uma\": tire o caso ruim. Só coroa-coroa não serve: 1 − 1/4 = 3/4.",
+"w": [
+"1/3 também conta só três casos.",
+"",
+"2/3 esquece que cara-coroa e coroa-cara são dois casos.",
+"1/4 é duas caras.",
+"1/2 é exatamente uma cara."
+],
 "b": "Matemática, probabilidade complementar"
 },
 {
@@ -703,7 +1025,14 @@
 "7/36."
 ],
 "c": 0,
-"k": "Há 6 pares em 36: (1,6), (2,5), (3,4) e os inversos.",
+"k": "7 é a soma mais fácil: 1-6, 2-5, 3-4 e os trocados. Seis em 36.",
+"w": [
+"",
+"1/7 usou a soma no lugar dos casos.",
+"1/12 esqueceu os pares trocados.",
+"5/36 é a chance de a soma ser 6 ou 8.",
+"7/36 usou o 7 da soma como contagem."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -718,7 +1047,14 @@
 "4/10."
 ],
 "c": 2,
-"k": "4/10 × 4/10 = 16/100.",
+"k": "Devolveu, a caixa volta igual: 4/10 e de novo 4/10. Dá 16/100 = 4/25.",
+"w": [
+"2/15 é sem devolver.",
+"2/5 é só a primeira retirada.",
+"",
+"8/25 dobrou a chance certa.",
+"4/10 também é só a primeira."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -733,7 +1069,14 @@
 "1/5."
 ],
 "c": 0,
-"k": "4/10 × 3/9 = 12/90.",
+"k": "Não devolveu: 4 em 10, depois 3 em 9. 12/90 = 2/15.",
+"w": [
+"",
+"4/25 devolveu a primeira.",
+"2/5 é só a primeira retirada.",
+"1/3 é só a segunda retirada.",
+"1/5 é maior do que o produto dá."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -748,7 +1091,14 @@
 "2/5."
 ],
 "c": 1,
-"k": "10 pares + 4 múltiplos de 5 − 2 (10 e 20) = 12 em 20.",
+"k": "Pares são 10. Múltiplos de 5 são 4, mas 10 e 20 já estavam nos pares. 10 + 2 = 12 em 20.",
+"w": [
+"1/2 contou só os pares.",
+"",
+"7/10 contou o 10 e o 20 duas vezes.",
+"4/5 contou 16 números.",
+"2/5 contou só 8 números."
+],
 "b": "Matemática, união de eventos"
 },
 {
@@ -763,7 +1113,14 @@
 "6.760."
 ],
 "c": 4,
-"k": "26 × 26 × 10.",
+"k": "Lugar por lugar: 26 × 26 × 10 = 6.760.",
+"w": [
+"62 somou 26 + 26 + 10.",
+"520 fez 26 × 2 × 10, somando as letras.",
+"6.500 proibiu repetir a letra: 26 × 25 × 10.",
+"2.600 contou uma letra a menos no valor.",
+""
+],
 "b": "Matemática, contagem"
 },
 {
@@ -778,7 +1135,14 @@
 "125."
 ],
 "c": 3,
-"k": "Último: 2 ou 4. 5 × 5 × 2 = 50.",
+"k": "Comece pelo fim: par termina em 2 ou 4. 5 × 5 × 2 = 50.",
+"w": [
+"48 não sai da conta 5 × 5 × 2.",
+"60 é o total com algarismos diferentes.",
+"24 é o de pares sem repetir.",
+"",
+"125 esqueceu que tem de ser par."
+],
 "b": "Matemática, contagem"
 },
 {
@@ -793,7 +1157,14 @@
 "35."
 ],
 "c": 3,
-"k": "Fixado o líder, escolhem-se 2 entre 6: C(6,2) = 15.",
+"k": "O líder já tem vaga. Faltam 2 entre 6 pessoas: 15 duplas.",
+"w": [
+"30 contou a ordem da dupla.",
+"20 é a escolha de 3 entre 6.",
+"21 escolheu 2 entre 7, contando o líder de novo.",
+"",
+"35 é sem obrigar o líder."
+],
 "b": "Matemática, combinação"
 },
 {
@@ -808,7 +1179,14 @@
 "85%."
 ],
 "c": 2,
-"k": "0,9 × 0,8.",
+"k": "Um E o outro: multiplique. 0,9 × 0,8 = 0,72.",
+"w": [
+"90% olhou só o primeiro.",
+"70% só somou e tirou 100.",
+"",
+"98% é ao menos um funcionar.",
+"85% é a média."
+],
 "b": "Matemática, eventos independentes"
 },
 {
@@ -823,7 +1201,14 @@
 "4/10."
 ],
 "c": 1,
-"k": "São 7 pretas em 10.",
+"k": "Não branca é preta: 7 em 10.",
+"w": [
+"3/10 é a chance de sair branca.",
+"",
+"3/7 comparou brancas com pretas.",
+"1/2 seria com 5 de cada.",
+"4/10 é a diferença entre 7 e 3."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -838,7 +1223,14 @@
 "1/13."
 ],
 "c": 4,
-"k": "4 reis em 52.",
+"k": "Um rei por naipe: 4 em 52. Cortando por 4: 1 em 13.",
+"w": [
+"1/52 é um rei específico, como o de copas.",
+"1/4 é a chance de um naipe.",
+"1/12 deixou de contar o próprio rei no naipe.",
+"4/13 é a chance de rei ou copas.",
+""
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -853,7 +1245,14 @@
 "20."
 ],
 "c": 0,
-"k": "C(5,2) = 5 × 4 ÷ 2.",
+"k": "5 × 4 = 20, mas A e B é o mesmo que B e A: 10.",
+"w": [
+"",
+"5 é só o número de rotas.",
+"7 somou 5 + 2.",
+"25 deixou a mesma rota duas vezes.",
+"20 contou a ordem."
+],
 "b": "Matemática, combinação"
 },
 {
@@ -868,7 +1267,14 @@
 "5.040."
 ],
 "c": 1,
-"k": "10 × 10 × 10 × 10.",
+"k": "De 0000 a 9999: são 10 mil. Cada lugar tem 10 opções.",
+"w": [
+"9.999 esqueceu a senha 0000.",
+"",
+"1.000 é com 3 algarismos.",
+"40 somou 10 + 10 + 10 + 10.",
+"5.040 é sem repetir."
+],
 "b": "Princípio fundamental da contagem"
 },
 {
@@ -883,7 +1289,14 @@
 "6.561."
 ],
 "c": 1,
-"k": "10 × 9 × 8 × 7.",
+"k": "Vai gastando: 10, 9, 8, 7. Multiplicado: 5.040.",
+"w": [
+"210 ignorou a ordem, e senha tem ordem.",
+"",
+"3.024 usou só 9 algarismos: 9 × 8 × 7 × 6.",
+"10.000 permite repetir.",
+"6.561 é 9 × 9 × 9 × 9."
+],
 "b": "Arranjo"
 },
 {
@@ -898,7 +1311,14 @@
 "504."
 ],
 "c": 3,
-"k": "9 × 9 × 8.",
+"k": "O primeiro não pode ser zero: 9 opções. O segundo volta a ter 9 (entra o zero). O terceiro, 8. Dá 648.",
+"w": [
+"720 deixou começar com zero.",
+"810 permitiu uma repetição: 9 × 9 × 10.",
+"900 permite repetir.",
+"",
+"504 tirou o zero de todos os lugares."
+],
 "b": "Princípio fundamental da contagem"
 },
 {
@@ -913,7 +1333,14 @@
 "648."
 ],
 "c": 0,
-"k": "De 100 a 999: 9 × 10 × 10.",
+"k": "De 100 a 999. O primeiro tem 9 opções, os outros 10: 900.",
+"w": [
+"",
+"720 é senha de algarismos diferentes.",
+"1.000 inclui os que começam com zero.",
+"999 inclui 1 a 99, que têm menos algarismos.",
+"648 é sem repetir."
+],
 "b": "Princípio fundamental da contagem"
 },
 {
@@ -928,7 +1355,14 @@
 "175.760."
 ],
 "c": 4,
-"k": "26 × 26 × 26 × 10.",
+"k": "26 × 26 × 26 = 17.576. Vezes 10 algarismos: 175.760.",
+"w": [
+"78.000 não sai de 26 × 26 × 26 × 10.",
+"17.576 esqueceu o algarismo.",
+"156.000 proibiu repetir letra: 26 × 25 × 24 × 10.",
+"26.000 é 26 × 10 × 10 × 10, uma letra e três algarismos.",
+""
+],
 "b": "Princípio fundamental da contagem"
 },
 {
@@ -943,7 +1377,14 @@
 "42."
 ],
 "c": 2,
-"k": "C(7,3) = 7 × 6 × 5 ÷ 6.",
+"k": "7 × 6 × 5 = 210, e cada trio aparece 6 vezes: 35.",
+"w": [
+"210 contou a ordem.",
+"21 é o número de duplas.",
+"",
+"30 não sai de 210 ÷ 6.",
+"42 parou em 7 × 6."
+],
 "b": "Combinação"
 },
 {
@@ -958,7 +1399,14 @@
 "36."
 ],
 "c": 4,
-"k": "9 × 8 ÷ 2.",
+"k": "9 × 8 = 72, dividido por 2: 36.",
+"w": [
+"18 fez 9 × 2.",
+"45 é para 10 agentes.",
+"81 incluiu a pessoa com ela mesma.",
+"72 contou cada dupla duas vezes.",
+""
+],
 "b": "Combinação"
 },
 {
@@ -973,7 +1421,14 @@
 "56."
 ],
 "c": 3,
-"k": "C(8,4) = 70.",
+"k": "8 × 7 × 6 × 5 = 1.680, e cada grupo de 4 aparece 24 vezes: 70.",
+"w": [
+"84 é escolher 3 entre 9.",
+"1.680 contou a ordem.",
+"32 fez 8 × 4.",
+"",
+"56 é o de equipes de 3."
+],
 "b": "Combinação"
 },
 {
@@ -988,7 +1443,14 @@
 "3 de 7."
 ],
 "c": 0,
-"k": "C(7,5) = C(7,2) = 21: escolher quem entra equivale a escolher quem fica fora.",
+"k": "Escolher quem joga é o mesmo que escolher quem fica no banco. 5 entram, 2 ficam.",
+"w": [
+"",
+"1 de 7 dá 7.",
+"5 de 9 dá 126.",
+"4 de 7 dá 35.",
+"3 de 7 dá 35, e o certo é 21."
+],
 "b": "Combinação"
 },
 {
@@ -1003,7 +1465,14 @@
 "1.000."
 ],
 "c": 2,
-"k": "10 × 9 × 8: a ordem importa.",
+"k": "Três cargos diferentes: 10 × 9 × 8 = 720.",
+"w": [
+"27 somou 10 + 9 + 8.",
+"30 fez 10 × 3.",
+"",
+"120 ignorou os cargos.",
+"1.000 deixou a mesma pessoa em mais de um cargo."
+],
 "b": "Arranjo"
 },
 {
@@ -1018,7 +1487,14 @@
 "36."
 ],
 "c": 1,
-"k": "C(6,2) = 15.",
+"k": "Cada jogo é uma dupla de times: 6 × 5 ÷ 2 = 15.",
+"w": [
+"12 fez 6 × 2.",
+"",
+"30 é ida e volta.",
+"6 é só o número de times.",
+"36 incluiu o time contra ele mesmo."
+],
 "b": "Combinação"
 },
 {
@@ -1033,7 +1509,14 @@
 "60."
 ],
 "c": 2,
-"k": "6 × 5 = 30.",
+"k": "São 15 duplas e cada uma joga duas vezes: 30.",
+"w": [
+"15 é só a ida.",
+"36 incluiu o time contra ele mesmo.",
+"",
+"12 fez 6 × 2.",
+"60 dobrou de novo."
+],
 "b": "Arranjo"
 },
 {
@@ -1048,7 +1531,14 @@
 "2."
 ],
 "c": 0,
-"k": "3! ÷ 2!, pois a letra A se repete.",
+"k": "ANA, AAN, NAA. Só três, porque os A são iguais.",
+"w": [
+"",
+"9 fez 3 × 3.",
+"1 é só a própria palavra.",
+"6 contou os A como diferentes.",
+"2 esqueceu um deles."
+],
 "b": "Permutação com repetição"
 },
 {
@@ -1063,7 +1553,14 @@
 "120."
 ],
 "c": 3,
-"k": "5! ÷ (3! × 2!) = 10.",
+"k": "São 5 letras, com três A e dois R. 120 ÷ (6 × 2) = 10.",
+"w": [
+"12 é o que se divide, não o resultado.",
+"20 descontou só os três A.",
+"60 descontou só os dois R.",
+"",
+"120 contou todas como diferentes."
+],
 "b": "Permutação com repetição"
 },
 {
@@ -1078,7 +1575,14 @@
 "24."
 ],
 "c": 4,
-"k": "Fixa-se o L e permutam-se as outras 4 letras: 4!.",
+"k": "O L está preso na frente. As outras 4 letras dançam: 24.",
+"w": [
+"120 é sem prender o L.",
+"60 é metade do total.",
+"20 parou em 5 × 4.",
+"5 é só o número de letras.",
+""
+],
 "b": "Permutação"
 },
 {
@@ -1093,7 +1597,14 @@
 "24."
 ],
 "c": 1,
-"k": "2 vogais para a última posição × 4! = 48.",
+"k": "No fim vai I ou O: 2 opções. As outras 4 letras: 24 jeitos. 2 × 24 = 48.",
+"w": [
+"120 é sem a condição.",
+"",
+"12 dividiu em vez de multiplicar.",
+"60 é metade, mas as vogais são 2 em 5.",
+"24 contou só uma das vogais."
+],
 "b": "Permutação"
 },
 {
@@ -1108,7 +1619,14 @@
 "1/12."
 ],
 "c": 0,
-"k": "Só o par (6, 6).",
+"k": "Só 6 com 6. Um caso em 36.",
+"w": [
+"",
+"1/18 contou o par duas vezes.",
+"1/6 é um dado só.",
+"1/9 contou quatro casos.",
+"1/12 usou a soma no lugar dos casos."
+],
 "b": "Probabilidade"
 },
 {
@@ -1123,7 +1641,14 @@
 "1/12."
 ],
 "c": 2,
-"k": "Há 6 pares iguais em 36.",
+"k": "O primeiro dado pode ser qualquer um; o segundo tem de repetir: 1 em 6.",
+"w": [
+"1/3 é o dobro da chance.",
+"5/6 é a chance de saírem diferentes.",
+"",
+"1/36 é um par exato, como 6 e 6.",
+"1/12 é a metade da chance."
+],
 "b": "Probabilidade"
 },
 {
@@ -1138,7 +1663,14 @@
 "1/9."
 ],
 "c": 4,
-"k": "Pares: (1,4), (2,3), (3,2) e (4,1): 4 em 36.",
+"k": "1-4, 4-1, 2-3, 3-2: quatro casos em 36, ou 1/9.",
+"w": [
+"1/18 esqueceu os pares trocados.",
+"1/6 é a chance de a soma ser 7.",
+"5/36 usou o 5 da soma, mas são 4 casos.",
+"1/12 contou três casos.",
+""
+],
 "b": "Probabilidade"
 },
 {
@@ -1153,7 +1685,14 @@
 "3/8."
 ],
 "c": 3,
-"k": "1/2 × 1/2 × 1/2.",
+"k": "Metade, da metade, da metade: 1/8.",
+"w": [
+"1/6 somou os três 2 de baixo; o certo é multiplicar.",
+"1/3 usou o número de moedas.",
+"1/2 é uma moeda só.",
+"",
+"3/8 é exatamente duas caras."
+],
 "b": "Probabilidade"
 },
 {
@@ -1168,7 +1707,14 @@
 "1/5."
 ],
 "c": 1,
-"k": "Múltiplos: 6, 12, 18, 24 e 30: 5 em 30.",
+"k": "6, 12, 18, 24, 30: cinco em trinta.",
+"w": [
+"1/10 contou só três.",
+"",
+"2/15 esqueceu um dos múltiplos.",
+"1/3 é a chance de múltiplo de 3.",
+"1/5 usou o 5 dos múltiplos como divisor."
+],
 "b": "Probabilidade"
 },
 {
@@ -1183,7 +1729,14 @@
 "1/2."
 ],
 "c": 1,
-"k": "São 13 de copas em 52.",
+"k": "São 4 naipes iguais em tamanho: um quarto.",
+"w": [
+"4/13 é a chance de copas ou rei.",
+"",
+"1/52 é uma carta específica.",
+"1/13 é a chance de um valor, como rei.",
+"1/2 é a chance de carta vermelha."
+],
 "b": "Probabilidade"
 },
 {
@@ -1198,7 +1751,14 @@
 "25%."
 ],
 "c": 3,
-"k": "10 em 25.",
+"k": "São 25 pessoas, 10 mulheres: 10/25 = 40/100.",
+"w": [
+"60% é a chance de homem.",
+"10 é a quantidade, não a porcentagem.",
+"66% comparou mulheres com homens.",
+"",
+"25 é o total de pessoas."
+],
 "b": "Probabilidade"
 },
 {
@@ -1213,7 +1773,14 @@
 "3/10."
 ],
 "c": 4,
-"k": "3/5 × 2/4 = 6/20.",
+"k": "3 boas em 5, depois 2 em 4: 6/20 = 3/10.",
+"w": [
+"3/5 é só a primeira retirada.",
+"6/25 não diminuiu o total na segunda.",
+"1/2 é só a segunda retirada.",
+"9/25 devolveu a primeira chave.",
+""
+],
 "b": "Probabilidade"
 },
 {
@@ -1228,7 +1795,14 @@
 "84."
 ],
 "c": 3,
-"k": "C(4,2) × C(5,1) = 6 × 5 = 30.",
+"k": "Escolha 2 mulheres entre 4: 6 jeitos. E 1 homem entre 5: 5 jeitos. 6 × 5 = 30.",
+"w": [
+"40 é com exatamente 2 homens e 1 mulher.",
+"20 usou 4 duplas de mulheres, e são 6.",
+"60 contou a ordem das duas mulheres.",
+"",
+"84 é qualquer equipe de 3, sem a condição."
+],
 "b": "Combinação"
 },
 {
@@ -1243,7 +1817,14 @@
 "2/5."
 ],
 "c": 0,
-"k": "6/10 × 5/9 = 30/90 = 1/3. Com reposição daria 9/25.",
+"k": "A primeira: 6 em 10. Saiu uma mulher, sobram 5 em 9. Multiplique: 30/90 = 1/3.",
+"w": [
+"",
+"9/25 devolveu a primeira ao sorteio.",
+"3/5 é só o primeiro sorteio.",
+"1/6 é metade da chance certa.",
+"2/5 é a chance de sair homem na primeira."
+],
 "b": "Probabilidade"
 },
 {
@@ -1258,7 +1839,14 @@
 "648."
 ],
 "c": 2,
-"k": "10 × 9 × 8 = 720. Se fosse um número de três algarismos, não começaria por zero, e seriam 648.",
+"k": "Dez opções, depois nove, depois oito: 10 × 9 × 8 = 720. Em senha, o zero pode vir na frente.",
+"w": [
+"120 dividiu por 6, como se a ordem não importasse.",
+"1.000 permite repetir algarismo.",
+"",
+"504 usou só 9 algarismos: 9 × 8 × 7.",
+"648 proíbe zero na frente, regra de número, não de senha."
+],
 "b": "Arranjo"
 },
 {
@@ -1273,7 +1861,14 @@
 "100%."
 ],
 "c": 1,
-"k": "1 − 0,1 × 0,2 = 0,98.",
+"k": "Só dá errado se os dois falharem: 0,1 × 0,2 = 2%. O resto, 98%, funciona.",
+"w": [
+"85% é a média.",
+"",
+"95% não desconta certo: a falha dupla é 2%.",
+"72% é os dois funcionarem.",
+"100% ignora que os dois podem falhar juntos."
+],
 "b": "Matemática, probabilidade complementar"
 },
 {
@@ -1288,7 +1883,14 @@
 "60."
 ],
 "c": 0,
-"k": "Ana e Bia viram um bloco: 4! × 2!",
+"k": "Amarre Ana e Bia: agora são 4 \"pessoas\", 24 filas. Dentro do nó elas trocam de lugar: × 2 = 48.",
+"w": [
+"",
+"120 é sem a condição.",
+"24 esqueceu que elas podem trocar de lugar.",
+"12 dividiu em vez de multiplicar por 2.",
+"60 é metade do total, não o caso delas juntas."
+],
 "b": "Matemática, permutação"
 },
 {
@@ -1303,7 +1905,14 @@
 "100."
 ],
 "c": 4,
-"k": "C(10,3) − C(6,3) = 120 − 20.",
+"k": "Tire do total as equipes só de homens: 120 − 20 = 100.",
+"w": [
+"120 é o total, com as só de homens.",
+"60 é com exatamente uma mulher.",
+"80 tirou 40, e as só de homens são 20.",
+"96 é com pelo menos um homem e uma mulher.",
+""
+],
 "b": "Matemática, combinação"
 },
 {
@@ -1318,7 +1927,14 @@
 "48."
 ],
 "c": 2,
-"k": "Último: 1, 3 ou 5 (3 opções); depois 4 × 3.",
+"k": "Comece pelo fim: 1, 3 ou 5. Depois sobram 4 e 3: 3 × 4 × 3 = 36.",
+"w": [
+"24 é o de pares.",
+"60 é o total, com os pares.",
+"",
+"30 é metade de 60, mas há mais ímpares que pares.",
+"48 usou 4 opções no final."
+],
 "b": "Matemática, contagem"
 },
 {
@@ -1333,7 +1949,14 @@
 "1/4."
 ],
 "c": 3,
-"k": "3 casos (CCK, CKC, KCC) em 8.",
+"k": "Três moedas dão 8 casos. Duas caras: a coroa pode estar em 3 lugares. 3/8.",
+"w": [
+"2/3 não combina com 8 casos.",
+"1/8 contou só uma posição para a coroa.",
+"1/2 é duas ou mais caras.",
+"",
+"1/4 são 2 casos, e são 3."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -1348,7 +1971,14 @@
 "1/4."
 ],
 "c": 3,
-"k": "Condicional: 10 entre 25.",
+"k": "Já se sabe que dirige carro: o mundo agora são só 25. Desses, 10 pilotam: 2/5.",
+"w": [
+"2/3 comparou 10 com os 15 que só dirigem carro.",
+"1/2 comparou com os que pilotam moto.",
+"5/8 é a chance de dirigir carro.",
+"",
+"1/4 usou os 40 como total."
+],
 "b": "Matemática, probabilidade condicional"
 },
 {
@@ -1363,7 +1993,14 @@
 "60."
 ],
 "c": 4,
-"k": "C(5,2) × C(4,2) = 10 × 6.",
+"k": "Homens: 10 duplas. Mulheres: 6 duplas. Junte: 10 × 6 = 60.",
+"w": [
+"126 é qualquer equipe de 4.",
+"16 somou em vez de multiplicar.",
+"120 contou a ordem de uma das duplas.",
+"40 usou 4 duplas de mulheres, e são 6.",
+""
+],
 "b": "Matemática, combinação"
 },
 {
@@ -1378,7 +2015,14 @@
 "12."
 ],
 "c": 1,
-"k": "PRAIA tem 5 letras, com dois A. Consoantes: P e R. Fixada uma, restam 4 letras com dois A: 4! ÷ 2! = 12. Total 2 × 12.",
+"k": "Começa com P ou R: 2 opções. As outras 4 letras têm dois A: 24 ÷ 2 = 12. Total 24.",
+"w": [
+"60 é o total de anagramas.",
+"",
+"20 não sai da conta 2 × 12.",
+"48 esqueceu que os A são iguais.",
+"12 contou só uma das consoantes."
+],
 "b": "Matemática, permutação com repetição"
 },
 {
@@ -1393,7 +2037,14 @@
 "13/28."
 ],
 "c": 2,
-"k": "5/8 × 3/7 + 3/8 × 5/7 = 30/56.",
+"k": "Dois caminhos: vermelha-verde ou verde-vermelha. Cada um vale 15/56. Somando: 30/56 = 15/28.",
+"w": [
+"1/2 seria 28/56, e são 30.",
+"15/64 devolveu a bola e contou só um caminho.",
+"",
+"15/56 contou só um dos caminhos.",
+"13/28 é a chance de cores iguais."
+],
 "b": "Matemática, probabilidade"
 },
 {
@@ -1408,7 +2059,14 @@
 "24."
 ],
 "c": 2,
-"k": "Fixada Ana, permutam-se 5 pessoas: 5!.",
+"k": "Ana já tem lugar. Os outros 5 se arrumam: 120.",
+"w": [
+"600 é com Ana em qualquer lugar, menos o primeiro.",
+"720 é sem prender Ana.",
+"",
+"60 é metade de 120.",
+"24 é para 4 pessoas."
+],
 "b": "Permutação"
 },
 {
@@ -1423,7 +2081,14 @@
 "120."
 ],
 "c": 0,
-"k": "Total 120 menos juntas 48.",
+"k": "Separadas = todas menos juntas: 120 − 48 = 72.",
+"w": [
+"",
+"96 descontou só 24 filas, e são 48.",
+"48 é com elas juntas.",
+"60 é metade, mas não é meio a meio.",
+"120 é sem a condição."
+],
 "b": "Permutação"
 },
 {
@@ -1438,7 +2103,14 @@
 "110."
 ],
 "c": 0,
-"k": "C(10,3) = 120, menos 10 só de homens e 10 só de mulheres.",
+"k": "Do total de 120, tire 10 só de homens e 10 só de mulheres: 100.",
+"w": [
+"",
+"50 contou só 2 homens e 1 mulher.",
+"120 inclui as de um sexo só.",
+"90 tirou 30, e são 20.",
+"110 tirou só um dos grupos."
+],
 "b": "Combinação"
 },
 {
@@ -1453,7 +2125,14 @@
 "1/2."
 ],
 "c": 2,
-"k": "(6 + 10) ÷ 36 = 16/36.",
+"k": "Duas brancas: 6 duplas. Duas pretas: 10. Total 16, em 36 duplas: 4/9.",
+"w": [
+"5/9 é a chance de cores diferentes.",
+"5/18 contou só as duas pretas.",
+"",
+"41/81 devolveu a bola.",
+"1/2 seria 18 em 36, e são 16."
+],
 "b": "Probabilidade"
 },
 {
@@ -1468,7 +2147,14 @@
 "10%."
 ],
 "c": 3,
-"k": "1 − 0,9 × 0,9 = 0,19.",
+"k": "Pelo menos uma falha = nem tudo certo. As duas boas: 0,9 × 0,9 = 81%. Sobram 19%.",
+"w": [
+"20% só somou e contou duas vezes as duas falhando.",
+"1% é as duas falharem.",
+"81% é nenhuma falhar.",
+"",
+"10% olhou uma câmera só."
+],
 "b": "Probabilidade"
 },
 {
@@ -1483,7 +2169,14 @@
 "3/5."
 ],
 "c": 4,
-"k": "(20 + 15 − 5) ÷ 50.",
+"k": "20 + 15 dá 35, mas 5 foram contados duas vezes: 30. Em 50, dá 3/5.",
+"w": [
+"7/10 não tirou os repetidos.",
+"4/5 somou os 5 em vez de tirar.",
+"1/2 tirou os 5 duas vezes.",
+"2/5 contou só os motoristas.",
+""
+],
 "b": "Probabilidade da união"
 },
 {
@@ -1498,7 +2191,14 @@
 "1/2."
 ],
 "c": 1,
-"k": "O espaço se reduz a 2, 4 e 6.",
+"k": "Já se sabe que é par: só pode ser 2, 4 ou 6. Um em três.",
+"w": [
+"1/6 ignorou a dica de que saiu par.",
+"",
+"1/4 não combina com três casos.",
+"2/3 é a chance de não ser o 6.",
+"1/2 é a chance de sair par."
+],
 "b": "Probabilidade condicional"
 }
 ]

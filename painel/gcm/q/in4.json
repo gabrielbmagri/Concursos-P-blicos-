@@ -13,7 +13,14 @@
 "sublinhado."
 ],
 "c": 1,
-"k": "Itálico é Ctrl + I e sublinhado, Ctrl + S. Novo documento é Ctrl + O. Em inglês, muda.",
+"k": "No Word em português, a letra é a do nome em português: N de negrito.",
+"w": [
+"Novo documento é com Ctrl + O.",
+"",
+"Itálico é com Ctrl + I.",
+"Centralizar é com Ctrl + E.",
+"Sublinhado é com Ctrl + S."
+],
 "b": "Word"
 },
 {
@@ -28,7 +35,14 @@
 "Ctrl + S."
 ],
 "c": 2,
-"k": "N é negrito, I é itálico e S é sublinhado.",
+"k": "I de itálico, a letra deitadinha.",
+"w": [
+"T seleciona tudo no texto.",
+"L abre a pesquisa (Localizar).",
+"",
+"N é de negrito.",
+"S é de sublinhado."
+],
 "b": "Word, atalhos"
 },
 {
@@ -43,7 +57,14 @@
 "substituir."
 ],
 "c": 3,
-"k": "Para salvar, usa-se Ctrl + B. É a pegadinha preferida, porque em outros programas Ctrl + S salva.",
+"k": "Pegadinha campeã: no Word em português, S é de sublinhado, não de salvar.",
+"w": [
+"Salvar é com Ctrl + B.",
+"Negrito é com Ctrl + N.",
+"Selecionar tudo é com Ctrl + T.",
+"",
+"Substituir é com Ctrl + U."
+],
 "b": "Word, atalhos"
 },
 {
@@ -58,7 +79,14 @@
 "Ctrl + G."
 ],
 "c": 3,
-"k": "No Word em inglês é Ctrl + S. F12 abre Salvar como.",
+"k": "No Word em português, salvar é Ctrl + B. Lembre: \"B de Bem guardado\".",
+"w": [
+"D abre a caixa Fonte.",
+"S é de sublinhado.",
+"P abre a impressão.",
+"",
+"G alinha o texto à direita."
+],
 "b": "Word, atalhos"
 },
 {
@@ -73,7 +101,14 @@
 "Ctrl + F."
 ],
 "c": 0,
-"k": "T de tudo. No Explorador e nos navegadores, é Ctrl + A.",
+"k": "T de tudo. No Word em português vale o T; no Windows, o A.",
+"w": [
+"",
+"E centraliza o parágrafo.",
+"No Word, o A abre um documento existente.",
+"Q alinha o texto à esquerda.",
+"F não é o atalho de selecionar tudo."
+],
 "b": "Word, atalhos"
 },
 {
@@ -88,7 +123,14 @@
 "Ctrl + K."
 ],
 "c": 1,
-"k": "P de print. Também funciona nos navegadores e no Excel.",
+"k": "P de \"print\", imprimir. Esse vale em quase todo programa.",
+"w": [
+"J é de justificado.",
+"",
+"M aumenta o recuo do parágrafo.",
+"I é de itálico.",
+"K insere um hiperlink."
+],
 "b": "Word, atalhos"
 },
 {
@@ -103,7 +145,14 @@
 ".docx."
 ],
 "c": 4,
-"k": "xlsx é Excel; pptx, PowerPoint.",
+"k": "\"doc\" vem de documento. O x marca o formato novo.",
+"w": [
+".pdf o Word até gera, mas não é o padrão dele.",
+".xlsx é planilha do Excel.",
+".txt é texto simples do Bloco de Notas.",
+".pptx é apresentação do PowerPoint.",
+""
+],
 "b": "Word, arquivos"
 },
 {
@@ -118,7 +167,14 @@
 "centralizado."
 ],
 "c": 2,
-"k": "O atalho é Ctrl + J.",
+"k": "Texto de jornal: retinho dos dois lados. É o justificado.",
+"w": [
+"À direita, só esse lado fica reto.",
+"À esquerda, só esse lado fica reto.",
+"",
+"Recuo é a distância do parágrafo até a margem.",
+"Centralizado fica no meio, com os dois lados soltos."
+],
 "b": "Word, parágrafo"
 },
 {
@@ -133,7 +189,14 @@
 "Revisão."
 ],
 "c": 0,
-"k": "É a guia usada para a formatação básica de fonte e parágrafo.",
+"k": "O básico do dia a dia mora na Página Inicial: letra, tamanho, cor, alinhamento.",
+"w": [
+"",
+"Inserir coloca coisas novas, como tabela e foto.",
+"Layout cuida da folha: margem e orientação.",
+"Exibir muda o modo de ver o texto.",
+"Revisão corrige e comenta."
+],
 "b": "Word, guias"
 },
 {
@@ -148,7 +211,14 @@
 "Página Inicial."
 ],
 "c": 1,
-"k": "Inserir reúne tabelas, imagens, formas, cabeçalho, rodapé e número de página.",
+"k": "A tabela é algo novo que entra no texto. Entrou, é Inserir.",
+"w": [
+"Layout cuida da folha.",
+"",
+"Revisão cuida de correção e comentários.",
+"Correspondências cuida da mala direta.",
+"Página Inicial cuida da aparência das letras."
+],
 "b": "Word, guias"
 },
 {
@@ -163,7 +233,14 @@
 "Layout."
 ],
 "c": 4,
-"k": "Layout traz margens, orientação, tamanho e colunas.",
+"k": "Virar a folha é mexer na folha. Folha é Layout.",
+"w": [
+"Revisão serve para corrigir e comentar.",
+"Exibir muda só a visualização na tela.",
+"Referências traz sumário e notas de rodapé.",
+"Inserir coloca objetos no texto.",
+""
+],
 "b": "Word, guias"
 },
 {
@@ -178,7 +255,14 @@
 "rodapé."
 ],
 "c": 3,
-"k": "O rodapé fica embaixo. Os dois estão na guia Inserir.",
+"k": "Cabeça fica em cima: cabeçalho. Repete em todas as páginas.",
+"w": [
+"Comentário aparece na lateral, só no trecho marcado.",
+"Sumário é a lista de capítulos.",
+"Parágrafo é parte do texto e não se repete.",
+"",
+"Rodapé fica no pé da página, embaixo."
+],
 "b": "Word, cabeçalho e rodapé"
 },
 {
@@ -193,7 +277,14 @@
 "tamanho da fonte."
 ],
 "c": 2,
-"k": "Pode ser também um nome próprio que não está no dicionário.",
+"k": "Vermelho é caneta de professor: palavra escrita errada.",
+"w": [
+"Alinhamento não gera esse aviso.",
+"Margem se vê na régua, não em linha vermelha.",
+"",
+"Ela não aponta problema na impressora.",
+"O tamanho da letra não gera esse aviso."
+],
 "b": "Word, revisão"
 },
 {
@@ -208,7 +299,14 @@
 "F1."
 ],
 "c": 2,
-"k": "F12 abre Salvar como; F1, a ajuda.",
+"k": "F7 chama o professor de português.",
+"w": [
+"F12 abre o Salvar como.",
+"F5 abre o Ir para.",
+"",
+"F2 move o texto selecionado no Word.",
+"F1 chama a ajuda."
+],
 "b": "Word, revisão"
 },
 {
@@ -223,7 +321,14 @@
 "Ctrl + J."
 ],
 "c": 0,
-"k": "J justifica, Q alinha à esquerda, G alinha à direita.",
+"k": "E de \"centralizar no Eixo\". Vale decorar o quarteto: E centro, J justificado, Q esquerda, G direita.",
+"w": [
+"",
+"C só copia o trecho.",
+"G alinha à direita.",
+"Q alinha à esquerda.",
+"J deixa o texto reto dos dois lados."
+],
 "b": "Word, atalhos"
 },
 {
@@ -238,7 +343,14 @@
 "Sumário."
 ],
 "c": 1,
-"k": "Ele copia só a aparência, não o texto. Dois cliques mantêm o pincel ativo.",
+"k": "Molha o pincel na aparência de um trecho e pinta outro.",
+"w": [
+"Localizar só procura palavras.",
+"",
+"Zoom muda o tamanho na tela.",
+"WordArt faz letras decorativas.",
+"Sumário lista os capítulos."
+],
 "b": "Word, formatação"
 },
 {
@@ -253,7 +365,14 @@
 "sistema operacional."
 ],
 "c": 2,
-"k": "O Excel é a planilha, e o PowerPoint, o editor de apresentações.",
+"k": "\"Word\" é palavra em inglês. Trabalha com texto.",
+"w": [
+"Antivírus é o Defender.",
+"Navegador é o Edge ou o Chrome.",
+"",
+"Planilha é com o Excel.",
+"Sistema operacional é o Windows."
+],
 "b": "Word"
 },
 {
@@ -268,7 +387,14 @@
 "Android."
 ],
 "c": 3,
-"k": "Antes era conhecido apenas como Office.",
+"k": "Word, Excel e PowerPoint são irmãos na família Microsoft 365, o antigo Office.",
+"w": [
+"O Chrome é navegador da Google.",
+"Linux é sistema operacional.",
+"O Adobe Reader só lê PDF.",
+"",
+"Android é sistema de celular."
+],
 "b": "Word"
 },
 {
@@ -283,7 +409,14 @@
 "Esc."
 ],
 "c": 0,
-"k": "Shift + Enter apenas quebra a linha, sem novo parágrafo.",
+"k": "Enter fecha um parágrafo e abre outro.",
+"w": [
+"",
+"Sozinho, o Ctrl não escreve nada.",
+"Alt mostra as teclas dos menus.",
+"Sozinho, o Shift só deixa a letra maiúscula.",
+"Esc cancela."
+],
 "b": "Word"
 },
 {
@@ -298,7 +431,14 @@
 "Home."
 ],
 "c": 1,
-"k": "Delete apaga o caractere à direita.",
+"k": "\"Back\" é para trás: come a letra que ficou atrás do cursor.",
+"w": [
+"End vai ao fim da linha.",
+"",
+"Delete come a da frente, à direita.",
+"Insert muda o modo de digitação.",
+"Home vai ao começo da linha."
+],
 "b": "Edição de texto"
 },
 {
@@ -313,7 +453,14 @@
 "Backspace."
 ],
 "c": 0,
-"k": "Backspace apaga à esquerda.",
+"k": "Delete come para a frente; Backspace, para trás.",
+"w": [
+"",
+"Tab avança o cursor.",
+"Page Up sobe a tela.",
+"Home vai ao começo da linha.",
+"Esse apaga o que ficou à esquerda."
+],
 "b": "Edição de texto"
 },
 {
@@ -328,7 +475,14 @@
 "Ctrl + Z."
 ],
 "c": 4,
-"k": "Vale também no Windows e no Excel.",
+"k": "Ctrl + Z é a máquina do tempo: volta um passo.",
+"w": [
+"E centraliza.",
+"N é negrito.",
+"T seleciona tudo.",
+"P abre a impressão.",
+""
+],
 "b": "Atalhos do Word"
 },
 {
@@ -343,7 +497,14 @@
 "Ctrl + V."
 ],
 "c": 3,
-"k": "Ctrl + X recorta, e Ctrl + V cola.",
+"k": "C de copiar: o original fica onde está.",
+"w": [
+"X recorta e tira do lugar.",
+"I é itálico.",
+"B salva o documento.",
+"",
+"V cola o que já foi copiado."
+],
 "b": "Atalhos do Word"
 },
 {
@@ -358,7 +519,14 @@
 "Ctrl + S."
 ],
 "c": 2,
-"k": "Ctrl + Z desfaz; Ctrl + R, na versão em português, refaz ou repete.",
+"k": "R de refazer. Desfez demais? Ele traz de volta.",
+"w": [
+"J justifica.",
+"Z é o contrário, desfaz.",
+"",
+"C só copia.",
+"S sublinha."
+],
 "b": "Atalhos do Word"
 },
 {
@@ -373,7 +541,14 @@
 "aplica negrito."
 ],
 "c": 3,
-"k": "Para abrir documento existente, usa-se Ctrl + A.",
+"k": "Pegadinha: O lembra \"open\", mas no Word em português ele cria um novo.",
+"w": [
+"Fechar o programa é com Alt + F4.",
+"Abrir é com Ctrl + A.",
+"Imprimir é com Ctrl + P.",
+"",
+"Negrito é com Ctrl + N."
+],
 "b": "Atalhos do Word"
 },
 {
@@ -388,7 +563,14 @@
 "abre um documento existente."
 ],
 "c": 4,
-"k": "Pegadinha: para selecionar tudo no Word, usa-se Ctrl + T.",
+"k": "A de abrir. No Word em português, não é \"tudo\".",
+"w": [
+"Aumentar a fonte é outro atalho.",
+"À direita é com Ctrl + G.",
+"Tudo é com Ctrl + T.",
+"Apagar é com Delete ou Backspace.",
+""
+],
 "b": "Atalhos do Word"
 },
 {
@@ -403,7 +585,14 @@
 "vertical."
 ],
 "c": 2,
-"k": "O justificado encosta nas duas margens.",
+"k": "Encosta de um lado só, o esquerdo, como o caderno.",
+"w": [
+"Justificado encosta nos dois lados.",
+"Centralizado fica no meio.",
+"",
+"À direita encosta no outro lado.",
+"Vertical trata do alto e baixo da página."
+],
 "b": "Parágrafo"
 },
 {
@@ -418,7 +607,14 @@
 "cabeçalho."
 ],
 "c": 1,
-"k": "Cabeçalho: alto da página. Rodapé: parte inferior.",
+"k": "Pé fica embaixo: rodapé.",
+"w": [
+"Marcador é a bolinha da lista.",
+"",
+"Título nomeia uma parte do texto.",
+"Sumário lista os capítulos.",
+"Cabeça fica em cima: cabeçalho."
+],
 "b": "Cabeçalho e rodapé"
 },
 {
@@ -433,7 +629,14 @@
 "conexão."
 ],
 "c": 0,
-"k": "A linha vermelha aponta ortografia.",
+"k": "Azul olha a frase (concordância, espaço); vermelho olha a palavra.",
+"w": [
+"",
+"Não tem relação com a impressora.",
+"O Word não procura vírus assim.",
+"Margem se vê na régua.",
+"Não tem relação com a internet."
+],
 "b": "Revisão"
 },
 {
@@ -448,7 +651,14 @@
 "Hiperlink."
 ],
 "c": 2,
-"k": "A lista com 1, 2, 3 usa Numeração.",
+"k": "A bolinha que marca cada item: marcador.",
+"w": [
+"Colunas dividem o texto lado a lado.",
+"Cabeçalho repete no alto da página.",
+"",
+"Zoom só muda a visualização.",
+"Hiperlink deixa o texto clicável."
+],
 "b": "Parágrafo"
 },
 {
@@ -463,7 +673,14 @@
 "Pincel."
 ],
 "c": 1,
-"k": "Ao incluir um item, os números se ajustam sozinhos.",
+"k": "Tem número, é numeração. E se você tirar um item, ele reconta.",
+"w": [
+"Marcadores usam bolinhas e símbolos.",
+"",
+"Rodapé fica embaixo da página.",
+"Margens são as bordas da folha.",
+"Pincel copia a aparência."
+],
 "b": "Parágrafo"
 },
 {
@@ -478,7 +695,14 @@
 "Revisão."
 ],
 "c": 3,
-"k": "Inserir, Imagens.",
+"k": "A foto entra no documento, então é Inserir.",
+"w": [
+"Ajuda tira dúvidas do programa.",
+"Exibir muda só a visualização.",
+"Layout cuida da folha.",
+"",
+"Revisão corrige e comenta."
+],
 "b": "Guias do Word"
 },
 {
@@ -493,7 +717,14 @@
 "recuo."
 ],
 "c": 0,
-"k": "Ajusta-se na guia Layout.",
+"k": "É a beirada da folha, como a linha vermelha do caderno.",
+"w": [
+"",
+"Fonte é o desenho da letra.",
+"Rodapé é o texto do pé da página.",
+"Coluna é a divisão do texto.",
+"Recuo afasta só o parágrafo."
+],
 "b": "Layout"
 },
 {
@@ -508,7 +739,14 @@
 "pontos."
 ],
 "c": 4,
-"k": "Exemplo: fonte Arial, tamanho 12.",
+"k": "Fonte 12 quer dizer 12 pontos.",
+"w": [
+"Litro mede líquido.",
+"Byte mede o tamanho do arquivo.",
+"Grau mede ângulo ou temperatura.",
+"Pixel mede imagem na tela.",
+""
+],
 "b": "Fonte"
 },
 {
@@ -523,7 +761,14 @@
 "estilos de parágrafo."
 ],
 "c": 3,
-"k": "Fonte é o desenho das letras.",
+"k": "São os \"estilos de letra\" que você escolhe: Arial, Calibri, Times.",
+"w": [
+"Planilha é arquivo do Excel.",
+"Margem é a borda da folha.",
+"Vírus é programa malicioso.",
+"",
+"Estilo reúne fonte, tamanho, espaço e mais."
+],
 "b": "Fonte"
 },
 {
@@ -538,7 +783,14 @@
 "hiperlink."
 ],
 "c": 4,
-"k": "O atalho é Ctrl + K.",
+"k": "Clicou, abriu outro lugar. É o link dentro do texto.",
+"w": [
+"Subscrito põe o número embaixo.",
+"Recuo afasta o parágrafo.",
+"Rodapé é o texto do pé da página.",
+"Marcador é a bolinha da lista.",
+""
+],
 "b": "Inserir"
 },
 {
@@ -553,7 +805,14 @@
 "Quebra de Página."
 ],
 "c": 1,
-"k": "Está no grupo Fonte, em Página Inicial.",
+"k": "Quer mudar a cor da letra? Cor da Fonte. Fonte é letra.",
+"w": [
+"Tamanho do Papel é A4, Ofício.",
+"",
+"Controlar Alterações registra mudanças.",
+"Mala Direta faz cartas em série.",
+"Quebra só muda de página."
+],
 "b": "Fonte"
 },
 {
@@ -568,7 +827,14 @@
 "Sumário."
 ],
 "c": 0,
-"k": "Chama-se Cor do Realce do Texto.",
+"k": "É o marca-texto do computador: realça o que importa.",
+"w": [
+"",
+"Sobrescrito põe o número em cima.",
+"Recuo afasta o parágrafo da margem.",
+"Zoom muda a visualização.",
+"Sumário lista os capítulos."
+],
 "b": "Fonte"
 },
 {
@@ -583,7 +849,14 @@
 "letra maiúscula."
 ],
 "c": 2,
-"k": "Sobrescrito fica acima da linha; subscrito, abaixo.",
+"k": "\"Sobre\" é em cima: o 2 do metro quadrado sobe.",
+"w": [
+"Negrito é Ctrl + N.",
+"O 2 embaixo é subscrito.",
+"",
+"Itálico é Ctrl + I.",
+"Maiúscula é com Shift ou Caps Lock."
+],
 "b": "Fonte"
 },
 {
@@ -598,7 +871,14 @@
 "recuo."
 ],
 "c": 2,
-"k": "Zoom muda só a exibição.",
+"k": "É lupa: aumenta na tela, e no papel sai igual.",
+"w": [
+"Negrito engrossa a letra também no papel.",
+"Estilo muda a aparência de verdade.",
+"",
+"Rodapé acrescenta texto.",
+"Recuo muda a posição do parágrafo."
+],
 "b": "Exibição"
 },
 {
@@ -613,7 +893,14 @@
 "o total de páginas."
 ],
 "c": 0,
-"k": "São marcas como espaço, tabulação e fim de parágrafo.",
+"k": "É o raio X: mostra os sinais que não saem no papel.",
+"w": [
+"",
+"A lista de fontes tem caixa própria.",
+"A data fica nas propriedades.",
+"O Word não mostra erro de rede assim.",
+"O total está na barra de status."
+],
 "b": "Word"
 },
 {
@@ -628,7 +915,14 @@
 "Controle de Zoom."
 ],
 "c": 3,
-"k": "Fica na guia Revisão, e o atalho é Shift + F7.",
+"k": "Repetiu muito uma palavra? O dicionário dá outra parecida.",
+"w": [
+"Número de Página só numera.",
+"O pincel copia a aparência.",
+"WordArt faz letras decorativas.",
+"",
+"Zoom só muda a visualização."
+],
 "b": "Revisão"
 },
 {
@@ -643,7 +937,14 @@
 "Mala Direta."
 ],
 "c": 0,
-"k": "O atalho em português é Ctrl + U. O pincel copia a formatação.",
+"k": "O nome já diz o que faz: acha uma palavra e troca por outra, em todo o texto de uma vez.",
+"w": [
+"",
+"O pincel copia a aparência, não troca palavras.",
+"O zoom só aumenta o que você vê na tela.",
+"A quebra só leva o texto para outra página.",
+"A mala direta faz cartas para várias pessoas."
+],
 "b": "Word"
 },
 {
@@ -658,7 +959,14 @@
 "todo o documento."
 ],
 "c": 3,
-"k": "Clique triplo seleciona o parágrafo.",
+"k": "Dois cliques, uma palavra. Três cliques, um parágrafo.",
+"w": [
+"Não há clique que selecione só a página.",
+"A linha se seleciona com um clique na margem esquerda.",
+"O parágrafo precisa de três cliques.",
+"",
+"O documento todo é com Ctrl + T."
+],
 "b": "Word, seleção"
 },
 {
@@ -673,7 +981,14 @@
 "o parágrafo inteiro."
 ],
 "c": 4,
-"k": "Na margem esquerda, um clique seleciona a linha e três, o documento.",
+"k": "Vai subindo: dois cliques pegam a palavra, três pegam o parágrafo.",
+"w": [
+"O documento é com três cliques na margem ou Ctrl + T.",
+"Frase se seleciona com Ctrl + clique, e é a atual.",
+"A palavra é com dois cliques.",
+"A linha é com um clique na margem.",
+""
+],
 "b": "Word, seleção"
 },
 {
@@ -688,7 +1003,14 @@
 "a caixa de texto."
 ],
 "c": 3,
-"k": "O atalho é Ctrl + Enter. A quebra não se desloca quando o texto muda.",
+"k": "Em vez de empurrar com Enter, corte a página de uma vez. Se o texto mudar, o capítulo continua no topo.",
+"w": [
+"O recuo só afasta o parágrafo da margem.",
+"O espaço duplo só afasta as linhas.",
+"Letra maior não garante página nova.",
+"",
+"A caixa de texto só guarda um trecho solto."
+],
 "b": "Word, quebras"
 },
 {
@@ -703,7 +1025,14 @@
 "colunas do texto."
 ],
 "c": 1,
-"k": "Fica no grupo Parágrafo da Página Inicial.",
+"k": "É o respiro entre uma linha e outra. O nome é bem direto.",
+"w": [
+"Margem é a distância até a borda do papel.",
+"",
+"Tabulação posiciona o texto na mesma linha.",
+"O recuo empurra só o começo do parágrafo.",
+"Colunas dividem o texto lado a lado."
+],
 "b": "Word, parágrafo"
 },
 {
@@ -718,7 +1047,14 @@
 "pela verificação ortográfica."
 ],
 "c": 0,
-"k": "Usar espaços repetidos é má prática, porque desalinha o texto.",
+"k": "É aquele espacinho do começo do parágrafo. Ajuste na régua ou na caixa Parágrafo, nunca com a barra de espaço.",
+"w": [
+"",
+"O zoom só muda a visualização.",
+"Revisão é para corrigir e comentar.",
+"O pincel só copia um recuo já pronto.",
+"A ortografia só olha as palavras."
+],
 "b": "Word, parágrafo"
 },
 {
@@ -733,7 +1069,14 @@
 "Controlar Alterações."
 ],
 "c": 4,
-"k": "Fica na guia Revisão.",
+"k": "É a caneta colorida do revisor: mostra o que entrou e o que saiu, e você decide.",
+"w": [
+"Localizar e Substituir troca sem deixar rastro.",
+"A quebra só muda de página.",
+"O pincel só copia a aparência.",
+"Marca-d'água é o texto claro no fundo.",
+""
+],
 "b": "Word, revisão"
 },
 {
@@ -748,7 +1091,14 @@
 "Nota de rodapé, sempre."
 ],
 "c": 2,
-"k": "O comentário aparece na margem. Ele pode ser respondido e resolvido.",
+"k": "É o bilhetinho na margem: você fala do texto sem mexer nele.",
+"w": [
+"Controlar Alterações registra mudanças feitas no texto.",
+"Marca-d'água fica no fundo de todas as páginas.",
+"",
+"Hiperlink leva a outro lugar.",
+"A nota de rodapé faz parte do documento."
+],
 "b": "Word, revisão"
 },
 {
@@ -763,7 +1113,14 @@
 "parágrafos justificados."
 ],
 "c": 1,
-"k": "Sem estilos de título, o Word não identifica as seções. Fica na guia Referências.",
+"k": "O Word só sabe o que é capítulo se você avisar. O aviso é o estilo Título 1, Título 2.",
+"w": [
+"Negrito só engrossa a letra; não diz que é título.",
+"",
+"Comentários não entram no sumário.",
+"O número da página ele descobre sozinho.",
+"Justificar é só alinhamento."
+],
 "b": "Word, sumário"
 },
 {
@@ -778,7 +1135,14 @@
 "PDF."
 ],
 "c": 4,
-"k": "O PDF preserva a aparência em qualquer aparelho. DOTX é modelo do Word.",
+"k": "PDF é foto do documento: chega igual em qualquer aparelho e não se mexe fácil.",
+"w": [
+"DOTX é modelo para criar novos documentos.",
+"TXT perde toda a formatação.",
+"DOCX abre pronto para ser alterado.",
+"RTF também se altera facilmente.",
+""
+],
 "b": "Word, exportação"
 },
 {
@@ -793,7 +1157,14 @@
 "traduzir o texto para outro idioma."
 ],
 "c": 2,
-"k": "O símbolo é ¶. Útil para achar espaços duplos e quebras.",
+"k": "É raio X do texto: mostra espaço, Enter e quebra que não saem no papel.",
+"w": [
+"Contar palavras é na barra de status.",
+"Tamanho se muda na caixa da fonte.",
+"",
+"Corrigir é com F7.",
+"Traduzir fica na guia Revisão."
+],
 "b": "Word, exibição"
 },
 {
@@ -808,7 +1179,14 @@
 "um novo documento."
 ],
 "c": 3,
-"k": "Ctrl + U abre Substituir; Ctrl + O abre documento novo.",
+"k": "L de localizar.",
+"w": [
+"O cabeçalho está na guia Inserir.",
+"A impressão é com Ctrl + P.",
+"A caixa de fonte é com Ctrl + D.",
+"",
+"Documento novo é com Ctrl + O."
+],
 "b": "Word, atalhos"
 },
 {
@@ -823,7 +1201,14 @@
 "na lixeira."
 ],
 "c": 0,
-"k": "Também está em Revisão, Contagem de Palavras.",
+"k": "Olhe no rodapé da janela: a barra de status mostra página e palavras.",
+"w": [
+"",
+"A régua mostra margens e recuos.",
+"O cabeçalho é parte do documento.",
+"A de título mostra o nome do arquivo.",
+"A Lixeira nem é do Word."
+],
 "b": "Word, exibição"
 },
 {
@@ -838,7 +1223,14 @@
 "um título em letras maiúsculas."
 ],
 "c": 2,
-"k": "O expoente de m² usa sobrescrito.",
+"k": "\"Sub\" é embaixo, como submarino. O 2 do H₂O fica embaixo.",
+"w": [
+"Riscar ao meio é o tachado.",
+"Número em cima é sobrescrito.",
+"",
+"Mudar a cor é em Cor da Fonte.",
+"Maiúsculas são outro botão."
+],
 "b": "Word, fonte"
 },
 {
@@ -853,7 +1245,14 @@
 "Revisão, Comentário."
 ],
 "c": 3,
-"k": "Numeração de lista numera parágrafos, não páginas.",
+"k": "O número é algo que entra na página: Inserir.",
+"w": [
+"Essa numera itens de uma lista, não páginas.",
+"Zoom só muda a visualização.",
+"Colunas só dividem o texto.",
+"",
+"Comentário é bilhete na margem."
+],
 "b": "Word, número de página"
 },
 {
@@ -868,7 +1267,14 @@
 "traduzir o documento para vários idiomas."
 ],
 "c": 1,
-"k": "Fica na guia Correspondências e usa uma lista, como uma planilha do Excel.",
+"k": "É o convite de casamento: o texto é igual e só muda o nome. A lista preenche sozinha.",
+"w": [
+"Juntar pastas é com o Explorador.",
+"",
+"O nome lembra correio, mas é recurso de texto.",
+"Senha fica em Proteger Documento.",
+"Tradução fica em Revisão."
+],
 "b": "Word, correspondências"
 },
 {
@@ -883,7 +1289,14 @@
 "Inserir."
 ],
 "c": 0,
-"k": "Layout, Colunas.",
+"k": "Coluna mexe no desenho da folha. Desenho da folha é Layout.",
+"w": [
+"",
+"Correspondências faz a mala direta.",
+"Exibir só muda como você vê.",
+"Revisão corrige e comenta.",
+"Inserir coloca tabela, foto e formas."
+],
 "b": "Word, colunas"
 },
 {
@@ -898,7 +1311,14 @@
 "Imprimir."
 ],
 "c": 3,
-"k": "Salvar grava por cima do original. A tecla F12 abre o Salvar Como.",
+"k": "Salvar Como faz um irmão com outro nome; o original fica quieto.",
+"w": [
+"Fechar não cria outra versão.",
+"Desfazer só volta a última ação.",
+"Salvar escreve por cima do original.",
+"",
+"Imprimir só põe no papel."
+],
 "b": "Salvar"
 },
 {
@@ -913,7 +1333,14 @@
 "insere a letra depois do trecho."
 ],
 "c": 1,
-"k": "Se ocorrer por engano, Ctrl + Z desfaz.",
+"k": "O que está selecionado é o alvo: digitou, trocou. Cuidado com isso.",
+"w": [
+"O trecho não fica; ele some.",
+"",
+"Copiar exige Ctrl + C.",
+"Negrito exige Ctrl + N.",
+"Também não fica antes da letra."
+],
 "b": "Edição de texto"
 },
 {
@@ -928,7 +1355,14 @@
 "Ctrl + End."
 ],
 "c": 0,
-"k": "Home vai só ao início da linha. Ctrl + End vai ao fim do documento.",
+"k": "Home é início; com Ctrl, é o início de tudo.",
+"w": [
+"",
+"Page Down desce uma tela.",
+"Sozinha, Home vai só ao começo da linha.",
+"Alt + F4 fecha o Word.",
+"Ctrl + End vai ao fim do documento."
+],
 "b": "Atalhos do Word"
 },
 {
@@ -943,7 +1377,14 @@
 "da linha."
 ],
 "c": 4,
-"k": "Com Ctrl, vai ao início do documento.",
+"k": "Sozinha, ela é modesta: só o começo da linha.",
+"w": [
+"Para o documento é preciso o Ctrl.",
+"Para a próxima página se desce com Page Down.",
+"Parágrafo anterior é com Ctrl + seta para cima.",
+"Tabela não é o alvo da tecla.",
+""
+],
 "b": "Atalhos do Word"
 },
 {
@@ -958,7 +1399,14 @@
 "duas vezes na palavra central."
 ],
 "c": 1,
-"k": "O ponteiro vira uma seta inclinada para a direita.",
+"k": "Clique na beirada, com a seta virada para o texto: pega a linha toda.",
+"w": [
+"A barra de título só mostra o nome.",
+"",
+"A régua cuida de margens e recuos.",
+"Clicar no rodapé leva à edição dele.",
+"Dois cliques pegam só a palavra."
+],
 "b": "Edição de texto"
 },
 {
@@ -973,7 +1421,14 @@
 "Alt."
 ],
 "c": 0,
-"k": "Shift seleciona trecho contínuo.",
+"k": "Ctrl vai catando: uma aqui, outra ali.",
+"w": [
+"",
+"Esc cancela.",
+"Shift pega tudo entre os dois pontos.",
+"Tab avança o cursor.",
+"Alt seleciona em bloco, na vertical."
+],
 "b": "Edição de texto"
 },
 {
@@ -988,7 +1443,14 @@
 "Shift + Enter."
 ],
 "c": 4,
-"k": "Ctrl + Enter insere quebra de página.",
+"k": "Desce a linha, mas o parágrafo é o mesmo.",
+"w": [
+"Isso desfaz a última ação.",
+"Isso troca de janela.",
+"Isso pula para outra página.",
+"Isso abre parágrafos novos.",
+""
+],
 "b": "Parágrafo"
 },
 {
@@ -1003,7 +1465,14 @@
 "comentário."
 ],
 "c": 3,
-"k": "O texto seguinte começa em nova página.",
+"k": "Ctrl + Enter: corta a página ali e começa outra.",
+"w": [
+"Número de página é na guia Inserir.",
+"Quebra de linha é Shift + Enter.",
+"Tabela é na guia Inserir.",
+"",
+"Comentário é na guia Revisão."
+],
 "b": "Atalhos do Word"
 },
 {
@@ -1018,7 +1487,14 @@
 "à esquerda."
 ],
 "c": 2,
-"k": "Ctrl + E centraliza.",
+"k": "J de justificado, reto dos dois lados.",
+"w": [
+"Centralizado é o E.",
+"À direita é o G.",
+"",
+"Vertical não tem esse atalho.",
+"À esquerda é o Q."
+],
 "b": "Atalhos do Word"
 },
 {
@@ -1033,7 +1509,14 @@
 "muda a cor do papel."
 ],
 "c": 2,
-"k": "Margem: página ou seção. Recuo: parágrafo.",
+"k": "Margem é a borda da folha toda; recuo é de um parágrafo.",
+"w": [
+"Recuo existe em qualquer parágrafo.",
+"Está invertido, e margem não mexe em letra.",
+"",
+"Pode ser usado quantas vezes quiser.",
+"A cor do papel fica em Design."
+],
 "b": "Parágrafo e layout"
 },
 {
@@ -1048,7 +1531,14 @@
 "exige senha do autor, mesmo quando o arquivo não tem proteção."
 ],
 "c": 1,
-"k": "O programa avisa sobre a conversão antes de abrir.",
+"k": "É como derreter e moldar de novo: dá para editar, mas algo pode sair do lugar.",
+"w": [
+"Ele abre uma cópia; o PDF fica igual.",
+"",
+"As imagens costumam vir junto.",
+"Continua sendo texto do Word.",
+"Só pede senha se o PDF tiver."
+],
 "b": "PDF no Word"
 },
 {
@@ -1063,7 +1553,14 @@
 "criptografia com senha."
 ],
 "c": 4,
-"k": "Arquivo, Informações, Proteger Documento.",
+"k": "Senha é a chave: sem ela, o arquivo fica embaralhado.",
+"w": [
+"Margem não protege nada.",
+"Seção só organiza a página.",
+"Letra pequena se aumenta com zoom.",
+"Texto branco aparece ao selecionar.",
+""
+],
 "b": "Proteção"
 },
 {
@@ -1078,7 +1575,14 @@
 "a mala direta."
 ],
 "c": 3,
-"k": "Aparece ao usar Arquivo, Imprimir.",
+"k": "É provar a roupa antes de comprar: você vê como vai sair no papel.",
+"w": [
+"O controle registra mudanças.",
+"O dicionário sugere palavras.",
+"O pincel copia a aparência.",
+"",
+"A mala direta faz cartas em série."
+],
 "b": "Impressão"
 },
 {
@@ -1093,7 +1597,14 @@
 "(2,7)."
 ],
 "c": 0,
-"k": "O hífen indica intervalo, e o ponto e vírgula separa partes. Muitas versões aceitam também a vírgula.",
+"k": "Hífen é \"até\" e ponto e vírgula é \"e\": de 2 até 4, e 7.",
+"w": [
+"",
+"O sinal de mais não é aceito para listar páginas.",
+"O asterisco não indica intervalo.",
+"A barra não separa páginas aqui.",
+"Pediria só a 2 e a 7, e com parênteses que não se usam."
+],
 "b": "Impressão"
 },
 {
@@ -1108,7 +1619,14 @@
 "dividir uma em várias."
 ],
 "c": 1,
-"k": "Dividir células é a operação contrária.",
+"k": "Mesclar é juntar: duas células viram uma.",
+"w": [
+"Apagar é Excluir Tabela.",
+"",
+"Bordas têm botão próprio.",
+"Ordenar é Classificar.",
+"Dividir é a ação contrária."
+],
 "b": "Tabelas"
 },
 {
@@ -1123,7 +1641,14 @@
 "une as células."
 ],
 "c": 2,
-"k": "Nas demais células, Tab leva à seguinte.",
+"k": "Acabou a tabela e você ainda quer escrever? Tab cria mais uma linha.",
+"w": [
+"Para sair da tabela use a seta para baixo.",
+"Salvar é Ctrl + B.",
+"",
+"Apagar é Excluir Tabela.",
+"Unir é Mesclar Células."
+],
 "b": "Tabelas"
 },
 {
@@ -1138,7 +1663,14 @@
 "gerar o sumário e navegar pelo documento."
 ],
 "c": 4,
-"k": "Estilos também garantem aparência uniforme.",
+"k": "Com o capítulo marcado, o Word monta o sumário e ainda dá um mapa para navegar.",
+"w": [
+"Os capítulos saem no papel normalmente.",
+"Tradução fica em Revisão.",
+"Memória é peça do computador.",
+"Os títulos continuam visíveis a todos.",
+""
+],
 "b": "Estilos"
 },
 {
@@ -1153,7 +1685,14 @@
 "trocar a fonte do documento."
 ],
 "c": 0,
-"k": "Clique no sumário e em Atualizar Tabela, ou use F9.",
+"k": "O sumário é uma foto do momento. Mudou o texto, tire outra foto: Atualizar.",
+"w": [
+"",
+"O Word não está com defeito.",
+"À mão, vai errar na próxima mudança.",
+"O PDF sairia com o mesmo erro.",
+"A fonte não corrige número de página."
+],
 "b": "Sumário"
 },
 {
@@ -1168,7 +1707,14 @@
 "criar cópia de segurança."
 ],
 "c": 3,
-"k": "Insere-se na guia Referências. Rodapé e nota de rodapé são recursos distintos.",
+"k": "É o recado no pé da página, com um numerozinho no texto.",
+"w": [
+"Numerar é Número de Página.",
+"Colunas ficam em Layout.",
+"Repetir em todas é cabeçalho ou rodapé.",
+"",
+"Cópia de segurança é backup."
+],
 "b": "Referências"
 },
 {
@@ -1183,7 +1729,14 @@
 "Rejeitar."
 ],
 "c": 2,
-"k": "Rejeitar volta ao texto anterior. Os botões ficam em Revisão.",
+"k": "Concordou com a mudança? Aceite, e ela vira texto normal.",
+"w": [
+"Realçar só pinta o fundo.",
+"Recuar só move o parágrafo.",
+"",
+"Copiar não resolve a alteração.",
+"Rejeitar volta ao texto antigo."
+],
 "b": "Revisão"
 },
 {
@@ -1198,7 +1751,14 @@
 "vira uma imagem, que não pode ser alterada."
 ],
 "c": 1,
-"k": "\"Manter Formatação Original\" preserva o visual de origem.",
+"k": "Mesclar é se misturar: o texto novo se veste como os vizinhos.",
+"w": [
+"Ele entra onde está o cursor.",
+"",
+"Sair da origem só acontece ao recortar.",
+"Ficar igual é Manter Formatação Original.",
+"Virar imagem é outra opção de colar."
+],
 "b": "Colar"
 },
 {
@@ -1213,7 +1773,14 @@
 "Rascunho."
 ],
 "c": 2,
-"k": "É o modo mais usado para editar.",
+"k": "O nome entrega: o layout como sai na impressão.",
+"w": [
+"Leitura em Voz Alta fala o texto.",
+"Tópicos mostra só a estrutura dos títulos.",
+"",
+"Foco esconde os menus para você escrever.",
+"Rascunho esconde cabeçalho e imagens."
+],
 "b": "Exibição"
 },
 {
@@ -1228,7 +1795,14 @@
 "que várias pessoas editem o mesmo arquivo na nuvem ao mesmo tempo."
 ],
 "c": 4,
-"k": "O arquivo precisa estar no OneDrive ou no SharePoint. O histórico de versões permite voltar atrás.",
+"k": "É um quadro branco compartilhado: todos escrevem ao mesmo tempo e veem na hora.",
+"w": [
+"Quem tem permissão de edição também altera.",
+"Com o computador desligado nada é editado.",
+"A ideia da coautoria é justamente não bloquear ninguém.",
+"O arquivo é compartilhado por link ou convite, não por SMS.",
+""
+],
 "b": "Microsoft 365"
 },
 {
@@ -1243,7 +1817,14 @@
 "I e II, apenas."
 ],
 "c": 4,
-"k": "Na versão em português, Ctrl + S sublinha e Ctrl + B salva.",
+"k": "A III é falsa: no Word em português, Ctrl + S sublinha. Salvar é Ctrl + B.",
+"w": [
+"A I está certa, mas a II também está.",
+"Não podem ser as três, porque a III é falsa.",
+"Inclui a III, que é falsa, e deixa a I de fora.",
+"Inclui a III, que é falsa, e deixa a II de fora.",
+""
+],
 "b": "Word, recursos"
 },
 {
@@ -1258,7 +1839,14 @@
 "Primeira Página Diferente."
 ],
 "c": 4,
-"k": "A opção aparece ao editar o cabeçalho. Repetir Linhas de Cabeçalho é para tabelas.",
+"k": "A capa é diferente do resto. A opção tem exatamente esse nome.",
+"w": [
+"Isso repete o título de uma tabela.",
+"Isso separa pares e ímpares, não a capa.",
+"Vincular faz repetir o cabeçalho, o contrário do pedido.",
+"Isso só esconde espaço na tela.",
+""
+],
 "b": "Word, cabeçalho"
 },
 {
@@ -1273,7 +1861,14 @@
 "caixas de comentário."
 ],
 "c": 0,
-"k": "Cada seção pode ter orientação, margens e cabeçalhos próprios.",
+"k": "A seção é um muro: cada lado pode ter sua orientação. Sem ela, a folha toda vira junto.",
+"w": [
+"",
+"Recuo mexe no parágrafo, não na folha.",
+"Tabulação só posiciona o texto na linha.",
+"Quebra de linha só desce o texto.",
+"Comentário não muda a página."
+],
 "b": "Word, seções"
 },
 {
@@ -1288,7 +1883,14 @@
 "AutoAjuste à Janela."
 ],
 "c": 3,
-"k": "Seleciona-se a primeira linha e, em Layout da Tabela, ativa-se a repetição.",
+"k": "A primeira linha da tabela é o cabeçalho dela. Mande repetir e ela aparece em cada página.",
+"w": [
+"Converter desmancha a tabela.",
+"Mesclar junta células em uma só.",
+"Dividir faz duas tabelas separadas.",
+"",
+"AutoAjuste só muda a largura."
+],
 "b": "Word, tabelas"
 },
 {
@@ -1303,7 +1905,14 @@
 "Colar Hiperlink."
 ],
 "c": 1,
-"k": "O texto assume a formatação do ponto em que foi colado.",
+"k": "Você quer as palavras, não a roupa do site. \"Somente Texto\" tira a roupa.",
+"w": [
+"HTML preserva a aparência da página.",
+"",
+"Imagem não dá para editar como texto.",
+"Esta traz as cores e fontes do site.",
+"Hiperlink cola um caminho para a origem."
+],
 "b": "Word, colagem"
 },
 {
@@ -1318,7 +1927,14 @@
 "o segundo só pode abrir depois que o primeiro fechar o arquivo."
 ],
 "c": 2,
-"k": "É a coautoria, que depende de o arquivo estar na nuvem e compartilhado com permissão de edição.",
+"k": "Com o arquivo na nuvem, os dois trabalham na mesma folha, sem fila.",
+"w": [
+"É um arquivo só, compartilhado pelos dois.",
+"Quem tem permissão de edição também salva.",
+"",
+"Nada é bloqueado para sempre.",
+"Fila só existe em arquivo sem coautoria."
+],
 "b": "Word, Microsoft 365"
 },
 {
@@ -1333,7 +1949,14 @@
 "tabulação, recuos ou tabela."
 ],
 "c": 4,
-"k": "A largura do espaço varia conforme a fonte.",
+"k": "Espaço muda de largura com a letra. Tabulação e recuo ficam no lugar certo.",
+"w": [
+"Zoom só muda o que se vê.",
+"Maiúsculas não alinham nada.",
+"Mais espaços entortam de novo na próxima fonte.",
+"Cada linha iria para uma página.",
+""
+],
 "b": "Word, parágrafo"
 },
 {
@@ -1348,7 +1971,14 @@
 "Mudar a margem: Revisão."
 ],
 "c": 1,
-"k": "Margem: Layout. Negrito: Página Inicial. Imagem: Inserir. Sumário: Referências.",
+"k": "Comentar é trabalho de revisor: guia Revisão.",
+"w": [
+"Imagem entra no texto: Inserir.",
+"",
+"Negrito é da letra: Página Inicial.",
+"Sumário fica em Referências.",
+"Margem é da folha: Layout."
+],
 "b": "Word, guias"
 },
 {
@@ -1363,7 +1993,14 @@
 "1, 2, 3."
 ],
 "c": 3,
-"k": "Pegadinha: Ctrl + S não salva no Word em português; ele sublinha.",
+"k": "B salva (3), N é negrito (1), S sublinha (2).",
+"w": [
+"N é negrito, não salva; e B não é negrito.",
+"Salvar está certo, mas N e S foram trocados.",
+"S sublinha, não salva.",
+"",
+"N é negrito, não salva."
+],
 "b": "Atalhos do Word"
 },
 {
@@ -1378,7 +2015,14 @@
 "3, 1, 2."
 ],
 "c": 4,
-"k": "Formatação do texto, inclusão de objetos e configuração da página.",
+"k": "Folha é Layout (3), letra é Página Inicial (1), coisa nova é Inserir (2).",
+"w": [
+"Margem não fica em Inserir.",
+"Negrito não fica em Inserir.",
+"Margem não fica na Página Inicial.",
+"Margem não fica na Página Inicial.",
+""
+],
 "b": "Guias do Word"
 },
 {
@@ -1393,7 +2037,14 @@
 "I, II e III."
 ],
 "c": 0,
-"k": "II está errada: o justificado alinha às duas margens.",
+"k": "A II é falsa: justificado é reto dos dois lados.",
+"w": [
+"",
+"A I está certa, mas a III também está.",
+"Inclui a II, que é falsa, e deixa a III de fora.",
+"Inclui a II, que é falsa, e deixa a I de fora.",
+"Não podem ser as três, porque a II é falsa."
+],
 "b": "Word"
 },
 {
@@ -1408,7 +2059,14 @@
 "O comentário não muda o texto principal."
 ],
 "c": 1,
-"k": "Zoom muda só a exibição na tela.",
+"k": "O comando pede a INCORRETA. Zoom é lupa: no papel sai no tamanho normal.",
+"w": [
+"Está correta: junta fonte, tamanho e espaço.",
+"",
+"Está correta: cada parte pode ter a sua.",
+"Está correta: brasão no alto é bem comum.",
+"Está correta: o comentário fica só na margem."
+],
 "b": "Word"
 },
 {
@@ -1423,7 +2081,14 @@
 "apagar todo o texto do documento, sem confirmação."
 ],
 "c": 3,
-"k": "Um clique vale para uma única aplicação.",
+"k": "Um clique pinta uma vez; dois deixam o pincel carregado até você apertar Esc.",
+"w": [
+"Impressão é Ctrl + P.",
+"Ele copia só a aparência.",
+"Ele não cria página.",
+"",
+"O pincel nunca apaga texto."
+],
 "b": "Pincel de Formatação"
 },
 {
@@ -1438,7 +2103,14 @@
 "Ctrl + F4."
 ],
 "c": 2,
-"k": "O atalho alterna entre maiúsculas, minúsculas e iniciais maiúsculas. Há também o botão Maiúsculas e Minúsculas.",
+"k": "Shift já lembra maiúscula. Com F3, ele alterna o trecho inteiro.",
+"w": [
+"Alt + Tab troca de janela.",
+"F12 abre o Salvar como.",
+"",
+"Ctrl + P imprime.",
+"Ctrl + F4 fecha o documento."
+],
 "b": "Fonte"
 },
 {
@@ -1453,7 +2125,14 @@
 "o Modo de Leitura."
 ],
 "c": 0,
-"k": "Ele usa o salvamento periódico de autorrecuperação.",
+"k": "O Word faz fotos do texto de tempos em tempos. Ao voltar, oferece a última.",
+"w": [
+"",
+"O sumário lista capítulos.",
+"A mala direta faz cartas em série.",
+"O pincel copia a aparência.",
+"O modo de leitura só muda a exibição."
+],
 "b": "Salvar"
 },
 {
@@ -1468,7 +2147,14 @@
 "diferenciar maiúsculas de minúsculas."
 ],
 "c": 1,
-"k": "A opção evita troca dentro de outras palavras.",
+"k": "\"Guardanapo\" tem \"guarda\" dentro. Com palavras inteiras, ele só pega \"guarda\" sozinha.",
+"w": [
+"Pontuação não é o problema.",
+"",
+"Coringa aumentaria os achados, sem proteger a palavra.",
+"Prefixo acharia justamente guardanapo.",
+"Isso só separa Guarda de guarda."
+],
 "b": "Localizar e Substituir"
 },
 {
@@ -1483,7 +2169,14 @@
 "no OneDrive ou no SharePoint."
 ],
 "c": 4,
-"k": "É diferente da autorrecuperação, que guarda cópias periódicas.",
+"k": "Para salvar na nuvem sozinho, o arquivo tem de morar na nuvem.",
+"w": [
+"O Bloco de Notas é outro programa.",
+"O recurso é para o formato do Word.",
+"Sem internet não há como gravar na nuvem.",
+"A Lixeira só guarda excluídos.",
+""
+],
 "b": "Salvar"
 },
 {
@@ -1498,7 +2191,14 @@
 "criar seções e configurar a numeração de cada uma."
 ],
 "c": 4,
-"k": "A numeração do rodapé pode ser própria em cada seção.",
+"k": "Duas numerações pedem dois territórios. Quem separa é a seção.",
+"w": [
+"Tabela não numera páginas.",
+"À mão, os números andam com o texto.",
+"Fonte só muda a letra.",
+"Controle de Alterações só registra mudanças.",
+""
+],
 "b": "Seções"
 }
 ]

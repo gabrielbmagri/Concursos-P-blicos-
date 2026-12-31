@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="GCM Angra">
 <meta name="theme-color" content="#f4f6f9">
-<meta name="versao" content="6444b2403a09 1798475647853">
+<meta name="versao" content="671725a1428f 1798627881286">
 <link rel="icon" href="perola-180.png"><link rel="apple-touch-icon" href="perola-180.png">
 <link rel="preload" href="figtree.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -48,13 +48,13 @@ h1,h2,h3,p{margin:0}svg{display:block}[hidden]{display:none!important}
 .fatos div+div{border-left:1px solid var(--rule)}.fatos b{display:block;font-size:20px;font-weight:400;letter-spacing:-.03em}.fatos span{font-size:13px;color:var(--ink2)}
 .duas{display:grid;gap:14px;margin-top:14px}.pil{display:grid;gap:14px;align-content:start}
 .mat{overflow:hidden}
-.mh{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:13px;padding:16px 18px 13px}.mh h3{font-size:18px;font-weight:600;letter-spacing:-.018em;line-height:1.2}
+.mh{display:grid;grid-template-columns:44px minmax(0,1fr) auto 15px;align-items:center;gap:13px;width:100%;padding:15px 18px 12px}.mh .sv{transition:transform .25s}.ab .mh .sv{transform:rotate(180deg)}.ls{display:none;padding-bottom:4px}.ab .ls{display:block}.mat:not(.ab) .barra{margin-bottom:15px}.mh h3{font-size:18px;font-weight:600;letter-spacing:-.018em;line-height:1.2}
 .mh small{display:block;font-size:13px;color:var(--ink2);line-height:1.3;margin-top:2px}
 .mh>span{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap}.mh.f>span{color:var(--ok);font-weight:600}
 .app{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(light-dark(#fff,#4a4b52),light-dark(#eceef2,#313238));border:1px solid var(--edge);box-shadow:0 3px 10px light-dark(rgba(40,50,80,.12),rgba(0,0,0,.3))}.app svg{width:25px;height:25px;stroke:var(--ink);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .barra{height:4px;border-radius:4px;background:var(--track);margin:0 18px 5px;overflow:hidden}.barra u{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--g2),var(--g1))}.barra u.f{background:var(--okf)}
 .top{display:grid;grid-template-columns:28px minmax(0,1fr) 9px;gap:14px;align-items:center;width:100%;min-height:60px;padding:10px 18px 10px 26px;position:relative}
-.top::before{content:"";position:absolute;left:68px;right:18px;top:0;height:1px;background:var(--rule)}.mat .barra+.top::before{display:none}
+.top::before{content:"";position:absolute;left:68px;right:18px;top:0;height:1px;background:var(--rule)}.ls .top:first-child::before{display:none}
 .top:active{background:var(--track)}@media(hover:hover){.top:hover{background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.05))}}
 .top b{display:block;font-weight:500;line-height:1.28;letter-spacing:-.008em}.top small{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
 .top.all b{color:var(--acc);font-weight:600}.top.all .cx{width:28px;height:28px;stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -79,12 +79,12 @@ h1,h2,h3,p{margin:0}svg{display:block}[hidden]{display:none!important}
 .en{font-size:var(--fs);line-height:1.5;white-space:pre-line;margin:0 4px 20px;font-weight:500;overflow-wrap:break-word;letter-spacing:-.008em}
 .op{display:grid;grid-template-columns:minmax(0,1fr) 44px;border-radius:20px;margin-bottom:10px;background:var(--glass2);border:1.5px solid var(--edge);box-shadow:0 4px 16px light-dark(rgba(40,60,120,.055),rgba(0,0,0,.18))}
 .op>button:first-child{display:grid;grid-template-columns:32px minmax(0,1fr);gap:13px;align-items:center;padding:13px 0 13px 13px;min-height:58px;font-size:var(--fs);line-height:1.4}
-.op i{font-style:normal;font-weight:600;font-size:15px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--track)}
+.op:has(.pq)>button:first-child{align-items:start}.op i{font-style:normal;font-weight:600;font-size:15px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--track)}
 .op .rk{display:grid;place-items:center;opacity:.5}.op .rk svg{width:18px;height:18px;stroke:var(--ink2);fill:none;stroke-width:2;stroke-linecap:round}
 .op.sel{border-color:var(--fill)}.op.sel i{background:var(--fill);color:var(--on)}
 .op.x em{text-decoration:line-through;opacity:.45}.op em{font-style:normal;overflow-wrap:break-word}
 .op.ok{background:var(--okb);border-color:var(--okf)}.op.ok i{background:light-dark(#1f9d45,#1f9d45);color:#fff}.op.no{background:var(--nob);border-color:light-dark(rgba(255,59,48,.55),rgba(255,105,97,.6))}.op.no i{background:#d9302a;color:#fff}
-.com{padding:18px 19px;margin-top:18px;border-radius:24px}.com h3{font-size:17px;margin-bottom:6px;letter-spacing:-.01em}.com h3.ok{color:var(--ok)}.com h3.no{color:var(--no)}.com p{font-size:calc(var(--fs) - 1px);line-height:1.55}.com small{display:block;margin-top:10px;font-size:13px;color:var(--ink2)}
+.com{padding:18px 19px;margin-top:18px;border-radius:24px}.com h3{font-size:17px;margin-bottom:6px;letter-spacing:-.01em}.com h3.ok{color:var(--ok)}.com h3.no{color:var(--no)}.com p{font-size:calc(var(--fs) - 1px);line-height:1.55}.com p{white-space:pre-line}.com .cta{margin-top:14px;min-height:46px;font-size:15px}.pq{display:block;margin-top:9px;padding-top:9px;border-top:1px solid var(--rule);font-size:calc(var(--fs) - 2px);line-height:1.5;color:var(--ink)}.pq b{display:block;font-size:13px;font-weight:600;color:var(--no)}.op:not(.no) .pq b{color:var(--ink2)}.com small{display:block;margin-top:10px;font-size:13px;color:var(--ink2)}
 .rod{position:absolute;left:0;right:0;bottom:0;padding:0 12px calc(12px + env(safe-area-inset-bottom));pointer-events:none}
 .rod>div{max-width:520px;margin:0 auto;display:grid;grid-template-columns:52px minmax(0,1fr) 52px;gap:8px;padding:7px;border-radius:34px;background:light-dark(rgba(255,255,255,.8),rgba(48,49,54,.8));pointer-events:auto}
 .rod .ic{width:52px;height:52px}.rod .ic:disabled{opacity:.28}
@@ -296,6 +296,7 @@ const arco=(i,n,r)=>{const g=.13,a=i/n*2*Math.PI+g-Math.PI/2,b=(i+1)/n*2*Math.PI
 const seta='<svg class="sv" width="9" height="15" viewBox="0 0 9 15"><path d="M1.5 1.5l6 6-6 6"/></svg>';
 const visto=n=>n>=ED.meta?'<svg class="ck" viewBox="0 0 30 30"><circle class="d" cx="15" cy="15" r="14"/><path d="M9 15.5l4 4 8-9"/></svg>':`<svg class="ck" viewBox="0 0 30 30"><circle class="t" cx="15" cy="15" r="12.5"/>${n?`<circle class="v" cx="15" cy="15" r="12.5" pathLength="100" stroke-dasharray="${n/ED.meta*100} 100" transform="rotate(-90 15 15)"/>`:""}</svg>`;
 function resumo(id){const t=T(id);let f=0,ok=0,n=0;for(const r of Object.values(t.q)){n++;ok+=r[1];if(r[2]>t.z)f++}return{f,ok,n}}
+const aberta=new Set(); // matérias abertas no menu; sempre começa tudo fechado
 function inicio(){
   const h=dia(),ms=ED.materias,ft=matsFeitas(h),tot=ms.reduce((s,m)=>s+matDia(m,h),0),N=Object.values(ED.n).reduce((a,b)=>a+b,0);
   const falta=Math.round((new Date(ED.prova+"T12:00")-new Date(h+"T12:00"))/864e5);
@@ -306,12 +307,12 @@ function inicio(){
   <div class="fatos vidro"><div><b>${falta>0?falta+(falta===1?" dia":" dias"):falta===0?"É hoje":"Feita"}</b><span>prova 31/01</span></div><div><b>60</b><span>questões</span></div><div><b>5 h</b><span>de prova</span></div><div><b>200</b><span>vagas</span></div></div></div>`;
   const inf=Object.fromEntries(ED.blocos),cartao=m=>{
     const n=matDia(m,h),f=n>=ED.meta,qs=m.topicos.reduce((s,t)=>s+ED.n[t[0]],0),ic=ICO[m.id];
-    return`<section class="mat vidro"><div class="mh ${f?"f":""}"><div class="app"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></div><div><h3>${m.nome}</h3><small>${INFO[m.bloco]||inf[m.bloco]}</small></div><span>${f?"Estudada hoje":n+" de "+ED.meta}</span></div><div class="barra"><u class="${f?"f":""}" style="width:${Math.min(100,n/ED.meta*100)}%"></u></div>`+
+    return`<section class="mat vidro ${aberta.has(m.id)?"ab":""}"><button class="mh ${f?"f":""}" data-a="mat" data-k="${m.id}" aria-expanded="${aberta.has(m.id)}" aria-controls="l-${m.id}"><div class="app"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></div><div><h3>${m.nome}</h3><small>${INFO[m.bloco]||inf[m.bloco]}</small></div><span>${f?"Estudada hoje":n+" de "+ED.meta}</span><svg class="sv" width="15" height="9" viewBox="0 0 15 9" aria-hidden="true"><path d="M1.500 1.500l6 6 6-6"/></svg></button><div class="barra"><u class="${f?"f":""}" style="width:${Math.min(100,n/ED.meta*100)}%"></u></div><div class="ls" id="l-${m.id}">`+
     m.topicos.map(t=>{const r=resumo(t[0]),k=hojeDe(t[0]);return`<button class="top" data-a="abre" data-k="${t[0]}">${visto(k)}<span><b>${t[1]}</b><small>${r.f} de ${ED.n[t[0]]}${r.n?" · "+Math.round(r.ok/r.n*100)+"% de acerto":""}</small></span>${seta}</button>`}).join("")+
-    (m.topicos.length>1?`<button class="top all" data-a="abre" data-k="m-${m.id}"><svg class="cx" viewBox="0 0 28 28" aria-hidden="true"><path d="M5 9h4c5 0 5 10 10 10h4M5 19h4c5 0 5-10 10-10h4M20 6l3 3-3 3M20 16l3 3-3 3"/></svg><span><b>Resolver todas juntas</b><small>${qs} questões embaralhadas</small></span>${seta}</button>`:"")+`</section>`};
+    (m.topicos.length>1?`<button class="top all" data-a="abre" data-k="m-${m.id}"><svg class="cx" viewBox="0 0 28 28" aria-hidden="true"><path d="M5 9h4c5 0 5 10 10 10h4M5 19h4c5 0 5-10 10-10h4M20 6l3 3-3 3M20 16l3 3-3 3"/></svg><span><b>Resolver todas juntas</b><small>${qs} questões embaralhadas</small></span>${seta}</button>`:"")+`</div></section>`};
   // no computador, duas pilhas equilibradas; no celular, uma só, na ordem do edital
   const pil=LARGO.matches?[[],[]]:[[]],alt=pil.map(()=>0);
-  for(const m of ms){const c=alt.indexOf(Math.min(...alt));pil[c].push(cartao(m));alt[c]+=m.topicos.length+2.6}
+  for(const m of ms){const c=alt.indexOf(Math.min(...alt));pil[c].push(cartao(m));alt[c]++}
   html+=`<div class="duas">${pil.map(p=>`<div class="pil">${p.join("")}</div>`).join("")}</div>`;
   html+=`<div class="fimini" style="margin-top:26px"><button class="cta" data-a="abre" data-k="tudo">Resolver o edital inteiro (${N} questões)</button></div><p class="pe">Edital 01/2026. Prova em 31/01/2027, das 13h às 18h.<br>Vencimento de R$ 3.872,27 mais 30% de periculosidade.</p>`;
   html+=`<button class="vmc vidro" data-a="vade"><div class="app"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO.le}</svg></div><span><b>Vade Mecum</b><small>As leis da prova, só com os trechos que o edital cobra</small></span>${seta}</button>`+peConta()+peVersao();
@@ -344,7 +345,7 @@ function monta(){
 }
 const atual=()=>ses.ids[ses.i];
 function mostra(){
-  const n=ses.ids.length;$("#rol").scrollTop=0;$("#av").textContent="";
+  const n=ses.ids.length,a=atual();$("#rol").scrollTop=0;ses.err=new Set(a&&feita(a)&&!reg(a)[1]?[reg(a)[0]]:[]);$("#av").textContent="";
   $("#rod").hidden=ses.fim||!n;
   if(!n){$("#qn").textContent="";$("#qf").style.width=0;$("#corpo").innerHTML=`<div class="fim vidro"><h2>Nenhuma questão aqui</h2><p>O filtro escolhido não encontrou questões.</p><button class="cta" data-a="fil" data-v="todas">Ver todas</button></div>`;return}
   if(ses.fim)return fim();
@@ -355,8 +356,8 @@ function pinta(){
   $("#qn").textContent=`${ses.i+1} de ${n}`;$("#qf").style.width=ses.ids.filter(feita).length/n*100+"%";
   $("#corpo").innerHTML=`<div class="meta"><span>${["Fácil","Médio","Difícil"][q.n]}${ses.um?"":" · "+esc(TOP[q.t][1])}</span><span>${mk?"Marcada":""}</span></div>`+
   (q.x?`<div class="tx vidro">${esc(TX[q.t+q.x])}</div>`:"")+`<p class="en" id="en">${esc(q.e)}</p><div role="group" aria-labelledby="en">`+
-  q.a.map((a,i)=>`<div class="op ${rev?(i===q.c?"ok":i===r[0]?"no":""):sel===i?"sel":""} ${rs[i]&&!rev?"x":""}"><button data-a="sel" data-i="${i}" aria-pressed="${sel===i}" ${rev?"disabled":""}><i>${L[i]}</i><em>${esc(a)}</em></button>${rev?"":`<button class="rk" data-a="risca" data-i="${i}" aria-label="Riscar alternativa ${L[i]}"><svg viewBox="0 0 24 24"><path d="M4 12h16M8 7l8 10M16 7L8 17"/></svg></button>`}</div>`).join("")+"</div>"+
-  (rev?`<div class="com vidro"><h3 class="${r[1]?"ok":"no"}">${r[1]?"Certa":"Errada"}. Gabarito: ${L[q.c]}</h3><p>${esc(q.k)}</p>${q.b?`<small>${esc(q.b)}</small>`:""}</div>`:"");
+  q.a.map((a,i)=>`<div class="op ${rev?(i===q.c?"ok":i===r[0]?"no":""):sel===i?"sel":""} ${rs[i]&&!rev?"x":""}"><button data-a="${rev?"erro":"sel"}" data-i="${i}" ${rev?(q.w&&q.w[i]?`aria-expanded="${ses.err.has(i)}"`:"disabled"):`aria-pressed="${sel===i}"`}><i>${L[i]}</i><em>${esc(a)}${rev&&q.w&&q.w[i]&&ses.err.has(i)?`<span class="pq"><b>${i===r[0]?"Por que não é esta":"O erro"}</b>${esc(q.w[i])}</span>`:""}</em></button>${rev?"":`<button class="rk" data-a="risca" data-i="${i}" aria-label="Riscar alternativa ${L[i]}"><svg viewBox="0 0 24 24"><path d="M4 12h16M8 7l8 10M16 7L8 17"/></svg></button>`}</div>`).join("")+"</div>"+
+  (rev?`<div class="com vidro"><h3 class="${r[1]?"ok":"no"}">${r[1]?"Certa":"Errada"}. Gabarito: ${L[q.c]}</h3><p>${esc(q.k)}</p>${q.w?`<button class="cta s" data-a="erros">${q.w.every((x,i)=>!x||ses.err.has(i))?"Esconder os erros":"Ver o erro de cada alternativa"}</button>`:""}${q.b?`<small>${esc(q.b)}</small>`:""}</div>`:"");
   const b=$("#bO"),ult=!ses.ids.some((x,j)=>j!==ses.i&&!feita(x));
   b.textContent=rev||oc&&ses.sel[q.id]==null?(ult?"Ver resultado":"Próxima"):oc?"Trocar resposta":"Responder";b.disabled=!f&&sel==null;
   $("#bA").disabled=ses.i===0;$("#bP").disabled=ses.i===n-1;
@@ -368,7 +369,7 @@ function responde(){
   ses.redo.delete(q.id);ses.vis.add(q.id);delete ses.sel[q.id];
   const d=S.d[dia()]||(S.d[dia()]={});d[q.t]=hojeDe(q.t);marca("t_"+q.t,"dias");
   const fechou=antes<ED.meta&&matDia(m,dia())>=ED.meta;
-  if(S.c.gab==="final"){ses.hid.add(q.id);segue()}else{pinta();requestAnimationFrame(()=>{const c=$(".com"),o=$("#rol");if(c){const y=c.getBoundingClientRect().top-o.getBoundingClientRect().bottom+230;if(y>0)o.scrollBy({top:y,behavior:"smooth"})}})}
+  if(S.c.gab==="final"){ses.hid.add(q.id);segue()}else{ses.err=new Set(ok?[]:[s]);pinta();requestAnimationFrame(()=>{const c=$(".com"),o=$("#rol");if(c){const y=c.getBoundingClientRect().top-o.getBoundingClientRect().bottom+230;if(y>0)o.scrollBy({top:y,behavior:"smooth"})}})}
   if(fechou)$("#av").textContent=m.nome+" estudada hoje";
 }
 function segue(){const n=ses.ids.length;for(let j=1;j<n;j++){const i=(ses.i+j)%n;if(!feita(ses.ids[i])){ses.i=i;mostra();return}}ses.fim=true;mostra()}
@@ -395,6 +396,9 @@ function ops(){
 function mapa(){abreFolha(`<h2>${ses.ids.filter(feita).length} de ${ses.ids.length} respondidas</h2><div class="mapa">${ses.ids.map((q,i)=>{const f=feita(q);return`<button class="${f?ses.hid.has(q.id)?"fe":reg(q)[1]?"ok":"no":""} ${i===ses.i?"at":""}" data-a="ir" data-i="${i}" aria-label="Questão ${i+1}${f?ses.hid.has(q.id)?", respondida":reg(q)[1]?", certa":", errada":""}">${i+1}</button>`}).join("")}</div>`)}
 /* ---------- toques ---------- */
 const A={
+  mat:b=>{const k=b.dataset.k,x=!aberta.has(k);aberta[x?"add":"delete"](k);b.setAttribute("aria-expanded",x);b.parentElement.classList.toggle("ab",x)},
+  erro:b=>{const i=+b.dataset.i;ses.err.has(i)?ses.err.delete(i):ses.err.add(i);pinta();foca("erro",i)},
+  erros:()=>{const q=atual(),l=q.w.map((x,i)=>i).filter(i=>q.w[i]),x=l.every(i=>ses.err.has(i));l.forEach(i=>ses.err[x?"delete":"add"](i));pinta();if(!x){const e=document.querySelector(".pq");if(e)e.closest(".op").scrollIntoView({block:"center",behavior:"smooth"})}},
   abre:b=>{location.hash=b.dataset.k},sair:()=>{location.hash=""},denovo:()=>abre(ses.k),
   sel:b=>{const q=atual(),i=+b.dataset.i;if(feita(q)&&!ses.hid.has(q.id))return;ses.sel[q.id]=i;if(ses.risc[q.id])delete ses.risc[q.id][i];pinta();foca("sel",i)},
   risca:b=>{const q=atual(),i=+b.dataset.i,r=ses.risc[q.id]||(ses.risc[q.id]={});r[i]=!r[i];if(r[i]&&ses.sel[q.id]===i)delete ses.sel[q.id];pinta();foca("risca",i)},

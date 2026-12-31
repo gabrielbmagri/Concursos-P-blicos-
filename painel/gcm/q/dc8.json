@@ -13,7 +13,14 @@
 "decreto do Governador do Estado em que se situem."
 ],
 "c": 2,
-"k": "Cai com frequência e tem tudo a ver com Angra dos Reis.",
+"k": "Um acidente nuclear não respeita divisa de cidade. Por isso, o lugar da usina é decidido por lei federal. Sem ela, não instala.",
+"w": [
+"A cidade não decide, nem com plebiscito.",
+"A CNEN é órgão técnico, não faz lei.",
+"",
+"A lei é federal, não estadual.",
+"Decreto não é lei, e o Estado não decide."
+],
 "b": "CF, art. 225, § 6º"
 },
 {
@@ -28,7 +35,14 @@
 "monopólio estatal, nos termos da Constituição."
 ],
 "c": 4,
-"k": "O monopólio alcança pesquisa, lavra, enriquecimento, reprocessamento, industrialização e comércio de minérios nucleares e derivados.",
+"k": "Monopólio é só um poder fazer. No nuclear, só a União.",
+"w": [
+"A União fiscaliza e também explora.",
+"O Município não divide esse controle.",
+"Nenhum Estado divide essa atividade com a União.",
+"Não é negócio aberto a qualquer empresa.",
+""
+],
 "b": "CF, art. 21, XXIII"
 },
 {
@@ -43,7 +57,14 @@
 "residual dos Estados."
 ],
 "c": 1,
-"k": "Não confunda: explorar está no art. 21; legislar, no art. 22.",
+"k": "Assunto nuclear mexe com o país inteiro, então só a União faz a lei: competência privativa. Privativa combina com legislar.",
+"w": [
+"Na concorrente, União e Estados legislam juntos. Nuclear não está nessa lista.",
+"",
+"Comum é cuidar em conjunto (saúde, ambiente). Aqui é fazer lei, e só a União.",
+"Ter a usina no território não dá ao Município o poder de legislar.",
+"Residual é o que sobra para os Estados, e isso não sobrou: está dado à União."
+],
 "b": "CF, art. 22, XXVI"
 },
 {
@@ -58,7 +79,14 @@
 "Indústrias Nucleares do Brasil (INB)."
 ],
 "c": 3,
-"k": "A ANSN só veio em 2021, por cisão da CNEN. A INB é empresa pública.",
+"k": "A mais antiga da turma: CNEN, de 1962.",
+"w": [
+"Cuida da mineração em geral.",
+"É empresa que opera as usinas.",
+"Nasceu em 2021.",
+"",
+"É empresa pública, de minérios."
+],
 "b": "Lei 4.118/1962, art. 3º"
 },
 {
@@ -73,7 +101,14 @@
 "pesquisa, somente."
 ],
 "c": 3,
-"k": "Art. 21, XXIII.",
+"k": "\"De qualquer natureza\" quer dizer todas: energia, pesquisa, saúde. Tudo é da União.",
+"w": [
+"Uso médico também entra, mas não é o único.",
+"Gerar energia é o mais conhecido, mas não o único.",
+"O \"somente\" erra, e a atividade nuclear no Brasil é para fins pacíficos.",
+"",
+"Pesquisa é só uma parte do que a União explora."
+],
 "b": "CF, art. 21, XXIII"
 },
 {
@@ -88,7 +123,14 @@
 "secretos."
 ],
 "c": 0,
-"k": "E mediante aprovação do Congresso Nacional.",
+"k": "O Brasil só aceita energia nuclear para o bem: gerar luz, tratar doenças, pesquisar.",
+"w": [
+"",
+"Bomba e arma nuclear são proibidas pela Constituição.",
+"Eleição não tem relação com o tema.",
+"Há controle da União e aprovação do Congresso.",
+"Nada é às escondidas: passa pelo Congresso."
+],
 "b": "CF, art. 21, XXIII, a"
 },
 {
@@ -103,7 +145,14 @@
 "Congresso Nacional."
 ],
 "c": 4,
-"k": "Art. 21, XXIII, \"a\".",
+"k": "Quem representa o povo e os Estados dá o aval: o Congresso Nacional.",
+"w": [
+"O Tribunal de Contas fiscaliza dinheiro público.",
+"O STF julga, não autoriza atividade nuclear.",
+"O governador também não, mesmo com usina no Estado.",
+"O assunto é nacional, então o prefeito não decide.",
+""
+],
 "b": "CF, art. 21, XXIII, a"
 },
 {
@@ -118,7 +167,14 @@
 "do nexo com a atividade."
 ],
 "c": 2,
-"k": "É responsabilidade objetiva.",
+"k": "Quem mexe com risco tão grande paga mesmo sem ter errado.",
+"w": [
+"Sem dano, não há o que pagar.",
+"Alguém precisa ter sofrido.",
+"",
+"Só a culpa é dispensada.",
+"O dano tem que vir da atividade."
+],
 "b": "CF, art. 21, XXIII, d"
 },
 {
@@ -133,7 +189,14 @@
 "Conselho Nacional de Estudos Nucleares."
 ],
 "c": 1,
-"k": "Foi criada pela Lei 4.118/1962.",
+"k": "Leia letra por letra: Comissão Nacional de Energia Nuclear.",
+"w": [
+"Navegação não tem nada a ver com a CNEN.",
+"",
+"A CNEN é civil, não um comando da Marinha.",
+"As palavras parecem, mas estão fora do nome oficial.",
+"O C é de Comissão, e o E é de Energia, não de Estudos."
+],
 "b": "Lei 4.118/1962"
 },
 {
@@ -148,7 +211,14 @@
 "Agência Naval de Serviços Nucleares."
 ],
 "c": 0,
-"k": "Nasceu da cisão da CNEN.",
+"k": "O S do meio é de Segurança. Ela é a fiscal da área nuclear.",
+"w": [
+"",
+"Não cuida do setor naval, que fica com a Marinha.",
+"É órgão público, não associação, e trata de segurança.",
+"Trocou a ordem e tirou a palavra principal: segurança.",
+"O A é de Autoridade, e ela não é naval."
+],
 "b": "Lei 14.222/2021, art. 1º"
 },
 {
@@ -163,7 +233,14 @@
 "Prevenção de Riscos Navais."
 ],
 "c": 3,
-"k": "Hoje é regido pela Lei 12.731/2012.",
+"k": "O \"PRO\" é de proteção, o \"N\" é de nuclear. É o sistema que protege o programa nuclear.",
+"w": [
+"Quem produz energia é a usina. O SIPRON protege.",
+"Não pesquisa reservas, protege o programa.",
+"Rejeito radioativo tem lei própria, a 10.308/2001.",
+"",
+"O N é de nuclear, não de naval."
+],
 "b": "Lei 12.731/2012, art. 1º"
 },
 {
@@ -178,7 +255,14 @@
 "Indústrias Navais da Bahia."
 ],
 "c": 1,
-"k": "É empresa pública que executa o monopólio da União.",
+"k": "INB é a empresa do urânio: Indústrias Nucleares do Brasil.",
+"w": [
+"É uma empresa, não um cadastro de bens.",
+"",
+"O N é de Nucleares, não de Navais.",
+"Inspeção é tarefa da ANSN, a fiscal.",
+"O B é de Brasil, e o N, de Nucleares."
+],
 "b": "Lei 14.514/2022, art. 2º"
 },
 {
@@ -193,7 +277,14 @@
 "permitida para pesquisa."
 ],
 "c": 2,
-"k": "Art. 36.",
+"k": "Cada país cuida do seu lixo. O Brasil não recebe rejeito radioativo de fora.",
+"w": [
+"É o contrário: a proibição é clara.",
+"Nem o Estado pode importar.",
+"",
+"Pagar taxa não libera a entrada.",
+"A lei não abre exceção para pesquisa."
+],
 "b": "Lei 10.308/2001, art. 36"
 },
 {
@@ -208,7 +299,14 @@
 "em Angra dos Reis."
 ],
 "c": 3,
-"k": "Cidade do Rio de Janeiro, com atuação em todo o País.",
+"k": "Fica na cidade do Rio de Janeiro. Não confunda com Angra, que tem as usinas.",
+"w": [
+"Lá fica fábrica da INB.",
+"A lei pôs a sede no Rio de Janeiro, não em São Paulo.",
+"É a capital, mas não a sede.",
+"",
+"Tem usina, não a sede."
+],
 "b": "Lei 14.222/2021, art. 1º"
 },
 {
@@ -223,7 +321,14 @@
 "pacíficos."
 ],
 "c": 4,
-"k": "É o princípio do art. 21, XXIII, \"a\".",
+"k": "A palavra que manda é \"pacíficos\". Energia, saúde e pesquisa podem. Arma, não.",
+"w": [
+"Ameaçar também não é uso pacífico.",
+"Ataque é o oposto de fim pacífico.",
+"O Congresso precisa aprovar, então não há segredo.",
+"Sem controle nunca: a União está sempre presente.",
+""
+],
 "b": "CF, art. 21, XXIII, \"a\""
 },
 {
@@ -238,7 +343,14 @@
 "à guarda municipal."
 ],
 "c": 3,
-"k": "Mesmo com usinas em Angra, a competência é da União.",
+"k": "A usina fica em Angra, mas quem explora é a União. O endereço não muda a competência.",
+"w": [
+"Morador é protegido, não explorador.",
+"O Rio de Janeiro também não explora.",
+"Ter a usina no território não dá esse poder.",
+"",
+"A guarda pode ajudar numa emergência, só isso."
+],
 "b": "CF, art. 21, XXIII"
 },
 {
@@ -253,7 +365,14 @@
 "a Assembleia Legislativa."
 ],
 "c": 3,
-"k": "Competência privativa.",
+"k": "Lei sobre energia nuclear é uma só para o país, feita pela União.",
+"w": [
+"A Câmara de Angra faz leis de interesse da cidade.",
+"Prefeito sanciona lei municipal, e nem essa pode tratar disso.",
+"A CNEN edita normas técnicas, mas não faz lei.",
+"",
+"A Assembleia faz leis do Estado, e esse tema não é dele."
+],
 "b": "CF, art. 22, XXVI"
 },
 {
@@ -268,7 +387,14 @@
 "secretaria municipal."
 ],
 "c": 1,
-"k": "Lei nº 4.118/1962, art. 3º.",
+"k": "Autarquia é um órgão com vida própria, criado por lei para tarefa do Estado. A CNEN é uma, federal.",
+"w": [
+"Partido disputa eleição, sem relação com o tema.",
+"",
+"Sindicato defende categoria de trabalhadores.",
+"Foi criada por lei e é pública.",
+"É federal, não da prefeitura."
+],
 "b": "Lei 4.118/1962, art. 3º"
 },
 {
@@ -283,7 +409,14 @@
 "militar."
 ],
 "c": 2,
-"k": "É o que diz o artigo que a cria.",
+"k": "Autarquia cuida da própria casa e do próprio dinheiro: autonomia administrativa e financeira.",
+"w": [
+"Fazer lei é do Legislativo.",
+"Eleições ficam com a Justiça Eleitoral.",
+"",
+"Julgar é do Judiciário.",
+"A CNEN é civil."
+],
 "b": "Lei 4.118/1962, art. 3º"
 },
 {
@@ -298,7 +431,14 @@
 "órgão municipal."
 ],
 "c": 0,
-"k": "INB é empresa pública; CNEN e ANSN são autarquias.",
+"k": "Quem fiscaliza com autoridade costuma ser autarquia. ANSN e CNEN são, a INB é empresa.",
+"w": [
+"",
+"Empresa pública é a INB, a troca favorita da banca.",
+"Sociedade mista tem sócio particular, e a ANSN não tem.",
+"Ela é pública, criada por lei.",
+"Ela é federal."
+],
 "b": "Lei 14.222/2021, art. 1º"
 },
 {
@@ -313,7 +453,14 @@
 "empresa pública."
 ],
 "c": 4,
-"k": "INB significa Indústrias Nucleares do Brasil S.A.",
+"k": "O nome já fala em \"Indústrias\": é empresa, e o capital é da União. Empresa pública.",
+"w": [
+"Partido político não explora minério.",
+"Ela atua na economia, não julga.",
+"Autarquias são a CNEN e a ANSN.",
+"Fundação não é a forma da INB.",
+""
+],
 "b": "Lei 14.514/2022, art. 2º"
 },
 {
@@ -328,7 +475,14 @@
 "o trânsito urbano."
 ],
 "c": 3,
-"k": "Cuida da segurança e das emergências nucleares.",
+"k": "O SIPRON é o escudo: protege instalações, pessoas e conhecimento nuclear.",
+"w": [
+"Educação infantil é tarefa do Município.",
+"Registro de arma é no Sinarm, da Polícia Federal.",
+"IPTU é imposto da cidade.",
+"",
+"Trânsito está no CTB."
+],
 "b": "Lei 12.731/2012, arts. 1º e 2º"
 },
 {
@@ -343,7 +497,14 @@
 "Legislativo municipal."
 ],
 "c": 2,
-"k": "É o caput do art. 2º.",
+"k": "Programa nuclear é federal, e coordenar é tarefa de quem executa. Logo, Executivo federal.",
+"w": [
+"O Município pode participar, mas não coordena.",
+"O Judiciário julga conflitos.",
+"",
+"O Legislativo faz leis, e o tema não é estadual.",
+"A Câmara Municipal não coordena sistema federal."
+],
 "b": "Lei 12.731/2012, art. 2º"
 },
 {
@@ -358,7 +519,14 @@
 "finais."
 ],
 "c": 4,
-"k": "Os provisórios são exceção, em caso de acidente.",
+"k": "Pense no caminho do rejeito: começa no inicial, passa pelo intermediário e termina no final.",
+"w": [
+"Nenhum depósito é secreto: todos são licenciados.",
+"Particular fala do dono, não da etapa.",
+"A classificação não é por ente.",
+"No mar é proibido.",
+""
+],
 "b": "Lei 10.308/2001, arts. 3º e 4º"
 },
 {
@@ -373,7 +541,14 @@
 "permitido em pequenas doses."
 ],
 "c": 0,
-"k": "O art. 7º veda depósito em ilhas oceânicas, plataforma continental e águas territoriais.",
+"k": "Mar não é lixeira. A lei proíbe em qualquer condição.",
+"w": [
+"",
+"O horário não muda a proibição.",
+"A proibição vale para todos, até para a CNEN.",
+"Pagar não torna permitido.",
+"Nem um pouco: rejeito dura muito tempo."
+],
 "b": "Lei 10.308/2001, art. 7º"
 },
 {
@@ -388,7 +563,14 @@
 "guarda municipal."
 ],
 "c": 1,
-"k": "É o art. 2º da Lei 10.308.",
+"k": "O destino final é da União, e a mão que executa é a CNEN.",
+"w": [
+"A Câmara faz leis locais.",
+"",
+"A Defensoria defende quem não pode pagar advogado.",
+"Moradores são protegidos, não responsáveis.",
+"A guarda pode apoiar numa emergência, não cuidar do rejeito."
+],
 "b": "Lei 10.308/2001, art. 2º"
 },
 {
@@ -403,7 +585,14 @@
 "presidente do STF."
 ],
 "c": 2,
-"k": "E nomeados após aprovação do Senado.",
+"k": "É uma dupla: o Presidente da República indica, o Senado aprova.",
+"w": [
+"Nem o prefeito da cidade da usina.",
+"Não há sorteio, e quem participa é o Senado, aprovando.",
+"",
+"A ANSN é federal, então o governador não indica.",
+"O STF não escolhe diretores do Executivo."
+],
 "b": "Lei 14.222/2021, art. 4º"
 },
 {
@@ -418,7 +607,14 @@
 "Senado Federal."
 ],
 "c": 4,
-"k": "Presidente indica, Senado aprova.",
+"k": "O Senado sabatina e aprova, como faz com outras autoridades importantes.",
+"w": [
+"O Tribunal de Contas olha as contas.",
+"O STF julga, não aprova diretor da ANSN.",
+"O órgão é federal, fora do alcance do governador.",
+"O MP fiscaliza a lei, sem votar nomes.",
+""
+],
 "b": "Lei 14.222/2021, art. 4º"
 },
 {
@@ -433,7 +629,14 @@
 "Ouvidoria."
 ],
 "c": 0,
-"k": "É composta por um Diretor-Presidente e dois Diretores.",
+"k": "\"Colegiada\" quer dizer decidir em grupo. São os três diretores, e a palavra final é deles.",
+"w": [
+"",
+"A Câmara é da cidade, e a ANSN é federal.",
+"A corregedoria apura conduta de servidor.",
+"Moradores não dirigem o órgão.",
+"A ouvidoria recebe manifestações, não decide."
+],
 "b": "Lei 14.222/2021, art. 4º"
 },
 {
@@ -448,7 +651,14 @@
 "prefeito local."
 ],
 "c": 1,
-"k": "É a primeira atribuição do art. 5º.",
+"k": "Quem representa é quem está na frente: o Diretor-Presidente.",
+"w": [
+"A Marinha cuida só dos meios navais.",
+"",
+"Ele preside o Senado, que apenas aprova os nomes.",
+"Ministro do STF julga, e nem pertence à ANSN.",
+"O prefeito representa o Município."
+],
 "b": "Lei 14.222/2021, art. 5º, I"
 },
 {
@@ -463,7 +673,14 @@
 "eleição direta."
 ],
 "c": 3,
-"k": "Concurso de provas ou de provas e títulos.",
+"k": "A INB é empresa, mas é pública. Então entra por concurso.",
+"w": [
+"Sorteio fere o mérito.",
+"Só entrevista não garante igualdade.",
+"Indicação fere a impessoalidade.",
+"",
+"Eleição é para cargo político."
+],
 "b": "Lei 14.514/2022, art. 6º, parágrafo único"
 },
 {
@@ -478,7 +695,14 @@
 "Lei nº 13.022/2014."
 ],
 "c": 0,
-"k": "Empresa pública contrata pela CLT, com concurso.",
+"k": "Empresa pública contrata como empresa: carteira assinada, CLT. Mas com concurso.",
+"w": [
+"",
+"Essa lei é de servidores de Angra.",
+"A 8.112 é dos servidores estatutários da União.",
+"A Constituição estadual não rege empresa federal.",
+"Essa é a lei das guardas municipais."
+],
 "b": "Lei 14.514/2022, art. 6º"
 },
 {
@@ -493,7 +717,14 @@
 "dos Estados."
 ],
 "c": 2,
-"k": "A Constituição confirma o monopólio no art. 177, V.",
+"k": "Monopólio é ter só um dono da atividade. No minério nuclear, esse dono é a União.",
+"w": [
+"A universidade pode pesquisar energia nuclear, mas o minério é da União.",
+"O Município também não.",
+"",
+"Cooperativa não explora minério nuclear.",
+"O Estado não explora, mesmo com a mina no seu território."
+],
 "b": "Lei 4.118/1962, art. 1º, I"
 },
 {
@@ -508,7 +739,14 @@
 "gases do ar."
 ],
 "c": 1,
-"k": "O tório é material fértil, e o urânio serve à geração de energia em reatores.",
+"k": "São os elementos que servem de matéria para a energia nuclear.",
+"w": [
+"Fóssil é petróleo, carvão e gás natural.",
+"",
+"Plástico é feito de petróleo.",
+"Precioso é ouro e prata.",
+"São metais encontrados em rocha, não gases."
+],
 "b": "Lei 4.118/1962, art. 2º"
 },
 {
@@ -523,7 +761,14 @@
 "aplicar multas aos operadores de reatores que descumpram normas técnicas."
 ],
 "c": 0,
-"k": "É coordenado por órgão do Executivo federal e integrado também por órgãos municipais responsáveis por emergências nucleares.",
+"k": "SIPRON é o plano para a hora do perigo: quem avisa, quem retira, quem protege.",
+"w": [
+"",
+"Tirar minério nuclear é com a INB.",
+"Construir depósito de rejeito é com a CNEN.",
+"O SIPRON planeja a emergência, não vende energia.",
+"Multar operador de reator é com a ANSN."
+],
 "b": "Lei 12.731/2012, arts. 2º e 3º"
 },
 {
@@ -538,7 +783,14 @@
 "órgão da Marinha, com atribuição de licenciar reatores terrestres e depósitos de rejeitos."
 ],
 "c": 2,
-"k": "Nasceu por cisão da CNEN e tem sede no Rio de Janeiro. A Marinha cuida dos meios navais com plantas nucleares embarcadas.",
+"k": "\"Segurança Nuclear\" está no nome. Ela vigia e pune, mas não produz.",
+"w": [
+"Quem opera é a Eletronuclear.",
+"É federal, não estadual.",
+"",
+"Essa é a INB, que tira e vende minério.",
+"A Marinha cuida só dos meios navais."
+],
 "b": "Lei 14.222/2021, arts. 1º, 2º e 7º"
 },
 {
@@ -553,7 +805,14 @@
 "iniciais, intermediários e finais, além dos provisórios em caso de acidente."
 ],
 "c": 4,
-"k": "Nos depósitos finais é proibido receber rejeitos líquidos ou gasosos.",
+"k": "É um caminho: primeiro, meio e fim. E um provisório, se houver acidente.",
+"w": [
+"Líquido e gás não entram no final.",
+"Não se divide por ente.",
+"Depósito final existe.",
+"Ilha oceânica é proibida.",
+""
+],
 "b": "Lei 10.308/2001, arts. 3º e 4º"
 },
 {
@@ -568,7 +827,14 @@
 "cisão da CNEN, sem aumento de despesa."
 ],
 "c": 4,
-"k": "A CNEN continua existindo, com outras atribuições.",
+"k": "Cisão é divisão. A CNEN foi dividida, e a parte que fiscaliza virou a ANSN, sem gasto novo.",
+"w": [
+"Município também não cria órgão federal.",
+"Fusão junta. Aqui houve separação.",
+"Estados não criam órgão federal.",
+"A Eletronuclear opera as usinas e continua existindo.",
+""
+],
 "b": "Lei 14.222/2021, art. 1º"
 },
 {
@@ -583,7 +849,14 @@
 "comercializar urânio enriquecido nos mercados interno e externo."
 ],
 "c": 0,
-"k": "É órgão regulador, e não produtor.",
+"k": "A ANSN é o árbitro: faz as regras e fiscaliza, mas não joga.",
+"w": [
+"",
+"Quem opera usina é a Eletronuclear.",
+"A guarda é formada pelo Município.",
+"Fiscalizar não é o mesmo que indenizar vítimas.",
+"Urânio é negócio da INB."
+],
 "b": "Lei 14.222/2021, art. 2º"
 },
 {
@@ -598,7 +871,14 @@
 "à INB."
 ],
 "c": 0,
-"k": "É a exceção à competência da ANSN.",
+"k": "Navio e submarino militar são assunto da Marinha. É a única fatia que escapa da ANSN.",
+"w": [
+"",
+"A Polícia Federal investiga crimes, não fiscaliza reator.",
+"É a regra geral, mas aqui vale a exceção naval.",
+"A CNEN cuida de pesquisa e depósitos.",
+"A INB cuida do minério."
+],
 "b": "Lei 14.222/2021, art. 7º"
 },
 {
@@ -613,7 +893,14 @@
 "cinco Senadores."
 ],
 "c": 1,
-"k": "São nomeados pelo Presidente da República após aprovação do Senado.",
+"k": "São três cadeiras: um Diretor-Presidente e dois Diretores.",
+"w": [
+"Ministro não ocupa a diretoria da ANSN.",
+"",
+"Não há divisão por região do País.",
+"Onze pessoas é bem mais do que as três da lei.",
+"O Senado aprova os nomes, mas senador não compõe a diretoria."
+],
 "b": "Lei 14.222/2021, art. 4º"
 },
 {
@@ -628,7 +915,14 @@
 "seis anos, vedada a recondução."
 ],
 "c": 3,
-"k": "A primeira diretoria teve mandatos diferentes para não coincidirem.",
+"k": "Cinco anos e tchau, sem repetir. Assim o diretor não trabalha pensando em agradar para ficar.",
+"w": [
+"Muito tempo, e com recondução que a lei proíbe.",
+"Errou o tempo e ainda permitiu a recondução.",
+"O tempo é maior, e não há recondução.",
+"",
+"Acertou a proibição de repetir, mas o prazo é cinco."
+],
 "b": "Lei 14.222/2021, art. 4º, § 4º"
 },
 {
@@ -643,7 +937,14 @@
 "prender o diretor da usina."
 ],
 "c": 2,
-"k": "Também pode inspecionar o local e requisitar documentos.",
+"k": "Se a fiscalização encontra resistência, a ANSN pede o apoio da polícia.",
+"w": [
+"Desapropriar não faz parte da fiscalização.",
+"Crime é julgado pelo Judiciário.",
+"",
+"Tributo só se cria por lei.",
+"Ela pune administrativamente. Mandar prender não é com ela."
+],
 "b": "Lei 14.222/2021, art. 11"
 },
 {
@@ -658,7 +959,14 @@
 "coordenar ações de proteção e segurança do Programa Nuclear Brasileiro."
 ],
 "c": 4,
-"k": "Inclui proteger o conhecimento e a tecnologia nuclear.",
+"k": "O nome já diz: SIPRON protege e coordena a segurança do programa.",
+"w": [
+"Licença nuclear é com a ANSN.",
+"Os Municípios recebem compensação, não pagam.",
+"Minério de urânio é com a INB.",
+"Venda de energia é negócio do setor elétrico.",
+""
+],
 "b": "Lei 12.731/2012, art. 2º"
 },
 {
@@ -673,7 +981,14 @@
 "situações de emergência nuclear."
 ],
 "c": 4,
-"k": "A guarda de Angra pode atuar no plano de emergência, por exemplo, na evacuação.",
+"k": "Se há emergência, a cidade ajuda: avisa, orienta, evacua. É aí que o órgão municipal entra.",
+"w": [
+"Licenciar é papel federal.",
+"Reator é operado por técnicos da empresa da usina.",
+"Minério nuclear é monopólio da União.",
+"Política externa é só da União.",
+""
+],
 "b": "Lei 12.731/2012, art. 3º, II"
 },
 {
@@ -688,7 +1003,14 @@
 "apenas os contratos de fornecimento assinados pela operadora."
 ],
 "c": 3,
-"k": "Art. 2º, III.",
+"k": "Protege tudo: quem trabalha, quem mora perto, a natureza e a usina.",
+"w": [
+"Vai muito além de papel.",
+"Só máquina seria pouco.",
+"Todos, não só estrangeiros.",
+"",
+"Contrato não é vida."
+],
 "b": "Lei 12.731/2012, art. 2º, III"
 },
 {
@@ -703,7 +1025,14 @@
 "do Corpo de Bombeiros da região."
 ],
 "c": 2,
-"k": "Quem gera o rejeito projeta, constrói, administra e opera o depósito inicial.",
+"k": "Quem suja, guarda. Quem gera o rejeito cuida do depósito inicial.",
+"w": [
+"A prefeitura não gerou o rejeito, então não responde por ele.",
+"Morador é quem deve ser protegido.",
+"",
+"O Estado também não.",
+"O bombeiro atende emergência, não administra depósito."
+],
 "b": "Lei 10.308/2001, arts. 8º e 12"
 },
 {
@@ -718,7 +1047,14 @@
 "ao Município."
 ],
 "c": 0,
-"k": "A ANSN licencia e fiscaliza; a CNEN constrói e opera.",
+"k": "Inicial é de quem gera. Intermediário e final são da CNEN, que constrói e opera.",
+"w": [
+"",
+"O Ibama entra na licença ambiental.",
+"A ANSN licencia e fiscaliza. Quem constrói é a CNEN.",
+"A INB cuida de minério.",
+"O Município recebe compensação, mas não constrói."
+],
 "b": "Lei 10.308/2001, arts. 9º e 13"
 },
 {
@@ -733,7 +1069,14 @@
 "à INB."
 ],
 "c": 1,
-"k": "Redação dada pela Lei 14.118/2021. A licença ambiental continua exigível.",
+"k": "Quem opera não pode ser o próprio fiscal. A CNEN opera, e a ANSN licencia e fiscaliza.",
+"w": [
+"O Município não tem essa competência.",
+"",
+"A Marinha só cuida dos meios navais.",
+"Era assim antes. Hoje a CNEN é quem opera.",
+"A INB é empresa, também fiscalizada."
+],
 "b": "Lei 10.308/2001, arts. 10 e 11"
 },
 {
@@ -748,7 +1091,14 @@
 "em qualquer Município que tenha população acima de cem mil habitantes."
 ],
 "c": 3,
-"k": "Regra importante para município litorâneo.",
+"k": "Lixo nuclear longe do mar. Se vazar na água, ninguém segura.",
+"w": [
+"Pode haver depósito ali.",
+"Terreno público pode.",
+"Não há essa proibição.",
+"",
+"População não é o critério."
+],
 "b": "Lei 10.308/2001, art. 7º"
 },
 {
@@ -763,7 +1113,14 @@
 "alugados pelo Município, com renovação do contrato a cada cinco anos."
 ],
 "c": 0,
-"k": "Art. 6º, parágrafo único.",
+"k": "Depósito final é para sempre, então o terreno tem de ser da União. Se não for, ela desapropria.",
+"w": [
+"",
+"A área fica com a União, não com a empresa.",
+"Tombamento protege patrimônio histórico, não serve aqui.",
+"Ninguém é obrigado a doar. A desapropriação paga o dono.",
+"Aluguel tem prazo, e o depósito é permanente."
+],
 "b": "Lei 10.308/2001, art. 6º, parágrafo único"
 },
 {
@@ -778,7 +1135,14 @@
 "só em caso de acidente."
 ],
 "c": 2,
-"k": "Não pode ser inferior a 10% dos custos pagos à CNEN pelos depositantes.",
+"k": "O Município convive com o depósito todos os meses, e recebe todos os meses.",
+"w": [
+"O incômodo é permanente, então o pagamento também é.",
+"A lei escolheu pagar por mês, não por ano.",
+"",
+"Eleição não define o pagamento.",
+"É compensação por abrigar o depósito, com ou sem acidente."
+],
 "b": "Lei 10.308/2001, art. 34"
 },
 {
@@ -793,7 +1157,14 @@
 "aos Municípios produtores."
 ],
 "c": 1,
-"k": "Ela pode contratar pessoas jurídicas para executar as atividades.",
+"k": "O monopólio é da União, e quem põe a mão no minério é a INB, sua empresa pública.",
+"w": [
+"A CNEN cuida de pesquisa e depósitos, e é autarquia.",
+"",
+"A ANSN fiscaliza, não explora.",
+"Empresa privada só entra contratada, nunca livremente.",
+"Ter a mina no território não dá o monopólio ao Município."
+],
 "b": "Lei 14.514/2022, arts. 2º e 4º"
 },
 {
@@ -808,7 +1179,14 @@
 "pelo Ministro de Estado de Minas e Energia."
 ],
 "c": 4,
-"k": "E delimitado em sua região geográfica.",
+"k": "É assunto de mina e energia, então quem define é o ministro dessa área.",
+"w": [
+"A Câmara cuida de assunto da cidade.",
+"O STF julga, não escolhe recurso mineral.",
+"O governador não decide sobre minério nuclear.",
+"A INB executa. Quem define é o ministro.",
+""
+],
 "b": "Lei 14.514/2022, art. 9º"
 },
 {
@@ -823,7 +1201,14 @@
 "a Lei Orgânica de Angra."
 ],
 "c": 0,
-"k": "Ela deu nova redação aos arts. 2º, 10 e 19.",
+"k": "Ligue as duas: a 7.781 mudou a 6.189, que fala das competências da CNEN.",
+"w": [
+"",
+"O Estatuto das Guardas é de 2014, bem depois.",
+"O CTB é de 1997 e trata de trânsito.",
+"O Código Penal trata de crimes.",
+"Lei federal não altera Lei Orgânica municipal."
+],
 "b": "Lei 7.781/1989, art. 1º"
 },
 {
@@ -838,7 +1223,14 @@
 "fiscalização das usinas em funcionamento."
 ],
 "c": 3,
-"k": "Inclui o processamento físico e químico até o concentrado.",
+"k": "Lavrar é tirar da mina. Aqui, tirar o minério nuclear de onde a natureza pôs.",
+"w": [
+"Vender energia é o fim da cadeia.",
+"Guardar rejeito vem depois do uso.",
+"Reator é construção de usina.",
+"",
+"Fiscalizar é com a ANSN."
+],
 "b": "Lei 14.514/2022, art. 1º, IV"
 },
 {
@@ -853,7 +1245,14 @@
 "permite exploração econômica."
 ],
 "c": 4,
-"k": "Minério: concentração natural em proporção que permite a exploração econômica.",
+"k": "Mineral é o que existe na natureza. Vira minério quando há o bastante para valer a pena explorar.",
+"w": [
+"Rejeito é o que sobra, e minério é o que se aproveita.",
+"O Brasil tem minério nuclear.",
+"Contém, sim, senão não seria nuclear.",
+"É natural, não de laboratório.",
+""
+],
 "b": "Lei 4.118/1962, art. 2º, II e III"
 },
 {
@@ -868,7 +1267,14 @@
 "proibido por qualquer razão."
 ],
 "c": 0,
-"k": "A definição também cita o reprocessamento.",
+"k": "Tem material nuclear sendo usado, tratado ou guardado ali? É instalação nuclear.",
+"w": [
+"",
+"O \"apenas\" erra, e isso não se vende no comércio.",
+"Navio em transporte não é o local da definição.",
+"Anúncio não é atividade nuclear.",
+"Instalação nuclear pode existir, com autorização."
+],
 "b": "Lei 14.514/2022, art. 1º, III"
 },
 {
@@ -883,7 +1289,14 @@
 "naval nuclear."
 ],
 "c": 2,
-"k": "Não confunda com a instalação nuclear, que trata do material já transformado.",
+"k": "\"Mínero\" lembra mina. É onde se tira o minério e se faz o concentrado.",
+"w": [
+"Depósito final guarda o que sobrou.",
+"Na agricultura não se lavra urânio.",
+"",
+"Hospital usa material nuclear para tratar, não para minerar.",
+"Naval é de navio e submarino."
+],
 "b": "Lei 14.514/2022, art. 1º, II"
 },
 {
@@ -898,7 +1311,14 @@
 "executa o monopólio dos minérios nucleares."
 ],
 "c": 4,
-"k": "Quem fiscaliza não é quem executa.",
+"k": "Uma apita, outra joga: a ANSN fiscaliza, a INB explora o minério.",
+"w": [
+"Ninguém licencia a si mesmo. Isso é da ANSN.",
+"O SIPRON é coordenado pelo Executivo federal, e licença é da ANSN.",
+"Crime é julgado pela Justiça.",
+"Prefeito é eleito pelo povo.",
+""
+],
 "b": "Leis 14.222/2021, art. 2º, e 14.514/2022, art. 2º"
 },
 {
@@ -913,7 +1333,14 @@
 "privatizar a fiscalização."
 ],
 "c": 1,
-"k": "A cisão atende à ideia de órgão regulador independente.",
+"k": "Antes a CNEN pesquisava e também se fiscalizava. Separou-se para o fiscal ser independente.",
+"w": [
+"Universidade pesquisa, sem poder de polícia.",
+"",
+"As usinas não foram para o Município.",
+"A energia nuclear continua no País.",
+"A fiscalização seguiu pública, agora em outra autarquia."
+],
 "b": "Lei 14.222/2021, art. 1º"
 },
 {
@@ -928,7 +1355,14 @@
 "ANVISA."
 ],
 "c": 3,
-"k": "A guarda municipal pode apoiar na proteção da população, sem substituir a fiscalização.",
+"k": "Segurança nuclear, fiscal nuclear: ANSN.",
+"w": [
+"A INB explora minério, não fiscaliza usina.",
+"A Câmara não fiscaliza atividade federal nuclear.",
+"A PRF cuida das rodovias federais.",
+"",
+"A ANVISA cuida de remédio, alimento e vigilância sanitária."
+],
 "b": "Lei 14.222/2021, arts. 2º e 6º"
 },
 {
@@ -943,7 +1377,14 @@
 "quando faltar verba."
 ],
 "c": 3,
-"k": "Será desativado, com transferência total dos rejeitos.",
+"k": "Provisório é para apagar incêndio: só existe por causa de um acidente.",
+"w": [
+"Obra comum não gera rejeito radioativo.",
+"Pedido de morador não cria depósito.",
+"A data não importa, o que importa é o acidente.",
+"",
+"Falta de dinheiro não autoriza improviso."
+],
 "b": "Lei 10.308/2001, art. 4º, § 2º"
 },
 {
@@ -958,7 +1399,14 @@
 "deixados no local para sempre, sob cerca."
 ],
 "c": 1,
-"k": "A transferência é total.",
+"k": "O nome já avisa: provisório. Passou a emergência, vai tudo para um depósito de verdade.",
+"w": [
+"A prefeitura não guarda rejeito.",
+"",
+"Rejeito não é mercadoria.",
+"No mar é proibido.",
+"Se ficasse, deixaria de ser provisório."
+],
 "b": "Lei 10.308/2001, art. 4º, § 2º"
 },
 {
@@ -973,7 +1421,14 @@
 "continua integral da CNEN."
 ],
 "c": 4,
-"k": "A delegação do serviço não transfere a responsabilidade.",
+"k": "Passar o serviço não é passar a culpa. A CNEN continua respondendo por tudo.",
+"w": [
+"O Município não divide essa conta.",
+"Alguém sempre responde pelo dano nuclear.",
+"A ANSN fiscaliza, não assume a responsabilidade.",
+"O terceiro só presta o serviço.",
+""
+],
 "b": "Lei 10.308/2001, arts. 9º e 13, parágrafos únicos"
 },
 {
@@ -988,7 +1443,14 @@
 "é dada pelo Município."
 ],
 "c": 2,
-"k": "O art. 10 diz \"sem prejuízo da licença ambiental\".",
+"k": "São duas licenças, porque são dois riscos: o nuclear e o ambiental. Uma não apaga a outra.",
+"w": [
+"Área pública também precisa.",
+"A INB é empresa, não licencia.",
+"",
+"Cada licença cuida de uma coisa.",
+"Quem dá a licença nuclear é a ANSN."
+],
 "b": "Lei 10.308/2001, art. 10"
 },
 {
@@ -1003,7 +1465,14 @@
 "depósitos provisórios, sem controle."
 ],
 "c": 0,
-"k": "É o § 1º do art. 4º.",
+"k": "Na mina, o rejeito pode ficar onde está de vez, se a ANSN autorizar. O inicial vira final.",
+"w": [
+"",
+"Lazer sobre rejeito radioativo, nem pensar.",
+"Aterro comum é para lixo comum.",
+"Local com rejeito não vira parque.",
+"Provisório é só para acidente, e sempre há controle."
+],
 "b": "Lei 10.308/2001, art. 4º, § 1º"
 },
 {
@@ -1018,7 +1487,14 @@
 "ao Tribunal de Contas da União."
 ],
 "c": 2,
-"k": "Quem gera, cuida do inicial. A CNEN cuida dos intermediários e finais.",
+"k": "Quem gera, cuida do inicial. Depois entra a CNEN.",
+"w": [
+"A guarda não opera depósito radioativo.",
+"O Estado não gerou o rejeito.",
+"",
+"A CNEN cuida dos intermediários e finais, e aqui se fala do inicial.",
+"O TCU fiscaliza contas."
+],
 "b": "Lei 10.308/2001, arts. 12 e 13"
 },
 {
@@ -1033,7 +1509,14 @@
 "somente pela empresa de turismo."
 ],
 "c": 1,
-"k": "O governo federal supre as deficiências, em colaboração com Estados e Municípios.",
+"k": "Se a cidade não dá conta, o Governo Federal cobre o que falta, junto com ela.",
+"w": [
+"Voluntário ajuda, mas não assume uma emergência nuclear.",
+"",
+"A lei já existe, e a população não pode esperar.",
+"Outro país não age aqui sem acordo.",
+"Turismo não tem esse papel."
+],
 "b": "Lei 12.731/2012, art. 3º, parágrafo único"
 },
 {
@@ -1048,7 +1531,14 @@
 "as eleições municipais."
 ],
 "c": 3,
-"k": "É o inciso II do art. 2º.",
+"k": "Segredo tecnológico também se protege. O SIPRON guarda o conhecimento nuclear.",
+"w": [
+"Preço de energia é do setor elétrico.",
+"Imóvel é negócio particular.",
+"Propaganda não é tema de proteção.",
+"",
+"Eleição é da Justiça Eleitoral."
+],
 "b": "Lei 12.731/2012, art. 2º, II"
 },
 {
@@ -1063,7 +1553,14 @@
 "regulamento."
 ],
 "c": 4,
-"k": "É o art. 4º da lei.",
+"k": "A lei dá a base, e o regulamento detalha quem faz o quê.",
+"w": [
+"Tratado é escrito e trata de relação entre países.",
+"O sistema é federal, então lei municipal não o organiza.",
+"Contrato privado não organiza órgão público.",
+"Sentença resolve um caso.",
+""
+],
 "b": "Lei 12.731/2012, art. 4º"
 },
 {
@@ -1078,7 +1575,14 @@
 "patente de oficial."
 ],
 "c": 0,
-"k": "O caput do art. 4º traz os dois.",
+"k": "Nome limpo e conhecimento de sobra. É cargo técnico.",
+"w": [
+"",
+"Pode morar em outra cidade.",
+"Partido não é exigido para cargo técnico.",
+"Não precisa ter sido político.",
+"O cargo é civil, sem patente."
+],
 "b": "Lei 14.222/2021, art. 4º"
 },
 {
@@ -1093,7 +1597,14 @@
 "multas de trânsito municipais."
 ],
 "c": 1,
-"k": "A lista está no art. 3º.",
+"k": "Além do orçamento, entra dinheiro de convênios e do próprio trabalho da ANSN.",
+"w": [
+"IPTU fica com o Município.",
+"",
+"Contribuição sindical é do sindicato.",
+"Fiança é do processo penal.",
+"Multa de trânsito tem destino próprio no CTB."
+],
 "b": "Lei 14.222/2021, art. 3º"
 },
 {
@@ -1108,7 +1619,14 @@
 "com dinheiro ou percentual da venda do produto da lavra."
 ],
 "c": 4,
-"k": "O art. 4º lista as formas. O monopólio continua da União.",
+"k": "Paga em dinheiro ou com parte do que vender.",
+"w": [
+"A INB não tem poder para perdoar imposto da cidade.",
+"A lei não prevê pagar com terreno da União.",
+"O monopólio é da União e não se entrega a ninguém.",
+"Cargo efetivo só se ganha por concurso.",
+""
+],
 "b": "Lei 14.514/2022, art. 4º"
 },
 {
@@ -1123,7 +1641,14 @@
 "tombamento."
 ],
 "c": 3,
-"k": "É exceção ao monopólio, após mudança da EC 118/2022.",
+"k": "Radioisótopo é usado em exame e tratamento. Para isso, a Constituição abre o monopólio por permissão.",
+"w": [
+"Desapropriar é tomar um bem pagando por ele.",
+"Era o normal, mas a medicina é a exceção.",
+"Município não dá essa autorização, e o regime é permissão.",
+"",
+"Tombamento protege patrimônio histórico."
+],
 "b": "CF, art. 21, XXIII, \"b\" e \"c\""
 },
 {
@@ -1138,7 +1663,14 @@
 "não precisa provar que sofreu dano."
 ],
 "c": 0,
-"k": "É responsabilidade objetiva. O dano e o nexo continuam necessários.",
+"k": "A vítima mostra o dano e de onde veio. Não precisa mostrar o erro.",
+"w": [
+"",
+"Existir seguro até facilita o pagamento.",
+"É preciso ligar o dano à atividade nuclear.",
+"Se nem culpa se exige, muito menos intenção.",
+"Do dano ela precisa: sem prejuízo não há indenização."
+],
 "b": "CF, art. 21, XXIII, \"d\""
 },
 {
@@ -1153,7 +1685,14 @@
 "qualquer exame de raio X em hospital."
 ],
 "c": 2,
-"k": "Fins pacíficos e aprovação do Congresso aparecem juntos na alínea \"a\".",
+"k": "\"Toda\" é a palavra da Constituição: sem o Congresso, não há atividade nuclear.",
+"w": [
+"Concurso municipal depende do Município.",
+"Visita é passeio educativo.",
+"",
+"Comprar luz não é atividade nuclear.",
+"O raio X é gerado por aparelho elétrico, sem precisar do Congresso."
+],
 "b": "CF, art. 21, XXIII, \"a\""
 },
 {
@@ -1168,7 +1707,14 @@
 "é afastada se o depósito tiver sido regularmente licenciado pelo órgão ambiental competente."
 ],
 "c": 0,
-"k": "Nos intermediários e finais, a responsabilidade é da CNEN.",
+"k": "O risco nuclear é tão grande que não se discute culpa: causou, paga. No depósito inicial paga quem gera o rejeito.",
+"w": [
+"",
+"Não precisa provar dolo. E nos depósitos finais responde a CNEN.",
+"A primeira parte está certa, mas quem responde não é o Estado.",
+"Não precisa provar culpa, e o Município não é o responsável.",
+"Ter licença não livra ninguém do dano que causar."
+],
 "b": "Lei 10.308/2001, arts. 19 e 20"
 },
 {
@@ -1183,7 +1729,14 @@
 "exerce o licenciamento e a fiscalização do depósito."
 ],
 "c": 1,
-"k": "A compensação não será inferior a 10% dos custos pagos à CNEN pelos depositantes. A importação de rejeitos é proibida.",
+"k": "O Município aguenta o incômodo e recebe por isso, todo mês.",
+"w": [
+"Quem responde pelo dano é a CNEN ou o dono do rejeito.",
+"",
+"Trazer rejeito de fora do país é proibido.",
+"A remoção é paga por quem cuida do rejeito.",
+"Quem licencia e fiscaliza é a ANSN."
+],
 "b": "Lei 10.308/2001, art. 34"
 },
 {
@@ -1198,7 +1751,14 @@
 "têm natureza de autarquia, com servidores estatutários nomeados por concurso."
 ],
 "c": 3,
-"k": "A INB é empresa pública; seus empregados são celetistas, contratados por concurso.",
+"k": "A União tem o monopólio, a INB executa e pode contratar empresas para ajudar.",
+"w": [
+"O minério nuclear é da União, não do Estado.",
+"A lei permite que ela contrate empresas para ajudar.",
+"A Câmara da cidade não libera nem barra a lavra.",
+"",
+"É empresa pública, com empregados pela CLT."
+],
 "b": "Lei 14.514/2022, arts. 2º a 6º"
 },
 {
@@ -1213,7 +1773,14 @@
 "I e III, apenas."
 ],
 "c": 2,
-"k": "I é a alínea \"a\" e II, a alínea \"d\" do art. 21, XXIII. A localização das usinas depende de lei federal.",
+"k": "A III é falsa: o lugar da usina depende de lei federal, não do Município. Fins pacíficos, aprovação do Congresso e responsabilidade sem culpa estão na Constituição.",
+"w": [
+"Inclui a III, que é falsa, e esquece a I.",
+"A II está certa, mas a I também está.",
+"",
+"Não podem ser as três, porque a III é falsa.",
+"A III é falsa: Município não autoriza usina."
+],
 "b": "CF, arts. 21, XXIII, e 225, § 6º"
 },
 {
@@ -1228,7 +1795,14 @@
 "dar nova redação a dispositivos da Lei nº 6.189/1974, inclusive sobre competências da CNEN."
 ],
 "c": 4,
-"k": "Alterou os arts. 2º, 10 e 19 da Lei 6.189/1974. As outras leis: 14.222/2021 (ANSN), 12.731/2012 (SIPRON) e 10.308/2001 (rejeitos).",
+"k": "A lei de 1989 é uma lei de reforma: mexeu na 6.189/1974, inclusive no que a CNEN faz.",
+"w": [
+"Rejeitos e compensação estão na Lei 10.308/2001.",
+"A lei não trata do endereço das usinas de Angra.",
+"A ANSN nasceu bem depois, com a Lei 14.222/2021.",
+"O SIPRON está hoje na Lei 12.731/2012.",
+""
+],
 "b": "Lei 7.781/1989"
 },
 {
@@ -1243,7 +1817,14 @@
 "são de livre produção por qualquer empresa, sem autorização do poder público."
 ],
 "c": 1,
-"k": "É a exceção ao monopólio, nas alíneas \"b\" e \"c\" do art. 21, XXIII, para usos como pesquisa, medicina, agricultura e indústria.",
+"k": "Radioisótopo é usado em exame e tratamento de câncer. Seria ruim deixar só com o governo, então a Constituição permite particulares, com permissão.",
+"w": [
+"Têm uso médico, na indústria e na agricultura.",
+"",
+"\"Em hipótese alguma\" erra: há a exceção.",
+"Hospital na cidade não dá esse poder ao Município.",
+"Livre também não: precisa de permissão."
+],
 "b": "CF, arts. 21, XXIII, b e c, e 177, V"
 },
 {
@@ -1258,7 +1839,14 @@
 "do titular da instalação geradora, sem depender de culpa."
 ],
 "c": 1,
-"k": "No depósito inicial, responde o titular da autorização.",
+"k": "Meio e fim são da CNEN, e ela paga mesmo sem culpa.",
+"w": [
+"A ANSN fiscaliza, mas não é ela que indeniza.",
+"",
+"Receber o depósito não torna a cidade responsável.",
+"A vítima não precisa provar culpa.",
+"O gerador responde no depósito inicial, não nesses."
+],
 "b": "Lei 10.308/2001, arts. 19 e 20"
 },
 {
@@ -1273,7 +1861,14 @@
 "ao Estado em cujo território ocorreu o acidente."
 ],
 "c": 4,
-"k": "E o dano por falha na segurança física também é responsabilidade do Estado.",
+"k": "Acidente aconteceu ali? O Estado manda a polícia vigiar.",
+"w": [
+"A lei fala em guarda policial, não em vigilante particular.",
+"A lei dá essa tarefa ao Estado, não ao Exército.",
+"Vale onde foi o acidente, não onde as vítimas moram.",
+"A CNEN é técnica e não tem polícia.",
+""
+],
 "b": "Lei 10.308/2001, arts. 30 e 31"
 },
 {
@@ -1288,7 +1883,14 @@
 "de origem hospitalar."
 ],
 "c": 2,
-"k": "Regra incluída pela Lei 14.118/2021.",
+"k": "Líquido vaza e gás escapa. No depósito que é para sempre, só entra o que fica parado: sólido.",
+"w": [
+"O sólido é justamente o aceito.",
+"A origem industrial também não impede.",
+"",
+"Baixa atividade não é motivo de proibição.",
+"A origem hospitalar não impede. O que importa é o estado físico."
+],
 "b": "Lei 10.308/2001, art. 4º, § 3º"
 },
 {
@@ -1303,7 +1905,14 @@
 "sem classificação."
 ],
 "c": 3,
-"k": "A grave traz risco; a gravíssima, dano efetivo.",
+"k": "Compare: a grave põe em risco, a gravíssima machuca de verdade. Houve dano a pessoas, então é gravíssima.",
+"w": [
+"Média ainda fica longe de um dano real a pessoas.",
+"Grave é quando há risco. Aqui o dano já aconteceu.",
+"Leve não combina com gente ferida.",
+"",
+"A lei classifica, sim, as infrações."
+],
 "b": "Lei 14.222/2021, art. 12"
 },
 {
@@ -1318,7 +1927,14 @@
 "2, 1, 3."
 ],
 "c": 2,
-"k": "INB produz, ANSN fiscaliza e CNEN cuida do destino final.",
+"k": "Minério é INB (3). Fiscalizar é ANSN (2). Depósito final é CNEN (1). Fica 3, 2, 1.",
+"w": [
+"Trocou as duas últimas.",
+"CNEN não executa minério.",
+"",
+"O monopólio de minérios é da INB, que é o número 3.",
+"ANSN não executa minério."
+],
 "b": "Leis 10.308/2001, 14.222/2021 e 14.514/2022"
 },
 {
@@ -1333,7 +1949,14 @@
 "autorização do Congresso Nacional, com aprovação de dois terços."
 ],
 "c": 0,
-"k": "A encampação exige indenização prévia.",
+"k": "Se o urânio vale mais que o resto, o monopólio fala mais alto. Ou se junta à INB, ou a União assume pagando.",
+"w": [
+"",
+"Município não concede.",
+"O monopólio é da União, então não vai a leilão privado.",
+"Não pode vender sozinho.",
+"Não é caso a caso no Congresso."
+],
 "b": "Lei 14.514/2022, art. 8º, §§ 2º e 3º"
 },
 {
@@ -1348,7 +1971,14 @@
 "constitucional, se aprovada em plebiscito."
 ],
 "c": 1,
-"k": "Art. 22, XXVI: atividades nucleares de qualquer natureza.",
+"k": "Por mais que Angra tenha a usina, lei sobre energia nuclear só a União faz.",
+"w": [
+"Energia nuclear afeta o país todo, não só a cidade.",
+"",
+"Ambiente não dá essa competência.",
+"É da União, não do Estado.",
+"Plebiscito não resolve."
+],
 "b": "CF, art. 22, XXVI"
 },
 {
@@ -1363,7 +1993,14 @@
 "2, 3, 1."
 ],
 "c": 3,
-"k": "A Lei 14.514/2022 completa o quadro, com INB e minérios.",
+"k": "SIPRON é 12.731 (2). Rejeitos é 10.308 (1). ANSN é 14.222 (3). Fica 2, 1, 3.",
+"w": [
+"SIPRON não é a 10.308.",
+"SIPRON não é a 14.222.",
+"SIPRON é a Lei 12.731, que é o número 2.",
+"",
+"Trocou as duas últimas."
+],
 "b": "Leis 10.308/2001, 12.731/2012 e 14.222/2021"
 },
 {
@@ -1378,7 +2015,14 @@
 "3, 2, 1."
 ],
 "c": 1,
-"k": "O edital cita as três pelo número.",
+"k": "INB e minérios: 14.514 (3). Criação da CNEN: 4.118 (1). Mudança na 6.189: 7.781 (2). Sequência: 3, 1, 2.",
+"w": [
+"Começa dando a INB à lei de 1962, que criou a CNEN.",
+"",
+"Começa dando a INB à lei de 1989.",
+"Erra a primeira: INB está na lei de 2022.",
+"Acerta a primeira e troca as outras duas."
+],
 "b": "Leis 4.118/1962, 7.781/1989 e 14.514/2022"
 },
 {
@@ -1393,7 +2037,14 @@
 "II, apenas."
 ],
 "c": 2,
-"k": "I está errada: rejeito líquido ou gasoso é vedado em depósito final.",
+"k": "A I é falsa: líquido e gás não entram em depósito final, porque podem vazar. A II e a III estão certas.",
+"w": [
+"Não podem ser as três, porque a I é falsa.",
+"A I é falsa: só entra rejeito sólido.",
+"",
+"Inclui a I, que é falsa, e esquece a II.",
+"A II está certa, mas a III também está."
+],
 "b": "Lei 10.308/2001, arts. 4º, § 3º, 6º e 13"
 },
 {
@@ -1408,7 +2059,14 @@
 "I, apenas."
 ],
 "c": 0,
-"k": "II está errada: a sede é na cidade do Rio de Janeiro.",
+"k": "A II é a pegadinha: a usina está em Angra, mas a sede da ANSN é na cidade do Rio. A I e a III estão certas.",
+"w": [
+"",
+"Inclui a II, que é falsa, e esquece a I.",
+"A II é falsa: a sede é no Rio de Janeiro.",
+"Não podem ser as três, porque a II é falsa.",
+"A I está certa, mas a III também está: um presidente e dois diretores."
+],
 "b": "Lei 14.222/2021, arts. 1º e 4º"
 },
 {
@@ -1423,7 +2081,14 @@
 "I e III, apenas."
 ],
 "c": 4,
-"k": "II está errada: a coordenação é de órgão do Executivo federal.",
+"k": "A II é falsa: quem coordena é o Executivo federal. A cidade participa, e a proteção alcança pessoas e ambiente.",
+"w": [
+"A III está certa, mas a I também está.",
+"Não podem ser as três, porque a II é falsa.",
+"Inclui a II, que é falsa, e esquece a I.",
+"A II é falsa: a prefeitura não coordena.",
+""
+],
 "b": "Lei 12.731/2012, arts. 2º e 3º"
 },
 {
@@ -1438,7 +2103,14 @@
 "A INB executa o monopólio da União."
 ],
 "c": 3,
-"k": "Legislar sobre o tema é privativo da União.",
+"k": "O comando pede a INCORRETA. Só a União faz lei sobre atividade nuclear, mesmo com a usina na cidade.",
+"w": [
+"Está correta: sem lei federal que diga o local, não se instala usina.",
+"Está correta: a CNEN é autarquia federal.",
+"Está correta: a ANSN é a fiscal.",
+"",
+"Está correta: a INB explora o minério pela União."
+],
 "b": "CF, arts. 22, XXVI, e 225, § 6º"
 },
 {
@@ -1453,7 +2125,14 @@
 "a Constituição deu ao Município o monopólio da atividade nuclear."
 ],
 "c": 2,
-"k": "Art. 3º, II, da lei do SIPRON, somado à cooperação com a defesa civil.",
+"k": "A guarda ajuda porque a lei chama os órgãos municipais na emergência. Orientar gente é a cara dela.",
+"w": [
+"Licenciar é da ANSN e não foi delegado.",
+"A usina não é da prefeitura.",
+"",
+"Ela apoia, não comanda.",
+"O monopólio é da União."
+],
 "b": "Lei 12.731/2012, art. 3º, II; Lei 13.022/2014, art. 5º, VIII"
 },
 {
@@ -1468,7 +2147,14 @@
 "vedado, pois a pesquisa, a lavra e o comércio são monopólio da União."
 ],
 "c": 4,
-"k": "A execução do monopólio cabe à INB, que pode firmar contratos.",
+"k": "O sítio é dele, mas o urânio debaixo é da União.",
+"w": [
+"Pagar imposto não transforma o proibido em permitido.",
+"O dono da terra não é dono do minério embaixo dela.",
+"A prefeitura não pode liberar o que é da União.",
+"A regra vale no país todo, com ou sem usina por perto.",
+""
+],
 "b": "CF, art. 177, V; Lei 14.514/2022, arts. 2º e 4º"
 },
 {
@@ -1483,7 +2169,14 @@
 "válidas, se houver plebiscito."
 ],
 "c": 1,
-"k": "O STF tem afastado normas estaduais sobre atividades nucleares.",
+"k": "Só a União legisla sobre isso. O Estado entrou onde não podia, então a lei cai.",
+"w": [
+"O nome é transporte, mas o tema é nuclear, da União.",
+"",
+"A boa intenção não dá competência.",
+"O problema é de competência, não da votação.",
+"Nem o voto popular muda a Constituição."
+],
 "b": "CF, art. 22, XXVI; STF"
 },
 {
@@ -1498,7 +2191,14 @@
 "como superior à lei de 2021."
 ],
 "c": 0,
-"k": "O edital cobra a Lei 7.781/1989, mas a regulação e a fiscalização passaram à ANSN.",
+"k": "Lei antiga não se lê sozinha. A de 1989 vale, mas com as mudanças que vieram depois.",
+"w": [
+"",
+"É lei comum, não faz parte da Constituição.",
+"Ela existe e está no edital.",
+"Ela é federal.",
+"As duas são leis federais, e a mais nova muda a mais antiga."
+],
 "b": "Leis 7.781/1989 e 14.222/2021"
 }
 ]

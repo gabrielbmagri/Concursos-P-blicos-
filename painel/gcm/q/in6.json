@@ -13,7 +13,14 @@
 "phishing."
 ],
 "c": 4,
-"k": "\"Pescaria\" de dados. Desconfie de urgência, link estranho e erros no remetente.",
+"k": "Phishing vem de pescar: a mensagem é a isca, e sua senha é o peixe.",
+"w": [
+"Spam comum é propaganda; aqui há fingimento para roubar dados.",
+"Backup é cópia de segurança.",
+"Download é só baixar um arquivo.",
+"Firewall é a barreira que filtra a rede.",
+""
+],
 "b": "Segurança da informação"
 },
 {
@@ -28,7 +35,14 @@
 "malware."
 ],
 "c": 0,
-"k": "Boa prática: cópias em mídias diferentes e uma fora do local.",
+"k": "Backup é o estepe do carro: você torce para não usar, mas ele tem de estar lá.",
+"w": [
+"",
+"Login é entrar na conta.",
+"Cookie guarda preferências do site.",
+"Upload é enviar arquivo, e vírus não ajuda ninguém.",
+"Malware é programa malicioso."
+],
 "b": "Cópia de segurança"
 },
 {
@@ -43,7 +57,14 @@
 "empresa com registro na junta comercial."
 ],
 "c": 1,
-"k": "\"Identificável\" amplia: placa ou endereço, por exemplo, podem levar à pessoa.",
+"k": "A LGPD protege gente. \"Identificável\" inclui a pista que leva até a pessoa, como a placa do carro.",
+"w": [
+"Pessoa jurídica é empresa, e a lei cuida de pessoa natural.",
+"",
+"A lei não traz esse critério de dez anos.",
+"Órgão público usa dados, mas não é o titular deles.",
+"Registro na junta é de empresa, não de gente."
+],
 "b": "Lei 13.709/2018, art. 5º, I"
 },
 {
@@ -58,7 +79,14 @@
 "a presença de um técnico no momento do acesso."
 ],
 "c": 2,
-"k": "Pode ser código em aplicativo, token ou biometria. Nunca informe o código a ninguém.",
+"k": "São duas fechaduras. Se roubarem a senha, ainda falta a outra chave.",
+"w": [
+"Dividir conta diminui a segurança.",
+"O aparelho pode ser o mesmo.",
+"",
+"Digitar duas vezes a mesma senha é um fator só.",
+"Ninguém precisa acompanhar o acesso."
+],
 "b": "Autenticação"
 },
 {
@@ -73,7 +101,14 @@
 "software livre."
 ],
 "c": 1,
-"k": "Vírus, worm, trojan e ransomware são espécies de malware.",
+"k": "\"Mal\" de malicioso + \"ware\" de software. É o nome da família toda.",
+"w": [
+"Hardware é a parte física.",
+"",
+"Firmware é o programa gravado na peça.",
+"Freeware é programa gratuito.",
+"Software livre pode ser usado e modificado."
+],
 "b": "Segurança, malware"
 },
 {
@@ -88,7 +123,14 @@
 "buscador."
 ],
 "c": 0,
-"k": "Precisa estar atualizado para reconhecer novas ameaças.",
+"k": "É a vacina e o remédio do computador. Precisa estar em dia.",
+"w": [
+"",
+"Navegador abre páginas.",
+"Editor serve para escrever.",
+"Compactador diminui arquivos.",
+"Buscador acha páginas na internet."
+],
 "b": "Segurança, proteção"
 },
 {
@@ -103,7 +145,14 @@
 "ransomware."
 ],
 "c": 1,
-"k": "Key é tecla. Serve para roubar senhas.",
+"k": "\"Key\" é tecla, \"logger\" é quem anota. Ele escreve tudo o que você digita, até a senha.",
+"w": [
+"Backup é cópia de segurança, não ameaça.",
+"",
+"Worm se espalha pela rede.",
+"Adware mostra propaganda.",
+"Ransomware tranca os arquivos e cobra resgate."
+],
 "b": "Segurança, malware"
 },
 {
@@ -118,7 +167,14 @@
 "firewall."
 ],
 "c": 2,
-"k": "Ad vem de anúncio.",
+"k": "\"Ad\" é anúncio em inglês. Ele enche sua tela de propaganda.",
+"w": [
+"Ransomware sequestra arquivos.",
+"Rootkit esconde o invasor.",
+"",
+"Keylogger anota as teclas.",
+"Firewall protege, não é malware."
+],
 "b": "Segurança, malware"
 },
 {
@@ -133,7 +189,14 @@
 "firewall."
 ],
 "c": 3,
-"k": "Trojan: o próprio usuário o instala, enganado.",
+"k": "Igual à história: o presente era bonito, e os soldados estavam dentro.",
+"w": [
+"Backup é cópia de segurança.",
+"Antivírus combate esses programas.",
+"Cookie guarda preferências do site.",
+"",
+"Firewall é proteção da rede."
+],
 "b": "Segurança, malware"
 },
 {
@@ -148,7 +211,14 @@
 "backup."
 ],
 "c": 0,
-"k": "Funciona como uma porteira. Não substitui o antivírus.",
+"k": "É o porteiro da rede: confere quem entra e quem sai.",
+"w": [
+"",
+"Phishing é golpe por mensagem.",
+"Cache guarda dados para abrir mais rápido.",
+"Spyware é programa espião.",
+"Backup guarda cópias, não filtra nada."
+],
 "b": "Segurança, firewall"
 },
 {
@@ -163,7 +233,14 @@
 "usar uma senha diferente para cada serviço."
 ],
 "c": 4,
-"k": "Se um serviço vaza, os outros continuam protegidos. Um gerenciador de senhas ajuda.",
+"k": "Chave igual para tudo é perigo: perdeu uma, perdeu a casa, o carro e o cofre.",
+"w": [
+"No monitor, qualquer um lê.",
+"O que o colega fizer fica no seu nome.",
+"Vazou uma, vazaram todas.",
+"Data de nascimento está até na rede social.",
+""
+],
 "b": "Segurança, senhas"
 },
 {
@@ -178,7 +255,14 @@
 "criptografia."
 ],
 "c": 3,
-"k": "É algo que o usuário \"é\". A senha é algo que ele \"sabe\".",
+"k": "\"Bio\" é vida, \"metria\" é medida: o corpo vira a senha.",
+"w": [
+"Backup é cópia de segurança.",
+"Phishing é golpe.",
+"Token é algo que você tem, não uma parte do corpo.",
+"",
+"Criptografia embaralha a informação."
+],
 "b": "Segurança, autenticação"
 },
 {
@@ -193,7 +277,14 @@
 "backup."
 ],
 "c": 1,
-"k": "Urgência, prêmio e pedido de dados são sinais típicos.",
+"k": "Ganhou prêmio de sorteio em que nem entrou? É isca.",
+"w": [
+"Criptografia protege, não promete nada.",
+"",
+"Autenticação confirma quem você é, sem prêmio.",
+"Atualização não oferece prêmio.",
+"Backup não pede dados bancários."
+],
 "b": "Segurança, phishing"
 },
 {
@@ -208,7 +299,14 @@
 "pessoal sensível."
 ],
 "c": 4,
-"k": "O art. 5º, II, lista origem racial, religião, opinião política, filiação sindical, saúde, vida sexual, genética e biometria.",
+"k": "Religião já foi motivo de muita perseguição. Por isso a lei protege mais.",
+"w": [
+"Está ligada a uma pessoa, então não é anônima.",
+"Estatística não aponta quem é a pessoa.",
+"Fala de gente, não de empresa.",
+"Religião é da vida da pessoa, não é pública.",
+""
+],
 "b": "LGPD, art. 5º, II"
 },
 {
@@ -223,7 +321,14 @@
 "exame de saúde e nome."
 ],
 "c": 0,
-"k": "Nas outras alternativas há sempre um dado sensível.",
+"k": "Nome e CPF identificam, mas não expõem a pessoa a preconceito.",
+"w": [
+"",
+"Filiação sindical é sensível.",
+"Origem racial é sensível.",
+"Impressão digital é biometria, sensível.",
+"Exame de saúde é sensível."
+],
 "b": "LGPD, art. 5º, I e II"
 },
 {
@@ -238,7 +343,14 @@
 "animais."
 ],
 "c": 2,
-"k": "Dado de empresa não é dado pessoal.",
+"k": "Pessoa natural é gente de carne e osso, como eu e você.",
+"w": [
+"Objeto só interessa se levar a uma pessoa.",
+"Órgão público trata dados, mas não é o protegido.",
+"",
+"Empresa não é titular na LGPD.",
+"Animal não é titular de dados."
+],
 "b": "LGPD, art. 5º, I"
 },
 {
@@ -253,7 +365,14 @@
 "formatação."
 ],
 "c": 2,
-"k": "Protege o sigilo, em trânsito ou guardado.",
+"k": "É escrever em código secreto: sem a chave, só se vê embaralhado.",
+"w": [
+"Digitalizar é passar do papel para o computador.",
+"Compactar só diminui o tamanho.",
+"",
+"Fragmentar é dividir em pedaços.",
+"Formatar é apagar ou dar aparência."
+],
 "b": "Segurança, criptografia"
 },
 {
@@ -268,7 +387,14 @@
 "encaminhar aos amigos e perguntar se é verdade."
 ],
 "c": 0,
-"k": "A pressa e a curiosidade são exploradas pelos golpistas.",
+"k": "Na dúvida, não clique. Procure o canal oficial você mesmo.",
+"w": [
+"",
+"Senha não se entrega nunca.",
+"CPF é o que ele procura.",
+"A curiosidade é o que o golpista quer.",
+"Você espalharia a isca."
+],
 "b": "Phishing"
 },
 {
@@ -283,7 +409,14 @@
 "smishing."
 ],
 "c": 4,
-"k": "Por ligação de voz, chama-se vishing.",
+"k": "SMS + phishing = smishing. O mesmo golpe, por mensagem de texto.",
+"w": [
+"Firewall é barreira da rede.",
+"Adware mostra anúncios.",
+"Backup é cópia de segurança.",
+"Cookie guarda preferências.",
+""
+],
 "b": "Phishing"
 },
 {
@@ -298,7 +431,14 @@
 "backup."
 ],
 "c": 1,
-"k": "\"V\" de voz.",
+"k": "V de voz: o golpe vem pelo telefone.",
+"w": [
+"Keylogger anota o teclado.",
+"",
+"Criptografia protege a informação.",
+"Smishing vem por SMS.",
+"Backup é cópia de segurança."
+],
 "b": "Phishing"
 },
 {
@@ -313,7 +453,14 @@
 "sem uso."
 ],
 "c": 2,
-"k": "Novas ameaças surgem todos os dias.",
+"k": "Vacina velha não pega vírus novo. Mantenha em dia.",
+"w": [
+"Antivírus é programa, não papel.",
+"Desligado não protege ninguém.",
+"",
+"O computador também precisa.",
+"Instalado e parado não adianta."
+],
 "b": "Antivírus"
 },
 {
@@ -328,7 +475,14 @@
 "apaga todos os arquivos."
 ],
 "c": 2,
-"k": "Criminosos exploram falhas já divulgadas em sistemas antigos.",
+"k": "Atualizar é consertar a janela quebrada antes que o ladrão veja.",
+"w": [
+"A internet continua funcionando.",
+"A tela não muda de tamanho.",
+"",
+"A senha continua necessária.",
+"Seus arquivos continuam lá."
+],
 "b": "Boas práticas"
 },
 {
@@ -343,7 +497,14 @@
 "a data de nascimento."
 ],
 "c": 3,
-"k": "Quem usa sua senha age em seu nome no sistema.",
+"k": "Senha é escova de dentes: não se empresta.",
+"w": [
+"No monitor, qualquer um lê.",
+"Nome é o primeiro palpite.",
+"Igual para todos, ninguém sabe quem fez o quê.",
+"",
+"Nascimento é fácil de descobrir."
+],
 "b": "Senhas"
 },
 {
@@ -358,7 +519,14 @@
 "Nuvem*42!Barco."
 ],
 "c": 1,
-"k": "Sequências simples são as primeiras testadas em ataques.",
+"k": "É a senha mais usada do mundo, e a primeira que o ladrão testa.",
+"w": [
+"É forte: longa e com caracteres variados.",
+"",
+"É forte: mistura letras, números e símbolos.",
+"É forte: tem símbolo, número e tamanho.",
+"É forte: longa e sem dado óbvio."
+],
 "b": "Senhas"
 },
 {
@@ -373,7 +541,14 @@
 "dois fatores."
 ],
 "c": 4,
-"k": "Exige duas provas de tipos diferentes.",
+"k": "2 de dois, FA de fator de autenticação. Duas provas diferentes.",
+"w": [
+"Repetir a senha é um fator só.",
+"O computador pode ser um só.",
+"O 2 não é de rede.",
+"O 2 não é de tempo.",
+""
+],
 "b": "Autenticação"
 },
 {
@@ -388,7 +563,14 @@
 "gerenciador de tarefas."
 ],
 "c": 0,
-"k": "O usuário memoriza só a senha principal.",
+"k": "É um cofre: você guarda todas e só decora a chave do cofre.",
+"w": [
+"",
+"Planilha comum fica legível para quem abrir.",
+"Janela anônima não guarda senhas.",
+"No Bloco de Notas, tudo fica à vista.",
+"Esse mostra programas abertos."
+],
 "b": "Senhas"
 },
 {
@@ -403,7 +585,14 @@
 "Prevenção de Desastres."
 ],
 "c": 1,
-"k": "É a Lei nº 13.709/2018.",
+"k": "O P e o D são de Proteção de Dados. É a Lei 13.709/2018.",
+"w": [
+"Não trata de pesquisa.",
+"",
+"Não trata de processo digital.",
+"Não trata de distribuir programas.",
+"Desastre é tema da Defesa Civil."
+],
 "b": "LGPD"
 },
 {
@@ -418,7 +607,14 @@
 "sensível, sempre."
 ],
 "c": 3,
-"k": "Identifica ou ajuda a identificar pessoa natural.",
+"k": "Endereço leva até a porta da pessoa. É dado pessoal, do tipo comum.",
+"w": [
+"Não é público só porque existe.",
+"Aponta para alguém, então não é anônimo.",
+"É de gente, não de empresa.",
+"",
+"Sensível é saúde, religião, raça e parecidos."
+],
 "b": "LGPD, art. 5º, I"
 },
 {
@@ -433,7 +629,14 @@
 "comum."
 ],
 "c": 0,
-"k": "Está na lista do art. 5º, II.",
+"k": "Política divide e pode gerar perseguição. Por isso é sensível.",
+"w": [
+"",
+"A lei dá proteção reforçada.",
+"Está ligada a uma pessoa.",
+"Não tem relação com empresa.",
+"Comum é nome, CPF, telefone."
+],
 "b": "LGPD, art. 5º, II"
 },
 {
@@ -448,7 +651,14 @@
 "sensível."
 ],
 "c": 4,
-"k": "O dado sensível tem proteção reforçada.",
+"k": "Raça já foi motivo de muita injustiça. A lei protege com mais força.",
+"w": [
+"É dos mais protegidos.",
+"Anonimizado não aponta ninguém.",
+"Comum teria proteção menor.",
+"Não é dado de comércio.",
+""
+],
 "b": "LGPD, art. 5º, II"
 },
 {
@@ -463,7 +673,14 @@
 "é dado genético."
 ],
 "c": 2,
-"k": "A LGPD protege pessoa natural, não pessoa jurídica.",
+"k": "CNPJ é o RG da empresa, e a LGPD cuida de gente.",
+"w": [
+"Pessoal seria o CPF.",
+"Sensível é dado íntimo de pessoa.",
+"",
+"Biométrico é digital ou rosto.",
+"Genético vem do DNA."
+],
 "b": "LGPD, art. 5º, I"
 },
 {
@@ -478,7 +695,14 @@
 "anônimo."
 ],
 "c": 0,
-"k": "Permite identificar a pessoa, ainda que de modo indireto.",
+"k": "A placa leva ao cadastro, e o cadastro leva à pessoa.",
+"w": [
+"",
+"Liga-se ao dono, que é pessoa.",
+"Placa não revela religião nem saúde.",
+"A placa mostra o dono do carro, nada sobre doença.",
+"Com o cadastro, sabe-se quem é."
+],
 "b": "LGPD, art. 5º, I"
 },
 {
@@ -493,7 +717,14 @@
 "login."
 ],
 "c": 2,
-"k": "Protege contra falha, furto, incêndio e ransomware.",
+"k": "Cópia guardada longe: se um lugar falhar, o outro salva.",
+"w": [
+"Spam é mensagem indesejada.",
+"Firewall é filtro da rede.",
+"",
+"Phishing é golpe por mensagem.",
+"Login é entrar na conta."
+],
 "b": "Backup"
 },
 {
@@ -508,7 +739,14 @@
 "spam."
 ],
 "c": 4,
-"k": "Pode ser só propaganda ou trazer golpe.",
+"k": "É o panfleto na caixa de correio: ninguém pediu.",
+"w": [
+"Backup é cópia de segurança.",
+"Login é entrar na conta.",
+"Cookie guarda preferências.",
+"Download é baixar arquivo.",
+""
+],
 "b": "Correio eletrônico"
 },
 {
@@ -523,7 +761,14 @@
 "usuário."
 ],
 "c": 3,
-"k": "O vocabulário comum usa hacker para ambos, mas a prova pode diferenciar.",
+"k": "\"Crack\" é quebrar: o cracker quebra para prejudicar.",
+"w": [
+"Titular é o dono dos dados.",
+"Provedor fornece a internet.",
+"Administrador cuida do sistema.",
+"",
+"Usuário é quem usa o sistema."
+],
 "b": "Segurança"
 },
 {
@@ -538,7 +783,14 @@
 "aumentar o brilho."
 ],
 "c": 1,
-"k": "O atalho é Windows + L.",
+"k": "Saiu, tranque: Windows + L.",
+"w": [
+"Sem teclado ainda se usa o mouse.",
+"",
+"Papel com senha é convite.",
+"Aberto, qualquer um mexe.",
+"O brilho não protege nada."
+],
 "b": "Boas práticas"
 },
 {
@@ -553,7 +805,14 @@
 "enviado a quem pedir."
 ],
 "c": 3,
-"k": "Nenhum suporte sério pede o código.",
+"k": "Esse código é a segunda chave da casa. Pediu, é golpe.",
+"w": [
+"Rede social é entregar a todos.",
+"Suporte de verdade não pede.",
+"Ele vale poucos minutos, não serve de senha.",
+"",
+"Quem pede é justamente o golpista."
+],
 "b": "Autenticação"
 },
 {
@@ -568,7 +827,14 @@
 "endereço residencial."
 ],
 "c": 3,
-"k": "A lista inclui origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato, saúde, vida sexual e dado genético ou biométrico.",
+"k": "Sensível é o que pode gerar preconceito contra a pessoa. Saúde é o exemplo clássico.",
+"w": [
+"Nome identifica, mas não expõe a discriminação: é comum.",
+"Telefone é dado pessoal comum.",
+"E-mail é dado pessoal comum.",
+"",
+"Endereço é dado pessoal comum."
+],
 "b": "Lei 13.709/2018, art. 5º, II"
 },
 {
@@ -583,7 +849,14 @@
 "spyware."
 ],
 "c": 3,
-"k": "Spyware espiona; keylogger registra teclas; adware exibe anúncios; worm se espalha sozinho pela rede.",
+"k": "\"Ransom\" é resgate: ele sequestra os arquivos e cobra para soltar.",
+"w": [
+"Worm se espalha sozinho pela rede.",
+"Adware enche a tela de propaganda.",
+"Keylogger anota o que você digita.",
+"",
+"Spyware só espiona, sem trancar nada."
+],
 "b": "Malware"
 },
 {
@@ -598,7 +871,14 @@
 "engenharia social."
 ],
 "c": 4,
-"k": "Explora a confiança, e não uma falha técnica. A resposta certa é não informar a senha e comunicar o fato.",
+"k": "Ele não invadiu o computador, invadiu a confiança. É conversa de golpista: engenharia social.",
+"w": [
+"Atualização de verdade não pede sua senha.",
+"Certificação prova quem você é no meio digital.",
+"Criptografia embaralha a mensagem para proteger.",
+"Nuvem é guardar arquivos pela internet.",
+""
+],
 "b": "Engenharia social"
 },
 {
@@ -613,7 +893,14 @@
 "qwertyuiop"
 ],
 "c": 1,
-"k": "Longa, com tipos variados de caracteres e sem dados óbvios. Use uma senha diferente em cada serviço.",
+"k": "Longa, misturada e sem nada sobre você. É a única que daria trabalho ao ladrão.",
+"w": [
+"Repetir a palavra senha não protege nada.",
+"",
+"Nome de cidade com ano é fácil de adivinhar.",
+"Sequência de números é a primeira a ser testada.",
+"É só a primeira fileira do teclado."
+],
 "b": "Senhas"
 },
 {
@@ -628,7 +915,14 @@
 "livre acesso."
 ],
 "c": 2,
-"k": "Finalidade: propósito legítimo e informado. Adequação: compatível com a finalidade. Necessidade: só o mínimo.",
+"k": "Só o necessário. Para vender pão, a padaria não precisa saber sua religião.",
+"w": [
+"Transparência é explicar claramente o que se faz com os dados.",
+"Segurança é proteger contra acesso indevido.",
+"",
+"Prevenção é evitar que o dano aconteça.",
+"Livre acesso é o titular poder consultar."
+],
 "b": "Lei 13.709/2018, art. 6º, III"
 },
 {
@@ -643,7 +937,14 @@
 "firewall."
 ],
 "c": 1,
-"k": "Spy é espião. O keylogger é uma espécie de spyware.",
+"k": "\"Spy\" é espião: ele olha tudo e conta para o criminoso.",
+"w": [
+"Worm se espalha pela rede, e espionar não é sua marca.",
+"",
+"Antivírus combate o espião.",
+"Cookie de sessão só mantém você conectado.",
+"Firewall é proteção."
+],
 "b": "Segurança, malware"
 },
 {
@@ -658,7 +959,14 @@
 "que o usuário tenha senha fraca no e-mail."
 ],
 "c": 0,
-"k": "O worm, ao contrário, se propaga sozinho pela rede.",
+"k": "O vírus dorme no arquivo até alguém abrir. Não abriu, não acordou.",
+"w": [
+"",
+"Antivírus atualizado atrapalha o vírus.",
+"Impressora não tem relação com isso.",
+"Bastar estar na rede é o jeito do worm.",
+"Senha fraca facilita invasão, não a ação do vírus."
+],
 "b": "Segurança, vírus"
 },
 {
@@ -673,7 +981,14 @@
 "extranet."
 ],
 "c": 3,
-"k": "As máquinas \"zumbis\" são usadas em ataques e envio de spam.",
+"k": "É um exército de computadores zumbis: o dono nem sabe, e o criminoso comanda.",
+"w": [
+"Ethernet é o padrão de rede por cabo.",
+"Backup é cópia de segurança.",
+"Intranet é a rede interna de uma organização.",
+"",
+"Extranet é a rede aberta a parceiros."
+],
 "b": "Segurança, botnet"
 },
 {
@@ -688,7 +1003,14 @@
 "negação de serviço."
 ],
 "c": 4,
-"k": "DoS, ou DDoS quando parte de muitas máquinas. Atinge a disponibilidade.",
+"k": "É multidão de mentira na porta da loja: ninguém mais consegue entrar.",
+"w": [
+"Phishing usa mensagem falsa.",
+"Força bruta testa senhas.",
+"Engenharia social engana pessoas.",
+"Keylogger anota o teclado.",
+""
+],
 "b": "Segurança, ataques"
 },
 {
@@ -703,7 +1025,14 @@
 "força bruta."
 ],
 "c": 4,
-"k": "Senhas longas e bloqueio após tentativas dificultam o ataque.",
+"k": "É o ladrão com um molho de chaves, testando uma por uma.",
+"w": [
+"Adware mostra anúncios.",
+"Negação de serviço derruba o site.",
+"Sequestro de dados é o ransomware.",
+"Phishing engana para você entregar a senha.",
+""
+],
 "b": "Segurança, ataques"
 },
 {
@@ -718,7 +1047,14 @@
 "espelhado manual."
 ],
 "c": 1,
-"k": "O diferencial copia o que mudou desde o último completo.",
+"k": "Incremental é diário do dia: anota só o que mudou desde a última anotação.",
+"w": [
+"Integral é o mesmo que completo.",
+"",
+"O completo copia tudo de novo.",
+"O diferencial olha para o último completo.",
+"Espelhado repete tudo, sem separar o que mudou."
+],
 "b": "Segurança, backup"
 },
 {
@@ -733,7 +1069,14 @@
 "incremental."
 ],
 "c": 0,
-"k": "Para restaurar, bastam o completo e o último diferencial.",
+"k": "O diferencial sempre olha para o último completo e vai engordando a cada dia.",
+"w": [
+"",
+"Automático diz como é feito, não o que copia.",
+"O completo copia tudo, mesmo o que não mudou.",
+"Aleatório não é tipo de backup.",
+"O incremental olha para o último backup de qualquer tipo."
+],
 "b": "Segurança, backup"
 },
 {
@@ -748,7 +1091,14 @@
 "três backups por dia, dois por semana e um por mês."
 ],
 "c": 2,
-"k": "A cópia fora do local protege contra incêndio, furto e ransomware.",
+"k": "Três cópias, dois tipos de lugar, uma longe dali. Se a casa pegar fogo, uma se salva.",
+"w": [
+"Na mesma pasta, perdeu uma, perdeu todas.",
+"Não fala de antivírus nem de rede.",
+"",
+"A regra fala de cópias, não de senhas.",
+"Os números não são frequência."
+],
 "b": "Segurança, backup"
 },
 {
@@ -763,7 +1113,14 @@
 "o backup fica mais lento que o original."
 ],
 "c": 3,
-"k": "O ideal é outro dispositivo ou a nuvem.",
+"k": "É guardar a chave reserva dentro do carro trancado.",
+"w": [
+"Copiar não altera os originais.",
+"A cópia fica no disco, não na RAM.",
+"O Windows não apaga cópia ao reiniciar.",
+"",
+"A velocidade não é o problema."
+],
 "b": "Segurança, backup"
 },
 {
@@ -778,7 +1135,14 @@
 "PIN e senha."
 ],
 "c": 1,
-"k": "Dois fatores exigem categorias distintas: algo que sabe, algo que tem, algo que é.",
+"k": "Uma coisa você sabe (senha), a outra você tem (celular). Tipos diferentes.",
+"w": [
+"Duas senhas continuam sendo o mesmo tipo.",
+"",
+"As duas são coisas que você sabe.",
+"As duas são partes do seu corpo.",
+"PIN também é algo que você sabe."
+],
 "b": "Segurança, autenticação"
 },
 {
@@ -793,7 +1157,14 @@
 "velocidade."
 ],
 "c": 2,
-"k": "Integridade: não ser alterado. Disponibilidade: estar acessível quando necessário.",
+"k": "Vem de \"confidencial\": segredo só para quem pode.",
+"w": [
+"Disponibilidade é estar no ar quando precisar.",
+"Irretratabilidade é não poder negar que fez.",
+"",
+"Integridade é ninguém alterar.",
+"Velocidade não é princípio de segurança."
+],
 "b": "Segurança, princípios"
 },
 {
@@ -808,7 +1179,14 @@
 "compatibilidade."
 ],
 "c": 0,
-"k": "O conteúdo deixou de ser exato e confiável.",
+"k": "Íntegro é inteiro, sem mexida. Alterou, quebrou a integridade.",
+"w": [
+"",
+"Velocidade não é princípio de segurança.",
+"Disponibilidade cairia se o relatório sumisse.",
+"Portabilidade é levar dados para outro lugar.",
+"Compatibilidade é funcionar com outro sistema."
+],
 "b": "Segurança, princípios"
 },
 {
@@ -823,7 +1201,14 @@
 "evitar operações bancárias e envio de dados sensíveis."
 ],
 "c": 4,
-"k": "A rede pode ser monitorada ou falsa. Prefira os dados móveis ou uma VPN.",
+"k": "Wi-Fi de praça é conversa em voz alta: alguém pode estar ouvindo.",
+"w": [
+"Compartilhar pasta abre seus arquivos a estranhos.",
+"Atualização conserta falhas; desligar piora.",
+"Sem antivírus você fica mais exposto.",
+"Senha do e-mail nunca se usa em rede alheia.",
+""
+],
 "b": "Segurança, redes"
 },
 {
@@ -838,7 +1223,14 @@
 "fazer cópia de segurança dos arquivos."
 ],
 "c": 3,
-"k": "É muito usada para acessar a rede da organização à distância.",
+"k": "É um túnel: seus dados passam por dentro e ninguém de fora vê.",
+"w": [
+"Ela não controla instalações.",
+"Memória só cresce com peça nova.",
+"Eliminar vírus é com o antivírus.",
+"",
+"Cópia é o backup."
+],
 "b": "Segurança, VPN"
 },
 {
@@ -853,7 +1245,14 @@
 "da necessidade."
 ],
 "c": 1,
-"k": "Não confunda com transparência, que trata de informações claras sobre o tratamento e os agentes.",
+"k": "Como olhar o próprio prontuário: fácil e de graça.",
+"w": [
+"Segurança é proteger de invasão.",
+"",
+"Finalidade é ter um motivo definido.",
+"Prevenção é evitar danos.",
+"Necessidade é usar só o mínimo."
+],
 "b": "LGPD, art. 6º, IV"
 },
 {
@@ -868,7 +1267,14 @@
 "finalidade."
 ],
 "c": 0,
-"k": "Segurança trata das medidas técnicas contra acesso não autorizado; prevenção, de evitar danos.",
+"k": "Prevenir é antes do estrago, como usar capacete.",
+"w": [
+"",
+"Transparência é informar com clareza.",
+"Qualidade é o dado estar certo.",
+"Adequação é o uso combinar com o motivo.",
+"Finalidade é o motivo do uso."
+],
 "b": "LGPD, art. 6º, VIII"
 },
 {
@@ -883,7 +1289,14 @@
 "adequação."
 ],
 "c": 3,
-"k": "O texto fala em fins discriminatórios ilícitos ou abusivos.",
+"k": "Dado não pode virar arma contra a pessoa. É proibido discriminar.",
+"w": [
+"Finalidade é ter propósito definido.",
+"Qualidade é o dado estar correto.",
+"Necessidade é usar só o mínimo.",
+"",
+"Adequação é combinar com a finalidade."
+],
 "b": "LGPD, art. 6º, IX"
 },
 {
@@ -898,7 +1311,14 @@
 "exatidão, clareza, relevância e atualização dos dados."
 ],
 "c": 4,
-"k": "Um cadastro errado ou desatualizado contraria esse princípio.",
+"k": "Dado de qualidade é dado certo e em dia. Endereço velho não serve.",
+"w": [
+"A lei não fixa trinta dias para apagar.",
+"Cada um acessa só os próprios dados.",
+"Qualidade não autoriza vender nada.",
+"O titular tem direito de ver o que é dele.",
+""
+],
 "b": "LGPD, art. 6º, V"
 },
 {
@@ -913,7 +1333,14 @@
 "necessidade e minimização dos dados."
 ],
 "c": 2,
-"k": "Não basta cumprir: é preciso provar que cumpre.",
+"k": "Não basta ser honesto, tem de mostrar as contas.",
+"w": [
+"Não discriminação proíbe o uso abusivo.",
+"Livre acesso é a consulta pelo titular.",
+"",
+"Finalidade e adequação cuidam do motivo do uso.",
+"Necessidade é usar o mínimo, não provar."
+],
 "b": "LGPD, art. 6º, X"
 },
 {
@@ -928,7 +1355,14 @@
 "popularidade."
 ],
 "c": 2,
-"k": "Sigla CID. Muitas provas somam autenticidade e irretratabilidade.",
+"k": "CID: confidencialidade, integridade e disponibilidade. Segredo, certo e no ar.",
+"w": [
+"Publicidade é princípio da administração.",
+"Economia não é pilar da segurança.",
+"",
+"Rapidez é bom, mas não é pilar.",
+"Popularidade não tem relação."
+],
 "b": "Segurança da informação"
 },
 {
@@ -943,7 +1377,14 @@
 "disponibilidade."
 ],
 "c": 4,
-"k": "A informação deve estar acessível quando necessária.",
+"k": "O sistema existe, mas ninguém usa. Não está disponível.",
+"w": [
+"Ninguém leu dado secreto.",
+"Não se duvida de quem é o autor.",
+"Ninguém expôs a vida de alguém.",
+"Nada foi alterado.",
+""
+],
 "b": "Segurança da informação"
 },
 {
@@ -958,7 +1399,14 @@
 "velocidade."
 ],
 "c": 0,
-"k": "Leitura indevida: confidencialidade. Alteração indevida: integridade.",
+"k": "Leu sem poder: quebrou o segredo.",
+"w": [
+"",
+"Publicidade é o contrário de sigilo.",
+"Nada foi alterado, então segue íntegro.",
+"O relatório continua acessível.",
+"Velocidade não é princípio."
+],
 "b": "Segurança da informação"
 },
 {
@@ -973,7 +1421,14 @@
 "compactação."
 ],
 "c": 1,
-"k": "A assinatura digital ajuda a comprová-la.",
+"k": "Autêntico é verdadeiro: foi mesmo fulano que mandou.",
+"w": [
+"Redundância é ter peça ou cópia extra.",
+"",
+"Disponibilidade é estar no ar.",
+"Elasticidade é a nuvem crescer conforme o uso.",
+"Compactação diminui o arquivo."
+],
 "b": "Segurança da informação"
 },
 {
@@ -988,7 +1443,14 @@
 "a anonimização."
 ],
 "c": 1,
-"k": "Também chamado de não repúdio.",
+"k": "Assinou, não pode dizer \"não fui eu\".",
+"w": [
+"Compressão diminui o tamanho.",
+"",
+"Portabilidade é levar seus dados.",
+"Disponibilidade é estar no ar.",
+"Anonimizar é esconder quem é."
+],
 "b": "Segurança da informação"
 },
 {
@@ -1003,7 +1465,14 @@
 "o PIN e a senha."
 ],
 "c": 0,
-"k": "Tipos: algo que se sabe, algo que se tem e algo que se é.",
+"k": "Uma está na cabeça (senha), a outra no dedo (digital).",
+"w": [
+"",
+"Duas senhas são o mesmo tipo.",
+"Rosto e digital são os dois do corpo.",
+"Pergunta secreta também está na cabeça.",
+"PIN e senha estão na cabeça."
+],
 "b": "Autenticação"
 },
 {
@@ -1018,7 +1487,14 @@
 "só mostra propagandas na tela."
 ],
 "c": 2,
-"k": "É difícil de detectar.",
+"k": "É a capa de invisibilidade do invasor.",
+"w": [
+"Cópia é o backup.",
+"Ele prejudica, não acelera.",
+"",
+"Correção é com o Windows Update.",
+"Propaganda é com o adware."
+],
 "b": "Malware"
 },
 {
@@ -1033,7 +1509,14 @@
 "uma passagem oculta para acesso ao sistema."
 ],
 "c": 4,
-"k": "\"Porta dos fundos\", em tradução livre.",
+"k": "É a porta dos fundos, que o invasor usa sem passar pela portaria.",
+"w": [
+"Cópia semanal é backup.",
+"Senha forte fecha portas, não abre.",
+"Filtro de spam protege o e-mail.",
+"Rede pública é o Wi-Fi da praça.",
+""
+],
 "b": "Malware"
 },
 {
@@ -1048,7 +1531,14 @@
 "ligar outros computadores à mesma rede."
 ],
 "c": 3,
-"k": "Isolar evita que a infecção se espalhe. Pagar não garante a recuperação.",
+"k": "Primeiro isole o doente, depois chame o médico. Tirar da rede evita o contágio.",
+"w": [
+"O pen drive levaria a infecção.",
+"Pagar não garante a volta dos arquivos.",
+"O problema continua, mesmo sem o aviso.",
+"",
+"Mais máquinas na rede, mais infectadas."
+],
 "b": "Malware"
 },
 {
@@ -1063,7 +1553,14 @@
 "levá-lo para uso pessoal."
 ],
 "c": 3,
-"k": "Pode ser isca com malware, técnica de engenharia social.",
+"k": "Pode ser isca deixada de propósito. Não mate a curiosidade no computador.",
+"w": [
+"Para formatar é preciso conectar.",
+"Só muda a vítima.",
+"Só conectar já pode infectar.",
+"",
+"Não é seu e pode estar infectado."
+],
 "b": "Engenharia social"
 },
 {
@@ -1078,7 +1575,14 @@
 "somente a destruição."
 ],
 "c": 0,
-"k": "O conceito é amplo e abrange toda operação com dados pessoais.",
+"k": "Tratar é fazer qualquer coisa com o dado, do nascimento ao descarte.",
+"w": [
+"",
+"Publicar é só uma das operações.",
+"Vender é só um exemplo.",
+"Coletar é só o começo.",
+"Eliminar é só o final."
+],
 "b": "LGPD, art. 5º, X"
 },
 {
@@ -1093,7 +1597,14 @@
 "fiscal."
 ],
 "c": 2,
-"k": "Controlador decide; operador trata em nome dele.",
+"k": "O dado fala de você? Você é o titular, o dono.",
+"w": [
+"Controlador é quem decide o uso.",
+"Encarregado é a ponte com o titular e a ANPD.",
+"",
+"Operador é quem executa.",
+"Fiscal não é figura dessa lista."
+],
 "b": "LGPD, art. 5º, V"
 },
 {
@@ -1108,7 +1619,14 @@
 "controlador."
 ],
 "c": 4,
-"k": "O operador realiza o tratamento em nome do controlador.",
+"k": "Controla quem decide. O operador só cumpre ordens.",
+"w": [
+"Provedor só dá o acesso à internet.",
+"O titular é a pessoa dos dados.",
+"Usuário comum não decide o tratamento.",
+"O operador trata os dados em nome dele.",
+""
+],
 "b": "LGPD, art. 5º, VI"
 },
 {
@@ -1123,7 +1641,14 @@
 "feito sempre em papel, com cópia em cartório."
 ],
 "c": 1,
-"k": "Finalidade: propósito legítimo e informado. Adequação: compatibilidade com ele.",
+"k": "O que você faz tem de combinar com o que você disse.",
+"w": [
+"Gratuita é a consulta do titular.",
+"",
+"Órgão público também trata dados.",
+"Não precisa de juiz a cada uso.",
+"Não há exigência de papel nem cartório."
+],
 "b": "LGPD, art. 6º, II"
 },
 {
@@ -1138,7 +1663,14 @@
 "apenas após processo judicial."
 ],
 "c": 1,
-"k": "São observados os segredos comercial e industrial.",
+"k": "Transparente é vidro limpo: você enxerga o que fazem com seus dados.",
+"w": [
+"Dados dos outros continuam protegidos.",
+"",
+"Precisa ser clara para quem lê.",
+"Segredo comercial é preservado.",
+"Não precisa entrar na Justiça."
+],
 "b": "LGPD, art. 6º, VI"
 },
 {
@@ -1153,7 +1685,14 @@
 "divulgar os dados com mais rapidez."
 ],
 "c": 0,
-"k": "Protege também contra destruição, perda e alteração acidentais ou ilícitas.",
+"k": "É o cadeado do armário de dados: técnica e regra para ninguém de fora mexer.",
+"w": [
+"",
+"Pessoal não tem relação com o princípio.",
+"Coletar mais aumenta o risco.",
+"Vender não é proteger.",
+"Divulgar é o contrário de proteger."
+],
 "b": "LGPD, art. 6º, VII"
 },
 {
@@ -1168,7 +1707,14 @@
 "viola a finalidade e a segurança dos dados."
 ],
 "c": 4,
-"k": "Os dados foram coletados para o serviço, não para divulgação.",
+"k": "A vítima contou para ser ajudada, não para virar assunto de grupo.",
+"w": [
+"Conhecer a vítima não autoriza.",
+"Vazar já é errado, com ou sem dinheiro.",
+"Ser servidor aumenta o dever de sigilo.",
+"Grupo fechado também é divulgação.",
+""
+],
 "b": "LGPD, art. 6º, I e VII"
 },
 {
@@ -1183,7 +1729,14 @@
 "de pessoa jurídica."
 ],
 "c": 2,
-"k": "Também são sensíveis a saúde, a vida sexual, a genética e a biometria.",
+"k": "Sindicato mostra posição da pessoa e pode gerar perseguição. É sensível.",
+"w": [
+"Tem proteção reforçada.",
+"A lei colocou na lista dos sensíveis.",
+"",
+"Está ligada a alguém, não é anônima.",
+"Fala da pessoa, não da empresa."
+],
 "b": "LGPD, art. 5º, II"
 },
 {
@@ -1198,7 +1751,14 @@
 "livre acesso."
 ],
 "c": 0,
-"k": "O tratamento deve ter propósitos legítimos, específicos, explícitos e informados, sem uso posterior incompatível.",
+"k": "Pegou para uma coisa e usou para outra. O combinado era o evento, não a propaganda.",
+"w": [
+"",
+"Prevenção é evitar danos antes que ocorram.",
+"Segurança é barrar acesso indevido, e não houve invasão.",
+"Qualidade é o dado estar certo e atualizado.",
+"Livre acesso é o titular consultar seus dados."
+],
 "b": "Lei 13.709/2018, art. 6º, I"
 },
 {
@@ -1213,7 +1773,14 @@
 "só se propaga quando o usuário executa o arquivo que ele infectou."
 ],
 "c": 3,
-"k": "O vírus depende da execução do hospedeiro. Quem filtra o tráfego da rede é o firewall.",
+"k": "O worm é verme: rasteja sozinho pela rede. O vírus precisa de carona num arquivo.",
+"w": [
+"Quem exibe propaganda é o adware.",
+"Ele anda pela rede, sem contato físico.",
+"Quem protege a rede é o firewall.",
+"",
+"Precisar que alguém abra o arquivo é o jeito do vírus."
+],
 "b": "Malware"
 },
 {
@@ -1228,7 +1795,14 @@
 "I e II, apenas."
 ],
 "c": 4,
-"k": "Transparência é dar ao titular informações claras sobre o tratamento, não expor os dados.",
+"k": "A III é falsa: ser transparente é explicar o que faz, e não mostrar os dados para todo mundo.",
+"w": [
+"Inclui a III, que é falsa, e deixa a II de fora.",
+"Não podem ser as três, porque a III é falsa.",
+"Inclui a III, que é falsa, e deixa a I de fora.",
+"A II está certa, mas a I também está.",
+""
+],
 "b": "Lei 13.709/2018, arts. 5º, II, e 6º, VI e IX"
 },
 {
@@ -1243,7 +1817,14 @@
 "responder ao e-mail pedindo a confirmação do remetente."
 ],
 "c": 2,
-"k": "Urgência e ameaça são marcas de phishing. Responder confirma que o endereço está ativo.",
+"k": "Pressa é a arma do golpista. Respire, não abra e ligue você para o banco.",
+"w": [
+"Encaminhar espalha o perigo entre os colegas.",
+"A página é falsa e entregaria sua senha.",
+"",
+"Abrir para conferir já pode infectar a máquina.",
+"Responder mostra que seu e-mail está ativo."
+],
 "b": "Phishing"
 },
 {
@@ -1258,7 +1839,14 @@
 "livre acesso."
 ],
 "c": 2,
-"k": "A finalidade exige propósito legítimo, específico e informado ao titular, sem uso posterior incompatível.",
+"k": "O paciente deu o dado para se tratar, não para receber oferta de funeral. Desviou o propósito.",
+"w": [
+"A gratuidade é da consulta, e não é o caso.",
+"Os dados podem estar certos; o uso é que está errado.",
+"",
+"O ponto é o uso trocado, não falta de cuidado contra dano.",
+"Ninguém negou consulta ao paciente."
+],
 "b": "LGPD, art. 6º, I"
 },
 {
@@ -1273,7 +1861,14 @@
 "transparência."
 ],
 "c": 3,
-"k": "O dado é excessivo para a finalidade, e ainda é sensível.",
+"k": "Para jogar bola não importa o sindicato do pai. Pediu demais.",
+"w": [
+"Ninguém pediu para consultar os dados.",
+"Não se discute se o dado está certo.",
+"Não se trata de provar o cumprimento da lei.",
+"",
+"Mesmo bem explicado, o pedido seria excessivo."
+],
 "b": "LGPD, arts. 5º, II, e 6º, III"
 },
 {
@@ -1288,7 +1883,14 @@
 "II e III, apenas."
 ],
 "c": 4,
-"k": "Nenhuma ferramenta substitui a atenção do usuário.",
+"k": "A I é falsa: antivírus é cinto de segurança, mas você ainda precisa dirigir bem.",
+"w": [
+"A III está certa, mas a II também está.",
+"Não podem ser as três, porque a I é falsa.",
+"Inclui a I, que é falsa, e deixa a II de fora.",
+"Inclui a I, que é falsa, e deixa a III de fora.",
+""
+],
 "b": "Segurança, boas práticas"
 },
 {
@@ -1303,7 +1905,14 @@
 "a página é segura, desde que aberta em janela anônima."
 ],
 "c": 0,
-"k": "Confira o endereço letra por letra.",
+"k": "O cadeado garante o envelope, não quem está do outro lado.",
+"w": [
+"",
+"Qualquer site consegue um cadeado.",
+"Cadeado não fala nada sobre vírus.",
+"Golpista também obtém certificado.",
+"Janela anônima não torna o site honesto."
+],
 "b": "Segurança, phishing"
 },
 {
@@ -1318,7 +1927,14 @@
 "informar a senha e trocá-la na semana seguinte."
 ],
 "c": 1,
-"k": "Senha é pessoal: o que for feito com ela fica registrado em seu nome.",
+"k": "Sua senha é sua assinatura. O que ele fizer fica no seu nome.",
+"w": [
+"Papel se perde e pode ser copiado.",
+"",
+"Por e-mail, ainda mais gente pode ver.",
+"Ser servidor não dá direito à sua senha.",
+"Trocar depois não apaga o que foi feito."
+],
 "b": "Segurança, senhas"
 },
 {
@@ -1333,7 +1949,14 @@
 "negação de serviço, que tira o aplicativo do ar."
 ],
 "c": 3,
-"k": "Confirme por ligação antes de transferir valores.",
+"k": "A vítima cai porque confia no amigo. O golpe é na confiança: engenharia social.",
+"w": [
+"Não há anúncio, há pedido de dinheiro.",
+"Ninguém testou senha nenhuma.",
+"Não se copiou nada; ele se passou por outro.",
+"",
+"O aplicativo continua funcionando."
+],
 "b": "Segurança, engenharia social"
 },
 {
@@ -1348,7 +1971,14 @@
 "3, 1, 2."
 ],
 "c": 3,
-"k": "São incisos do art. 6º.",
+"k": "Consulta é livre acesso (3), mínimo é necessidade (2), propósito é finalidade (1).",
+"w": [
+"Necessidade não é consulta, e finalidade não é o mínimo.",
+"Necessidade não é consulta gratuita.",
+"Finalidade não é consulta gratuita.",
+"",
+"O mínimo é necessidade, não finalidade."
+],
 "b": "LGPD, art. 6º, I, III e IV"
 },
 {
@@ -1363,7 +1993,14 @@
 "3, 2, 1."
 ],
 "c": 3,
-"k": "Ransom é resgate; spy é espião; ad é anúncio.",
+"k": "Spy espiona (2), ransom sequestra (1), ad anuncia (3).",
+"w": [
+"Ransomware não espiona, e adware não sequestra.",
+"Ransomware sequestra, não espiona.",
+"Adware não sequestra arquivos.",
+"",
+"Adware anuncia, não espiona."
+],
 "b": "Malware"
 },
 {
@@ -1378,7 +2015,14 @@
 "I e III, apenas."
 ],
 "c": 0,
-"k": "I está errada: a exclusão ou o ataque podem ser sincronizados também.",
+"k": "A I é falsa: sincronizar é espelho. Apagou de um lado, some do outro.",
+"w": [
+"",
+"Inclui a I, que é falsa, e deixa a III de fora.",
+"Não podem ser as três, porque a I é falsa.",
+"A III está certa, mas a II também está.",
+"Inclui a I, que é falsa, e deixa a II de fora."
+],
 "b": "Backup"
 },
 {
@@ -1393,7 +2037,14 @@
 "O backup ajuda contra ransomware."
 ],
 "c": 2,
-"k": "O cadeado indica conexão criptografada, e golpistas também o usam.",
+"k": "O comando pede a INCORRETA. Cadeado protege o caminho, não o caráter do dono.",
+"w": [
+"Está correta: fecha as brechas conhecidas.",
+"Está correta: se uma vaza, as outras se salvam.",
+"",
+"Está correta: ele é o porteiro da rede.",
+"Está correta: você recupera sem pagar."
+],
 "b": "Boas práticas"
 },
 {
@@ -1408,7 +2059,14 @@
 "só o incremental de quinta."
 ],
 "c": 1,
-"k": "No diferencial, bastariam o completo e o último diferencial.",
+"k": "Incremental é corrente: cada dia guarda só o seu pedaço. Faltou um elo, faltou arquivo.",
+"w": [
+"Isso bastaria se fosse diferencial.",
+"",
+"Perderia tudo o que mudou na semana.",
+"Falta a base, que é o completo.",
+"Quinta tem só o que mudou na quinta."
+],
 "b": "Backup"
 },
 {
@@ -1423,7 +2081,14 @@
 "não é considerado dado pessoal."
 ],
 "c": 4,
-"k": "Se a anonimização puder ser revertida com esforços razoáveis, volta a ser dado pessoal.",
+"k": "Se ninguém consegue saber quem é, não há pessoa a proteger.",
+"w": [
+"É muito usado em pesquisas.",
+"Se identifica fácil, não está anonimizado.",
+"Encarregado é o canal de contato, não o dono.",
+"Sensível aponta alguém e pede mais cuidado.",
+""
+],
 "b": "LGPD, arts. 5º, III, e 12"
 },
 {
@@ -1438,7 +2103,14 @@
 "deveria ser pedido apenas a estrangeiros."
 ],
 "c": 3,
-"k": "Fere o princípio da necessidade e envolve dado sensível.",
+"k": "Para dar um crachá, religião não serve para nada, e ainda é sensível.",
+"w": [
+"Religião não é informação pública.",
+"O meio do pedido não resolve o excesso.",
+"Religião é sensível, não comum.",
+"",
+"Pedir só a estrangeiro ainda seria discriminar."
+],
 "b": "LGPD, arts. 5º, II, e 6º, III"
 },
 {
@@ -1453,7 +2125,14 @@
 "autenticidade, integridade e não repúdio."
 ],
 "c": 4,
-"k": "Para sigilo, é preciso também cifrar o conteúdo.",
+"k": "Prova três coisas: foi ele, ninguém mexeu, e ele não pode negar.",
+"w": [
+"Não tem relação com beleza nem economia.",
+"Assinar não esconde o conteúdo.",
+"Recuperar é com backup.",
+"É o contrário: mostra quem assinou.",
+""
+],
 "b": "Criptografia"
 },
 {
@@ -1468,7 +2147,14 @@
 "três chaves públicas iguais."
 ],
 "c": 0,
-"k": "A simétrica usa a mesma chave nas duas pontas.",
+"k": "São duas chaves: a pública tranca, a privada abre. Como caixa de correio: todos põem carta, só o dono abre.",
+"w": [
+"",
+"Uma só chave é a simétrica.",
+"Sem chave não há criptografia.",
+"Senha do Wi-Fi é outra coisa.",
+"As chaves são diferentes e só uma é pública."
+],
 "b": "Criptografia"
 },
 {
@@ -1483,7 +2169,14 @@
 "backup diferencial."
 ],
 "c": 2,
-"k": "\"Spear\" é lança: o golpe tem alvo específico.",
+"k": "Em vez de rede de pesca, é lança em um peixe só.",
+"w": [
+"Adware mostra anúncios.",
+"Isso não é nome de ataque.",
+"",
+"Força bruta testa senhas.",
+"Diferencial é tipo de backup."
+],
 "b": "Phishing"
 },
 {
@@ -1498,7 +2191,14 @@
 "informar ao titular o uso dos seus dados."
 ],
 "c": 1,
-"k": "O tratamento não pode ter fins discriminatórios ilícitos ou abusivos.",
+"k": "Usar a doença da pessoa contra ela é discriminar.",
+"w": [
+"É dado comum e necessário para agendar.",
+"",
+"Corrigir cumpre o princípio da qualidade.",
+"Apagar o que sobra respeita a necessidade.",
+"Informar cumpre a transparência."
+],
 "b": "LGPD, art. 6º, IX"
 }
 ]

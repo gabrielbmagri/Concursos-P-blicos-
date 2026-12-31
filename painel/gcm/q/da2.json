@@ -13,7 +13,14 @@
 "hierárquico."
 ],
 "c": 1,
-"k": "A definição legal está no art. 78 do Código Tributário Nacional, porque a taxa pode ter como fato gerador o exercício do poder de polícia.",
+"k": "Quando o Estado limita o que você pode fazer para proteger todo mundo, como exigir alvará ou proibir som alto, ele usa o poder de polícia. As palavras-chave são \"limitar direitos\" e \"interesse público\".",
+"w": [
+"Vinculado é o jeito de agir quando a lei não deixa escolha, não o poder de limitar direitos.",
+"",
+"Disciplinar pune servidor ou quem tem vínculo com a Administração.",
+"Regulamentar é editar decretos para detalhar a lei.",
+"Hierárquico organiza chefes e subordinados dentro da Administração."
+],
 "b": "CTN, art. 78"
 },
 {
@@ -28,7 +35,14 @@
 "disciplinar."
 ],
 "c": 4,
-"k": "O disciplinar atinge quem tem vínculo especial com a Administração (servidor, contratado, aluno). A sanção ao particular em geral é poder de polícia.",
+"k": "Quem foi punido é servidor, gente \"de dentro\" da Administração. Punir quem tem esse vínculo é poder disciplinar. Se fosse um comerciante na rua, seria poder de polícia.",
+"w": [
+"Pode haver alguma escolha na dose da pena, mas o nome do poder de punir servidor é disciplinar.",
+"Constituinte é o poder de criar ou mudar a Constituição.",
+"De polícia alcança o particular comum, sem vínculo especial.",
+"Regulamentar é fazer decretos, não aplicar punição.",
+""
+],
 "b": "Poderes administrativos"
 },
 {
@@ -43,7 +57,14 @@
 "de polícia."
 ],
 "c": 2,
-"k": "Alcança também particulares com vínculo especial, como empresas contratadas.",
+"k": "Falou em punir servidor por falta interna, é poder disciplinar. Ele também alcança quem tem contrato com a Administração.",
+"w": [
+"Regulamentar é o de editar decretos.",
+"Está perto, pois o chefe fiscaliza, mas o poder específico de punir é o disciplinar.",
+"",
+"Vinculado indica falta de margem de escolha, não punição.",
+"De polícia pune o particular comum, como o dono de um bar."
+],
 "b": "Poderes administrativos"
 },
 {
@@ -58,7 +79,14 @@
 "hierárquico."
 ],
 "c": 3,
-"k": "O decreto detalha a lei, mas não cria obrigação nova.",
+"k": "Regulamentar vem de regulamento. É o prefeito explicando, por decreto, como a lei será cumprida, sem criar obrigação nova.",
+"w": [
+"De polícia serve para limitar atividades de particulares.",
+"Judicial é o poder de julgar, do Judiciário.",
+"Disciplinar serve para punir.",
+"",
+"Hierárquico serve para comandar e distribuir tarefas."
+],
 "b": "Poderes administrativos; CF, art. 84, IV"
 },
 {
@@ -73,7 +101,14 @@
 "discricionário."
 ],
 "c": 1,
-"k": "Exemplo: conceder licença a quem cumpre todas as exigências.",
+"k": "Se a lei já decidiu tudo, o agente só cumpre: está \"amarrado\" a ela. Quem preenche os requisitos da licença, recebe a licença. Isso é poder vinculado.",
+"w": [
+"Regulamentar é o de editar decretos.",
+"",
+"Hierárquico é o de chefiar.",
+"Disciplinar é o poder de punir.",
+"Discricionário é o contrário: a lei deixa espaço para escolher."
+],
 "b": "Poderes administrativos"
 },
 {
@@ -88,7 +123,14 @@
 "legislativo."
 ],
 "c": 0,
-"k": "Discricionário não é arbitrário: há limites na lei.",
+"k": "\"Conveniência e oportunidade\" é a senha da discricionariedade. A lei dá opções, e o administrador escolhe a melhor dentro delas.",
+"w": [
+"",
+"Arbitrário é agir fora da lei, o que nunca é permitido.",
+"Judicial é o poder de julgar.",
+"Vinculado não deixa escolha nenhuma.",
+"Legislativo é o de fazer leis."
+],
 "b": "Poderes administrativos"
 },
 {
@@ -103,7 +145,14 @@
 "hierárquico."
 ],
 "c": 4,
-"k": "Permite dar ordens, fiscalizar, delegar e avocar.",
+"k": "Subordinação é ter chefe. Quem organiza essa relação de mando e obediência é o poder hierárquico.",
+"w": [
+"Judicial pertence aos juízes.",
+"De polícia se volta aos particulares.",
+"Vinculado fala da margem de escolha na lei.",
+"Regulamentar trata de decretos.",
+""
+],
 "b": "Poderes administrativos"
 },
 {
@@ -118,7 +167,14 @@
 "hierárquico."
 ],
 "c": 2,
-"k": "Limita a atividade do particular em nome da saúde coletiva.",
+"k": "O bar é um particular, e a falta de higiene põe a saúde de todos em risco. Fechar o local limita a atividade dele em favor da coletividade: poder de polícia.",
+"w": [
+"Disciplinar exigiria vínculo com a Administração, e o dono do bar não tem.",
+"Ninguém editou decreto. Houve uma medida concreta.",
+"",
+"Poder familiar é o dos pais sobre os filhos.",
+"O dono do bar não é subordinado do fiscal."
+],
 "b": "CTN, art. 78"
 },
 {
@@ -133,7 +189,14 @@
 "Código de Trânsito."
 ],
 "c": 1,
-"k": "Está no CTN porque a taxa de polícia tem esse poder como fato gerador.",
+"k": "Parece estranho, mas o conceito está no código dos tributos. O motivo é que o Município pode cobrar taxa por exercer o poder de polícia, e a lei tributária precisou explicar o que é isso (art. 78).",
+"w": [
+"O CPP trata da investigação e do processo criminal.",
+"",
+"O Código Penal define crimes e penas.",
+"O Código Civil trata das relações entre particulares.",
+"O CTB aplica o poder de polícia no trânsito, mas não traz o conceito geral."
+],
 "b": "CTN, art. 78"
 },
 {
@@ -148,7 +211,14 @@
 "excesso de poder e desvio de finalidade."
 ],
 "c": 4,
-"k": "No excesso, passa do limite da competência; no desvio, busca fim diferente do legal.",
+"k": "Abuso é o nome da família. Os dois filhos são o excesso (passou do limite) e o desvio (errou a intenção).",
+"w": [
+"São formas de desfazer um ato administrativo.",
+"São conceitos ligados à culpa da pessoa, do direito penal e civil.",
+"São formas de passar ou puxar competência.",
+"São atos pelos quais a Administração consente uma atividade.",
+""
+],
 "b": "Abuso de poder"
 },
 {
@@ -163,7 +233,14 @@
 "publicidade."
 ],
 "c": 0,
-"k": "A medida é obrigatória e pode ser imposta com uso proporcional da força.",
+"k": "Coercibilidade vem de coagir, forçar. A medida vale mesmo que a pessoa não concorde, e a força pode ser usada na medida necessária.",
+"w": [
+"",
+"Moralidade é agir com honestidade.",
+"Eficiência é buscar bons resultados.",
+"Continuidade é não parar o serviço.",
+"Publicidade é divulgar atos."
+],
 "b": "Poder de polícia, atributos"
 },
 {
@@ -178,7 +255,14 @@
 "discricionariedade."
 ],
 "c": 3,
-"k": "Exemplo: remover veículo que bloqueia uma saída de emergência.",
+"k": "\"Auto\" + \"executar\": a Administração executa por conta própria, sem pedir ao juiz antes. É o que permite guinchar o carro que tranca uma saída de emergência.",
+"w": [
+"Impessoalidade é não favorecer nem perseguir.",
+"Tipicidade é o ato corresponder a uma figura prevista em lei.",
+"Hierarquia é relação de chefia.",
+"",
+"Discricionariedade é poder escolher dentro da lei."
+],
 "b": "Poder de polícia, atributos"
 },
 {
@@ -193,7 +277,14 @@
 "cobrar tributos sem previsão legal, se houver urgência."
 ],
 "c": 2,
-"k": "Ordenar, coordenar, controlar e corrigir são expressões da hierarquia.",
+"k": "Chefe distribui o trabalho e confere se foi feito. É isso que a hierarquia permite.",
+"w": [
+"Crime é julgado por juiz.",
+"Lei municipal é feita pela Câmara.",
+"",
+"Cidadão na rua não é subordinado de ninguém ali.",
+"Tributo sem lei é proibido, com ou sem urgência."
+],
 "b": "Doutrina"
 },
 {
@@ -208,7 +299,14 @@
 "de polícia."
 ],
 "c": 0,
-"k": "O poder disciplinar pune quem tem vínculo com a Administração.",
+"k": "Servidor faltou, teve processo, pôde se defender e foi suspenso. Punição de quem é \"de casa\" é poder disciplinar.",
+"w": [
+"",
+"Quem puniu foi a Administração, não um juiz.",
+"Constituinte cria ou altera a Constituição.",
+"Regulamentar é editar decreto.",
+"De polícia é para o particular comum."
+],
 "b": "Doutrina"
 },
 {
@@ -223,7 +321,14 @@
 "de polícia."
 ],
 "c": 4,
-"k": "É limitação de direito individual em favor do interesse coletivo.",
+"k": "Circular é um direito seu, mas naquele trecho ele foi limitado para a obra acontecer com segurança. Limitar direito pelo bem de todos é poder de polícia.",
+"w": [
+"Ninguém está sendo punido como servidor.",
+"Os motoristas não são subordinados do Município.",
+"É uma medida concreta na rua, não um decreto.",
+"Nada muda na Constituição.",
+""
+],
 "b": "CTN, art. 78"
 },
 {
@@ -238,7 +343,14 @@
 "apenas a prisão de criminosos."
 ],
 "c": 1,
-"k": "A prática do ato ou a abstenção de fato é regulada em razão do interesse público.",
+"k": "O art. 78 é amplo de propósito: fala em \"direito, interesse ou liberdade\". Por isso o poder de polícia aparece em obra, comércio, trânsito, saúde e muito mais.",
+"w": [
+"Salário de servidor não tem relação com o tema.",
+"",
+"Armas são só um exemplo entre muitos.",
+"O trânsito é uma das áreas, não a única.",
+"Prender criminoso não é o foco da polícia administrativa."
+],
 "b": "CTN, art. 78"
 },
 {
@@ -253,7 +365,14 @@
 "particular do agente."
 ],
 "c": 2,
-"k": "É o que diz o art. 78 do CTN.",
+"k": "O poder de polícia só se justifica para proteger a coletividade: segurança, saúde, ordem, sossego. O motivo é sempre o interesse público.",
+"w": [
+"Não serve para defender uma categoria.",
+"Não serve para favorecer empresas.",
+"",
+"Uso político também é desvio.",
+"Se for para o agente, vira desvio de finalidade."
+],
 "b": "CTN, art. 78"
 },
 {
@@ -268,7 +387,14 @@
 "poder hierárquico."
 ],
 "c": 3,
-"k": "O dono não tem vínculo especial com a Administração. Por isso, não é poder disciplinar.",
+"k": "O dono do terreno é um particular comum, e o lixo prejudica os vizinhos. A multa limita o uso da propriedade pelo bem de todos: poder de polícia.",
+"w": [
+"Aplicar multa não é editar decreto.",
+"Disciplinar exige vínculo com a Administração.",
+"Nenhum poder age sem lei.",
+"",
+"O dono não é subordinado do Município."
+],
 "b": "CTN, art. 78"
 },
 {
@@ -283,7 +409,14 @@
 "finalidade."
 ],
 "c": 0,
-"k": "Excesso: vai além da competência. Desvio: foge da finalidade.",
+"k": "Excesso é ir além do que se pode. E \"o que se pode\" chama-se competência. Então é ela que fica ferida.",
+"w": [
+"",
+"Forma é o modo de fazer o ato.",
+"Objeto é o que o ato produz.",
+"Motivo é o fato e a lei que justificam o ato.",
+"Finalidade é o elemento ferido no desvio."
+],
 "b": "Lei 4.717/1965, art. 2º"
 },
 {
@@ -298,7 +431,14 @@
 "competência."
 ],
 "c": 3,
-"k": "O agente é competente, mas usa o poder para fim diverso do previsto.",
+"k": "O próprio nome entrega: desvio DE FINALIDADE. A autoridade é competente, mas mira o alvo errado.",
+"w": [
+"O conteúdo pode até ser permitido. Errada é a intenção.",
+"O problema não é o modo como o ato foi feito.",
+"Sujeito é outro nome para quem pratica, e ele era competente.",
+"",
+"Competência é ferida no excesso de poder."
+],
 "b": "Lei 4.717/1965, art. 2º, parágrafo único, \"e\""
 },
 {
@@ -313,7 +453,14 @@
 "definir formulários."
 ],
 "c": 1,
-"k": "O regulamento serve à lei: não a contraria nem a ultrapassa.",
+"k": "O decreto pode explicar, organizar e detalhar. O que ele não pode é ir contra a lei que deveria servir.",
+"w": [
+"Detalhar prazos é papel do decreto.",
+"",
+"Organizar o procedimento é a razão de existir do decreto.",
+"Dizer qual setor cuida do assunto é organização.",
+"Definir formulários também é detalhe permitido."
+],
 "b": "CF, art. 84, IV"
 },
 {
@@ -328,7 +475,14 @@
 "agir sem nenhuma lei."
 ],
 "c": 2,
-"k": "Discricionário não é arbitrário.",
+"k": "A lei abre algumas portas, e o agente escolhe qual usar. Ele tem liberdade, mas só entre as portas que a lei abriu.",
+"w": [
+"Amizade fere a impessoalidade.",
+"Punição sempre precisa de motivo.",
+"",
+"Toda escolha deve buscar o interesse público.",
+"Sem lei, não há discricionariedade, há arbítrio."
+],
 "b": "Doutrina"
 },
 {
@@ -343,7 +497,14 @@
 "agir fora ou contra a lei."
 ],
 "c": 4,
-"k": "O ato arbitrário é sempre ilegal.",
+"k": "Arbitrário é quem age pela própria vontade, passando por cima da lei. Por isso o ato arbitrário é sempre ilegal.",
+"w": [
+"Isso é discricionariedade, que é permitida.",
+"Cumprir ato vinculado é obedecer à lei.",
+"Delegar o que é permitido é regular.",
+"Fiscalizar cumprindo ordem legal é trabalho normal.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -358,7 +519,14 @@
 "hierarquia interna."
 ],
 "c": 1,
-"k": "O consentimento verifica se o particular pode exercer a atividade.",
+"k": "O bar só abre depois que o Município confere e diz \"pode\". Esse \"pode\" é o consentimento de polícia.",
+"w": [
+"Não há servidor sendo punido.",
+"",
+"Improbidade é ato desonesto de agente público.",
+"Desapropriar é tomar o bem mediante indenização.",
+"O dono do bar não é subordinado."
+],
 "b": "Doutrina"
 },
 {
@@ -373,7 +541,14 @@
 "investiga homicídio com exclusividade."
 ],
 "c": 2,
-"k": "O STF, no Tema 472, reconheceu a possibilidade de atuação administrativa das guardas.",
+"k": "Conferir se as regras da cidade são cumpridas, como comércio e uso do espaço público, é poder de polícia administrativa. A guarda pode fazer isso com base em lei.",
+"w": [
+"Julgar em tribunal é função do Judiciário.",
+"Lei de trânsito nacional é da União.",
+"",
+"Punir colega é poder disciplinar, e cabe à autoridade competente.",
+"Homicídio é investigado pela Polícia Civil."
+],
 "b": "STF, Tema 472"
 },
 {
@@ -388,7 +563,14 @@
 "policial."
 ],
 "c": 3,
-"k": "Regulamentar é a espécie ligada à fiel execução das leis.",
+"k": "Decreto é uma norma, por isso o poder também se chama normativo. O regulamentar é a parte dele que detalha leis.",
+"w": [
+"O Moderador existiu no Império.",
+"Punir não é editar decreto.",
+"Disciplinar é punir quem tem vínculo.",
+"",
+"O poder de polícia limita direitos de particulares."
+],
 "b": "CF, art. 84, IV"
 },
 {
@@ -403,7 +585,14 @@
 "permitido por hierarquia."
 ],
 "c": 0,
-"k": "A ampla defesa vale também no processo administrativo.",
+"k": "A Constituição garante ampla defesa em qualquer processo, também no administrativo. Punir sem ouvir é ilegal, seja grande ou pequena a falta.",
+"w": [
+"",
+"Não é decisão livre: é um direito do servidor.",
+"Falta leve também exige defesa.",
+"Na urgência, cabe medida provisória, não punição sem defesa.",
+"Ser chefe não autoriza punir sem ouvir."
+],
 "b": "CF, art. 5º, LV"
 },
 {
@@ -418,7 +607,14 @@
 "território do Município."
 ],
 "c": 4,
-"k": "Cada ente exerce o poder de polícia no que é de sua competência e no seu território.",
+"k": "A lei de Angra vale em Angra. O poder de polícia municipal vai até a divisa do Município.",
+"w": [
+"O agente atua em todo o Município, não só no seu bairro.",
+"Vai muito além do prédio da Prefeitura.",
+"O Estado inteiro é alcance do poder estadual.",
+"O país inteiro é alcance da União.",
+""
+],
 "b": "CF, art. 30, I"
 },
 {
@@ -433,7 +629,14 @@
 "incompetência."
 ],
 "c": 2,
-"k": "A autoridade era competente, mas usou o ato para fim diverso do previsto. Remoção não é punição. Excesso de poder ocorre quando se ultrapassa a competência.",
+"k": "O secretário podia remover servidores. O problema é o motivo escondido: castigar um desafeto. Quando a autoridade é competente, mas usa o ato para outro fim, há desvio de finalidade.",
+"w": [
+"Excesso é passar do limite da competência. Aqui ele tinha competência para remover.",
+"O caso não fala de erro no jeito de fazer o ato.",
+"",
+"Remover um servidor é algo possível. O errado foi o objetivo.",
+"Pela mesma razão, não falta competência."
+],
 "b": "Lei 4.717/1965, art. 2º, parágrafo único, e"
 },
 {
@@ -448,7 +651,14 @@
 "pratica ato sem motivação escrita."
 ],
 "c": 3,
-"k": "Excesso é vício de competência; desvio é vício de finalidade.",
+"k": "Excesso lembra \"passar da conta\": o agente vai além do que sua competência permite. Já no desvio, ele fica dentro da competência, mas com a intenção errada.",
+"w": [
+"Cumprir ordem legal é agir certo.",
+"Falta de publicação é problema de publicidade ou eficácia.",
+"Interesse pessoal dentro da competência é desvio de finalidade.",
+"",
+"Falta de motivação é vício de forma, não excesso."
+],
 "b": "Direito Administrativo, abuso de poder"
 },
 {
@@ -463,7 +673,14 @@
 "hierarquia, disciplina e obediência."
 ],
 "c": 0,
-"k": "É a lista do edital. A discricionariedade é a regra, mas há atos de polícia vinculados, como a licença para construir.",
+"k": "Grave a sigla DAC: Discricionariedade (escolher dentro da lei), Autoexecutoriedade (agir sem ir ao juiz) e Coercibilidade (impor mesmo sem concordância).",
+"w": [
+"",
+"A regra no poder de polícia é a discricionariedade, e as outras palavras não são atributos.",
+"São elementos do ato administrativo, não atributos do poder de polícia.",
+"São princípios do art. 37, o LIMPE.",
+"São ideias ligadas aos poderes hierárquico e disciplinar."
+],
 "b": "Poder de polícia, atributos"
 },
 {
@@ -478,7 +695,14 @@
 "ordem de polícia, consentimento, fiscalização e sanção."
 ],
 "c": 4,
-"k": "Nem todo ciclo tem consentimento ou sanção. O STJ e o STF usam essas fases para discutir o que pode ser delegado a entidades privadas.",
+"k": "Siga uma feira do começo ao fim: a lei cria a regra (ordem), o Município dá o alvará (consentimento), o fiscal confere (fiscalização) e, se houver erro, vem a multa (sanção).",
+"w": [
+"Investigação, denúncia e sentença são do caminho penal.",
+"Só a sanção pertence ao ciclo. Falta a ordem, o consentimento e a fiscalização.",
+"Julgamento e recurso são de processo, e faltou a ordem, que vem primeiro.",
+"Licitação, contrato e pagamento são de contratações públicas.",
+""
+],
 "b": "Poder de polícia, ciclo"
 },
 {
@@ -493,7 +717,14 @@
 "de polícia, que depende de aprovação prévia da Câmara Municipal."
 ],
 "c": 2,
-"k": "O decreto de execução dá fiel cumprimento à lei. Criar obrigação nova sem base legal extrapola o poder regulamentar.",
+"k": "A lei diz o que fazer, e o decreto explica como. Esse detalhamento é o poder regulamentar. O limite é claro: o decreto não pode contrariar a lei nem inventar obrigação nova.",
+"w": [
+"Hierárquico trata de chefia, e decreto de execução não inova na ordem jurídica.",
+"Disciplinar pune quem tem vínculo com a Administração, não todos os moradores.",
+"",
+"Fazer lei é papel do Legislativo. O prefeito só regulamenta.",
+"Decreto regulamentar não precisa de aprovação prévia da Câmara."
+],
 "b": "CF, art. 84, IV (por simetria)"
 },
 {
@@ -508,7 +739,14 @@
 "vinculado."
 ],
 "c": 0,
-"k": "A hierarquia existe dentro da mesma pessoa jurídica. Não há hierarquia entre Município e autarquia, nem entre os Poderes.",
+"k": "Todos os verbos são de chefe: dar ordens, coordenar, fiscalizar a equipe, passar e puxar tarefas. Isso é poder hierárquico, que existe dentro da mesma pessoa jurídica.",
+"w": [
+"",
+"Disciplinar é só o poder de punir faltas.",
+"De polícia limita direitos de particulares.",
+"Regulamentar é editar decretos.",
+"Vinculado se refere à falta de escolha na lei."
+],
 "b": "Poderes administrativos"
 },
 {
@@ -523,7 +761,14 @@
 "punir o servidor que descumpre ordem."
 ],
 "c": 0,
-"k": "Chamar para si é avocar. A delegação não exige subordinação.",
+"k": "Delegar é passar para frente: outra pessoa exerce uma parte da sua competência. Nem precisa ser subordinado, e você continua podendo pegar de volta.",
+"w": [
+"",
+"Chamar para si é avocar, o movimento contrário.",
+"Criar pessoa jurídica é descentralizar.",
+"Desfazer ato ilegal é anular.",
+"Punir servidor é poder disciplinar."
+],
 "b": "Lei 9.784/1999, arts. 12 a 15"
 },
 {
@@ -538,7 +783,14 @@
 "transferir a competência a órgão de outro Município."
 ],
 "c": 2,
-"k": "É medida excepcional, justificada por motivos relevantes.",
+"k": "Avocar é puxar: o chefe chama para si uma tarefa do órgão de baixo. É exceção, por tempo limitado e com motivo relevante.",
+"w": [
+"Atos normativos nem podem ser delegados.",
+"Só o Legislativo revoga a lei.",
+"",
+"Competência é irrenunciável.",
+"Passar competência a outro é delegar."
+],
 "b": "Lei 9.784/1999, art. 15"
 },
 {
@@ -553,7 +805,14 @@
 "a conferência de material."
 ],
 "c": 1,
-"k": "Também não se delegam a decisão de recursos e matérias de competência exclusiva.",
+"k": "Memorize os três indelegáveis com CENORA: Competência Exclusiva, atos NOrmativos e Recursos Administrativos. Tarefas de rotina podem ser delegadas.",
+"w": [
+"Assinar ofício de rotina é tarefa simples, delegável.",
+"",
+"Cuidar da escala também pode ser delegado.",
+"Atender ao público não está na lista de proibições.",
+"Conferir material é atividade comum de apoio."
+],
 "b": "Lei 9.784/1999, art. 13"
 },
 {
@@ -568,7 +827,14 @@
 "a fiscalização de polícia."
 ],
 "c": 3,
-"k": "Sem norma não há poder de polícia válido.",
+"k": "Tudo começa com a regra. Antes de dar alvará, fiscalizar ou multar, alguém precisa ter dito o que pode e o que não pode. Essa primeira fase é a ordem de polícia.",
+"w": [
+"Sanção é a última fase, a punição.",
+"\"Revisão\" não existe no ciclo de polícia.",
+"Consentimento é o alvará, que vem depois da regra.",
+"",
+"Fiscalização confere se a regra está sendo cumprida."
+],
 "b": "Ciclo de polícia"
 },
 {
@@ -583,7 +849,14 @@
 "consentimento."
 ],
 "c": 4,
-"k": "Licença e autorização são formas de consentimento.",
+"k": "O alvará é o Município dizendo \"pode\". Dizer que pode é consentir. Por isso, licença e autorização estão na fase do consentimento.",
+"w": [
+"Ordem é a norma que criou a exigência do alvará.",
+"Fiscalizar é conferir depois se a feira segue as regras.",
+"Sanção é a punição por descumprir.",
+"Apurar crime é polícia judiciária.",
+""
+],
 "b": "Ciclo de polícia"
 },
 {
@@ -598,7 +871,14 @@
 "fiscalização."
 ],
 "c": 4,
-"k": "Verifica o cumprimento da ordem e das condições do consentimento.",
+"k": "Os agentes estão conferindo. Ver se o alvará existe e se os limites são respeitados é fiscalizar.",
+"w": [
+"A ordem é a regra, criada antes.",
+"Ainda não houve punição.",
+"Fazer lei é do Legislativo e corresponde à ordem.",
+"O consentimento já aconteceu quando o alvará foi dado.",
+""
+],
 "b": "Ciclo de polícia"
 },
 {
@@ -613,7 +893,14 @@
 "delegação."
 ],
 "c": 0,
-"k": "É a última fase do ciclo.",
+"k": "A regra existia, foi descumprida e veio a consequência. A multa é a punição, ou seja, a sanção, última fase do ciclo.",
+"w": [
+"",
+"Consentimento é o alvará.",
+"Fiscalização é a conferência, que acontece antes da multa.",
+"Ordem é a regra em si.",
+"Delegação é passar competência, não é fase do ciclo."
+],
 "b": "Ciclo de polícia"
 },
 {
@@ -628,7 +915,14 @@
 "todas as quatro, em qualquer caso."
 ],
 "c": 3,
-"k": "Nem toda atividade precisa de alvará, e nem sempre há infração a punir.",
+"k": "Sem regra não há o que cobrar, e sem conferir a regra não funciona. Por isso ordem e fiscalização nunca faltam. Já alvará nem toda atividade exige, e punição só aparece se houver infração.",
+"w": [
+"A sanção só existe se alguém descumprir.",
+"São justamente as duas que podem faltar.",
+"O consentimento só aparece quando a atividade exige alvará.",
+"",
+"O ciclo pode existir sem alvará e sem multa."
+],
 "b": "Ciclo de polícia"
 },
 {
@@ -643,7 +937,14 @@
 "autoriza o agente a tomar o dinheiro do infrator."
 ],
 "c": 2,
-"k": "A multa é exigível, mas não autoexecutória: é a exceção clássica.",
+"k": "A Administração pode aplicar a multa sozinha, mas não pode pegar o dinheiro à força. Se a pessoa não paga, é preciso cobrar na Justiça. É a exceção clássica à autoexecutoriedade.",
+"w": [
+"Não existe prisão por dívida de multa administrativa.",
+"A lei não prevê essa troca por trabalho.",
+"",
+"A multa não some em trinta dias.",
+"Tirar dinheiro da pessoa à força seria ilegal, e até crime."
+],
 "b": "Poder de polícia, autoexecutoriedade"
 },
 {
@@ -658,7 +959,14 @@
 "somente servidores públicos."
 ],
 "c": 1,
-"k": "A polícia judiciária é que se volta às pessoas, na apuração de crimes.",
+"k": "A polícia administrativa olha para o que existe e o que se faz: a obra, o comércio, o carro, o barulho. Por isso incide sobre bens, direitos e atividades.",
+"w": [
+"Buscar pessoas por crimes é da polícia judiciária.",
+"",
+"Contratos são só uma parte da atuação administrativa.",
+"Alcança também bens particulares, como um muro que ameaça cair.",
+"Servidores são alcançados pelo poder disciplinar."
+],
 "b": "Polícia administrativa"
 },
 {
@@ -673,7 +981,14 @@
 "proibida aos Municípios."
 ],
 "c": 0,
-"k": "Prevenir é a marca, mas multa e interdição também são dela.",
+"k": "A ideia é evitar o problema antes que aconteça, com regras e fiscalização. Mas, se alguém descumpre, ela também reprime, com multa ou interdição.",
+"w": [
+"",
+"Apurar crimes é da polícia judiciária.",
+"É função administrativa, não do Judiciário.",
+"Vários órgãos exercem, como vigilância sanitária, trânsito e posturas.",
+"Municípios exercem, sim, nos assuntos locais."
+],
 "b": "Polícia administrativa"
 },
 {
@@ -688,7 +1003,14 @@
 "o espaço aéreo."
 ],
 "c": 3,
-"k": "Decorre da competência para assuntos de interesse local.",
+"k": "Pense no que afeta a vida da cidade: loja, barulho, calçada, obra. O Município cuida do interesse local, e é aí que ele exerce o poder de polícia.",
+"w": [
+"Partidos e eleições ficam com a Justiça Eleitoral.",
+"Fronteira nacional é assunto da União.",
+"Passaporte é da Polícia Federal.",
+"",
+"Espaço aéreo é da União."
+],
 "b": "CF, art. 30, I; CTN, art. 78"
 },
 {
@@ -703,7 +1025,14 @@
 "podem exercer poder de polícia de trânsito, inclusive multar."
 ],
 "c": 4,
-"k": "Tese do Tema 472: o poder de polícia de trânsito não é exclusivo da polícia.",
+"k": "O STF entendeu que fiscalizar o trânsito é poder de polícia administrativa, e esse poder não é exclusivo da Polícia Militar. A guarda pode fiscalizar e multar, dentro da competência do Município.",
+"w": [
+"Lavrar o auto de infração também está incluído.",
+"A guarda atua nas vias do Município. Rodovia federal é, em regra, da PRF.",
+"O STF afastou justamente essa exclusividade.",
+"Não existe esse limite a pedestres.",
+""
+],
 "b": "STF, RE 658.570 (Tema 472)"
 },
 {
@@ -718,7 +1047,14 @@
 "desvio de finalidade."
 ],
 "c": 1,
-"k": "Ele tinha competência, mas foi além dela.",
+"k": "O chefe podia punir, mas só até a advertência. Ao suspender, passou do limite. Foi além da competência: excesso de poder.",
+"w": [
+"Não foi regular, porque a lei não lhe dava essa pena.",
+"",
+"Punir servidor é disciplinar, não de polícia.",
+"Ninguém transferiu competência a ele.",
+"No desvio, a intenção é que está errada. O caso só mostra que ele passou do limite."
+],
 "b": "Abuso de poder"
 },
 {
@@ -733,7 +1069,14 @@
 "poder regulamentar."
 ],
 "c": 2,
-"k": "O ato parece legal, mas o fim é pessoal.",
+"k": "O prefeito pode desapropriar, mas pelo interesse público. Usar esse poder para prejudicar um adversário troca o fim público por um fim pessoal: desvio de finalidade.",
+"w": [
+"Houve ação, não omissão.",
+"Perseguir adversário nunca é uso regular.",
+"",
+"Ele tinha competência, então não ultrapassou o limite.",
+"Desapropriar não é editar regulamento."
+],
 "b": "Abuso de poder"
 },
 {
@@ -748,7 +1091,14 @@
 "é válido, se publicado no Boletim Oficial."
 ],
 "c": 1,
-"k": "O regulamento explica a lei, não a substitui.",
+"k": "O decreto é ajudante da lei. Se ele cria um dever que a lei não previu, saiu do seu papel, e ninguém é obrigado a cumprir o que não vem de lei.",
+"w": [
+"Ser eleito não dá ao prefeito poder de legislar sozinho.",
+"",
+"Não existe esse prazo de validade para decreto ilegal.",
+"É ilegal com ou sem multa.",
+"Publicar não conserta a ilegalidade."
+],
 "b": "CF, arts. 5º, II, e 84, IV"
 },
 {
@@ -763,7 +1113,14 @@
 "o servidor estável da prefeitura."
 ],
 "c": 0,
-"k": "O particular comum se sujeita ao poder de polícia.",
+"k": "O poder disciplinar pune quem tem ligação especial com a Administração. O cidadão comum na rua não tem. Se ele errar, a resposta vem pelo poder de polícia.",
+"w": [
+"",
+"Comissionado também é servidor e pode ser punido.",
+"Quem está em estágio probatório já é servidor.",
+"O contrato cria o vínculo especial, então a empresa é alcançada.",
+"Estável também responde por faltas."
+],
 "b": "Poder disciplinar"
 },
 {
@@ -778,7 +1135,14 @@
 "adequada e não mais gravosa que o necessário."
 ],
 "c": 4,
-"k": "Fechar um comércio por falha leve e sanável, por exemplo, pode ser desproporcional.",
+"k": "A medida precisa resolver o problema sem exagero. Se uma advertência resolve, não se fecha a loja.",
+"w": [
+"Vontade pessoal não é critério.",
+"Punir demais \"para dar exemplo\" é desproporcional.",
+"Situações diferentes pedem respostas diferentes.",
+"O poder de polícia, em regra, não depende de juiz.",
+""
+],
 "b": "Poder de polícia, limites"
 },
 {
@@ -793,7 +1157,14 @@
 "a dispensa de qualquer lei para agir contra o particular."
 ],
 "c": 0,
-"k": "Coercibilidade: impor. Autoexecutoriedade: executar sem ordem judicial prévia.",
+"k": "Separe assim: coercibilidade é IMPOR, mesmo que a pessoa não queira. Autoexecutoriedade é EXECUTAR, sem passar pelo juiz antes.",
+"w": [
+"",
+"Escolher o momento é discricionariedade.",
+"A presunção de legitimidade é outro atributo, e nem é absoluta.",
+"Sempre cabe recurso e controle judicial.",
+"Nenhum atributo dispensa a lei."
+],
 "b": "Doutrina"
 },
 {
@@ -808,7 +1179,14 @@
 "a imprescritibilidade."
 ],
 "c": 3,
-"k": "A Administração executa a medida por seus meios, sem ir antes ao Judiciário.",
+"k": "O enunciado destaca \"sem ordem judicial\". A guarda decidiu e executou por conta própria, com base na lei. Isso é autoexecutoriedade.",
+"w": [
+"O caso não discute delegação.",
+"Vinculação ao edital é regra de concurso e licitação.",
+"Não há relação de chefia com o vendedor.",
+"",
+"Imprescritível é o que não perde prazo, e isso não aparece aqui."
+],
 "b": "Doutrina"
 },
 {
@@ -823,7 +1201,14 @@
 "válida, pela urgência, com registro e controle posterior."
 ],
 "c": 4,
-"k": "A urgência justifica a medida imediata; a defesa é garantida depois.",
+"k": "O muro pode cair em alguém agora. Esperar processo ou juiz seria perigoso. O agente isola a área já, registra o que fez, e o dono se defende depois.",
+"w": [
+"O registro é indispensável para permitir o controle.",
+"A defesa existe, só que fica para depois.",
+"Na urgência, a Administração age sem ordem judicial.",
+"Outros agentes competentes também podem isolar a área.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -838,7 +1223,14 @@
 "recai sobre bens e atividades econômicas."
 ],
 "c": 2,
-"k": "Administrativa: bens, direitos e atividades. Judiciária: apura infrações penais (Polícia Civil e Federal).",
+"k": "Judiciária lembra Judiciário: ela apura crimes para levar o caso à Justiça e, por isso, mira pessoas. É o trabalho das Polícias Civil e Federal.",
+"w": [
+"Alvará e posturas são da polícia administrativa.",
+"Secretaria de urbanismo exerce polícia administrativa.",
+"",
+"Ela age, em geral, depois do crime.",
+"Bens e atividades são alvo da administrativa."
+],
 "b": "CF, art. 144, §§ 1º e 4º"
 },
 {
@@ -853,7 +1245,14 @@
 "só pode ser exercida pela Polícia Militar."
 ],
 "c": 0,
-"k": "O STF decidiu que o poder de polícia de trânsito não é exclusivo das polícias.",
+"k": "Trânsito é poder de polícia administrativa, e o STF disse que ele não pertence só às polícias. Com a competência do Município, a guarda pode fiscalizar e multar.",
+"w": [
+"",
+"O CTB já dá competência aos Municípios. Não é preciso uma lei para cada um.",
+"O CTB divide a competência, e o Município também tem a sua.",
+"Multar motorista é limitar particular, então é poder de polícia.",
+"A PM não tem exclusividade, segundo o Tema 472."
+],
 "b": "STF, Tema 472; CTB, art. 24"
 },
 {
@@ -868,7 +1267,14 @@
 "convalidação."
 ],
 "c": 2,
-"k": "A avocação é excepcional e temporária, e decorre da hierarquia.",
+"k": "\"Chamar para si\" é avocar. O superior puxa a decisão, com motivo relevante e por pouco tempo.",
+"w": [
+"Desconcentrar é dividir tarefas entre órgãos.",
+"Não houve excesso, porque a avocação é permitida em lei.",
+"",
+"Delegar é o caminho inverso: passar a decisão a outro.",
+"Convalidar é corrigir um ato com defeito."
+],
 "b": "Lei 9.784/1999, art. 15"
 },
 {
@@ -883,7 +1289,14 @@
 "por ele, o delegado."
 ],
 "c": 4,
-"k": "As decisões tomadas por delegação consideram-se editadas pelo delegado.",
+"k": "Quem assina responde. Se o delegado (aquele que recebeu a delegação) praticou o ato, o ato é dele, e não de quem delegou.",
+"w": [
+"O Judiciário não participa.",
+"O prefeito não é autor de todo ato municipal.",
+"O delegante só passou o exercício da competência.",
+"O ato já vale, sem precisar de confirmação.",
+""
+],
 "b": "Lei 9.784/1999, art. 14, § 3º"
 },
 {
@@ -898,7 +1311,14 @@
 "apenas com concordância do delegado."
 ],
 "c": 1,
-"k": "É a regra da Lei do Processo Administrativo Federal, usada como referência.",
+"k": "Quem empresta pode pedir de volta quando quiser. O delegante continua dono da competência e revoga a delegação a qualquer momento.",
+"w": [
+"Não precisa esperar o fim do mandato.",
+"",
+"A própria autoridade que delegou revoga, sem ir ao juiz.",
+"A lei não prevê esse prazo.",
+"O delegado não precisa concordar."
+],
 "b": "Lei 9.784/1999, art. 14, § 2º"
 },
 {
@@ -913,7 +1333,14 @@
 "permitida, se for por escrito."
 ],
 "c": 3,
-"k": "São indelegáveis: atos normativos, decisão de recursos e matérias de competência exclusiva.",
+"k": "Julgar recurso está na lista do que não se delega (CENORA: competência exclusiva, normativos e recursos). Se pudesse, a pessoa recorreria e o caso acabaria com alguém de nível menor.",
+"w": [
+"A conclusão está certa, mas o motivo não: a delegação pode ser feita por ato administrativo.",
+"Ter hierarquia não libera o que a lei proíbe.",
+"Nem por trinta dias. A proibição é total.",
+"",
+"A forma escrita não resolve a proibição."
+],
 "b": "Lei 9.784/1999, art. 13, II"
 },
 {
@@ -928,7 +1355,14 @@
 "regulamentar, e a negativa é norma."
 ],
 "c": 0,
-"k": "Cumpridos os requisitos, há direito ao ato. A recusa pessoal também é desvio.",
+"k": "O cidadão cumpriu tudo. Então a lei não deixa escolha: a licença deve sair. Negar por antipatia é ilegal e ainda mostra desvio de finalidade.",
+"w": [
+"",
+"Licença não depende da vontade do servidor.",
+"O cidadão não é servidor nem cometeu falta.",
+"Não existe chefia entre eles.",
+"Negar um pedido não é editar norma."
+],
 "b": "Doutrina"
 },
 {
@@ -943,7 +1377,14 @@
 "disciplinar, pelo vínculo contratual."
 ],
 "c": 4,
-"k": "O vínculo especial, como o contrato, atrai o poder disciplinar.",
+"k": "A empresa assinou contrato com o Município e aceitou suas regras. Esse laço especial faz a multa contratual ser poder disciplinar.",
+"w": [
+"Contrato não tem relação com poder constituinte.",
+"Ela é particular, mas não um particular comum: tem contrato.",
+"Existir norma não torna a punição regulamentar.",
+"Contratada não é subordinada. Não há hierarquia.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -958,7 +1399,14 @@
 "regulamentar, por haver regimento."
 ],
 "c": 1,
-"k": "O poder disciplinar alcança servidores e particulares com vínculo especial, como alunos e contratados.",
+"k": "O aluno está dentro da escola pública e segue suas regras internas. Há um vínculo especial, então a suspensão é poder disciplinar.",
+"w": [
+"Ser menor não o torna subordinado hierárquico.",
+"",
+"O que define é o vínculo, não o dano.",
+"Tutela é o controle sobre entidades da indireta.",
+"O regimento é a regra, mas aplicar a punição é disciplinar."
+],
 "b": "Doutrina"
 },
 {
@@ -973,7 +1421,14 @@
 "motivação."
 ],
 "c": 2,
-"k": "O pagamento forçado depende, em regra, de cobrança judicial. É a exceção clássica à autoexecutoriedade.",
+"k": "Exigir é cobrar. Executar é fazer cumprir à força. A Administração exige a multa, mas não pode arrancar o dinheiro sozinha. Falta a executoriedade.",
+"w": [
+"Ela tem finalidade pública: desestimular a infração.",
+"A multa precisa ter base legal.",
+"",
+"A autoridade que multa é competente.",
+"A multa deve ser motivada."
+],
 "b": "Doutrina"
 },
 {
@@ -988,7 +1443,14 @@
 "hierarquia da medida."
 ],
 "c": 3,
-"k": "A medida deve ser necessária, proporcional e adequada. Sem perturbação, não há o que restringir.",
+"k": "Volume permitido, ninguém reclamou, nenhuma infração. Então não havia o que corrigir. Agir quando não é preciso fere a necessidade.",
+"w": [
+"O caso não envolve delegação.",
+"Não se trata de cobrar dinheiro.",
+"O defeito não está na falta de papel, e sim em agir sem razão.",
+"",
+"Não há questão de chefia."
+],
 "b": "CTN, art. 78, parágrafo único"
 },
 {
@@ -1003,7 +1465,14 @@
 "com aprovação da imprensa."
 ],
 "c": 0,
-"k": "O parágrafo único do art. 78 acrescenta que, na atividade discricionária, não pode haver abuso ou desvio de poder.",
+"k": "O CTN lista: órgão competente, limites da lei e processo legal. É o processo que dá à pessoa a chance de se defender.",
+"w": [
+"",
+"O prefeito não precisa estar presente.",
+"Taxa não é condição para o exercício ser regular.",
+"Sindicato não participa.",
+"A imprensa não aprova atos."
+],
 "b": "CTN, art. 78, parágrafo único"
 },
 {
@@ -1018,7 +1487,14 @@
 "imposto novo."
 ],
 "c": 2,
-"k": "A Constituição autoriza a cobrança de taxa em razão do exercício do poder de polícia.",
+"k": "Fiscalizar custa dinheiro, e quem dá causa paga. A Constituição permite cobrar taxa pelo exercício do poder de polícia, como a taxa do alvará.",
+"w": [
+"Contribuição sindical vai para sindicatos.",
+"Salário é pago por trabalho.",
+"",
+"Pena criminal vem do Judiciário.",
+"Imposto não depende de uma atividade voltada ao contribuinte."
+],
 "b": "CF, art. 145, II; CTN, art. 77"
 },
 {
@@ -1033,7 +1509,14 @@
 "dispõe sobre organização da Administração, sem aumento de despesa."
 ],
 "c": 4,
-"k": "Também permite extinguir cargos ou funções vagos. Não pode criar nem extinguir órgãos.",
+"k": "É um decreto que não precisa de lei antes, mas só em casos estreitos: organizar a Administração, sem gastar mais nem criar ou extinguir órgão, e extinguir cargos vagos.",
+"w": [
+"Criar cargos e secretarias com despesa exige lei.",
+"Ele só vale para os casos do art. 84, VI.",
+"Tributo exige lei, mesmo na calamidade.",
+"Pena só muda por lei federal.",
+""
+],
 "b": "CF, art. 84, VI"
 },
 {
@@ -1048,7 +1531,14 @@
 "disciplinar."
 ],
 "c": 1,
-"k": "Organizar o trabalho dos subordinados é função típica da hierarquia.",
+"k": "O comandante está organizando a equipe dele: quem patrulha, quando e onde. Comandar subordinados é poder hierárquico.",
+"w": [
+"De polícia se dirige aos particulares na rua.",
+"",
+"Constituinte trata da Constituição.",
+"Tributário é cobrar tributos.",
+"Disciplinar seria punir alguém, e a escala não é punição."
+],
 "b": "Doutrina"
 },
 {
@@ -1063,7 +1553,14 @@
 "é válida, se a falta foi leve."
 ],
 "c": 3,
-"k": "O poder é também dever: conhecida a falta, a apuração é obrigatória.",
+"k": "O chefe que descobre uma falta não escolhe se vai apurar: ele é obrigado. Fechar os olhos por amizade é ilegal.",
+"w": [
+"Punir pode ter dose, mas apurar é dever.",
+"A ilegalidade existe mesmo sem prejuízo financeiro.",
+"Não há discricionariedade para ignorar a falta.",
+"",
+"Falta leve também precisa ser apurada."
+],
 "b": "Lei 8.112/1990, art. 143 (referência)"
 },
 {
@@ -1078,7 +1575,14 @@
 "a natureza da falta e os danos causados."
 ],
 "c": 4,
-"k": "A sanção deve ser proporcional e motivada.",
+"k": "A punição precisa combinar com o erro. Por isso se olha a gravidade do que foi feito e o dano que causou.",
+"w": [
+"Partido também fere a impessoalidade.",
+"Simpatia é critério pessoal, proibido.",
+"Eleição nada tem a ver com a falta.",
+"Barulho em rede social não mede a gravidade da falta.",
+""
+],
 "b": "Lei 8.112/1990, art. 128 (referência)"
 },
 {
@@ -1093,7 +1597,14 @@
 "falta de forma."
 ],
 "c": 3,
-"k": "Ele ultrapassou o limite da própria competência.",
+"k": "Ele podia multar, mas até um teto. Foi dez vezes além. Passar do limite da competência é excesso de poder.",
+"w": [
+"Nada indica falta de divulgação.",
+"A multa existe, ainda que viciada.",
+"Não há sinal de intenção pessoal, só de limite ultrapassado.",
+"",
+"O defeito não é o modo de fazer."
+],
 "b": "Lei 4.717/1965, art. 2º"
 },
 {
@@ -1108,7 +1619,14 @@
 "incompetência."
 ],
 "c": 1,
-"k": "Competência existia; o fim é que foi pessoal, e não público.",
+"k": "A loja estava regular, e o fiscal agiu por vingança. Ele tinha competência, mas trocou o interesse público pela raiva: desvio de finalidade.",
+"w": [
+"Excesso seria ir além do que ele pode fazer.",
+"",
+"O problema está na intenção, não na forma.",
+"Divulgar o ato não mudaria nada.",
+"O enunciado diz que ele era competente."
+],
 "b": "Lei 4.717/1965, art. 2º, parágrafo único, \"e\""
 },
 {
@@ -1123,7 +1641,14 @@
 "ilegítima, pois exige crime anterior."
 ],
 "c": 0,
-"k": "A prevenção é a marca da polícia administrativa.",
+"k": "Fiscalizar antes que o problema apareça é o jeito normal da polícia administrativa. Ela não precisa de denúncia nem de crime.",
+"w": [
+"",
+"Não se exige ordem judicial.",
+"A rotina de fiscalização não depende de queixa.",
+"O particular é justamente o alvo do poder de polícia.",
+"Quem age depois do crime é a judiciária."
+],
 "b": "Doutrina"
 },
 {
@@ -1138,7 +1663,14 @@
 "feito sem registro da ocorrência."
 ],
 "c": 3,
-"k": "A coercibilidade autoriza a força, dentro do limite da necessidade.",
+"k": "A força é permitida, mas na dose certa: o bastante para vencer a resistência, e nada além. Esse é o limite da necessidade e da proporcionalidade.",
+"w": [
+"Não existe essa regra de horário.",
+"Ninguém precisa da permissão do invasor.",
+"\"Máximo possível\" é abuso.",
+"",
+"O uso da força precisa ser registrado."
+],
 "b": "Lei 13.060/2014, art. 2º"
 },
 {
@@ -1153,7 +1685,14 @@
 "hierárquico."
 ],
 "c": 0,
-"k": "\"Poderá\" costuma indicar margem de escolha; \"concederá\", dever. Mas é preciso ler a lei inteira.",
+"k": "\"Poderá\" dá opção ao administrador. \"Deverá\" ou \"concederá\" manda fazer. Por isso \"poderá\" costuma indicar discricionariedade.",
+"w": [
+"",
+"Vinculado combina com \"deverá\".",
+"Disciplinar é poder de punir.",
+"Arbitrário é fora da lei e nunca é autorizado por ela.",
+"Hierárquico é poder de chefiar."
+],
 "b": "Doutrina"
 },
 {
@@ -1168,7 +1707,14 @@
 "válida, até que o comerciante pague."
 ],
 "c": 1,
-"k": "Sem o fato que a lei pune, falta motivo. E agradar alguém não é finalidade pública.",
+"k": "Mediram e estava tudo certo. Sem infração, não há motivo para multa. E multar para agradar o vizinho é finalidade pessoal. São dois vícios.",
+"w": [
+"Testemunha não criaria uma infração que não existiu.",
+"",
+"Denúncia serve para verificar, não prova a infração.",
+"Não há escolha de multar quem não infringiu.",
+"Pagar ou não pagar não muda a ilegalidade."
+],
 "b": "Lei 4.717/1965, art. 2º"
 },
 {
@@ -1183,7 +1729,14 @@
 "por particular contratado, com poder para aplicar sanções e reter bens dos fiscalizados."
 ],
 "c": 1,
-"k": "É o parágrafo único do art. 78 do CTN. Na atividade discricionária, a exigência é justamente de atuar sem abuso ou desvio.",
+"k": "O CTN pede quatro cuidados: órgão competente, limites da lei, processo legal e nada de abuso. Faltou um deles, o exercício é irregular. As erradas tiram sempre um desses pontos.",
+"w": [
+"Não serve \"qualquer agente\": precisa ser o competente, e justificar depois não conserta.",
+"",
+"Repercussão social não autoriza passar dos limites da lei.",
+"Ter liberdade de escolha não dispensa o processo legal.",
+"Aplicar sanção não é tarefa que se entregue livremente a particular contratado."
+],
 "b": "CTN, art. 78, parágrafo único"
 },
 {
@@ -1198,7 +1751,14 @@
 "A administrativa atua somente depois do ilícito; a judiciária atua somente antes do ilícito, em caráter preventivo."
 ],
 "c": 3,
-"k": "A polícia administrativa é predominantemente preventiva e se espalha por vários órgãos; a judiciária é exercida pelas Polícias Civil e Federal.",
+"k": "Compare o fiscal e o delegado. O fiscal cuida de bens, direitos e atividades, como uma obra sem licença: polícia administrativa. O delegado investiga pessoas suspeitas de crime: polícia judiciária.",
+"w": [
+"A administrativa em regra não precisa de juiz, e a judiciária precisa em várias medidas.",
+"Muitos órgãos exercem a administrativa. A judiciária é que fica com as Polícias Civil e Federal.",
+"Trocou as funções uma pela outra.",
+"",
+"Inverteu: a administrativa é mais preventiva, e a judiciária atua, em geral, depois do crime."
+],
 "b": "Poder de polícia"
 },
 {
@@ -1213,7 +1773,14 @@
 "nunca configura abuso, que exige ação."
 ],
 "c": 3,
-"k": "O poder administrativo é também dever de agir.",
+"k": "Poder público é também dever. Se o agente tinha obrigação de agir e cruzou os braços, ele abusou do poder pela omissão.",
+"w": [
+"Nem toda omissão é crime, e \"sempre inafiançável\" é exagero.",
+"Não precisa haver prejuízo em dinheiro.",
+"Se há dever de agir, não há liberdade para ficar parado.",
+"",
+"O abuso pode vir da ação ou da falta dela."
+],
 "b": "Abuso de poder"
 },
 {
@@ -1228,7 +1795,14 @@
 "formada por servidores aposentados, desde que não receba recursos públicos."
 ],
 "c": 2,
-"k": "É a tese do Tema 532, que tratou da BHTrans. A fase de ordem não se delega.",
+"k": "O STF deixou delegar, mas com filtro: a entidade precisa ser da Administração indireta, ter capital majoritariamente público, prestar serviço próprio do Estado e não disputar mercado. Foi o caso da BHTrans.",
+"w": [
+"Vencer licitação não basta: não pode ser qualquer empresa.",
+"Quase certa, mas o STF exige que ela NÃO atue em concorrência.",
+"",
+"Empresa estrangeira não atende ao requisito.",
+"Quem são os sócios aposentados não importa. Falta ser da indireta com capital público."
+],
 "b": "STF, RE 633.782 (Tema 532)"
 },
 {
@@ -1243,7 +1817,14 @@
 "3, 1, 2."
 ],
 "c": 3,
-"k": "Mercado é particular: polícia. Ordem: hierarquia. Suspensão: disciplina.",
+"k": "Pergunte quem é o alvo. Mercado é particular: polícia (3). Equipe recebe ordem do chefe: hierárquico (2). Servidor punido: disciplinar (1). Sequência 3, 2, 1.",
+"w": [
+"Mercadoria vencida não é caso de hierarquia.",
+"Apreender mercadoria não é relação de chefia.",
+"Mercado não tem vínculo com a Administração, então não é disciplinar.",
+"",
+"Acertou a primeira e inverteu as outras: ordem é hierarquia e suspensão é disciplina."
+],
 "b": "Poderes administrativos"
 },
 {
@@ -1258,7 +1839,14 @@
 "I e II, apenas."
 ],
 "c": 1,
-"k": "Discricionariedade é escolha dentro da lei.",
+"k": "A I é a pegadinha: discricionariedade é escolher dentro da lei, nunca contra ela. A II está certa, pois um Município não manda no outro. A III também: ordem claramente ilegal não se cumpre.",
+"w": [
+"A III está certa, mas a II também está.",
+"",
+"Não podem ser as três, porque a I é falsa.",
+"Inclui a I, falsa, e esquece a II.",
+"Inclui a I, falsa, e esquece a III."
+],
 "b": "Poderes administrativos"
 },
 {
@@ -1273,7 +1861,14 @@
 "regular, pois a apreensão é autoexecutória."
 ],
 "c": 0,
-"k": "O art. 78, parágrafo único, exige processo legal. O auto permite defesa e devolução.",
+"k": "Apreender podia. O erro foi não documentar nem dizer como reaver a mercadoria. Sem auto, a pessoa não consegue se defender. O CTN exige processo legal.",
+"w": [
+"",
+"Todo cidadão tem direitos, com ou sem licença.",
+"Reincidência não elimina o direito de defesa.",
+"A apreensão administrativa não exige ordem do juiz.",
+"Agir sem juiz não dispensa o registro e a defesa."
+],
 "b": "CTN, art. 78, parágrafo único"
 },
 {
@@ -1288,7 +1883,14 @@
 "cinco anos."
 ],
 "c": 4,
-"k": "Contado da infração ou, se permanente, do dia em que cessar. Lei federal, citada como referência de prescrição.",
+"k": "Guarde cinco anos. A Administração não pode ameaçar alguém para sempre: passado esse prazo da infração, ou do fim dela se for permanente, perde o direito de punir.",
+"w": [
+"Três anos é o tempo de processo parado que também gera prescrição, e por isso confunde.",
+"Dois anos não é o prazo dessa lei.",
+"Um ano é curto e não está na lei para esse caso.",
+"Dez anos é tempo demais. A lei fixa cinco.",
+""
+],
 "b": "Lei 9.873/1999, art. 1º"
 },
 {
@@ -1303,7 +1905,14 @@
 "for formada por servidores aposentados e atuar sem remuneração, sob a fiscalização do sindicato."
 ],
 "c": 2,
-"k": "É a tese do Tema 532, que tratou de empresa de trânsito de Belo Horizonte.",
+"k": "Quatro filtros do STF: ser da indireta, capital majoritariamente público, serviço próprio do Estado e sem concorrência. Quem busca lucro no mercado não pode sair multando os outros.",
+"w": [
+"Empresa estrangeira não cumpre os requisitos.",
+"Prazo curto e falta de licitação não atendem aos requisitos.",
+"",
+"Capital privado, lucro e concorrência são tudo o que o STF quis evitar.",
+"Servidores aposentados não formam entidade da indireta."
+],
 "b": "STF, Tema 532"
 },
 {
@@ -1318,7 +1927,14 @@
 "a fiscalização."
 ],
 "c": 0,
-"k": "A ordem, por ser função legislativa, não se delega. Consentimento, fiscalização e sanção podem ser delegados nas condições do Tema 532.",
+"k": "Criar a regra é função de quem faz lei, e isso não se passa adiante. Por isso a ordem ficou de fora. Consentir, fiscalizar e punir podem ser delegados nas condições do Tema 532.",
+"w": [
+"",
+"A sanção foi o grande ponto do Tema 532: o STF permitiu.",
+"Arrecadação nem é fase do ciclo.",
+"Consentimento também pode.",
+"Fiscalizar pode ser delegado naquele caso."
+],
 "b": "STF, Tema 532"
 },
 {
@@ -1333,7 +1949,14 @@
 "2, 1, 3."
 ],
 "c": 4,
-"k": "Demolir por meios próprios: autoexecutoriedade. Escolher: discricionariedade. Obrigar: coercibilidade.",
+"k": "Demolir sem juiz: autoexecutoriedade (2). Escolher por onde começar: discricionariedade (1). Obrigar a aceitar: coercibilidade (3). Dá 2, 1, 3.",
+"w": [
+"A primeira é autoexecutoriedade.",
+"Demolir sem juiz não é escolha, é execução própria.",
+"A primeira frase destaca a ausência do juiz, não a imposição.",
+"Acertou a primeira e trocou as outras: escolher é discricionariedade.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -1348,7 +1971,14 @@
 "I e III, apenas."
 ],
 "c": 2,
-"k": "I está errada: a licença mostra que há atos de polícia vinculados.",
+"k": "\"Todo\" costuma derrubar a frase. A licença é vinculada: cumpriu os requisitos, recebe. A autorização é discricionária: a Administração avalia. Logo, II e III.",
+"w": [
+"A I não pode entrar.",
+"A I é falsa: existe ato de polícia vinculado.",
+"",
+"Inclui a I, falsa, e esquece a III.",
+"Inclui a I, falsa, e esquece a II."
+],
 "b": "Doutrina"
 },
 {
@@ -1363,7 +1993,14 @@
 "II e III, apenas."
 ],
 "c": 3,
-"k": "II está errada: no desvio, o agente é competente, mas busca outro fim.",
+"k": "A II engana: no desvio, o agente É competente; o que está errado é a intenção. A I está certa, porque a omissão também conta. A III também, pois ato abusivo é ilegal.",
+"w": [
+"A III está certa, mas a I também está.",
+"Inclui a II, falsa, e esquece a III.",
+"Não podem ser as três, porque a II é falsa.",
+"",
+"Inclui a II, falsa, e esquece a I."
+],
 "b": "Lei 4.717/1965, art. 2º"
 },
 {
@@ -1378,7 +2015,14 @@
 "Não obriga a cumprir ordem manifestamente ilegal."
 ],
 "c": 1,
-"k": "Entre pessoas jurídicas diferentes há vinculação, não hierarquia.",
+"k": "O comando pede a INCORRETA. Município e autarquia são pessoas jurídicas diferentes, então não há hierarquia, e sim vinculação.",
+"w": [
+"Está correta: o superior pode rever o que o subordinado fez.",
+"",
+"Está correta: dar ordens é o centro da hierarquia.",
+"Está correta: delegar e avocar vêm da hierarquia.",
+"Está correta: ordem claramente ilegal não se cumpre."
+],
 "b": "Doutrina"
 },
 {
@@ -1393,7 +2037,14 @@
 "é nulo, por falta de competência do Município."
 ],
 "c": 0,
-"k": "Remoção não pode ser usada como castigo, e o motivo declarado falso invalida o ato.",
+"k": "O motivo alegado era mentira, e o objetivo real era castigar quem criticou. Motivo falso derruba o ato, e a intenção de punir mostra desvio de finalidade.",
+"w": [
+"",
+"Por isso mesmo não pode ser usada como punição.",
+"Manter o salário não corrige a perseguição.",
+"Mesmo o ato discricionário precisa de motivo verdadeiro.",
+"O Município podia remover. O vício é outro."
+],
 "b": "Lei 4.717/1965, art. 2º"
 },
 {
@@ -1408,7 +2059,14 @@
 "fiscalização, ordem e consentimento."
 ],
 "c": 1,
-"k": "A lei é a ordem; a verificação é a fiscalização; multa e embargo são a sanção. Não houve consentimento.",
+"k": "A lei do recuo é a ordem. O fiscal verificou: fiscalização. Multa e embargo: sanção. Não apareceu alvará nenhum, então não há consentimento.",
+"w": [
+"Não houve consentimento, e faltou a fiscalização.",
+"",
+"Não houve consentimento, e faltou a sanção.",
+"Está de trás para frente.",
+"A ordem vem primeiro, e não houve consentimento."
+],
 "b": "Doutrina"
 },
 {
@@ -1423,7 +2081,14 @@
 "ilegal, pois decreto só pode tratar de tributos."
 ],
 "c": 2,
-"k": "Ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei. O regulamento só detalha.",
+"k": "A Constituição diz que só a lei pode obrigar ou proibir. Se não há lei sobre o assunto, o decreto não pode criar a proibição sozinho.",
+"w": [
+"O poder de polícia também precisa de base em lei.",
+"O ato é ilegal desde o início, e o Judiciário anula, não revoga.",
+"",
+"Decreto está abaixo da lei.",
+"Decreto não se limita a tributos. O erro é inovar sem lei."
+],
 "b": "CF, arts. 5º, II, e 84, IV"
 },
 {
@@ -1438,7 +2103,14 @@
 "é possível, com multa reduzida."
 ],
 "c": 3,
-"k": "O prazo é de 5 anos da prática do ato ou do fim da infração permanente. Se o fato for crime, segue o prazo penal.",
+"k": "O prazo federal é de cinco anos, e já se passaram seis. A Administração demorou e perdeu o direito de punir. Se o fato fosse crime, valeria o prazo penal.",
+"w": [
+"Prescreveu, mas o prazo certo é cinco anos, não dois.",
+"Dez anos não é o prazo da lei.",
+"Há prazo, sim: cinco anos.",
+"",
+"Prescrição impede a punição, não a reduz."
+],
 "b": "Lei 9.873/1999, art. 1º"
 },
 {
@@ -1453,7 +2125,14 @@
 "inválida, por violar o contraditório e a ampla defesa."
 ],
 "c": 4,
-"k": "O processo legal é requisito do exercício regular do poder de polícia.",
+"k": "Ninguém pode ser punido sem chance de se defender. A Constituição garante isso também na Administração. Sem defesa, a multa cai.",
+"w": [
+"Valor pequeno não elimina o direito.",
+"A Administração pode multar sem juiz, desde que respeite a defesa.",
+"Agir sem juiz não significa agir sem defesa.",
+"A presunção é relativa: pode ser derrubada por prova.",
+""
+],
 "b": "CTN, art. 78, parágrafo único; CF, art. 5º, LV"
 },
 {
@@ -1468,7 +2147,14 @@
 "competência e forma."
 ],
 "c": 4,
-"k": "Mesmo havendo infração real, a autuação exige agente competente, em serviço, e a forma prevista.",
+"k": "De folga, ele não estava autorizado a autuar naquele momento: falha na competência. E papel comum não é o auto previsto: falha na forma. A infração existia, mas o caminho estava errado.",
+"w": [
+"Multar é um resultado permitido, e o fato era real.",
+"Nada mostra fim pessoal nem falta de divulgação.",
+"A forma falhou, mas o motivo era verdadeiro.",
+"O motivo existia: loja sem alvará.",
+""
+],
 "b": "Doutrina"
 },
 {
@@ -1483,7 +2169,14 @@
 "O ato vinculado pode ser revogado por mudança de opinião do gestor."
 ],
 "c": 1,
-"k": "Mesmo no ato discricionário, competência, finalidade e forma seguem a lei. A escolha fica no motivo e no objeto.",
+"k": "Nenhum ato é cem por cento livre. No discricionário, a escolha fica no motivo e no objeto. Competência e finalidade continuam presas à lei.",
+"w": [
+"O juiz controla a legalidade do ato discricionário.",
+"",
+"Avaliar conveniência é do discricionário.",
+"Finalidade pública é obrigatória sempre, até na urgência.",
+"Ato vinculado não se revoga por mudança de opinião."
+],
 "b": "Doutrina"
 },
 {
@@ -1498,7 +2191,14 @@
 "Suspender servidor faltoso: poder de polícia."
 ],
 "c": 2,
-"k": "Servidor faltoso: disciplinar. Decreto: regulamentar. Escala: hierárquico. Ambulante: polícia.",
+"k": "Obra sem licença é atividade de particular, então o embargo é poder de polícia. Para as demais, veja quem é o alvo: servidor, norma ou equipe.",
+"w": [
+"Ambulante é particular: poder de polícia.",
+"Decreto que detalha lei é poder regulamentar.",
+"",
+"Escala de plantão é poder hierárquico.",
+"Servidor punido é poder disciplinar."
+],
 "b": "Doutrina; CTN, art. 78"
 }
 ]

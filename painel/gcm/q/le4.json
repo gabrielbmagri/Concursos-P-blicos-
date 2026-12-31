@@ -13,7 +13,14 @@
 "comércio ilegal de arma de fogo."
 ],
 "c": 0,
-"k": "Posse é dentro da residência ou no local de trabalho, se for o titular ou responsável legal. Fora disso, é porte.",
+"k": "Arma parada em casa é posse. Arma andando com a pessoa é porte. Aqui está dentro da residência e é de uso permitido.",
+"w": [
+"",
+"A arma é de uso permitido, então o artigo do uso restrito não serve.",
+"Omissão de cautela é deixar a arma ao alcance de menor.",
+"Porte seria se ele estivesse na rua com ela.",
+"Ele guarda, não vende."
+],
 "b": "Lei 10.826/2003, art. 12"
 },
 {
@@ -28,7 +35,14 @@
 "contravenção penal de porte de arma."
 ],
 "c": 3,
-"k": "O art. 14 tem muitos verbos: portar, deter, adquirir, transportar, ceder, emprestar, ocultar. Basta um deles.",
+"k": "Está na rua com a arma: porte. O artigo 14 tem vários verbos, e basta cometer um.",
+"w": [
+"Tráfico internacional envolve fronteira.",
+"Posse é só em casa ou no trabalho do próprio dono.",
+"Ele carregava, não atirou.",
+"",
+"Já foi contravenção, mas hoje é crime."
+],
 "b": "Lei 10.826/2003, art. 14"
 },
 {
@@ -43,7 +57,14 @@
 "a prática de outro crime."
 ],
 "c": 4,
-"k": "O disparo é crime subsidiário: se a intenção era matar, responde-se por homicídio, tentado ou consumado.",
+"k": "O disparo só vira crime próprio se não servia a outro crime. Se o tiro era para matar, responde por homicídio.",
+"w": [
+"Festejar com tiro é justamente o caso típico do crime.",
+"Testar a arma na rua também é crime.",
+"Assustar animal não está na ressalva da lei.",
+"Mostrar para os outros também não afasta o crime.",
+""
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -58,7 +79,14 @@
 "à existência de mais de quinhentos mil habitantes no Município."
 ],
 "c": 1,
-"k": "O § 3º do art. 6º soma formação funcional, mecanismos de fiscalização e controle interno e supervisão do Ministério da Justiça. O IDIB cobrou exatamente isso em Ipu (2026).",
+"k": "Para andar armado, o guarda precisa se formar em escola policial. Some a isso fiscalização e controle interno.",
+"w": [
+"A arma pode ser da corporação.",
+"",
+"O presidente não autoriza guarda por guarda.",
+"Ele já é servidor da guarda, não precisa passar para a PM.",
+"O STF derrubou a exigência de população."
+],
 "b": "Lei 10.826/2003, art. 6º, § 3º"
 },
 {
@@ -73,7 +101,14 @@
 "detenção, de seis meses a dois anos."
 ],
 "c": 2,
-"k": "Escada das penas: posse permitida, detenção de 1 a 3; porte permitido e disparo, reclusão de 2 a 4; uso restrito, reclusão de 3 a 6; uso proibido, reclusão de 4 a 12.",
+"k": "É a mais leve da escada: detenção de 1 a 3 anos. Quem guarda em casa oferece menos perigo que quem anda armado.",
+"w": [
+"2 a 4 é do porte e do disparo.",
+"3 a 6 é da arma de uso restrito.",
+"",
+"4 a 12 é da arma de uso proibido.",
+"Os números não estão entre as penas desses crimes."
+],
 "b": "Lei 10.826/2003, arts. 12, 14, 15 e 16"
 },
 {
@@ -88,7 +123,14 @@
 "proibido, salvo nos casos previstos em lei."
 ],
 "c": 4,
-"k": "A regra é a proibição; as exceções estão no próprio art. 6º e em leis próprias.",
+"k": "A regra é não poder. Só anda armado quem a lei autoriza.",
+"w": [
+"Há exceções, então \"qualquer hipótese\" erra.",
+"Outros agentes também podem, como policiais e guardas.",
+"Registro é só para manter a arma.",
+"Não é livre, nem com idade e ficha limpa.",
+""
+],
 "b": "Lei 10.826/2003, art. 6º"
 },
 {
@@ -103,7 +145,14 @@
 "detenção, de um a três anos, e multa."
 ],
 "c": 0,
-"k": "Portar na rua (art. 14) é mais grave que possuir em casa (art. 12).",
+"k": "Andar armado é mais grave que guardar em casa: reclusão, de 2 a 4.",
+"w": [
+"",
+"Esses números são de crimes leves de outras leis.",
+"3 a 6 é da arma restrita.",
+"4 a 12 é da arma proibida.",
+"Detenção de 1 a 3 é da posse em casa."
+],
 "b": "Lei 10.826/2003, art. 14"
 },
 {
@@ -118,7 +167,14 @@
 "multa, somente."
 ],
 "c": 1,
-"k": "A pena é igual à do porte ilegal de uso permitido.",
+"k": "Disparo e porte têm a mesma pena: reclusão, de 2 a 4. Um número para dois crimes.",
+"w": [
+"3 a 6 é do uso restrito.",
+"",
+"Detenção é da posse.",
+"4 a 8 não aparece nesses artigos.",
+"Multa vem junto, nunca sozinha."
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -133,7 +189,14 @@
 "detenção, de um a três anos, e multa."
 ],
 "c": 3,
-"k": "De quatro a doze anos é a pena da arma de uso proibido (§ 2º).",
+"k": "Arma restrita é mais perigosa: 3 a 6 anos. É o terceiro degrau.",
+"w": [
+"2 a 4 é do uso permitido, na rua.",
+"6 a 12 não é pena desse artigo.",
+"4 a 12 é da arma proibida.",
+"",
+"1 a 3 é do uso permitido, em casa."
+],
 "b": "Lei 10.826/2003, art. 16"
 },
 {
@@ -148,7 +211,14 @@
 "a pena do art. 12, somente."
 ],
 "c": 2,
-"k": "Na arma de uso permitido a lei separa posse (12) e porte (14). Na de uso restrito, não.",
+"k": "Em casa ou na rua, arma restrita cai no mesmo artigo e na mesma pena.",
+"w": [
+"Há reclusão, não só multa.",
+"Essa separação só existe para arma permitida.",
+"",
+"O 14 trata do porte de arma permitida.",
+"O 12 trata da posse de arma permitida."
+],
 "b": "Lei 10.826/2003, art. 16"
 },
 {
@@ -163,7 +233,14 @@
 "comércio ilegal de arma de fogo."
 ],
 "c": 3,
-"k": "É o art. 16, § 1º, I. Pune quem raspa; o inciso IV pune quem porta a arma já raspada.",
+"k": "Quem apaga o número esconde a origem da arma. A lei pune com o artigo 16.",
+"w": [
+"Omissão é deixar a arma ao alcance de menor.",
+"Ninguém atirou no caso.",
+"Posse simples é ter arma permitida em casa.",
+"",
+"Raspar número não é vender arma."
+],
 "b": "Lei 10.826/2003, art. 16, § 1º, I"
 },
 {
@@ -178,7 +255,14 @@
 "fato atípico, se o artefato for guardado em casa."
 ],
 "c": 2,
-"k": "O inciso III do § 1º alcança possuir, deter, fabricar ou empregar o artefato.",
+"k": "Bomba e coquetel molotov estão no artigo 16. Só ter já é crime.",
+"w": [
+"Vai além de multa administrativa.",
+"Não precisa explodir.",
+"",
+"É bem mais grave que contravenção.",
+"Guardar em casa também é crime."
+],
 "b": "Lei 10.826/2003, art. 16, § 1º, III"
 },
 {
@@ -193,7 +277,14 @@
 "porte."
 ],
 "c": 0,
-"k": "Dentro da residência ou no local de trabalho de que é titular ou responsável: posse. Fora disso: porte.",
+"k": "Gaveta de casa, dentro de casa: posse.",
+"w": [
+"",
+"Ninguém atirou, a arma só estava guardada.",
+"Tráfico envolve entrada ou saída do país.",
+"Guardar para si não é vender.",
+"Porte é andar com a arma fora de casa."
+],
 "b": "Lei 10.826/2003, arts. 12 e 14"
 },
 {
@@ -208,7 +299,14 @@
 "o acessório e a munição."
 ],
 "c": 4,
-"k": "O tipo cita arma de fogo, acessório ou munição, de uso permitido.",
+"k": "A lei pune três coisas: a arma, a peça que se acrescenta e a bala.",
+"w": [
+"Spray não é arma de fogo.",
+"Faca não é arma de fogo.",
+"Simulacro não atira de verdade.",
+"Colete protege, não dispara.",
+""
+],
 "b": "Lei 10.826/2003, art. 14"
 },
 {
@@ -223,7 +321,14 @@
 "tiver mais de 60 anos."
 ],
 "c": 1,
-"k": "A outra hipótese é ser integrante dos órgãos e empresas dos arts. 6º, 7º e 8º.",
+"k": "Repetiu o mesmo tipo de crime: metade a mais. \"Específico\" é a palavra-chave.",
+"w": [
+"Ser primário ajuda o réu.",
+"",
+"Confessar diminui a pena.",
+"Saber atirar não importa.",
+"Idade avançada também ajuda."
+],
 "b": "Lei 10.826/2003, art. 20, II"
 },
 {
@@ -238,7 +343,14 @@
 "13.022/2014"
 ],
 "c": 1,
-"k": "9.503 é o CTB; 9.605, crimes ambientais.",
+"k": "10.826, de 2003: a lei das armas.",
+"w": [
+"11.340 é a Lei Maria da Penha.",
+"",
+"9.605 é a Lei de Crimes Ambientais.",
+"9.503 é o Código de Trânsito.",
+"13.022 é o Estatuto das Guardas."
+],
 "b": "Lei 10.826/2003"
 },
 {
@@ -253,7 +365,14 @@
 "14"
 ],
 "c": 2,
-"k": "12 posse; 14 porte; 15 disparo; 16 uso restrito.",
+"k": "Ordem para decorar: 12 posse, 14 porte, 15 disparo, 16 restrito.",
+"w": [
+"O 15 é o disparo de arma.",
+"O 16 é a arma de uso restrito.",
+"",
+"O 20 é o aumento de pena.",
+"O 14 é o porte, a troca mais comum em prova."
+],
 "b": "Lei 10.826/2003, art. 12"
 },
 {
@@ -268,7 +387,14 @@
 "14"
 ],
 "c": 0,
-"k": "Disparo: art. 15.",
+"k": "15, disparo. Fica entre o porte (14) e o uso restrito (16).",
+"w": [
+"",
+"20 é o aumento de pena, não um crime.",
+"16 é a arma de uso restrito.",
+"12 é a posse em casa, sem registro.",
+"14 é o porte, andar armado sem autorização."
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -283,7 +409,14 @@
 "detenção"
 ],
 "c": 4,
-"k": "É o único dos arts. 12, 14, 15 e 16 com detenção.",
+"k": "Posse em casa é o mais leve, então fica na detenção.",
+"w": [
+"A multa vem junto com a detenção.",
+"Advertência não é pena desse crime.",
+"Reclusão é dos artigos 14, 15 e 16.",
+"Prisão simples é de contravenção.",
+""
+],
 "b": "Lei 10.826/2003, art. 12"
 },
 {
@@ -298,7 +431,14 @@
 "o dobro"
 ],
 "c": 3,
-"k": "Integrante dos órgãos citados ou reincidente específico.",
+"k": "Uma fração só para guardar: metade.",
+"w": [
+"Um sexto também não.",
+"Um terço é comum no Código Penal, mas não aqui.",
+"Dois terços também não.",
+"",
+"O dobro passa do que a lei manda."
+],
 "b": "Lei 10.826/2003, art. 20"
 },
 {
@@ -313,7 +453,14 @@
 "comércio ilegal"
 ],
 "c": 1,
-"k": "Posse é dentro de casa ou do trabalho de que é responsável.",
+"k": "Na rua é porte. Sem autorização, ilegal.",
+"w": [
+"Posse é ter a arma em casa ou no trabalho.",
+"",
+"Omissão é deixar a arma ao alcance de menor.",
+"Disparo exige que ele atire.",
+"Comércio é vender arma, e ele só andava com ela."
+],
 "b": "Lei 10.826/2003, art. 14"
 },
 {
@@ -328,7 +475,14 @@
 "15"
 ],
 "c": 0,
-"k": "§ 1º, IV, do art. 16.",
+"k": "Número raspado, artigo 16, mesmo em arma comum.",
+"w": [
+"",
+"12 é posse de arma permitida e identificada.",
+"13 é omissão de cautela.",
+"14 é porte de arma permitida e identificada.",
+"15 é disparo."
+],
 "b": "Lei 10.826/2003, art. 16, § 1º, IV"
 },
 {
@@ -343,7 +497,14 @@
 "configura porte ilegal"
 ],
 "c": 3,
-"k": "O registro autoriza manter a arma na residência ou no local de trabalho.",
+"k": "Tem registro e está em casa: tudo certo, sem crime.",
+"w": [
+"Ele só guardava, não atirou.",
+"A posse seria irregular se faltasse o registro.",
+"Guardar não é vender.",
+"",
+"A arma não saiu de casa, então não há porte."
+],
 "b": "Lei 10.826/2003, arts. 5º e 12"
 },
 {
@@ -358,7 +519,14 @@
 "fabricar munição"
 ],
 "c": 2,
-"k": "Registro é para ter; porte é para trazer consigo.",
+"k": "Porte é a licença para levar a arma com você.",
+"w": [
+"Raspar é crime em qualquer caso.",
+"Venda exige autorização própria.",
+"",
+"Emprestar também é crime.",
+"Fabricar munição sem autorização é crime."
+],
 "b": "Lei 10.826/2003, arts. 5º e 10"
 },
 {
@@ -373,7 +541,14 @@
 "12"
 ],
 "c": 3,
-"k": "Caput do art. 16.",
+"k": "Restrito é sempre 16: arma, acessório ou munição.",
+"w": [
+"13 é omissão de cautela.",
+"14 é para item permitido na rua.",
+"15 é disparo.",
+"",
+"12 é para item permitido em casa."
+],
 "b": "Lei 10.826/2003, art. 16"
 },
 {
@@ -388,7 +563,14 @@
 "alarme"
 ],
 "c": 2,
-"k": "\"Disparar arma de fogo ou acionar munição.\"",
+"k": "A frase da lei é \"disparar arma de fogo ou acionar munição\".",
+"w": [
+"Motor não tem relação com arma de fogo.",
+"Rádio serve para comunicar, não dispara nada.",
+"",
+"Sirene faz barulho, mas não põe ninguém na mira.",
+"Alarme avisa do perigo, não cria um."
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -403,7 +585,14 @@
 "16"
 ],
 "c": 4,
-"k": "§ 1º, VI.",
+"k": "Quem fabrica bala por conta própria cai no 16.",
+"w": [
+"12 é guardar em casa arma permitida sem registro.",
+"15 é atirar em lugar habitado ou na rua.",
+"14 é andar com arma permitida sem autorização.",
+"20 é aumento de pena, não crime.",
+""
+],
 "b": "Lei 10.826/2003, art. 16, § 1º, VI"
 },
 {
@@ -418,7 +607,14 @@
 "do limite de velocidade"
 ],
 "c": 1,
-"k": "O STF afastou a distinção por número de habitantes.",
+"k": "As três ações discutiam a mesma coisa: arma para guardas de cidade pequena.",
+"w": [
+"Algema é da Súmula Vinculante 11.",
+"",
+"Salário é de lei municipal.",
+"Idade de concurso é outro tema.",
+"Velocidade é do CTB."
+],
 "b": "STF, ADC 38"
 },
 {
@@ -433,7 +629,14 @@
 "é inconstitucional em qualquer Município do país."
 ],
 "c": 2,
-"k": "O Tribunal afastou as limitações populacionais dos incisos III e IV do art. 6º, por violarem a isonomia e não terem relação com os índices de violência. Os demais requisitos continuam.",
+"k": "O tamanho da cidade não mede o perigo. Por isso o STF tirou o limite de habitantes.",
+"w": [
+"Também não se limita a capital ou região metropolitana.",
+"Lei estadual não decide sobre porte de arma.",
+"",
+"Era a regra da lei, e foi derrubada.",
+"O porte continua válido, com as condições legais."
+],
 "b": "Lei 10.826/2003, art. 6º, III; STF, ADI 5.948"
 },
 {
@@ -448,7 +651,14 @@
 "integrante dos órgãos referidos nos arts. 6º, 7º e 8º, como a guarda municipal."
 ],
 "c": 4,
-"k": "O art. 20 abrange os crimes dos arts. 14 a 18. O aumento também se aplica ao reincidente específico. A posse do art. 12 fica fora.",
+"k": "Quem deveria proteger e anda fora da lei paga mais: metade a mais.",
+"w": [
+"Registro no nome não aumenta pena.",
+"Ser estrangeiro também não.",
+"Ser jovem é atenuante no Código Penal, não aumento.",
+"Ser dono do imóvel é a ideia da posse, não do aumento.",
+""
+],
 "b": "Lei 10.826/2003, art. 20"
 },
 {
@@ -463,7 +673,14 @@
 "comércio ilegal, pois a arma estava em estabelecimento comercial."
 ],
 "c": 3,
-"k": "A posse cobre residência e local de trabalho, desde que o agente seja o titular ou responsável legal. O empregado que guarda arma ali responde por porte.",
+"k": "O dono, na própria loja, tem posse. O local de trabalho do titular conta como a casa.",
+"w": [
+"A posse também vale no trabalho do responsável.",
+"Sem registro é crime, mesmo para se defender.",
+"Omissão de cautela exige menor ou pessoa com deficiência mental se apoderando da arma.",
+"",
+"Estar numa loja não quer dizer que a arma está à venda."
+],
 "b": "Lei 10.826/2003, art. 12"
 },
 {
@@ -478,7 +695,14 @@
 "infração administrativa, punida pela Polícia Federal."
 ],
 "c": 1,
-"k": "O art. 16, § 1º, IV, equipara a arma com numeração, marca ou sinal raspado, suprimido ou adulterado, mesmo que o modelo seja de uso permitido.",
+"k": "Raspou o número, não dá para rastrear. Por isso a lei trata como se fosse arma restrita, mesmo sendo modelo comum.",
+"w": [
+"A diferença existe, e a pena é bem maior.",
+"",
+"Arma não é documento.",
+"Ele porta, e a raspagem leva para outro artigo.",
+"É crime, não infração administrativa."
+],
 "b": "Lei 10.826/2003, art. 16, § 1º, IV"
 },
 {
@@ -493,7 +717,14 @@
 "configura omissão de cautela, com pena de detenção de um a dois anos."
 ],
 "c": 0,
-"k": "É o inciso V do § 1º do art. 16. Omissão de cautela (art. 13) é deixar de tomar cuidado para que o menor não se apodere da arma: ali não há entrega.",
+"k": "Dar arma a criança é gravíssimo. A lei pune com as penas do uso restrito.",
+"w": [
+"",
+"É crime, e no Estatuto do Desarmamento.",
+"O lugar da entrega não muda o crime.",
+"O crime está na entrega, não no que o menor faz depois.",
+"Omissão de cautela é descuido. Aqui houve entrega."
+],
 "b": "Lei 10.826/2003, art. 16, § 1º, V"
 },
 {
@@ -508,7 +739,14 @@
 "quatro a doze anos."
 ],
 "c": 4,
-"k": "A forma do § 2º do art. 16 veio com o Pacote Anticrime. Não confunda uso restrito (3 a 6 anos) com uso proibido (4 a 12).",
+"k": "Proibido é o pior tipo: 4 a 12 anos. Restrito é um degrau abaixo: 3 a 6.",
+"w": [
+"6 a 20 não é pena desse artigo.",
+"3 a 6 é uso restrito, a confusão mais comum.",
+"2 a 4 é porte de uso permitido.",
+"1 a 3 é a posse de uso permitido.",
+""
+],
 "b": "Lei 10.826/2003, art. 16, § 2º"
 },
 {
@@ -523,7 +761,14 @@
 "considera infração administrativa, com perda do material."
 ],
 "c": 0,
-"k": "O texto do art. 12 inclui acessório e munição. Os tribunais admitem, em casos excepcionais, a insignificância de quantidade ínfima, mas a regra é o crime.",
+"k": "A lei fala em arma, acessório ou munição. Uma caixa de balas sozinha já basta, em regra.",
+"w": [
+"",
+"De uso permitido também conta.",
+"A lei presume o perigo mesmo sem a arma.",
+"Não há número mínimo no texto.",
+"É crime, não simples infração."
+],
 "b": "Lei 10.826/2003, art. 12"
 },
 {
@@ -538,7 +783,14 @@
 "a cessão de armas pelo Poder Judiciário."
 ],
 "c": 3,
-"k": "A Lei 13.022 exige corregedoria em toda guarda que use arma de fogo, além de ouvidoria independente. As duas leis se completam.",
+"k": "Guarda armada precisa ser vigiada: corregedoria por dentro e ouvidoria por fora.",
+"w": [
+"Não há tribunal municipal desse tipo.",
+"Clube de tiro não é controle.",
+"Empresa privada não fiscaliza guarda.",
+"",
+"O Judiciário não empresta arma para isso."
+],
 "b": "Lei 10.826/2003, art. 6º, § 3º; Lei 13.022/2014, art. 13"
 },
 {
@@ -553,7 +805,14 @@
 "comércio ilegal de arma de fogo."
 ],
 "c": 0,
-"k": "O art. 20 lista os arts. 14, 15, 16, 17 e 18. O art. 12 ficou de fora.",
+"k": "A lista do aumento começa no 14. O 12, da posse, ficou de fora.",
+"w": [
+"",
+"É o artigo 14: está na lista.",
+"É o artigo 16: está na lista.",
+"É o artigo 15: está na lista.",
+"É o artigo 17: está na lista."
+],
 "b": "Lei 10.826/2003, art. 20"
 },
 {
@@ -568,7 +827,14 @@
 "omissão de cautela, pois outros podem pegá-la."
 ],
 "c": 1,
-"k": "No local de trabalho, só há posse para o titular ou responsável legal. Para o empregado, é porte (art. 14).",
+"k": "O garçom trabalha ali, mas não manda ali. Para empregado, a arma no serviço é porte.",
+"w": [
+"O crime não exige sair com a arma.",
+"",
+"A posse no trabalho é só do dono ou responsável.",
+"O revólver é de uso permitido.",
+"Não há menor se apoderando da arma."
+],
 "b": "Lei 10.826/2003, arts. 12 e 14"
 },
 {
@@ -583,7 +849,14 @@
 "disparo de arma de fogo."
 ],
 "c": 2,
-"k": "Veículo não é residência para esse fim. Transportar está entre os verbos do art. 14.",
+"k": "Carro anda, casa não. Arma no porta-luvas é porte.",
+"w": [
+"Para essa lei o carro não é casa.",
+"Descarregada também conta.",
+"",
+"Não houve descuido com menor.",
+"Ele levava a arma, mas não atirou."
+],
 "b": "Lei 10.826/2003, art. 14"
 },
 {
@@ -598,7 +871,14 @@
 "tiver como finalidade a prática de outro crime."
 ],
 "c": 4,
-"k": "O tipo é subsidiário: se a finalidade é, por exemplo, matar, responde-se pelo homicídio.",
+"k": "Se o tiro era meio para outro crime, vale o outro. O disparo é crime reserva.",
+"w": [
+"O horário não importa.",
+"Para o alto também é perigoso.",
+"Não precisa atingir ninguém para ser crime.",
+"Registro não libera o tiro.",
+""
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -613,7 +893,14 @@
 "pratica apenas infração administrativa."
 ],
 "c": 3,
-"k": "O art. 14 tem muitos verbos: portar, deter, adquirir, fornecer, receber, transportar, ceder, emprestar, ocultar etc.",
+"k": "Emprestar está na lista de verbos. A boa intenção não conta.",
+"w": [
+"Mesmo de graça é crime.",
+"O crime acontece no empréstimo, com tiro ou sem.",
+"Posse é guardar em casa.",
+"",
+"É crime, não infração."
+],
 "b": "Lei 10.826/2003, art. 14"
 },
 {
@@ -628,7 +915,14 @@
 "Ministério da Justiça."
 ],
 "c": 4,
-"k": "O § 3º do art. 6º exige formação funcional, fiscalização e controle interno, observada a supervisão do Ministério da Justiça.",
+"k": "Quem supervisiona o porte da guarda é a pasta da segurança: Ministério da Justiça.",
+"w": [
+"O Conselho Tutelar cuida de crianças.",
+"O Judiciário julga, não supervisiona guarda.",
+"O Tribunal de Contas olha despesas.",
+"Defesa cuida das Forças Armadas.",
+""
+],
 "b": "Lei 10.826/2003, art. 6º, § 3º"
 },
 {
@@ -643,7 +937,14 @@
 "cursos a distância, somente."
 ],
 "c": 0,
-"k": "É requisito do § 3º do art. 6º.",
+"k": "Quem vai usar arma como agente aprende em escola de polícia.",
+"w": [
+"",
+"Escola municipal ensina crianças.",
+"Exército forma militar, e a guarda é civil.",
+"Clube particular não dá essa formação.",
+"Tiro não se aprende só pela internet."
+],
 "b": "Lei 10.826/2003, art. 6º, § 3º"
 },
 {
@@ -658,7 +959,14 @@
 "somente se cedida pela Polícia Militar."
 ],
 "c": 2,
-"k": "O § 1º do art. 6º inclui o inciso III (guardas). A validade nacional foi dada expressamente a outros incisos (I, II, V e VI), não ao III.",
+"k": "O guarda pode levar a arma na folga, seguindo o regulamento.",
+"w": [
+"Se fosse só na sede, não serviria para nada.",
+"A lei diz \"mesmo fora de serviço\".",
+"",
+"Lei brasileira não vale em outro país.",
+"A arma pode ser própria ou da guarda."
+],
 "b": "Lei 10.826/2003, art. 6º, § 1º"
 },
 {
@@ -673,7 +981,14 @@
 "das polícias legislativas."
 ],
 "c": 1,
-"k": "O texto dá validade nacional aos incisos I, II, V e VI. As guardas estão no inciso III.",
+"k": "Procure quem ficou fora da lista de validade nacional. A guarda ficou.",
+"w": [
+"As Forças Armadas estão na lista.",
+"",
+"A Polícia Federal está na lista.",
+"A Abin está na lista.",
+"As polícias legislativas estão na lista."
+],
 "b": "Lei 10.826/2003, art. 6º, § 1º"
 },
 {
@@ -688,7 +1003,14 @@
 "reclusão, de dois a quatro anos, e multa."
 ],
 "c": 3,
-"k": "É o inciso II do § 1º do art. 16, que tem as mesmas penas do caput.",
+"k": "Se transformou em arma restrita, paga como restrita: 3 a 6.",
+"w": [
+"1 a 2 é da omissão de cautela.",
+"Multa sozinha não existe aqui.",
+"1 a 3 é da posse simples.",
+"",
+"2 a 4 é do porte de arma permitida."
+],
 "b": "Lei 10.826/2003, art. 16, § 1º, II"
 },
 {
@@ -703,7 +1025,14 @@
 "é crime do art. 12."
 ],
 "c": 1,
-"k": "O inciso VI do § 1º pune produzir, recarregar, reciclar ou adulterar munição ou explosivo.",
+"k": "Fazer ou recarregar bala sem autorização alimenta o crime. Por isso, artigo 16.",
+"w": [
+"Uso próprio não dispensa a autorização.",
+"",
+"A lei trata como crime, e dos graves.",
+"Recarregar já é crime, mesmo sem vender.",
+"O 12 é da posse simples em casa."
+],
 "b": "Lei 10.826/2003, art. 16, § 1º, VI"
 },
 {
@@ -718,7 +1047,14 @@
 "empregar artefato incendiário sem autorização."
 ],
 "c": 0,
-"k": "Manter em casa arma de uso permitido sem registro é o art. 12.",
+"k": "O EXCETO pede a que é de outro artigo. Arma permitida sem registro em casa é o 12.",
+"w": [
+"",
+"Munição a adolescente está no 16.",
+"Adulterar explosivo está no 16.",
+"Arma raspada está no 16.",
+"Artefato incendiário está no 16."
+],
 "b": "Lei 10.826/2003, arts. 12 e 16, § 1º"
 },
 {
@@ -733,7 +1069,14 @@
 "seis a vinte anos."
 ],
 "c": 2,
-"k": "É o § 2º, incluído em 2019.",
+"k": "\"Proibido\" é o degrau mais alto: 4 a 12 anos.",
+"w": [
+"3 a 6 é a do uso restrito.",
+"2 a 4 é a do porte permitido.",
+"",
+"1 a 3 é a da posse permitida.",
+"6 a 20 não está nesse artigo."
+],
 "b": "Lei 10.826/2003, art. 16, § 2º"
 },
 {
@@ -748,7 +1091,14 @@
 "inconstitucionais."
 ],
 "c": 4,
-"k": "Na ADI 3.112 o STF derrubou os parágrafos únicos dos arts. 14 e 15. O texto ainda aparece na lei, então leia o comando: \"segundo a lei\" ou \"segundo o STF\".",
+"k": "O STF derrubou a proibição de fiança nesses dois crimes. O texto da lei continua lá, e é aí que a banca pega.",
+"w": [
+"O tribunal não manteve a regra.",
+"Arma raspada é outro artigo.",
+"Servidor não foi separado.",
+"A decisão vale para todos, não só reincidente.",
+""
+],
 "b": "STF, ADI 3.112"
 },
 {
@@ -763,7 +1113,14 @@
 "a arma estiver descarregada e sem munição por perto."
 ],
 "c": 3,
-"k": "É a letra da lei. O STF declarou essa regra inconstitucional na ADI 3.112.",
+"k": "A questão pede a letra da lei: a exceção é a arma registrada no nome dele.",
+"w": [
+"Confessar também não.",
+"Ser primário não está na ressalva.",
+"Idade da arma também não.",
+"",
+"Descarregada também não."
+],
 "b": "Lei 10.826/2003, art. 14, parágrafo único"
 },
 {
@@ -778,7 +1135,14 @@
 "portar a arma na rua, em qualquer horário."
 ],
 "c": 0,
-"k": "Registro permite posse. Para andar armado é preciso autorização de porte.",
+"k": "Registro é a \"certidão\" da arma: permite ter em casa ou no trabalho, e só.",
+"w": [
+"",
+"Segurança privada tem lei própria.",
+"Emprestar é crime.",
+"Viagem exige autorização própria.",
+"Para a rua é preciso porte."
+],
 "b": "Lei 10.826/2003, arts. 5º e 12"
 },
 {
@@ -793,7 +1157,14 @@
 "comércio ilegal."
 ],
 "c": 2,
-"k": "Ele é o responsável legal pelo estabelecimento, então vale a regra do local de trabalho (art. 12).",
+"k": "Ele manda na empresa, então o escritório vale como a casa: posse.",
+"w": [
+"Sem registro é crime.",
+"A arma é de uso permitido.",
+"",
+"Porte seria se fosse simples empregado.",
+"Não está vendendo armas."
+],
 "b": "Lei 10.826/2003, art. 12"
 },
 {
@@ -808,7 +1179,14 @@
 "é posse irregular."
 ],
 "c": 2,
-"k": "O art. 15 pune \"disparar arma de fogo ou acionar munição\".",
+"k": "O artigo fala em \"disparar arma ou acionar munição\". Dá para acionar sem arma.",
+"w": [
+"É crime, está escrito no artigo 15.",
+"Não precisa ferir nem quebrar nada.",
+"",
+"Não tem relação com meio ambiente.",
+"Posse é guardar."
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -823,7 +1201,14 @@
 "área rural, somente."
 ],
 "c": 0,
-"k": "Disparo em lugar ermo, longe de via pública, não preenche o tipo.",
+"k": "O perigo existe onde passa gente: lugar habitado, em volta dele ou na rua.",
+"w": [
+"",
+"Não é só prédio público.",
+"Não é só dentro de casa.",
+"Lugar ermo não põe ninguém em risco, e o tipo não o alcança.",
+"É o oposto: o perigo é atirar onde há gente."
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -838,7 +1223,14 @@
 "16, pois a posse de uso restrito está ali"
 ],
 "c": 4,
-"k": "O art. 12 só trata de arma de uso permitido.",
+"k": "Mesmo em casa, arma restrita vai para o 16. É a pegadinha.",
+"w": [
+"O 12 é só para arma permitida.",
+"Não houve descuido com menor.",
+"Ninguém atirou.",
+"O 14 também é só para arma permitida.",
+""
+],
 "b": "Lei 10.826/2003, art. 16"
 },
 {
@@ -853,7 +1245,14 @@
 "fato atípico"
 ],
 "c": 1,
-"k": "O tipo inclui arma, acessório e munição.",
+"k": "A bala no bolso, na rua, é porte de munição: 14.",
+"w": [
+"O 12 é para dentro de casa.",
+"",
+"O 15 é disparo, e ele só levava a munição.",
+"É crime, não infração.",
+"É crime mesmo sem a arma."
+],
 "b": "Lei 10.826/2003, art. 14"
 },
 {
@@ -868,7 +1267,14 @@
 "configura crime só com munição perto"
 ],
 "c": 2,
-"k": "O perigo é presumido pela lei.",
+"k": "A lei já considera perigoso andar armado. Não precisa provar que a arma atiraria.",
+"w": [
+"Porte ilegal é crime, não contravenção.",
+"Na rua é porte, posse é em casa.",
+"",
+"STF e STJ entendem que é crime mesmo sem munição.",
+"Ter munição por perto não é exigido."
+],
 "b": "Lei 10.826/2003, art. 14; jurisprudência"
 },
 {
@@ -883,7 +1289,14 @@
 "atipicidade, por ineficácia absoluta"
 ],
 "c": 4,
-"k": "É caso de crime impossível.",
+"k": "Se ela nunca poderia atirar, não oferece perigo algum. É crime impossível.",
+"w": [
+"Dobrar a pena não faz sentido aqui.",
+"Não dá para tentar com objeto que não funciona.",
+"Também falta o perigo para a posse.",
+"Nada indica uso restrito.",
+""
+],
 "b": "CP, art. 17; STJ"
 },
 {
@@ -898,7 +1311,14 @@
 "transforma o crime em disparo"
 ],
 "c": 0,
-"k": "Veículo não é extensão da casa ou do estabelecimento para o art. 12.",
+"k": "Táxi é carro. Nem casa nem escritório. Logo, porte.",
+"w": [
+"",
+"Ninguém mora no táxi, para essa lei.",
+"Falta autorização, então o crime existe.",
+"O trabalho dele é ali, mas o veículo não conta.",
+"Ele guardava a arma, não atirou."
+],
 "b": "Lei 10.826/2003, arts. 12 e 14; STJ"
 },
 {
@@ -913,7 +1333,14 @@
 "fato atípico"
 ],
 "c": 3,
-"k": "O STJ não considera o caminhão residência nem local de trabalho para o art. 12.",
+"k": "O caminhão é ferramenta de trabalho, não o local de trabalho. O STJ trata como porte.",
+"w": [
+"Dormir na cabine não a torna casa.",
+"É a tese que o STJ rejeitou.",
+"Não há menor na história.",
+"",
+"Andar armado sem autorização é crime, mesmo na cabine."
+],
 "b": "STJ; Lei 10.826/2003, art. 14"
 },
 {
@@ -928,7 +1355,14 @@
 "simples doação civil"
 ],
 "c": 2,
-"k": "\"Ceder, ainda que gratuitamente.\"",
+"k": "Dar de graça também conta. \"Ceder\" está no artigo 14.",
+"w": [
+"O 12 é guardar em casa.",
+"A lei diz \"ainda que gratuitamente\".",
+"",
+"O 15 é disparo, e ele só entregou a munição.",
+"Munição não se doa como roupa."
+],
 "b": "Lei 10.826/2003, art. 14"
 },
 {
@@ -943,7 +1377,14 @@
 "16"
 ],
 "c": 4,
-"k": "§ 1º, V. O ECA traz tipo semelhante no art. 242.",
+"k": "Arma na mão de adolescente, dada por adulto: artigo 16.",
+"w": [
+"O 14 seria entregar a outro adulto.",
+"O 13 é descuido, e aqui ele entregou de propósito.",
+"O 15 é disparar a arma.",
+"O 12 é guardar arma em casa.",
+""
+],
 "b": "Lei 10.826/2003, art. 16, § 1º, V"
 },
 {
@@ -958,7 +1399,14 @@
 "sindicato"
 ],
 "c": 0,
-"k": "O regulamento e a Lei 13.022 exigem controle interno e externo.",
+"k": "A dupla é corregedoria e ouvidoria. Uma olha por dentro, a outra por fora.",
+"w": [
+"",
+"Partido não tem relação.",
+"Prédio próprio não é exigido.",
+"Plano de saúde não é controle.",
+"Sindicato defende a categoria."
+],
 "b": "Lei 10.826/2003, art. 6º, § 3º; Lei 13.022/2014, art. 13"
 },
 {
@@ -973,7 +1421,14 @@
 "mandado em todo caso"
 ],
 "c": 3,
-"k": "A arma encontrada não corrige revista ilegal.",
+"k": "Achar a arma não conserta a revista errada. Tem de haver motivo antes.",
+"w": [
+"Filmar ajuda, mas não é essa a exigência.",
+"Testemunha não é condição.",
+"Ordem do chefe não cria suspeita.",
+"",
+"Com suspeita fundada, o mandado é dispensado."
+],
 "b": "CPP, art. 244"
 },
 {
@@ -988,7 +1443,14 @@
 "não há via pública"
 ],
 "c": 1,
-"k": "O próprio art. 15 traz a ressalva.",
+"k": "O próprio artigo diz que só vale se não houver outro crime como finalidade.",
+"w": [
+"Registro não muda nada.",
+"",
+"Matar por querer é doloso.",
+"A pena do homicídio é maior.",
+"O tiro pode até ter sido na rua."
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -1003,7 +1465,14 @@
 "configura omissão de socorro"
 ],
 "c": 1,
-"k": "O crime é doloso. Pode haver lesão ou homicídio culposo e falta funcional.",
+"k": "O artigo 15 só pune quem quis atirar. Descuido não entra, mas pode gerar outras consequências.",
+"w": [
+"\"Qualquer caso\" ignora a falta de intenção.",
+"",
+"Posse é outra conduta.",
+"Não existe versão reduzida por descuido.",
+"Omissão de socorro é deixar de ajudar."
+],
 "b": "CP, art. 18, p.ú.; Lei 10.826/2003, art. 15"
 },
 {
@@ -1018,7 +1487,14 @@
 "há crime, pelo barulho"
 ],
 "c": 2,
-"k": "Exige lugar habitado, suas adjacências, via pública ou direção a ela.",
+"k": "Lugar isolado, sem casa nem rua: falta o que o artigo exige.",
+"w": [
+"Ter arma não basta para o artigo 15.",
+"O 16 é de arma restrita.",
+"",
+"O 12 é de guardar arma.",
+"Barulho não é o que a lei pune."
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -1033,7 +1509,14 @@
 "I e II, apenas"
 ],
 "c": 4,
-"k": "Posse: detenção de 1 a 3. Porte: reclusão de 2 a 4.",
+"k": "A III é falsa: na rua a pena é maior. A I e a II estão certas.",
+"w": [
+"Não podem ser as três, porque a III é falsa.",
+"A I está certa, mas a II também está.",
+"Inclui a III, que é falsa, e esquece a I.",
+"A III é falsa: as penas são diferentes.",
+""
+],
 "b": "Lei 10.826/2003, arts. 12 e 14"
 },
 {
@@ -1048,7 +1531,14 @@
 "I, apenas"
 ],
 "c": 3,
-"k": "As figuras equiparadas estão no § 1º.",
+"k": "As três estão certas: o 16 junta arma restrita, raspada e artefato.",
+"w": [
+"A III também está certa.",
+"A I também está certa.",
+"A II também está certa.",
+"",
+"A I está certa, mas as outras duas também."
+],
 "b": "Lei 10.826/2003, art. 16"
 },
 {
@@ -1063,7 +1553,14 @@
 "praça em frente"
 ],
 "c": 0,
-"k": "Quintal, garagem interna e edícula são dependências.",
+"k": "Quintal faz parte da casa, então é posse.",
+"w": [
+"",
+"Rua próxima já é fora.",
+"Carro na rua leva ao porte.",
+"Terreno do vizinho não é seu.",
+"Praça é lugar público."
+],
 "b": "Lei 10.826/2003, art. 12"
 },
 {
@@ -1078,7 +1575,14 @@
 "substituída por sanção disciplinar aplicada pela corregedoria."
 ],
 "c": 2,
-"k": "O aumento do art. 20 decorre da condição do autor e não exige que ele esteja em serviço.",
+"k": "Ele é guarda até de folga. O aumento vem do que ele é, não do horário.",
+"w": [
+"Folga não o torna cidadão comum para esse aumento.",
+"É o contrário: a função pesa contra ele.",
+"",
+"O aumento é de metade, não de dois terços.",
+"A sanção disciplinar soma, mas não substitui a pena."
+],
 "b": "Lei 10.826/2003, arts. 6º, 14 e 20"
 },
 {
@@ -1093,7 +1597,14 @@
 "Na posse irregular, a arma tem registro válido, mas foi emprestada a pessoa sem autorização para o porte."
 ],
 "c": 1,
-"k": "O art. 13 pune a falta de cuidado com arma de sua posse ou propriedade, protegendo menores e pessoas com deficiência mental. Guardar sem registro é posse; entregar a menor é o art. 16, § 1º, V.",
+"k": "Omissão de cautela é o descuido: a arma ficou à mão e o menor pegou.",
+"w": [
+"Entregar de propósito é o artigo 16, bem mais grave.",
+"",
+"Na rua ou no corpo é porte.",
+"Guardar sem registro é posse irregular.",
+"Emprestar é verbo do porte ilegal."
+],
 "b": "Lei 10.826/2003, arts. 12, 13 e 16"
 },
 {
@@ -1108,7 +1619,14 @@
 "é atípica, pois a arma era registrada e não havia intenção de ferir."
 ],
 "c": 0,
-"k": "O art. 15 protege a segurança coletiva; não se exige vítima. O registro da arma não autoriza atirar em via pública.",
+"k": "Bala perdida mata. A lei pune o tiro na rua mesmo que não acerte ninguém.",
+"w": [
+"",
+"O crime não depende de alguém reclamar.",
+"O problema é o tiro, não a guarda da arma.",
+"Ele não quis ferir, então não há tentativa de lesão.",
+"Registro permite ter a arma, não atirar na rua."
+],
 "b": "Lei 10.826/2003, art. 15"
 },
 {
@@ -1123,7 +1641,14 @@
 "II e III, apenas."
 ],
 "c": 4,
-"k": "I é falsa: o registro autoriza manter a arma em casa ou no trabalho (posse), não levá-la à rua (porte). II está no art. 6º, § 3º, e III no art. 16, § 1º, I.",
+"k": "A I é falsa: registro é para ter em casa, porte é para andar. A II e a III estão na lei.",
+"w": [
+"Não podem ser as três, porque a I é falsa.",
+"A I é falsa: registro não autoriza sair com a arma.",
+"A II está certa, mas a III também está.",
+"Inclui a I, que é falsa, e esquece a II.",
+""
+],
 "b": "Lei 10.826/2003, arts. 5º, 6º e 16"
 },
 {
@@ -1138,7 +1663,14 @@
 "Porte de uso permitido; posse de uso permitido; porte de uso restrito; porte de uso proibido."
 ],
 "c": 1,
-"k": "Mínimos: 1, 2, 3 e 4 anos, nessa ordem. É uma boa forma de memorizar.",
+"k": "Conte 1, 2, 3, 4 anos: posse permitida, porte permitido, restrito, proibido.",
+"w": [
+"Começa pelo porte, mas a posse é mais leve.",
+"",
+"Põe o restrito antes do porte permitido.",
+"Começa pelo restrito, que é o terceiro.",
+"Troca as duas primeiras."
+],
 "b": "Lei 10.826/2003, arts. 12, 14 e 16"
 },
 {
@@ -1153,7 +1685,14 @@
 "o crime exige que a arma seja exibida ou apontada para alguém."
 ],
 "c": 3,
-"k": "Transportar, ceder \"ainda que gratuitamente\" e emprestar são verbos do tipo. Para os tribunais superiores, é crime de perigo abstrato, e a falta de munição não afasta o porte.",
+"k": "\"Transportar\" está na lei. Não importa de quem é a arma.",
+"w": [
+"Qualquer pessoa pode ser autora.",
+"Sem munição também é crime, dizem os tribunais.",
+"Emprestar é crime, mesmo de graça.",
+"",
+"Basta estar com a arma, sem mostrar a ninguém."
+],
 "b": "Lei 10.826/2003, art. 14; STJ"
 },
 {
@@ -1168,7 +1707,14 @@
 "apreender a arma, dar recibo e liberar o homem para regularizá-la."
 ],
 "c": 2,
-"k": "O porte ilegal tem pena máxima de 4 anos, acima do limite de 2 anos do termo circunstanciado. A arma vai à autoridade policial, para perícia.",
+"k": "É crime e está acontecendo: prende e leva ao delegado, com a arma.",
+"w": [
+"A arma é prova, não material da guarda.",
+"Destruir a arma apaga a prova.",
+"",
+"A pena chega a 4 anos, e termo circunstanciado vai só até 2.",
+"Não dá para liberar quem comete crime em flagrante."
+],
 "b": "Lei 10.826/2003, arts. 14 e 25; CPP, art. 301"
 },
 {
@@ -1183,7 +1729,14 @@
 "a pena é reduzida pela metade."
 ],
 "c": 3,
-"k": "O art. 20, I, alcança integrantes dos órgãos dos arts. 6º, 7º e 8º, e a guarda está no art. 6º, III.",
+"k": "A arma é restrita e ele é guarda: artigo 16 com metade a mais.",
+"w": [
+"O 12 é para arma permitida em casa.",
+"Estar de folga não tira o aumento, e ele nem estava em serviço.",
+"Há crime, além da falta disciplinar.",
+"",
+"A função agrava, não alivia."
+],
 "b": "Lei 10.826/2003, arts. 16 e 20, I"
 },
 {
@@ -1198,7 +1751,14 @@
 "I e II, apenas."
 ],
 "c": 4,
-"k": "Dos crimes cobrados no edital, só a posse (art. 12) tem detenção. O disparo tem reclusão de dois a quatro anos.",
+"k": "A III é falsa: disparo também é reclusão. Só a posse em casa tem detenção.",
+"w": [
+"Não podem ser as três, porque a III é falsa.",
+"Inclui a III, que é falsa, e esquece a I.",
+"A III é falsa: disparo não é detenção.",
+"A I está certa, mas a II também está.",
+""
+],
 "b": "Lei 10.826/2003, arts. 12, 14 e 15"
 },
 {
@@ -1213,7 +1773,14 @@
 "é punido em separado, sempre."
 ],
 "c": 1,
-"k": "O art. 15 só se aplica se o disparo não visava a outro crime. Aqui há tentativa de homicídio.",
+"k": "Queria matar e errou: tentativa de homicídio. O tiro foi só o meio.",
+"w": [
+"Errar não apaga a intenção de matar.",
+"",
+"É crime grave, não contravenção.",
+"Não existe pena dobrada para isso.",
+"A lei não pune duas vezes o mesmo tiro."
+],
 "b": "Lei 10.826/2003, art. 15; CP, arts. 14 e 121"
 },
 {
@@ -1228,7 +1795,14 @@
 "Portar arma raspada e entregar munição a criança."
 ],
 "c": 4,
-"k": "As duas estão no art. 16, § 1º (IV e V). Nas outras há sempre um intruso: art. 12, 14, 15 ou o § 2º (4 a 12 anos).",
+"k": "As duas estão no artigo 16, com 3 a 6 anos. Nas outras há sempre uma que não combina.",
+"w": [
+"Arma proibida tem 4 a 12.",
+"Disparo em via pública é o 15.",
+"Arma permitida em casa é o 12.",
+"Porte de arma permitida é o 14.",
+""
+],
 "b": "Lei 10.826/2003, art. 16"
 },
 {
@@ -1243,7 +1817,14 @@
 "ao art. 12 e ao art. 14, respectivamente."
 ],
 "c": 0,
-"k": "A raspagem leva a conduta para o art. 16, § 1º, IV, ainda que a arma seja de uso permitido.",
+"k": "Uma arma normal na rua é o 14. A raspada sobe para o 16.",
+"w": [
+"",
+"A de número intacto não vai para o 16.",
+"A raspada não fica no 14.",
+"O 15 é disparo, e ninguém atirou.",
+"Ele está na rua, então não é posse."
+],
 "b": "Lei 10.826/2003, arts. 14 e 16, § 1º, IV"
 },
 {
@@ -1258,7 +1839,14 @@
 "posse irregular e omissão de cautela."
 ],
 "c": 3,
-"k": "A omissão de cautela é descuido (culpa). Entregar ou fornecer a menor é conduta dolosa e muito mais grave.",
+"k": "O pai se descuidou: omissão de cautela. O vizinho entregou de propósito: artigo 16.",
+"w": [
+"Ninguém atirou nem carregou a arma na rua.",
+"O vizinho agiu de propósito.",
+"O pai não entregou nada.",
+"",
+"A arma do pai é registrada, e entregar não é descuido."
+],
 "b": "Lei 10.826/2003, arts. 13 e 16, § 1º, V"
 },
 {
@@ -1273,7 +1861,14 @@
 "nenhuma pode ter porte fora do serviço, por decisão do STF."
 ],
 "c": 2,
-"k": "A decisão afastou o critério populacional. Seguem valendo formação, fiscalização e controle interno.",
+"k": "Toda guarda pode, cidade grande ou pequena, se cumprir as exigências da lei.",
+"w": [
+"A formação continua exigida.",
+"Esse limite caiu no STF.",
+"",
+"O STF derrubou essa diferença entre cidades.",
+"A lei permite fora do serviço, conforme o regulamento."
+],
 "b": "STF, ADC 38, ADI 5.538 e ADI 5.948"
 },
 {
@@ -1288,7 +1883,14 @@
 "é substituída por multa."
 ],
 "c": 1,
-"k": "O aumento do art. 20 é fixo: metade. Alcança também as empresas citadas nos arts. 6º, 7º e 8º.",
+"k": "Segurança privado também está no artigo 6º, então a pena sobe metade.",
+"w": [
+"Há aumento, por causa da função.",
+"",
+"O dobro também não.",
+"Um sexto não é a fração desse artigo.",
+"Multa não substitui a pena."
+],
 "b": "Lei 10.826/2003, art. 20, I"
 },
 {
@@ -1303,7 +1905,14 @@
 "12, 14 e 16."
 ],
 "c": 1,
-"k": "A munição segue a mesma lógica da arma: na rua, 14; em casa, 12; restrita, 16, em casa ou na rua.",
+"k": "Bala no carro, 14. Bala em casa, 12. Bala restrita, 16 em qualquer lugar.",
+"w": [
+"Munição permitida no carro não é 16.",
+"",
+"No carro não é posse.",
+"A de casa é 12, e a restrita é 16.",
+"Troca o carro pela casa."
+],
 "b": "Lei 10.826/2003, arts. 12, 14 e 16"
 },
 {
@@ -1318,7 +1927,14 @@
 "em qualquer crime doloso."
 ],
 "c": 3,
-"k": "O art. 20, II, fala em reincidente específico. A reincidência comum é agravante do Código Penal.",
+"k": "Específico é repetir o mesmo tipo de crime. Não serve qualquer passado.",
+"w": [
+"Qualquer infração seria amplo demais.",
+"Contravenção não conta aqui.",
+"Não se exige crime hediondo.",
+"",
+"Outro crime doloso não basta."
+],
 "b": "Lei 10.826/2003, art. 20, II"
 },
 {
@@ -1333,7 +1949,14 @@
 "o acessório também é objeto material dos crimes do Estatuto."
 ],
 "c": 4,
-"k": "Os arts. 12, 14 e 16 citam arma, acessório e munição. O registro da arma não regulariza o acessório.",
+"k": "Silenciador é acessório, e acessório também precisa de autorização.",
+"w": [
+"Em casa também conta.",
+"Cada item tem a sua autorização.",
+"É crime, não contravenção.",
+"A lei cita o acessório com todas as letras.",
+""
+],
 "b": "Lei 10.826/2003, arts. 12, 14 e 16"
 },
 {
@@ -1348,7 +1971,14 @@
 "2 anos e 4 meses"
 ],
 "c": 0,
-"k": "Metade de 2 é 1.",
+"k": "Conta: metade de 2 é 1. 2 + 1 = 3 anos.",
+"w": [
+"",
+"4 anos seria o dobro.",
+"6 anos seria o triplo.",
+"2 anos e 8 meses seria aumento de um terço.",
+"2 anos e 4 meses seria aumento de um sexto."
+],
 "b": "Lei 10.826/2003, arts. 14 e 20"
 },
 {
@@ -1363,7 +1993,14 @@
 "Não, pois o art. 12 não está na lista"
 ],
 "c": 4,
-"k": "O art. 20 cita os arts. 14, 15, 16, 17 e 18.",
+"k": "O aumento não alcança a posse em casa. A lista vai do 14 ao 18.",
+"w": [
+"Guarda não tem imunidade: o motivo é a lista.",
+"Dobro não existe aqui.",
+"Nem o reincidente recebe no artigo 12.",
+"A função só pesa nos crimes da lista.",
+""
+],
 "b": "Lei 10.826/2003, art. 20"
 },
 {
@@ -1378,7 +2015,14 @@
 "art. 12, art. 16, art. 14"
 ],
 "c": 1,
-"k": "1, 2 e 3 anos.",
+"k": "1, 2, 3 anos: 12, 14, 16. Os artigos sobem junto com a pena.",
+"w": [
+"Deixa o menor por último.",
+"",
+"Está de trás para a frente.",
+"Começa pelo 14, mas o 12 é o menor.",
+"Troca o 16 pelo 14."
+],
 "b": "Lei 10.826/2003"
 },
 {
@@ -1393,7 +2037,14 @@
 "direito absoluto"
 ],
 "c": 2,
-"k": "Depende de formação, fiscalização e controle interno.",
+"k": "A regra é proibir. A guarda é uma exceção, com condições.",
+"w": [
+"Vedado não está, se cumprir a lei.",
+"A regra geral é a proibição.",
+"",
+"Bairro não decide sobre arma.",
+"Nenhum direito é absoluto, e há exigências."
+],
 "b": "Lei 10.826/2003, art. 6º, III e § 3º"
 },
 {
@@ -1408,7 +2059,14 @@
 "válida, por interesse local"
 ],
 "c": 0,
-"k": "Compete à União legislar sobre material bélico e Direito Penal.",
+"k": "Arma é assunto nacional. A cidade não pode legislar sobre isso.",
+"w": [
+"",
+"O prazo também não.",
+"Voto popular não muda a competência.",
+"É inválida para todo mundo.",
+"Interesse local não alcança arma de fogo."
+],
 "b": "CF, art. 22, I e XXI"
 },
 {
@@ -1423,7 +2081,14 @@
 "substitui o roubo"
 ],
 "c": 3,
-"k": "Se o porte existia em contexto separado, pode haver dois crimes.",
+"k": "A arma era só a ferramenta do roubo, então o roubo já responde por ela.",
+"w": [
+"Ele estava na rua, não em casa.",
+"\"Sempre\" erra: só soma se forem fatos separados.",
+"Não se falou em tiro.",
+"",
+"O roubo continua sendo o crime principal."
+],
 "b": "STJ, princípio da consunção"
 },
 {
@@ -1438,7 +2103,14 @@
 "a fiança é obrigatória em dobro"
 ],
 "c": 1,
-"k": "Marque a letra da lei se a questão disser \"segundo a Lei 10.826\".",
+"k": "Sem a proibição, o juiz pode fixar fiança.",
+"w": [
+"O STF mexeu na fiança, não no tamanho da pena.",
+"",
+"Quem decide continua sendo o juiz comum.",
+"Os dois crimes continuam valendo.",
+"O STF liberou a fiança, não criou fiança em dobro."
+],
 "b": "STF, ADI 3.112"
 },
 {
@@ -1453,7 +2125,14 @@
 "Emprestar arma sem autorização é crime."
 ],
 "c": 0,
-"k": "Arma, acessório e munição aparecem nos arts. 12, 14 e 16.",
+"k": "O comando pede a INCORRETA. Acessório também é objeto do crime.",
+"w": [
+"",
+"Está correta: remeter é verbo da lei.",
+"Está correta: ocultar é verbo da lei.",
+"Está correta: munição conta.",
+"Está correta: emprestar é verbo da lei."
+],
 "b": "Lei 10.826/2003"
 },
 {
@@ -1468,7 +2147,14 @@
 "crimes dos arts. 12 e 16"
 ],
 "c": 3,
-"k": "Mesmo contexto e mesmo tipo penal.",
+"k": "Arma e balas do mesmo tipo, no mesmo lugar: um crime só.",
+"w": [
+"O 14 é andar na rua, e estava tudo em casa.",
+"Mesma hora e mesmo lugar contam como um crime só.",
+"Ter arma sem registro é crime.",
+"",
+"O 16 é uso restrito, e tudo ali era permitido."
+],
 "b": "STJ; Lei 10.826/2003, art. 12"
 },
 {
@@ -1483,7 +2169,14 @@
 "crime único do art. 12"
 ],
 "c": 2,
-"k": "Protegem bens com gravidade distinta.",
+"k": "Permitida é 12, restrita é 16. Artigos diferentes, dois crimes.",
+"w": [
+"O 14 é andar na rua, e estava tudo em casa.",
+"Arma irregular em casa é crime, não só multa.",
+"",
+"Ninguém atirou, e o 15 é o disparo.",
+"A arma restrita tem artigo próprio, não cabe no 12."
+],
 "b": "STJ; Lei 10.826/2003, arts. 12 e 16"
 },
 {
@@ -1498,7 +2191,14 @@
 "o art. 15 com aumento da metade"
 ],
 "c": 4,
-"k": "Empresas de segurança estão no art. 6º, VIII.",
+"k": "Atirou na rua (15) e é segurança (artigo 6º): metade a mais.",
+"w": [
+"Esqueceu o aumento da função.",
+"12 é guardar em casa.",
+"13 é descuido com menor.",
+"O que pesa é o tiro, não só carregar.",
+""
+],
 "b": "Lei 10.826/2003, arts. 15 e 20, I"
 }
 ]

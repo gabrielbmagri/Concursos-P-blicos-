@@ -13,7 +13,14 @@
 "Ctrl + Z."
 ],
 "c": 3,
-"k": "V cola, X recorta, Z desfaz, P imprime.",
+"k": "C de copiar. A ação mais usada do teclado.",
+"w": [
+"X recorta, tirando do lugar.",
+"V cola o que você copiou.",
+"P imprime, de print.",
+"",
+"Z desfaz a última ação."
+],
 "b": "Windows"
 },
 {
@@ -28,7 +35,14 @@
 "Ctrl + X."
 ],
 "c": 1,
-"k": "C copia, X recorta, V cola, Z desfaz, P imprime.",
+"k": "O V fica ao lado do C no teclado: copia e cola.",
+"w": [
+"C só copia, ainda não coloca em lugar nenhum.",
+"",
+"P abre a impressão.",
+"Z desfaz o que foi feito.",
+"X recorta o item."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -43,7 +57,14 @@
 "Ctrl + Y."
 ],
 "c": 3,
-"k": "Recortar e colar move; copiar e colar duplica.",
+"k": "O X parece uma tesoura aberta: recorta.",
+"w": [
+"A seleciona tudo.",
+"V cola.",
+"S salva.",
+"",
+"Y refaz o que foi desfeito."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -58,7 +79,14 @@
 "Ctrl + Z."
 ],
 "c": 4,
-"k": "Ctrl + Y refaz o que foi desfeito.",
+"k": "Errou? Ctrl + Z volta um passo. É a borracha do computador.",
+"w": [
+"Y faz o contrário: refaz.",
+"Alt + F4 fecha a janela.",
+"F procura.",
+"D exclui o item no Explorador.",
+""
+],
 "b": "Windows, atalhos"
 },
 {
@@ -73,7 +101,14 @@
 "Ctrl + Esc."
 ],
 "c": 2,
-"k": "Windows + Tab abre a Visão de Tarefas.",
+"k": "Segure Alt e vá batendo Tab: passa de janela em janela.",
+"w": [
+"Shift + Tab volta um campo.",
+"Alt + F4 fecha a janela.",
+"",
+"Windows + L bloqueia a tela.",
+"Ctrl + Esc abre o menu Iniciar."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -88,7 +123,14 @@
 "copiar a tela."
 ],
 "c": 0,
-"k": "Na área de trabalho, sem janela ativa, abre a opção de desligar.",
+"k": "F4 com Alt fecha. \"Alt, fecha quatro cantos.\"",
+"w": [
+"",
+"O Explorador é com Windows + E.",
+"Renomear é com F2.",
+"Minimizar tudo é com Windows + M.",
+"Copiar a tela é com Print Screen."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -103,7 +145,14 @@
 "o navegador padrão."
 ],
 "c": 1,
-"k": "E de Explorer. Windows + I abre Configurações; Windows + R, Executar.",
+"k": "E de Explorador. Fácil assim.",
+"w": [
+"Configurações é com Windows + I.",
+"",
+"A Central é com Windows + A.",
+"Executar é com Windows + R.",
+"Navegador não tem esse atalho."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -118,7 +167,14 @@
 "mostrar a área de trabalho."
 ],
 "c": 4,
-"k": "D de desktop. Repetido, restaura as janelas.",
+"k": "D de desktop: some tudo e aparece a área de trabalho.",
+"w": [
+"A Lixeira se abre pelo ícone.",
+"Projetar a tela é com Windows + P.",
+"Desligar é pelo menu Iniciar.",
+"Excluir é com a tecla Delete.",
+""
+],
 "b": "Windows, atalhos"
 },
 {
@@ -133,7 +189,14 @@
 "a Lixeira."
 ],
 "c": 2,
-"k": "É o caminho mais rápido para ajustar rede, contas e personalização.",
+"k": "O I leva direto às Configurações.",
+"w": [
+"A tela de bloqueio é com Windows + L.",
+"O I não é de internet; o navegador abre pelo ícone.",
+"",
+"O Explorador é com Windows + E.",
+"A Lixeira se abre pelo ícone."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -148,7 +211,14 @@
 "F12."
 ],
 "c": 3,
-"k": "F5 atualiza a janela; F1 abre a ajuda.",
+"k": "F2 abre o nome do arquivo para você escrever outro.",
+"w": [
+"F1 é a ajuda.",
+"F5 atualiza a janela.",
+"F10 ativa a barra de menus.",
+"",
+"F12 abre o Salvar como, no Word."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -163,7 +233,14 @@
 "Explorador de Arquivos."
 ],
 "c": 4,
-"k": "O Gerenciador de Tarefas trata de programas e processos em execução.",
+"k": "É o arquivista: mostra e organiza suas pastas.",
+"w": [
+"Prompt recebe comandos digitados.",
+"Bloco de Notas serve para escrever.",
+"O Gerenciador de Tarefas cuida dos programas abertos.",
+"Painel de Som só ajusta o áudio.",
+""
+],
 "b": "Windows, Explorador de Arquivos"
 },
 {
@@ -178,7 +255,14 @@
 "a Área de Transferência."
 ],
 "c": 0,
-"k": "De lá é possível restaurar para o local original.",
+"k": "Apagou, foi para o lixo, e de lá ainda volta.",
+"w": [
+"",
+"Documentos guarda o que você salva.",
+"Painel de Controle ajusta o sistema.",
+"Downloads recebe o que você baixa.",
+"Transferência guarda o que você copiou."
+],
 "b": "Windows, Lixeira"
 },
 {
@@ -193,7 +277,14 @@
 "rolagem."
 ],
 "c": 3,
-"k": "A barra de título fica no alto de cada janela.",
+"k": "Tarefas em andamento ficam ali embaixo, à vista.",
+"w": [
+"Status do teclado não é uma barra do Windows.",
+"A de endereços mostra o caminho ou o site.",
+"A de título fica no alto da janela.",
+"",
+"A de rolagem sobe e desce a página."
+],
 "b": "Windows, interface"
 },
 {
@@ -208,7 +299,14 @@
 ".pdf."
 ],
 "c": 1,
-"k": "Arquivos .exe recebidos de desconhecidos são risco de malware.",
+"k": "exe de \"executável\": abriu, ele roda. Por isso o cuidado.",
+"w": [
+".jpg é imagem.",
+"",
+".docx é texto do Word.",
+".txt é texto simples.",
+".pdf é documento para leitura."
+],
 "b": "Windows, arquivos"
 },
 {
@@ -223,7 +321,14 @@
 "de vídeo."
 ],
 "c": 2,
-"k": "Compactar reúne e reduz arquivos. O Windows abre .zip sem programa extra.",
+"k": "Zip é zíper: fecha a mala e aperta tudo.",
+"w": [
+"Planilha é .xlsx.",
+"Texto puro é .txt.",
+"",
+"Áudio é .mp3 ou .wav.",
+"Vídeo é .mp4 ou .avi."
+],
 "b": "Windows, arquivos"
 },
 {
@@ -238,7 +343,14 @@
 "o Paint."
 ],
 "c": 2,
-"k": "Ele salva em .txt. O Paint é editor de imagens.",
+"k": "É o papel de rascunho do Windows: só texto, sem enfeite.",
+"w": [
+"O Excel é para planilhas.",
+"O PowerPoint é para apresentações.",
+"",
+"O Word tem formatação completa e é pago à parte.",
+"O Paint é para desenhar."
+],
 "b": "Windows, acessórios"
 },
 {
@@ -253,7 +365,14 @@
 "periférico."
 ],
 "c": 3,
-"k": "Ele gerencia o computador e os programas.",
+"k": "O Windows comanda tudo, e os outros programas rodam em cima dele.",
+"w": [
+"Planilhas são com o Excel.",
+"Navegador é o Edge, que vem com ele.",
+"O antivírus é o Defender, que vem com ele.",
+"",
+"Periférico é aparelho, como o mouse."
+],
 "b": "Windows"
 },
 {
@@ -268,7 +387,14 @@
 "Intel."
 ],
 "c": 0,
-"k": "A Apple faz o macOS; a Google, o ChromeOS.",
+"k": "Windows, Office e Edge são da mesma casa: Microsoft.",
+"w": [
+"",
+"A Google faz Android e ChromeOS.",
+"A Adobe faz o Photoshop.",
+"A Apple faz macOS e iOS.",
+"A Intel faz processadores."
+],
 "b": "Windows"
 },
 {
@@ -283,7 +409,14 @@
 "caixa de entrada."
 ],
 "c": 1,
-"k": "Em inglês, desktop.",
+"k": "É a mesa onde ficam os ícones. Em inglês, \"desktop\": tampo da mesa.",
+"w": [
+"Rolagem é a barra que desce a página.",
+"",
+"Painel de vídeo não é o nome da tela.",
+"A lixeira é só um ícone nela.",
+"Caixa de entrada é do e-mail."
+],
 "b": "Windows"
 },
 {
@@ -298,7 +431,14 @@
 "Windows."
 ],
 "c": 4,
-"k": "É a tecla com o logotipo do sistema.",
+"k": "É a tecla da janelinha, entre Ctrl e Alt.",
+"w": [
+"F12 não abre o Iniciar.",
+"Insert muda o modo de digitação.",
+"Tab pula de campo.",
+"Esc cancela.",
+""
+],
 "b": "Windows"
 },
 {
@@ -313,7 +453,14 @@
 "fechar."
 ],
 "c": 4,
-"k": "O traço minimiza; o quadrado maximiza ou restaura.",
+"k": "X é fechar, em qualquer janela.",
+"w": [
+"Imprimir é Ctrl + P.",
+"Maximizar é o quadrado.",
+"Salvar é o disquete ou Ctrl + S.",
+"Minimizar é o traço.",
+""
+],
 "b": "Janelas"
 },
 {
@@ -328,7 +475,14 @@
 "reduzir a letra do texto até caber na tela."
 ],
 "c": 3,
-"k": "O programa continua aberto.",
+"k": "É abaixar a janela sem fechar: ela espera na barra.",
+"w": [
+"Tela toda é maximizar.",
+"O arquivo continua aberto.",
+"Encerrar é o X.",
+"",
+"A letra não muda de tamanho."
+],
 "b": "Janelas"
 },
 {
@@ -343,7 +497,14 @@
 "enviá-la à Lixeira."
 ],
 "c": 0,
-"k": "O botão é o do meio, no canto da janela.",
+"k": "Máximo: a janela toma a tela inteira.",
+"w": [
+"",
+"Fechar é o X.",
+"Diminuir é minimizar.",
+"Ela continua sendo uma janela só.",
+"A Lixeira é para arquivos excluídos."
+],
 "b": "Janelas"
 },
 {
@@ -358,7 +519,14 @@
 "detectar vírus."
 ],
 "c": 2,
-"k": "Uma pasta dentro de outra é chamada subpasta.",
+"k": "Pasta é gaveta: guarda papéis e até outras gavetas.",
+"w": [
+"RAM só aumenta com peça nova.",
+"Imprimir é com a impressora.",
+"",
+"Conexão é com a rede.",
+"Vírus é com o antivírus."
+],
 "b": "Arquivos e pastas"
 },
 {
@@ -373,7 +541,14 @@
 "Windows + L."
 ],
 "c": 1,
-"k": "Ctrl + N abre nova janela do Explorador.",
+"k": "N de nova; com Shift, a nova é pasta.",
+"w": [
+"Sem o Shift, abre nova janela.",
+"",
+"Ctrl + P imprime.",
+"Alt + F4 fecha a janela.",
+"Windows + L bloqueia a tela."
+],
 "b": "Arquivos e pastas"
 },
 {
@@ -388,7 +563,14 @@
 "Ctrl + A."
 ],
 "c": 4,
-"k": "No Word em português, o equivalente é Ctrl + T.",
+"k": "A de \"all\", tudo. No Windows é A; no Word em português, T.",
+"w": [
+"Z desfaz.",
+"Alt + A não seleciona tudo.",
+"S salva.",
+"X recorta.",
+""
+],
 "b": "Atalhos do Windows"
 },
 {
@@ -403,7 +585,14 @@
 "a tela de bloqueio."
 ],
 "c": 0,
-"k": "Traz opções como abrir, copiar, renomear e propriedades.",
+"k": "O botão direito pergunta: \"o que você quer fazer com isso?\".",
+"w": [
+"",
+"Vídeo se ajusta nas Configurações.",
+"O navegador abre pelo próprio ícone.",
+"A Lixeira se abre pelo ícone.",
+"Bloqueio é com Windows + L."
+],
 "b": "Windows"
 },
 {
@@ -418,7 +607,14 @@
 "vídeo."
 ],
 "c": 1,
-"k": "É o formato do Bloco de Notas.",
+"k": "txt é texto puro, sem negrito nem figura.",
+"w": [
+"Áudio é .mp3.",
+"",
+"Imagem é .jpg ou .png.",
+"Planilha é .xlsx.",
+"Vídeo é .mp4."
+],
 "b": "Extensões"
 },
 {
@@ -433,7 +629,14 @@
 "planilha."
 ],
 "c": 2,
-"k": ".png e .gif também são de imagem.",
+"k": "jpg é a foto do celular.",
+"w": [
+"Texto é .txt ou .docx.",
+"Áudio é .mp3 ou .wav.",
+"",
+"Programa é .exe.",
+"Planilha é .xlsx."
+],
 "b": "Extensões"
 },
 {
@@ -448,7 +651,14 @@
 "apresentação."
 ],
 "c": 3,
-"k": ".mp4 é de vídeo.",
+"k": "mp3 é música. O 3 toca, o 4 mostra.",
+"w": [
+"Texto é .txt ou .docx.",
+"Imagem é .jpg ou .png.",
+"Vídeo é .mp4.",
+"",
+"Apresentação é .pptx."
+],
 "b": "Extensões"
 },
 {
@@ -463,7 +673,14 @@
 "vídeo."
 ],
 "c": 4,
-"k": ".mp3 é só áudio.",
+"k": "mp4 tem imagem e som: é vídeo.",
+"w": [
+"Texto é .txt ou .docx.",
+"Planilha é .xlsx.",
+"Fonte de letra é .ttf.",
+"Programa é .exe.",
+""
+],
 "b": "Extensões"
 },
 {
@@ -478,7 +695,14 @@
 "texto simples."
 ],
 "c": 1,
-"k": "É o formato do PowerPoint.",
+"k": "ppt de PowerPoint: slides.",
+"w": [
+"Áudio é .mp3.",
+"",
+"Imagem é .jpg ou .png.",
+"Planilha é .xlsx.",
+"Texto simples é .txt."
+],
 "b": "Extensões"
 },
 {
@@ -493,7 +717,14 @@
 "Compactar."
 ],
 "c": 3,
-"k": "O arquivo volta à pasta de origem.",
+"k": "Restaurar é pegar do lixo e devolver ao lugar.",
+"w": [
+"Imprimir põe no papel.",
+"Esvaziar apaga de vez.",
+"Bloquear é com a tela.",
+"",
+"Compactar só diminui o tamanho."
+],
 "b": "Lixeira"
 },
 {
@@ -508,7 +739,14 @@
 "mudem de nome."
 ],
 "c": 0,
-"k": "Depois disso, só há recuperação por backup ou por programa especial.",
+"k": "O caminhão do lixo passou. Agora só com backup.",
+"w": [
+"",
+"O Windows não manda e-mail sobre isso.",
+"Compactar é outra ação.",
+"Voltar à pasta é Restaurar.",
+"O nome não muda, o arquivo some."
+],
 "b": "Lixeira"
 },
 {
@@ -523,7 +761,14 @@
 "apagar arquivos."
 ],
 "c": 2,
-"k": "Conforme a configuração, copia a imagem ou abre a Ferramenta de Captura.",
+"k": "Tira uma foto da tela.",
+"w": [
+"Apesar do \"print\", não sai no papel.",
+"A calculadora abre pelo menu.",
+"",
+"O computador segue normal.",
+"Apagar é com Delete."
+],
 "b": "Atalhos do Windows"
 },
 {
@@ -538,7 +783,14 @@
 "Salvar."
 ],
 "c": 3,
-"k": "Nela se digita o nome de um programa ou caminho.",
+"k": "R de \"run\", executar. Digite o nome e pronto.",
+"w": [
+"Fonte é recurso do Word.",
+"Imprimir é Ctrl + P.",
+"Localizar é Ctrl + F ou Ctrl + U.",
+"",
+"Salvar é Ctrl + S."
+],
 "b": "Atalhos do Windows"
 },
 {
@@ -553,7 +805,14 @@
 "desligar e ligar o sistema em seguida."
 ],
 "c": 4,
-"k": "É comum após instalar atualizações.",
+"k": "Desliga e liga logo em seguida. Resolve muita coisa.",
+"w": [
+"Apagar a tela não reinicia nada.",
+"Bloquear é com Windows + L.",
+"A senha continua a mesma.",
+"Os programas continuam instalados.",
+""
+],
 "b": "Energia"
 },
 {
@@ -568,7 +827,14 @@
 "na Lixeira."
 ],
 "c": 2,
-"k": "A região inclui ícones de rede, som e bateria.",
+"k": "O relógio mora no canto direito da barra, junto da rede e do som.",
+"w": [
+"À esquerda ficava o Iniciar, no Windows 10.",
+"O menu Arquivo é dos programas.",
+"",
+"No centro ficam os ícones, no Windows 11.",
+"A Lixeira só guarda excluídos."
+],
 "b": "Barra de tarefas"
 },
 {
@@ -583,7 +849,14 @@
 "Outlook."
 ],
 "c": 1,
-"k": "Permite recortar e fazer marcações simples em imagens.",
+"k": "Paint é \"pintar\". Bom para um risco ou um recorte rápido.",
+"w": [
+"Excel é para planilhas.",
+"",
+"Defender é o antivírus.",
+"Edge é para navegar.",
+"Outlook é para e-mail."
+],
 "b": "Windows"
 },
 {
@@ -598,7 +871,14 @@
 "é enviado automaticamente por e-mail ao usuário."
 ],
 "c": 1,
-"k": "Com Shift + Delete, o arquivo não passa pela Lixeira.",
+"k": "Delete joga no lixo da cozinha: ainda dá para pegar de volta.",
+"w": [
+"Ele sai da pasta, não vai para Documentos.",
+"",
+"Definitivo é com Shift + Delete.",
+"Ele vai para a Lixeira, não fica escondido.",
+"O Windows não manda arquivo por e-mail ao apagar."
+],
 "b": "Windows"
 },
 {
@@ -613,7 +893,14 @@
 "um ícone que aponta para o arquivo ou programa, sem ser o próprio item."
 ],
 "c": 4,
-"k": "Apagar o atalho não apaga o original. A setinha no ícone ajuda a reconhecê-lo.",
+"k": "O atalho é uma placa que diz \"o programa fica ali\". Não é o programa.",
+"w": [
+"Atalho não guarda cópia de nada.",
+"É recurso normal do Windows, não vírus.",
+"Atalho é ícone, não pasta com senha.",
+"A placa ocupa quase nada de espaço.",
+""
+],
 "b": "Windows"
 },
 {
@@ -628,7 +915,14 @@
 "Tab."
 ],
 "c": 0,
-"k": "Shift seleciona um intervalo contínuo; Ctrl + A seleciona tudo.",
+"k": "Com Ctrl você escolhe um aqui, outro ali, pulando os do meio.",
+"w": [
+"",
+"Esc cancela a seleção.",
+"Alt com clique duplo abre as propriedades.",
+"Shift pega tudo do primeiro ao último.",
+"Tab só muda o foco de lugar."
+],
 "b": "Windows"
 },
 {
@@ -643,7 +937,14 @@
 "Windows + E."
 ],
 "c": 2,
-"k": "E abre o Explorador; D mostra a área de trabalho; Alt + Tab alterna janelas; Ctrl + Esc abre o menu Iniciar.",
+"k": "L de \"lock\", trancar. Saiu da mesa, Windows + L.",
+"w": [
+"D mostra a área de trabalho.",
+"Ctrl + Esc abre o menu Iniciar.",
+"",
+"Alt + Tab troca de janela.",
+"E abre o Explorador de Arquivos."
+],
 "b": "Windows; segurança"
 },
 {
@@ -658,7 +959,14 @@
 "Shift pressionada."
 ],
 "c": 4,
-"k": "Shift: intervalo contínuo. Ctrl: itens alternados.",
+"k": "Shift puxa a fila inteira, do primeiro ao último.",
+"w": [
+"Tab muda o foco de lugar.",
+"Ctrl pega só os que você clicar.",
+"Esc cancela.",
+"Alt com clique duplo mostra as propriedades.",
+""
+],
 "b": "Windows, seleção"
 },
 {
@@ -673,7 +981,14 @@
 "Alt + Delete."
 ],
 "c": 3,
-"k": "A exclusão é definitiva para fins de Lixeira, por isso o Windows pede confirmação.",
+"k": "Com Shift, pula o lixo e vai direto para o triturador.",
+"w": [
+"Essa combinação não é o atalho para isso.",
+"Só Delete manda para a Lixeira.",
+"Tab + Delete não é atalho.",
+"",
+"Alt + Delete não exclui sem Lixeira."
+],
 "b": "Windows, Lixeira"
 },
 {
@@ -688,7 +1003,14 @@
 "a Ferramenta de Captura."
 ],
 "c": 0,
-"k": "É usado para encerrar programa travado e ver uso de CPU e memória.",
+"k": "É o atalho direto para ver quem está pesando na máquina.",
+"w": [
+"",
+"A Lixeira se abre pelo ícone.",
+"O Iniciar é com a tecla Windows.",
+"O Update fica nas Configurações.",
+"A Captura é com Windows + Shift + S."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -703,7 +1025,14 @@
 "o Bloco de Notas."
 ],
 "c": 1,
-"k": "Seleciona-se o programa e escolhe-se \"Finalizar tarefa\".",
+"k": "Travou? Abra o gerente e mande \"Finalizar tarefa\".",
+"w": [
+"A Restauração volta o sistema no tempo, é exagero.",
+"",
+"A Limpeza só libera espaço em disco.",
+"O Explorador cuida de arquivos, não de programas.",
+"O Bloco de Notas só escreve."
+],
 "b": "Windows, Gerenciador de Tarefas"
 },
 {
@@ -718,7 +1047,14 @@
 "abrir a pesquisa."
 ],
 "c": 2,
-"k": "Abre a Ferramenta de Captura, e a imagem vai para a Área de Transferência.",
+"k": "S de \"screenshot\": você desenha o pedaço da tela que quer.",
+"w": [
+"Salvar é com Ctrl + S.",
+"O som se silencia na tecla de volume.",
+"",
+"Desligar é pelo menu Iniciar.",
+"Pesquisar é com Windows + S."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -733,7 +1069,14 @@
 "o volume do sistema."
 ],
 "c": 1,
-"k": "Ele permite colar itens copiados antes do último, se o histórico estiver ativado.",
+"k": "Se Ctrl + V cola o último, Windows + V mostra a lista toda.",
+"w": [
+"Fotos abrem no aplicativo próprio.",
+"",
+"A visão de tarefas é com Windows + Tab.",
+"O V não é de vídeo.",
+"O V não é de volume."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -748,7 +1091,14 @@
 "uma barra que mostra os programas abertos."
 ],
 "c": 3,
-"k": "Ao desligar, o conteúdo comum se perde.",
+"k": "É a mão do computador: segura o que você copiou até colar.",
+"w": [
+"A nuvem da Microsoft é o OneDrive.",
+"Quem guarda o excluído é a Lixeira.",
+"Quem guarda o que você baixou é Downloads.",
+"",
+"Quem mostra os programas é a barra de tarefas."
+],
 "b": "Windows, Área de Transferência"
 },
 {
@@ -763,7 +1113,14 @@
 "move o arquivo."
 ],
 "c": 4,
-"k": "Entre discos diferentes, o padrão é copiar. É pegadinha clássica.",
+"k": "Mesmo disco, mesma casa: você só muda o arquivo de cômodo. Ele move.",
+"w": [
+"Copiar acontece entre discos diferentes.",
+"Compactar exige outro comando.",
+"Atalho só arrastando com Alt.",
+"Arrastar para outra pasta não apaga nada.",
+""
+],
 "b": "Windows, Explorador de Arquivos"
 },
 {
@@ -778,7 +1135,14 @@
 "move o arquivo."
 ],
 "c": 0,
-"k": "Unidades diferentes: cópia. Com Shift pressionado, move.",
+"k": "Outra casa: o Windows leva uma cópia e deixa o original.",
+"w": [
+"",
+"O original continua no C:.",
+"Compactar exige outro comando.",
+"Atalho só arrastando com Alt.",
+"Mover é o padrão no mesmo disco."
+],
 "b": "Windows, Explorador de Arquivos"
 },
 {
@@ -793,7 +1157,14 @@
 "fica guardado na pasta Downloads."
 ],
 "c": 2,
-"k": "A Lixeira padrão serve às unidades internas. Em mídia removível, a exclusão é direta.",
+"k": "O pen drive não tem a cesta de lixo do computador. Apagou, já era.",
+"w": [
+"A Lixeira vale para os discos internos.",
+"Não existe esse prazo de 30 dias no pen drive.",
+"",
+"O OneDrive só guarda o que está na pasta dele.",
+"Downloads só recebe o que você baixa."
+],
 "b": "Windows, Lixeira"
 },
 {
@@ -808,7 +1179,14 @@
 "_"
 ],
 "c": 3,
-"k": "São proibidos: \\ / : * ? \" < > e a barra vertical. Hífen, sublinhado, parênteses e cedilha são aceitos.",
+"k": "A interrogação tem outro uso: é curinga de busca. Por isso não vai em nome de arquivo.",
+"w": [
+"O cedilha é aceito em nomes comuns.",
+"O parêntese é aceito: relatorio (1).",
+"O hífen é aceito: relatorio-1.",
+"",
+"O sublinhado é aceito: relatorio_1."
+],
 "b": "Windows, nomes de arquivos"
 },
 {
@@ -823,7 +1201,14 @@
 "Janeiro, que fica dentro da pasta Escala."
 ],
 "c": 4,
-"k": "Lê-se da esquerda para a direita: disco, pasta, subpasta, arquivo.",
+"k": "Leia como endereço: disco C, pasta Escala, dentro dela Janeiro, e o arquivo.",
+"w": [
+"plantao é o arquivo, não uma pasta.",
+"C: no começo mostra que está no disco C.",
+"Está ao contrário: Escala vem antes.",
+"Começa por C:, que é o disco interno.",
+""
+],
 "b": "Windows, caminhos"
 },
 {
@@ -838,7 +1223,14 @@
 "apaga os documentos do programa."
 ],
 "c": 1,
-"k": "O atalho só aponta para o original. Para desinstalar, use Configurações, Aplicativos.",
+"k": "Tirar a placa da rua não derruba a casa.",
+"w": [
+"Desinstalar é em Configurações, Aplicativos.",
+"",
+"Dá para abrir pelo menu Iniciar.",
+"Só o atalho vai para a Lixeira.",
+"Os documentos ficam onde estavam."
+],
 "b": "Windows, atalhos de arquivo"
 },
 {
@@ -853,7 +1245,14 @@
 "Explorador de Arquivos, excluir a pasta do programa."
 ],
 "c": 0,
-"k": "Apagar a pasta ou o atalho deixa registros e pode causar erros.",
+"k": "Desinstalar é pela porta certa: Configurações, Aplicativos.",
+"w": [
+"",
+"O atalho não é o programa.",
+"A Lixeira só apaga o que já foi excluído.",
+"Temas só muda a aparência.",
+"Apagar a pasta deixa restos no sistema."
+],
 "b": "Windows, Configurações"
 },
 {
@@ -868,7 +1267,14 @@
 "encerra a conta do usuário e fecha os arquivos."
 ],
 "c": 3,
-"k": "Hibernar salva a sessão no disco e desliga. Reiniciar fecha tudo e liga de novo.",
+"k": "Suspender é cochilo: a memória fica acesa e ele acorda rápido.",
+"w": [
+"Isso é a limpeza de disco.",
+"Desligar por completo zera o consumo.",
+"Fechar tudo e ligar de novo é Reiniciar.",
+"",
+"Encerrar a conta é Sair."
+],
 "b": "Windows, energia"
 },
 {
@@ -883,7 +1289,14 @@
 "Windows Hello."
 ],
 "c": 2,
-"k": "O Windows Hello trata de entrada por PIN, rosto ou digital.",
+"k": "Update é atualização. Mantém as portas consertadas contra invasão.",
+"w": [
+"Cortana era a assistente de voz.",
+"OneDrive é a nuvem.",
+"",
+"Paint é para desenhar.",
+"Hello é entrar com rosto, digital ou PIN."
+],
 "b": "Windows, atualização"
 },
 {
@@ -898,7 +1311,14 @@
 "Bloco de Notas."
 ],
 "c": 1,
-"k": "O BitLocker criptografa o disco.",
+"k": "Defender é o defensor que já vem de casa.",
+"w": [
+"Hello cuida da entrada com rosto ou PIN.",
+"",
+"Edge é o navegador.",
+"BitLocker tranca o disco com criptografia.",
+"Bloco de Notas é para escrever."
+],
 "b": "Windows, segurança"
 },
 {
@@ -913,7 +1333,14 @@
 "Alt + F4 em cada janela aberta."
 ],
 "c": 0,
-"k": "O recurso encaixa cada janela em metade da tela.",
+"k": "A seta empurra a janela para um lado da tela. Faça com as duas.",
+"w": [
+"",
+"Isso é exclusão definitiva.",
+"Isso abre a tela de segurança.",
+"Isso bloqueia o computador.",
+"Isso fecharia as duas janelas."
+],
 "b": "Janelas"
 },
 {
@@ -928,7 +1355,14 @@
 "a Lixeira."
 ],
 "c": 1,
-"k": "Mostra janelas abertas e áreas de trabalho virtuais.",
+"k": "É o Alt + Tab de luxo: mostra tudo e as áreas virtuais.",
+"w": [
+"Fonte é recurso do Word.",
+"",
+"Executar é Windows + R.",
+"O Bloco de Notas abre pelo menu.",
+"A Lixeira se abre pelo ícone."
+],
 "b": "Atalhos do Windows"
 },
 {
@@ -943,7 +1377,14 @@
 "criar cópias de segurança."
 ],
 "c": 1,
-"k": "Exemplo: uma área para o trabalho e outra para uso pessoal.",
+"k": "É como ter duas mesas: uma de trabalho, outra pessoal.",
+"w": [
+"Memória física só com peça nova.",
+"",
+"Antivírus não depende disso.",
+"O mouse continua sendo o mesmo.",
+"Cópia de segurança é backup."
+],
 "b": "Windows"
 },
 {
@@ -958,7 +1399,14 @@
 "diretamente a pasta Documentos do usuário conectado."
 ],
 "c": 3,
-"k": "Para ir direto ao Gerenciador de Tarefas, usa-se Ctrl + Shift + Esc.",
+"k": "É a tela azul de segurança, onde você escolhe o que fazer.",
+"w": [
+"A Lixeira se abre pelo ícone.",
+"Navegador não abre por esse atalho.",
+"Impressão é Ctrl + P.",
+"",
+"Documentos se abre pelo Explorador."
+],
 "b": "Atalhos do Windows"
 },
 {
@@ -973,7 +1421,14 @@
 "bloqueia a tela, e o segundo a desbloqueia sem pedir a senha."
 ],
 "c": 2,
-"k": "São atalhos cobrados com frequência.",
+"k": "Alt + Tab pula de janela; Windows + D esconde todas.",
+"w": [
+"Fechar é Alt + F4.",
+"Copiar é Ctrl + C; colar é Ctrl + V.",
+"",
+"Nenhum dos dois mexe em pastas.",
+"Bloquear é Windows + L, e voltar pede senha."
+],
 "b": "Atalhos do Windows"
 },
 {
@@ -988,7 +1443,14 @@
 "sai do local de origem."
 ],
 "c": 4,
-"k": "Copiar mantém o original no lugar.",
+"k": "Copiar é xerox; recortar é mudança: sai de um lugar e vai para outro.",
+"w": [
+"Ficar nos dois é o que acontece ao copiar.",
+"O tamanho não muda.",
+"Ele vai para o destino, não para o lixo.",
+"O tipo do arquivo continua o mesmo.",
+""
+],
 "b": "Arquivos e pastas"
 },
 {
@@ -1003,7 +1465,14 @@
 "envia o original à Lixeira."
 ],
 "c": 0,
-"k": "Exemplo: \"relatorio - Copia\".",
+"k": "Dois nomes iguais não cabem no mesmo lugar, então ele põe \"Copia\" no nome.",
+"w": [
+"",
+"O original não é tocado.",
+"Nada é apagado.",
+"A operação é permitida.",
+"O original continua onde estava."
+],
 "b": "Arquivos e pastas"
 },
 {
@@ -1018,7 +1487,14 @@
 "cria um atalho."
 ],
 "c": 0,
-"k": "Sem tecla, no mesmo disco, ele move. Com Alt, cria atalho.",
+"k": "O Ctrl lembra o C de copiar. Força a cópia.",
+"w": [
+"",
+"Mover é o que ele faz sem tecla nenhuma.",
+"Renomear é com F2.",
+"Arrastar não exclui.",
+"Atalho é com Alt."
+],
 "b": "Arquivos e pastas"
 },
 {
@@ -1033,7 +1509,14 @@
 "a opção Esvaziar."
 ],
 "c": 3,
-"k": "O atalho é Alt + Enter com o arquivo selecionado.",
+"k": "Propriedades é a ficha do arquivo: tamanho, data, tipo.",
+"w": [
+"Print Screen fotografa a tela.",
+"Suspender põe o computador para dormir.",
+"Windows + L bloqueia a tela.",
+"",
+"Esvaziar é da Lixeira."
+],
 "b": "Arquivos e pastas"
 },
 {
@@ -1048,7 +1531,14 @@
 "Ícones extra grandes."
 ],
 "c": 1,
-"k": "Clicar no título da coluna ordena os arquivos.",
+"k": "Quer detalhes? É o modo Detalhes, em colunas.",
+"w": [
+"Blocos mostram pouca informação, sem colunas.",
+"",
+"Conteúdo do vídeo não é modo do Explorador.",
+"Ícones grandes mostram mais a figura.",
+"Extra grande só aumenta a figura."
+],
 "b": "Explorador de Arquivos"
 },
 {
@@ -1063,7 +1553,14 @@
 "navegar em sites."
 ],
 "c": 2,
-"k": "Nas versões novas, muitas opções passaram para Configurações.",
+"k": "São os botões de ajuste da máquina: som, tela, rede, contas.",
+"w": [
+"Apresentação é com o PowerPoint.",
+"Texto longo é com o Word.",
+"",
+"Planilha é com o Excel.",
+"Sites são com o navegador."
+],
 "b": "Configurações"
 },
 {
@@ -1078,7 +1575,14 @@
 "Personalização."
 ],
 "c": 4,
-"k": "Temas, cores e tela de bloqueio também ficam ali.",
+"k": "Deixar do seu jeito é personalizar.",
+"w": [
+"Hora e idioma cuida do relógio e da língua.",
+"Contas cuida dos usuários e senhas.",
+"Rede cuida da conexão.",
+"Update cuida das atualizações.",
+""
+],
 "b": "Configurações"
 },
 {
@@ -1093,7 +1597,14 @@
 "Rede e Internet."
 ],
 "c": 4,
-"k": "O acesso rápido também fica no canto direito da barra de tarefas.",
+"k": "Wi-Fi é rede. Vá direto em Rede e Internet.",
+"w": [
+"Jogos cuida dos recursos para jogar.",
+"Aplicativos cuida dos programas.",
+"Personalização cuida da aparência.",
+"Acessibilidade ajuda quem tem alguma limitação.",
+""
+],
 "b": "Configurações"
 },
 {
@@ -1108,7 +1619,14 @@
 "Executar."
 ],
 "c": 1,
-"k": "Está nos recursos de Acessibilidade. O Narrador lê a tela em voz alta.",
+"k": "A lupa aumenta a parte da tela que você quer ler.",
+"w": [
+"A Lixeira guarda excluídos.",
+"",
+"Paint é para desenhar.",
+"Calculadora faz contas.",
+"Executar abre programas pelo nome."
+],
 "b": "Acessibilidade"
 },
 {
@@ -1123,7 +1641,14 @@
 "corrigir a ortografia."
 ],
 "c": 2,
-"k": "Protege os dados em caso de perda ou roubo do computador.",
+"k": "Bit + locker (cadeado): tranca o disco. Se roubarem o notebook, não leem nada.",
+"w": [
+"A velocidade da internet não muda.",
+"Imagem é com o Paint.",
+"",
+"Planilha é com o Excel.",
+"Ortografia é com o Word."
+],
 "b": "Segurança no Windows"
 },
 {
@@ -1138,7 +1663,14 @@
 "na impressora, em papel."
 ],
 "c": 0,
-"k": "A hibernação não gasta bateria para manter a memória.",
+"k": "Hibernar é o urso: guarda tudo na toca (disco) e apaga de vez.",
+"w": [
+"",
+"Isso é suspender, que usa a RAM.",
+"A sessão não vai para a nuvem.",
+"O pen drive não entra nisso.",
+"Nada é impresso."
+],
 "b": "Energia"
 },
 {
@@ -1153,7 +1685,14 @@
 "que o texto seja traduzido em papel."
 ],
 "c": 3,
-"k": "Só aceite ajuda de quem você conhece, pois golpistas usam o acesso remoto.",
+"k": "Alguém de confiança entra na sua tela e ajuda de longe.",
+"w": [
+"Ele não mexe no antivírus.",
+"Nenhum computador liga sem energia.",
+"O disco não cresce.",
+"",
+"Ele não traduz nem imprime."
+],
 "b": "Windows"
 },
 {
@@ -1168,7 +1707,14 @@
 "o serviço de nuvem integrado ao Windows."
 ],
 "c": 4,
-"k": "Os arquivos da pasta são sincronizados com a conta Microsoft.",
+"k": "O Windows já vem com a gaveta na nuvem pendurada no Explorador.",
+"w": [
+"Não é aparelho, é serviço.",
+"Lixeira é outro ícone.",
+"É serviço legítimo da Microsoft.",
+"A memória do processador é a cache.",
+""
+],
 "b": "Windows"
 },
 {
@@ -1183,7 +1729,14 @@
 "uma borda piscando."
 ],
 "c": 2,
-"k": "O atalho aponta para o arquivo ou programa.",
+"k": "A setinha diz: \"o original está em outro lugar\".",
+"w": [
+"Cadeado não indica atalho.",
+"Maiúscula ou minúscula não importa.",
+"",
+"A cor do ícone não muda.",
+"O ícone não pisca."
+],
 "b": "Atalhos (ícones)"
 },
 {
@@ -1198,7 +1751,14 @@
 "muda de extensão."
 ],
 "c": 0,
-"k": "O caminho gravado no atalho pode não corresponder mais ao local.",
+"k": "A placa aponta para o endereço antigo, e a casa se mudou.",
+"w": [
+"",
+"Atalho nunca vira o arquivo.",
+"Ele continua minúsculo.",
+"Ele não apaga nada.",
+"A extensão não muda."
+],
 "b": "Atalhos (ícones)"
 },
 {
@@ -1213,7 +1773,14 @@
 "relatorio:2026.docx."
 ],
 "c": 3,
-"k": "São proibidos \\ / : * ? \" < > e a barra vertical.",
+"k": "O sublinhado passa. Barra, dois-pontos, asterisco e interrogação são barrados.",
+"w": [
+"Interrogação também é curinga de busca.",
+"A barra separa pastas no endereço.",
+"Asterisco é curinga de busca.",
+"",
+"Dois-pontos indica o disco, como em C:."
+],
 "b": "Arquivos e pastas"
 },
 {
@@ -1228,7 +1795,14 @@
 "excluir os atalhos da área de trabalho, que ocupam o espaço dos programas."
 ],
 "c": 0,
-"k": "Fica em Sistema > Armazenamento. RAM não é espaço em disco, e atalhos ocupam quase nada.",
+"k": "É a faxina automática: tira os temporários que só ocupam espaço.",
+"w": [
+"",
+"Papel de parede ocupa espaço desprezível.",
+"Brilho economiza bateria, não disco.",
+"RAM é outra peça, não aumenta o disco.",
+"Atalho ocupa quase nada; o programa continua lá."
+],
 "b": "Windows, configurações"
 },
 {
@@ -1243,7 +1817,14 @@
 "I e II, apenas."
 ],
 "c": 0,
-"k": "I é falsa: no mesmo local não pode haver duas pastas com o mesmo nome.",
+"k": "A I é falsa: no mesmo lugar, dois nomes iguais confundiriam o Windows.",
+"w": [
+"",
+"Inclui a I, que é falsa, e deixa a II de fora.",
+"A III está certa, mas a II também está.",
+"Não podem ser as três, porque a I é falsa.",
+"Inclui a I, que é falsa, e deixa a III de fora."
+],
 "b": "Windows, arquivos e pastas"
 },
 {
@@ -1258,7 +1839,14 @@
 "o conteúdo continua em PDF, e o Word pode não abri-lo corretamente."
 ],
 "c": 4,
-"k": "Mudar a extensão não converte. É preciso exportar ou salvar no outro formato.",
+"k": "Trocar o rótulo do pote não transforma sal em açúcar.",
+"w": [
+"O Windows avisa do risco, mas deixa trocar.",
+"Converter exige exportar ou Salvar como.",
+"O tamanho continua o mesmo.",
+"Mudar o nome não exclui o arquivo.",
+""
+],
 "b": "Windows, extensões"
 },
 {
@@ -1273,7 +1861,14 @@
 "xlsx?"
 ],
 "c": 2,
-"k": "O asterisco substitui qualquer sequência de caracteres; o ponto de interrogação, um só.",
+"k": "O asterisco quer dizer \"qualquer nome\". Então: qualquer nome.xlsx.",
+"w": [
+"O asterisco no fim busca o que vem depois da extensão.",
+"O arroba não é curinga.",
+"",
+"A cerquilha não é curinga.",
+"A interrogação vale por uma só letra, e está no lugar errado."
+],
 "b": "Windows, pesquisa"
 },
 {
@@ -1288,7 +1883,14 @@
 "bloquear a tela com Windows + L."
 ],
 "c": 4,
-"k": "O bloqueio mantém os programas abertos e exige senha para voltar.",
+"k": "Trancar a porta sem apagar a luz: tudo fica aberto, mas pede senha.",
+"w": [
+"Quem ligar o monitor vê tudo.",
+"Basta abrir as janelas de novo.",
+"Os outros programas continuam à mostra.",
+"Lixeira vazia não protege a conta.",
+""
+],
 "b": "Windows, segurança"
 },
 {
@@ -1303,7 +1905,14 @@
 "não permite salvar arquivos nem navegar na internet."
 ],
 "c": 1,
-"k": "Usar conta padrão no dia a dia reduz o estrago de um malware.",
+"k": "Conta padrão é inquilino: usa a casa, mas não derruba parede sem o dono.",
+"w": [
+"Ela pode e deve ter senha.",
+"",
+"Ela continua lá depois de reiniciar.",
+"O administrador tem mais poder que ela.",
+"Salvar e navegar são permitidos."
+],
 "b": "Windows, contas"
 },
 {
@@ -1318,7 +1927,14 @@
 "apenas excluído, sem possibilidade de abertura."
 ],
 "c": 0,
-"k": "O programa pede para salvar com outro nome.",
+"k": "É livro de biblioteca: pode ler, não pode riscar.",
+"w": [
+"",
+"Copiar para outra pasta é permitido.",
+"Qualquer usuário com acesso abre e copia.",
+"É o contrário: abre, mas não altera.",
+"Ele abre normalmente."
+],
 "b": "Windows, atributos"
 },
 {
@@ -1333,7 +1949,14 @@
 "Windows + M: abrir a música."
 ],
 "c": 3,
-"k": "L bloqueia, R abre Executar, M minimiza as janelas, E abre o Explorador.",
+"k": "P de projetor: escolhe se duplica ou estende a tela.",
+"w": [
+"R abre a caixa Executar.",
+"E abre o Explorador de Arquivos.",
+"L bloqueia, de \"lock\".",
+"",
+"M minimiza as janelas."
+],
 "b": "Windows, atalhos"
 },
 {
@@ -1348,7 +1971,14 @@
 "Ferramentas, Imprimir, Formato de saída."
 ],
 "c": 2,
-"k": "Ver a extensão ajuda a identificar golpe do tipo \"foto.jpg.exe\".",
+"k": "Você quer \"ver\" as extensões, então é no menu Visualizar.",
+"w": [
+"Classificar só muda a ordem.",
+"Isso cria um atalho novo.",
+"",
+"A Lixeira só trata de itens excluídos.",
+"Imprimir não mostra a extensão."
+],
 "b": "Windows, Explorador de Arquivos"
 },
 {
@@ -1363,7 +1993,14 @@
 "2, 1, 3."
 ],
 "c": 1,
-"k": "Dica: E de Explorador, L de Lock (bloquear), D de Desktop.",
+"k": "L tranca (2), D mostra a mesa (3), E abre o Explorador (1).",
+"w": [
+"D mostra a mesa, não bloqueia.",
+"",
+"E não bloqueia; e L não abre o Explorador.",
+"E não bloqueia a tela, abre o Explorador.",
+"O bloqueio está certo, mas E e D foram trocados."
+],
 "b": "Atalhos do Windows"
 },
 {
@@ -1378,7 +2015,14 @@
 "I e III, apenas."
 ],
 "c": 2,
-"k": "I está errada: Shift + Delete exclui sem passar pela Lixeira.",
+"k": "A I é falsa: com Shift, o arquivo nem passa pela Lixeira.",
+"w": [
+"A III está certa, mas a II também está.",
+"Inclui a I, que é falsa, e deixa a III de fora.",
+"",
+"Não podem ser as três, porque a I é falsa.",
+"Inclui a I, que é falsa, e deixa a II de fora."
+],
 "b": "Atalhos do Windows"
 },
 {
@@ -1393,7 +2037,14 @@
 "Uma pasta pode conter outras pastas."
 ],
 "c": 0,
-"k": "Na mesma pasta, o nome completo deve ser único.",
+"k": "O comando pede a INCORRETA. Dois iguais no mesmo lugar o Windows não aceita.",
+"w": [
+"",
+"Está correta: o atalho é só uma placa.",
+"Está correta: dá para fixar os preferidos.",
+"Está correta: tudo continua aberto por trás.",
+"Está correta: são as subpastas."
+],
 "b": "Arquivos e pastas"
 },
 {
@@ -1408,7 +2059,14 @@
 "a opção de papel de parede da Personalização."
 ],
 "c": 3,
-"k": "Também há a opção em Configurações, Aplicativos, Inicialização.",
+"k": "Muita gente querendo entrar junto trava a porta. Na inicialização você escolhe quem entra.",
+"w": [
+"Detalhes só muda a exibição.",
+"Print Screen só tira foto da tela.",
+"Esvaziar o lixo só libera espaço.",
+"",
+"Papel de parede é enfeite."
+],
 "b": "Gerenciador de Tarefas"
 },
 {
@@ -1423,7 +2081,14 @@
 "Controle de Conta de Usuário."
 ],
 "c": 4,
-"k": "O UAC evita mudanças sem autorização. Recuse, se não reconhecer o programa.",
+"k": "É o porteiro perguntando: \"posso deixar entrar?\". Não conhece, diga não.",
+"w": [
+"O Explorador só mostra arquivos.",
+"O Paint só desenha.",
+"O Bloco de Notas só escreve.",
+"A atualização pode pedir, mas a janela é do UAC.",
+""
+],
 "b": "Segurança no Windows"
 },
 {
@@ -1438,7 +2103,14 @@
 "exige conexão com a internet."
 ],
 "c": 1,
-"k": "NTFS e exFAT aceitam arquivos maiores.",
+"k": "O FAT32 é antigo e não carrega caixa de 4 GB ou mais, mesmo com espaço de sobra.",
+"w": [
+"Ele não apaga nada sozinho.",
+"",
+"Ele aceita qualquer tipo de arquivo.",
+"Ele funciona em computadores também.",
+"Copiar não usa internet."
+],
 "b": "Sistemas de arquivos"
 },
 {
@@ -1453,7 +2125,14 @@
 "a pasta com todo o seu conteúdo."
 ],
 "c": 4,
-"k": "A exclusão alcança as 3 subpastas e os 12 arquivos.",
+"k": "Jogou a caixa fora, foi tudo o que havia dentro.",
+"w": [
+"Pasta e conteúdo vão juntos.",
+"São 12 arquivos, e todos vão.",
+"São arquivos de verdade, não atalhos.",
+"As subpastas vão cheias.",
+""
+],
 "b": "Arquivos e pastas"
 },
 {
@@ -1468,7 +2147,14 @@
 "dispensar o antivírus."
 ],
 "c": 0,
-"k": "Contas próprias facilitam a segurança e a responsabilização.",
+"k": "Cada um com seu armário e sua chave. Se algo acontecer, sabe-se quem foi.",
+"w": [
+"",
+"O processador não muda.",
+"Senha repetida acaba com a segurança.",
+"Imprimir continua possível.",
+"O antivírus continua necessário."
+],
 "b": "Contas de usuário"
 },
 {
@@ -1483,7 +2169,14 @@
 "um atalho para os dois."
 ],
 "c": 2,
-"k": "A área de transferência padrão guarda o último item. O histórico (Windows + V) é usado para itens anteriores de texto e imagem.",
+"k": "A mão só segura uma coisa: pegou a segunda, largou a primeira.",
+"w": [
+"O primeiro foi substituído.",
+"O último ainda está lá.",
+"",
+"Para os dois, selecione juntos antes de copiar.",
+"Copiar não gera atalho."
+],
 "b": "Área de Transferência"
 },
 {
@@ -1498,7 +2191,14 @@
 "uma pasta compactada."
 ],
 "c": 3,
-"k": "Vale a última extensão. Exibir extensões ajuda a perceber o golpe.",
+"k": "Olhe o final do nome: .exe. O \".jpg\" no meio é disfarce.",
+"w": [
+"Texto terminaria em .txt.",
+"Atalho de internet terminaria em .url.",
+"A foto terminaria em .jpg.",
+"",
+"Compactado terminaria em .zip."
+],
 "b": "Extensões"
 }
 ]
