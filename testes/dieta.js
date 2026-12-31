@@ -121,7 +121,7 @@ const BASES={
    /* 8b. travadas ("Já preparei") não mudam: trava as duas primeiras com trocas, lança extra e troca depois */
    for(const l of trocas.concat(pares).filter((_,i)=>i%5===0)){
      fresh();l.forEach(([mid,sid,f])=>D.setTroca(key,mid,sid,f));const com=plan.filter(m=>D.slotsDe(m,key));
-     const tv=com.slice(1,3).filter(m=>m!==com[com.length-1]);/* a última recebe uma troca depois, então não é travada */tv.forEach(m=>D.travar(key,m.id,true));const antes=tv.map(m=>JSON.stringify(D.slotsDe(m,key).map(s=>D.qtyOf(key,m,s)))+D.mealMac(m,key).k);
+     let tv=com.slice(1,3).filter(m=>m!==com[com.length-1]);if(!tv.length)tv=com.slice(0,1);/* a última recebe uma troca depois, então não é travada */tv.forEach(m=>D.travar(key,m.id,true));const antes=tv.map(m=>JSON.stringify(D.slotsDe(m,key).map(s=>D.qtyOf(key,m,s)))+D.mealMac(m,key).k);
      [20,60,150].forEach(ex=>{const st=D.getState();st.ex[key]=[{f:'chocolate',g:ex,id:1}];D.setState(st);
        const ult=com[com.length-1];const sl=D.slotsDe(ult,key);if(sl&&sl[0]){const o=D.opts(sl[0]);if(o[1])D.setTroca(key,ult.id,sl[0].id,o[1].food)}
        const dep=tv.map(m=>JSON.stringify(D.slotsDe(m,key).map(s=>D.qtyOf(key,m,s)))+D.mealMac(m,key).k);conta('travadas');
